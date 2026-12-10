@@ -1,0 +1,26 @@
+{
+ "contract_index": 224,
+ "title": "Apollo Endosurgery - Manufacturing and Supply Agreement",
+ "answers": [
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "The quantities of Product forecasted for the initial three (3) months of each updated rolling Forecast shall represent a binding obligation of Apollo to purchase from ESTABLISHMENT, and of ESTABLISHMENT to manufacture and supply to APOLLO, such quantities of Product."
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "Establishment shall retain such records for five (5) years following the date of manufacture, or such longer period of time if consistent with Regulatory Standards, and shall make available to Apollo copies of such records"
+  }
+ ]
+}

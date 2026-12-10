@@ -1,0 +1,211 @@
+{
+ "contract_index": 443,
+ "title": "MANUFACTURERSSERVICESLTD_06_05_2000-EX-10.14-OUTSOURCING AGREEMENT",
+ "answers": [
+  {
+   "category": "Document Name",
+   "answer": "yes",
+   "evidence": "OUTSOURCING AGREEMENT"
+  },
+  {
+   "category": "Parties",
+   "answer": "yes",
+   "evidence": "by and between International Business Machines Corporation, a corporation incorporated under the laws of New York, U.S.A., having an office for the transaction of business at 8501 IBM Drive, Charlotte, North Carolina 28262 (\"IBM\"), and Manufacturers' Services Western US Operations, Inc., a corporation incorporated under the laws of California, U.S.A., having an office for the transaction of business at 5600 Mowry School Road, Newark, CA 94560 (\"MSL\")"
+  },
+  {
+   "category": "Agreement Date",
+   "answer": "yes",
+   "evidence": "Date: May 5, 1998"
+  },
+  {
+   "category": "Effective Date",
+   "answer": "yes",
+   "evidence": "EFFECTIVE DATE JUNE 1, 1998"
+  },
+  {
+   "category": "Expiration Date",
+   "answer": "yes",
+   "evidence": "This Agreement shall become effective on the Effective Date and shall continue for a period of three (3) years unless terminated as provided in Section 5.0."
+  },
+  {
+   "category": "Renewal Term",
+   "answer": "yes",
+   "evidence": "This Agreement will automatically be renewed for periods of twelve (12) months unless either Party gives six (6) months written notice of its intent to terminate this Agreement."
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "answer": "yes",
+   "evidence": "unless either Party gives six (6) months written notice of its intent to terminate this Agreement"
+  },
+  {
+   "category": "Governing Law",
+   "answer": "yes",
+   "evidence": "This Agreement and the performance of transactions under this Agreement shall be governed by the substantive laws of the state of New York."
+  },
+  {
+   "category": "Most Favored Nation",
+   "answer": "yes",
+   "evidence": "MSL agrees that MSL engineering will be priced to IBM on a \"most favored customer\" basis."
+  },
+  {
+   "category": "Non-Compete",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Exclusivity",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "answer": "yes",
+   "evidence": "IBM agrees that, for a period of [*] years from the Effective Date of this Agreement, it will not in any way solicit for employment any Transferred Employees without the prior written consent of MSL"
+  },
+  {
+   "category": "Non-Disparagement",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Termination For Convenience",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "answer": "yes",
+   "evidence": "IBM reserves the right of first refusal to purchase any tooling and equipment, that was reimbursed by IBM as part of the US Work Center startup, at any time for MSL's [*] or [*], whichever is less."
+  },
+  {
+   "category": "Change Of Control",
+   "answer": "yes",
+   "evidence": "substantially all of the shares or assets of one Party are acquired by an entity that competes directly with the other Party."
+  },
+  {
+   "category": "Anti-Assignment",
+   "answer": "yes",
+   "evidence": "Neither Party may assign, transfer or subcontract any rights or duties under this Agreement without prior written approval by the other Party."
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Price Restrictions",
+   "evidence": "Once these prices for these standard items are established they will remain in effect during the entire term of this Agreement."
+  },
+  {
+   "answer": "no",
+   "category": "Minimum Commitment",
+   "evidence": ""
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "yes",
+   "evidence": "MSL will not deliver Products in quantities in excess of those set forth in on the IBM Customer Order, without IBM's prior written approval."
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "answer": "yes",
+   "evidence": "IBM assumes and will assume ownership and MSL assigns and will assign all intellectual and industrial property rights for hardware, software, design and documentation of all Products delivered under this Agreement"
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "License Grant",
+   "answer": "yes",
+   "evidence": "IBM grants MSL a royalty-free license to use the confidential information disclosed in connection with this Agreement under the AECI referenced in 13.2 necessary to manufacture Products solely for IBM."
+  },
+  {
+   "category": "Non-Transferable License",
+   "answer": "yes",
+   "evidence": "MSL will not sublicense, rent, lease, distribute, assign or otherwise transfer (including distributing back-up copies of) all or any part of the IBM Software Packages, except as expressly authorized by IBM in writing"
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "answer": "yes",
+   "evidence": "MSL may authorize its Subsidiaries that are authorized to assemble and test Products pursuant to the Agreement to Preload MS Software Images only at Approved Locations in accordance with the terms, and conditions of the Agreement, including Attachment 6"
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Source Code Escrow",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Post-Termination Services",
+   "evidence": "assist in the transfer of MSL responsibilities and Products as described in Attachment 1: Statement Of Work, to IBM or to another party that IBM designates."
+  },
+  {
+   "category": "Audit Rights",
+   "answer": "yes",
+   "evidence": "IBM may perform process audits at MSL's or an MSL Related Company's Work Center or MSL's subcontractors' facilities to assure that identified IBM specifications have been complied with."
+  },
+  {
+   "category": "Uncapped Liability",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Cap On Liability",
+   "answer": "yes",
+   "evidence": "The total liability for either Party, regardless of the form of action, whether contract or tort, is limited to three percent (3%) of the value of the bill of materials contained in the Products delivered to IBM and IBM Customers by MSL in the period beginning with the Effective Date of the Agreement through the resolution of the action."
+  },
+  {
+   "category": "Liquidated Damages",
+   "answer": "yes",
+   "evidence": "a penalty of [*]% will be applied to that Work Center's monthly total material cost of that machine type multiplied by ([*]% minus actual responsiveness %)"
+  },
+  {
+   "category": "Warranty Duration",
+   "answer": "yes",
+   "evidence": "MSL will warrant all MSL Procured Parts for [*] months unless otherwise stated in the applicable Product Attachment, or agreed to by IBM in writing."
+  },
+  {
+   "category": "Insurance",
+   "answer": "yes",
+   "evidence": "MSL will provide replacement value insurance coverage for consigned Products."
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "answer": "yes",
+   "evidence": "MS is an intended third party beneficiary of this Attachment 6 only, with full rights to enforce the terms of this Attachment 6 on its own behalf, but only to the extent that the terms of this Attachment 6 pertains to the MS Software Images and related MS documentation."
+  }
+ ]
+}

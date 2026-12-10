@@ -1,0 +1,211 @@
+{
+ "contract_index": 400,
+ "title": "TRICITYBANKSHARESCORP_05_15_1998-EX-10-OUTSOURCING AGREEMENT",
+ "answers": [
+  {
+   "answer": "yes",
+   "category": "Document Name",
+   "evidence": "OUTSOURCING AGREEMENT"
+  },
+  {
+   "answer": "yes",
+   "category": "Parties",
+   "evidence": "This Outsourcing Agreement (\"Agreement\") is made as of the 16th day of February, 1998, by and between Tri City National Bank, a Wisconsin corporation (including its Affiliates, \"Customer\") and Marshall & Ilsley Corporation, a Wisconsin corporation, acting through its division, M&I Data Services (\"M&I\")."
+  },
+  {
+   "answer": "yes",
+   "category": "Agreement Date",
+   "evidence": "made as of the 16th day of February, 1998"
+  },
+  {
+   "answer": "yes",
+   "category": "Effective Date",
+   "evidence": "\"Effective Date\" shall mean February 16, 1998."
+  },
+  {
+   "answer": "yes",
+   "category": "Expiration Date",
+   "evidence": "\"Term\" shall mean the period commencing on the Effective Date and terminating on the eighth anniversary of the Commencement Date, unless the Agreement is extended in accordance with its provisions."
+  },
+  {
+   "answer": "yes",
+   "category": "Renewal Term",
+   "evidence": "then Customer may, at its option, renew this Agreement for one (1) twelve month period at the then-current terms and conditions of this Agreement."
+  },
+  {
+   "answer": "no",
+   "category": "Notice Period To Terminate Renewal",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Governing Law",
+   "evidence": "The validity, construction and interpretation of this Agreement and the rights and duties of the parties hereto shall be governed by the internal laws of the State of Wisconsin, excluding its principles of conflict of laws."
+  },
+  {
+   "answer": "no",
+   "category": "Most Favored Nation",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Compete",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Exclusivity",
+   "evidence": "Customer agrees that, during the Term, Customer shall be required to obtain from M&I all of those Services which are included in the Monthly Base Fee, as set forth on Schedule 6.2."
+  },
+  {
+   "answer": "no",
+   "category": "No-Solicit Of Customers",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Competitive Restriction Exception",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "No-Solicit Of Employees",
+   "evidence": "Neither party shall solicit the employees of the other party during the Term of this Agreement, for any reason."
+  },
+  {
+   "answer": "no",
+   "category": "Non-Disparagement",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Termination For Convenience",
+   "evidence": "Customer may terminate this Agreement during the Term upon at least one (1) years' written notice to M&I, provided that Customer pays M&I an early termination fee (\"Termination for Convenience Fee\") in an amount equal to REDACTED of the Estimated Remaining Value."
+  },
+  {
+   "answer": "no",
+   "category": "Rofr/Rofo/Rofn",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Change Of Control",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Anti-Assignment",
+   "evidence": "This Agreement may not be assigned by either party, by operation of law or otherwise, without the prior written consent of the other party, which consent shall not be unreasonably withheld"
+  },
+  {
+   "answer": "no",
+   "category": "Revenue/Profit Sharing",
+   "evidence": ""
+  },
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "a minimum monthly fee (\"Monthly Base Fee\") for certain bundled data processing Services, based on the volume of resource units used to provide such Services."
+  },
+  {
+   "answer": "yes",
+   "category": "Volume Restriction",
+   "evidence": "M&I's obligation to provide Services shall be limited in any and all circumstances to the number of accounts and items processed in the 3-month period prior to such Change in Control occurring plus 25%."
+  },
+  {
+   "answer": "no",
+   "category": "Ip Ownership Assignment",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Joint Ip Ownership",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "License Grant",
+   "evidence": "M&I hereby grants to Customer a non-exclusive, non-transferable license, through the end of the Term, to use the source code (including the right to make modifications thereto) on the terms and conditions set forth in this Article 23, upon payment of the then current license fees and the occurrence of the following events:"
+  },
+  {
+   "answer": "yes",
+   "category": "Non-Transferable License",
+   "evidence": "M&I hereby grants to Customer a non-exclusive, non-transferable license, through the end of the Term, to use the source code (including the right to make modifications thereto) on the terms and conditions set forth in this Article 23, upon payment of the then current license fees and the occurrence of the following events:"
+  },
+  {
+   "answer": "no",
+   "category": "Affiliate License-Licensor",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Affiliate License-Licensee",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Irrevocable Or Perpetual License",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Source Code Escrow",
+   "evidence": "M&I has entered into a Master Preferred Escrow Agreement (\"Escrow Agreement\") with Data Securities International, Inc. (\"DSI\"), Account no. 1309046-0001, pursuant to which M&I has deposited with DSI the source code for the IBS Licensed Software (the \"IBS Software\")."
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "M&I shall continue to provide Customer all Services at the rates set forth in this Agreement, for a maximum period of six (6) months."
+  },
+  {
+   "answer": "no",
+   "category": "Audit Rights",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Uncapped Liability",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Cap On Liability",
+   "evidence": "Notwithstanding any provision in this Agreement, M&I's total liability under this Agreement shall not exceed payments made to M&I by Customer under this Agreement during the three (3) months prior to the event."
+  },
+  {
+   "answer": "yes",
+   "category": "Liquidated Damages",
+   "evidence": "Customer acknowledges that the Termination for Convenience Fee and the Termination for Cause Fee are each a reasonable approximation of such damages and shall be deemed to be liquidated damages and not a penalty."
+  },
+  {
+   "answer": "no",
+   "category": "Warranty Duration",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Insurance",
+   "evidence": "Throughout the Term of this Agreement, M&I shall maintain at all times at its own cost and expense: 1. Commercial General Liability Insurance covering its premises, including bodily injury, property damage, broad form contractual liability and independent contractors, with primary limits of not less than two million dollars ($2,000,000)."
+  },
+  {
+   "answer": "no",
+   "category": "Covenant Not To Sue",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Third Party Beneficiary",
+   "evidence": ""
+  }
+ ]
+}

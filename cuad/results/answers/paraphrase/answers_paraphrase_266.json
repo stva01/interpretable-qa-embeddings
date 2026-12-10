@@ -1,0 +1,211 @@
+{
+ "contract_index": 266,
+ "title": "CCAINDUSTRIESINC_04_14_2014-EX-10.1-OUTSOURCING AGREEMENT",
+ "answers": [
+  {
+   "category": "Document Name",
+   "answer": "yes",
+   "evidence": "SERVICES OUTSOURCING AGREEMENT"
+  },
+  {
+   "category": "Parties",
+   "answer": "yes",
+   "evidence": "This Services Outsourcing Agreement (this \"Agreement\") is made as of January 20, 2014 (Date), between CCA Industries, Inc. (\"Company\"), and Emerson HealthCare, LLC, a Pennsylvania limited liability company (\"Contractor\")."
+  },
+  {
+   "category": "Agreement Date",
+   "answer": "yes",
+   "evidence": "This Services Outsourcing Agreement (this \"Agreement\") is made as of January 20, 2014 (Date), between CCA Industries, Inc. (\"Company\"), and Emerson HealthCare, LLC, a Pennsylvania limited liability company (\"Contractor\")."
+  },
+  {
+   "category": "Effective Date",
+   "answer": "yes",
+   "evidence": "This agreement shall commence on January 20, 2014 (the \"Effective Date\")"
+  },
+  {
+   "category": "Expiration Date",
+   "answer": "yes",
+   "evidence": "This agreement shall commence on January 20, 2014 (the \"Effective Date\") and shall continue in effect for six (6) months (the \"Initial Term\")."
+  },
+  {
+   "category": "Renewal Term",
+   "answer": "yes",
+   "evidence": "This agreement shall automatically renew for successive six (6) month periods unless written notice is provided of either party's intent not to renew at least six (6) months before the end of the then-current term."
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "answer": "yes",
+   "evidence": "This agreement shall automatically renew for successive six (6) month periods unless written notice is provided of either party's intent not to renew at least six (6) months before the end of the then-current term."
+  },
+  {
+   "category": "Governing Law",
+   "answer": "yes",
+   "evidence": "This Agreement shall be deemed to have been entered into in the State of New Jersey, and shall be construed and interpreted in accordance with the laws of that State applicable to agreements made and to be performed in the State of New Jersey."
+  },
+  {
+   "category": "Most Favored Nation",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Compete",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Exclusivity",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Disparagement",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Termination For Convenience",
+   "answer": "yes",
+   "evidence": "Either party hereto may terminate this Agreement after the Initial Period upon at least six (6) months' prior written notice to the other party thereof."
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Change Of Control",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Anti-Assignment",
+   "answer": "yes",
+   "evidence": "This Agreement may not be assigned by either party without the prior written consent of the other party, except that, without such consent, (i) Company may make an assignment of this Agreement as collateral security in favor of its lenders, and (ii) the Company may assign this Agreement to a purchaser of all or substantially all of the assets of the Company's business related to the Products."
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "answer": "yes",
+   "evidence": "the Company agrees to pay to Contractor [ ** ] percent ([ *∗ ]%]) of Company's Gross Invoiced Sales (the \"Service Fees\")."
+  },
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "License Grant",
+   "answer": "yes",
+   "evidence": "the Company hereby grants Contractor a royalty-free, non-exclusive sublicense, without the right to grant further sublicenses, under any and all applicable trademarks and other Intellectual Property owned or controlled by or licensed to the Company or any of its Affiliates to provide, during the Term of this Agreement, the Services in respect of the Products in the Territory."
+  },
+  {
+   "category": "Non-Transferable License",
+   "answer": "yes",
+   "evidence": "the Company hereby grants Contractor a royalty-free, non-exclusive sublicense, without the right to grant further sublicenses, under any and all applicable trademarks and other Intellectual Property owned or controlled by or licensed to the Company or any of its Affiliates to provide, during the Term of this Agreement, the Services in respect of the Products in the Territory."
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "answer": "yes",
+   "evidence": "the Company hereby grants Contractor a royalty-free, non-exclusive sublicense, without the right to grant further sublicenses, under any and all applicable trademarks and other Intellectual Property owned or controlled by or licensed to the Company or any of its Affiliates to provide, during the Term of this Agreement, the Services in respect of the Products in the Territory."
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Source Code Escrow",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "During the Term of this Agreement and for a reasonable transitional period thereafter, Contractor shall maintain adequate levels of information technology system redundancy, security and emergency back-up as the Company may reasonably require to protect the Files and Work Papers of the Company."
+  },
+  {
+   "category": "Audit Rights",
+   "answer": "yes",
+   "evidence": "Contractor shall permit the Company and its agents, representatives, auditors and designees to visit, inspect and have full access, during normal business hours, to properties, assets, books, records, agreements, documents, data, files and personnel of Contractor."
+  },
+  {
+   "category": "Uncapped Liability",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Cap On Liability",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Liquidated Damages",
+   "answer": "yes",
+   "evidence": "\"Termination Fee\" shall mean an amount equal to the average Service Fees per day over the 180 day period immediately preceding the date written notice of termination is provided pursuant to Section 8.01(d) and (e) multiplied by number of days by which the Notice Period will be less than 180."
+  },
+  {
+   "category": "Warranty Duration",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Insurance",
+   "answer": "yes",
+   "evidence": "Company shall maintain Products Liability Insurance and in an amount satisfactory to Contractor, under which Contractor is named as an additional insured."
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "answer": "no",
+   "evidence": ""
+  }
+ ]
+}

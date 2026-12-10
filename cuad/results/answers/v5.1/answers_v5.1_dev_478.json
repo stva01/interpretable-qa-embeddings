@@ -1,0 +1,211 @@
+{
+ "contract_index": 478,
+ "title": "ParatekPharmaceuticalsInc_20170505_10-KA_EX-10.29_10323872_EX-10.29_Outsourcing Agreement",
+ "answers": [
+  {
+   "category": "Document Name",
+   "answer": "yes",
+   "evidence": "Outsourcing Agreement"
+  },
+  {
+   "category": "Parties",
+   "answer": "yes",
+   "evidence": "is BETWEEN: Paratek Pharmaceuticals, Inc., a company having a place of business at 75 Park Plaza, 4t h Floor, Boston, MA 02116, USA (\"Customer\") AND: CARBOGEN AMCIS AG, a company having a place of business at Hauptstrasse 171, CH 4416 Bubendorf, Switzerland (\"Supplier\""
+  },
+  {
+   "category": "Agreement Date",
+   "answer": "yes",
+   "evidence": "THIS AGREEMENT (this \"Agreement\"), dated December 30, 2016 (the \"Effective Date\")"
+  },
+  {
+   "category": "Effective Date",
+   "answer": "yes",
+   "evidence": "THIS AGREEMENT (this \"Agreement\"), dated December 30, 2016 (the \"Effective Date\")"
+  },
+  {
+   "category": "Expiration Date",
+   "answer": "yes",
+   "evidence": "This Agreement shall commence on the Effective Date and shall be valid until the [* * *] (the \"Initial Term\")."
+  },
+  {
+   "category": "Renewal Term",
+   "answer": "yes",
+   "evidence": "Should the Parties have not agreed to the following agreement by [* * *], this Agreement shall automatically stay in force for a maximum of [* * *] (unless otherwise mutually agreed by the Parties or as otherwise set forth in Section 18.1(a)) or until the Parties have signed the follow-on agreement (the \"Renewal Term\")."
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "answer": "yes",
+   "evidence": "either Party delivers written notice of termination to the other Party at least [* * *] prior to the expiration date of the Renewal Term, which termination shall be effective as of the expiration date of the Renewal Term"
+  },
+  {
+   "category": "Governing Law",
+   "answer": "yes",
+   "evidence": "This Agreement shall be governed by and construed in accordance with the substantive Laws of the [* * *], excluding any rules of conflicts of laws that would apply the substantive laws of any other jurisdiction."
+  },
+  {
+   "category": "Most Favored Nation",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Compete",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Exclusivity",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Disparagement",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Termination For Convenience",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Change Of Control",
+   "answer": "yes",
+   "evidence": "During the Term, Supplier will promptly notify Customer in writing if at any time a Change of Control shall occur as to Supplier, such notification to be given no later than fifteen (15) days following such Change of Control."
+  },
+  {
+   "category": "Anti-Assignment",
+   "answer": "yes",
+   "evidence": "Supplier shall not assign this Agreement, in whole or in part, to any person without the prior written consent of Customer, except to a Third Party which acquires all, or substantially all, of Supplier's business or assets, whether through merger or otherwise."
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "If Supplier, for any reason, fails to supply at least [* * *] of the units of Product ordered by Customer pursuant to valid Purchase Orders during any period of [* * *] or longer beginning on the requested delivery date, in addition to and without limiting any other remedies available to Customer, [* * *]."
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "answer": "yes",
+   "evidence": "Supplier agrees to assign (and cause its employees or permitted subcontractors to assign), and does hereby assign, any and all rights, title and interests of Supplier in, to or under any Inventions to Customer."
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "License Grant",
+   "answer": "yes",
+   "evidence": "During the Term, Customer hereby grants to Supplier a paid-up, royalty-free, non-exclusive license, without the right to sublicense, to Customer's Confidential Information and the Customer Technology reasonably necessary to Manufacture and supply to Customer the Product hereunder, but only for such purposes."
+  },
+  {
+   "category": "Non-Transferable License",
+   "answer": "yes",
+   "evidence": "Customer hereby grants to Supplier a paid-up, royalty-free, non-exclusive license, without the right to sublicense, to Customer's Confidential Information and the Customer Technology reasonably necessary to Manufacture and supply to Customer the Product hereunder"
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Source Code Escrow",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "Supplier shall promptly cooperate with Customer to transfer and transition supply of the Products to a Third Party supplier."
+  },
+  {
+   "category": "Audit Rights",
+   "answer": "yes",
+   "evidence": "Supplier shall allow monitoring of the Facilities as set forth in Section 3.6 and inspections or audits as provided for in the Quality Agreement. Supplier shall make available to Customer all relevant records and reports and Customer shall have the right to copy all Product related records and reports."
+  },
+  {
+   "category": "Uncapped Liability",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Cap On Liability",
+   "answer": "yes",
+   "evidence": "IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR ANY SPECIAL, CONSEQUENTIAL, PUNITIVE, INCIDENTAL OR INDIRECT DAMAGES, OR LOST PROFITS, HOWEVER CAUSED, ON ANY THEORY OF LIABILITY."
+  },
+  {
+   "category": "Liquidated Damages",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Warranty Duration",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Insurance",
+   "answer": "yes",
+   "evidence": "Customer and Supplier each represent that they are sufficiently insured against any liability arising under this Agreement. Further, Supplier shall at a minimum retain [* * *]."
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "answer": "no",
+   "evidence": ""
+  }
+ ]
+}

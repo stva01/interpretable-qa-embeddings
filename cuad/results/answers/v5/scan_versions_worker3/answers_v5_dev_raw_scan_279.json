@@ -1,0 +1,26 @@
+{
+ "contract_index": 279,
+ "title": "DIVERSINETCORP_03_01_2012-EX-4-RESELLER AGREEMENT",
+ "answers": [
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "During the Term of the Agreement, Reseller shall pay to Diversinet an Annual Minimum Commitment, payable as follows:"
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "Termination under Subsection 4(a) shall trigger a phase-out period during which Reseller may continue to provide products and services to Customers."
+  }
+ ]
+}

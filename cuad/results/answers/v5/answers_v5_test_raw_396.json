@@ -1,0 +1,26 @@
+{
+  "contract_index": 396,
+  "title": "RemarkHoldingsInc_20081114_10-Q_EX-10.24_2895649_EX-10.24_Content License Agreement",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "The total amount of material World Book makes available for all Affinities shall be no less than sixteen million (16,000,000) Chinese characters."
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "yes",
+      "evidence": "with no more than [*] ([*]%) of the Content being licensed to any single third party"
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "Notwithstanding Subsection (i), certain license grants for Content, Images and Affinities extend beyond the expiration or earlier termination of this Agreement as set forth herein."
+    }
+  ]
+}

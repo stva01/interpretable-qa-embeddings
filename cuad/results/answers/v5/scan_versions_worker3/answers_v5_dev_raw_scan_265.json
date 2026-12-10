@@ -1,0 +1,26 @@
+{
+ "contract_index": 265,
+ "title": "ImineCorp_20180725_S-1_EX-10.5_11275970_EX-10.5_Distributor Agreement",
+ "answers": [
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "The Distributor's single purchase order amount shall be a minimum of five units."
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "yes",
+   "evidence": "In such cases, products may be ordered in multiples of smaller units (calculated in number of reels or tubes), and in no events shall exceed three such units."
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "The provisions of Sections 1, 3.9, 5, 6, 8, 9, 10, 11, 12, 13, 14, and 15 of this Agreement, and all payment obligations incurred during the term of this Agreement, shall survive the expiration or termination of this Agreement for any reason."
+  }
+ ]
+}

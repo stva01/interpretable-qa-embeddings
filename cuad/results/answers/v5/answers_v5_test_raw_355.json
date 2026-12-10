@@ -1,0 +1,26 @@
+{
+ "contract_index": 355,
+ "title": "MusclepharmCorp_20170208_10-KA_EX-10.38_9893581_EX-10.38_Co-Branding Agreement",
+ "answers": [
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "Lender shall be entitled to receive a guaranteed minimum royalty for each Contract Year including the Additional Term, if any (the \"Guaranteed Minimum Royalty\"), payable in accordance with Exhibit \"C\" attached hereto."
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "yes",
+   "evidence": "there shall initially be no less than four (4) Products at the start of the Term and thereafter no more than 8 (eight) Products in the AS Product Line without the mutual written agreement of the parties hereto."
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "MusclePharm shall be entitled to sell-off the remaining Licensed Products for six (6) months after such expiration of this Agreement pursuant to paragraph 4(d) herein and shall continue to pay Endorser the Royalty set forth in paragraph 7 herein."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "contract_index": 400,
+  "title": "TRICITYBANKSHARESCORP_05_15_1998-EX-10-OUTSOURCING AGREEMENT",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "a minimum monthly fee (\"Monthly Base Fee\") for certain bundled data processing Services, based on the volume of resource units used to provide such Services."
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "yes",
+      "evidence": "M&I's obligation to provide Services shall be limited in any and all circumstances to the number of accounts and items processed in the 3-month period prior to such Change in Control occurring plus 25%."
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "M&I shall continue to provide Customer all Services at the rates set forth in this Agreement, for a maximum period of six (6) months."
+    }
+  ]
+}

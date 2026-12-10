@@ -1,0 +1,211 @@
+{
+ "contract_index": 190,
+ "title": "TRANSPHORM,INC_02_14_2020-EX-10.12(1)-JOINT VENTURE AGREEMENT",
+ "answers": [
+  {
+   "answer": "yes",
+   "category": "Document Name",
+   "evidence": "JOINT VENTURE AGREEMENT"
+  },
+  {
+   "answer": "yes",
+   "category": "Parties",
+   "evidence": "by and among Aizu Fujitsu Semiconductor Limited (\"AFSL\"), a kabushiki kaisha incorporated in Japan, with an address at No.4 Kogyo Danchi, Monden-Machi, Aizu Wakamatsu, Fukushima, Japan, Fujitsu Semiconductor Limited (\"FSL\"), a kabushiki kaisha incorporated in Japan, with an address at Shin-Yokohama Chuo Building, 2-100-45, Shin-Yokohama, Kohoku-Ku, Yokohama, Kanagawa, Japan, as a one hundred percent (100%) shareholder of AFSL, and Transphorm, Inc. (\"TPH\"), a corporation incorporated in Delaware, with an address at 75 Castilian Drive, Goleta, California 93117, U.S.A."
+  },
+  {
+   "answer": "yes",
+   "category": "Agreement Date",
+   "evidence": "THIS JOINT VENTURE AGREEMENT (\"Agreement\") is made as of this 23rd day of May, 2017"
+  },
+  {
+   "answer": "yes",
+   "category": "Effective Date",
+   "evidence": "\"Effective Date\" means the date that the Initial Closing occurs."
+  },
+  {
+   "answer": "yes",
+   "category": "Expiration Date",
+   "evidence": "\"Joint Venture\" means the operation of the Company pursuant to this Agreement from the Effective Date to the earliest to occur of: (i) the Put Closing Date (hereinafter defined), (ii) the Call Closing Date (hereinafter defined), or (iii) termination of this Agreement pursuant to Article VII hereof."
+  },
+  {
+   "answer": "no",
+   "category": "Renewal Term",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Notice Period To Terminate Renewal",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Governing Law",
+   "evidence": "this Agreement and the legal relations among the Parties and the Company shall in all respects be interpreted, construed and governed by and in accordance with the laws of Japan."
+  },
+  {
+   "answer": "no",
+   "category": "Most Favored Nation",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Compete",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Exclusivity",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "No-Solicit Of Customers",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Competitive Restriction Exception",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "No-Solicit Of Employees",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Disparagement",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Termination For Convenience",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Rofr/Rofo/Rofn",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Change Of Control",
+   "evidence": "By FSL/AFSL and TPH/TPH-A, if there is a change in the Control of the other and the acquiring/succeeding entity causing such change in the Control is an entity that may be reasonably believed to be objectionable to the Japanese Government and/or FSL including FSL's Affiliates in case of the termination by FSL/AFSL or the US Government and/or TPH in case of the termination by TPH/TPH-A, termination to be effective upon thirty (30) days' notice of termination."
+  },
+  {
+   "answer": "yes",
+   "category": "Anti-Assignment",
+   "evidence": "no rights, obligations or liabilities hereunder shall be assignable by a Party without prior written consent of all of the other Parties"
+  },
+  {
+   "answer": "no",
+   "category": "Revenue/Profit Sharing",
+   "evidence": ""
+  },
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "In the event that FSL/AFSL or TPH/TPH-A, as applicable, has failed to purchase its applicable number of wafers in accordance with the Business Plan, then such Party shall compensate the Company for the shortfalls in the actual revenue of the Company attributable to its failure to purchase such wafers"
+  },
+  {
+   "answer": "no",
+   "category": "Volume Restriction",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Ip Ownership Assignment",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Joint Ip Ownership",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "License Grant",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Transferable License",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Affiliate License-Licensor",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Affiliate License-Licensee",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Irrevocable Or Perpetual License",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Source Code Escrow",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "the Company shall be dissolved and wound up unless otherwise agreed by the Parties"
+  },
+  {
+   "answer": "yes",
+   "category": "Audit Rights",
+   "evidence": "each Party shall have full access to all properties, books of account, and records of the Company."
+  },
+  {
+   "answer": "no",
+   "category": "Uncapped Liability",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Cap On Liability",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Liquidated Damages",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Warranty Duration",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Insurance",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Covenant Not To Sue",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Third Party Beneficiary",
+   "evidence": ""
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "contract_index": 348,
+ "title": "OFGBANCORP_03_28_2007-EX-10.23-OUTSOURCING AGREEMENT",
+ "answers": [
+  {
+   "category": "Price Restrictions",
+   "answer": "yes",
+   "evidence": "5.6. Modification of Terms and Pricing. Charges for all Services shall be subject to adjustments on each January 1 which shall not exceed, in aggregate effect, the lesser of (i) an annual rate of five percent (5%), or (ii) the change to the Employment Cost Index (over the applicable period)."
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "EE. \"Monthly Base Fee\" shall mean the minimum monthly fees payable by Customer to Metavante as specifically set forth in the Services and Charges Schedule."
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "yes",
+   "evidence": "Metavante's obligation to provide Services shall be limited in any and all circumstances to the number of accounts processed in the three (3) -month period prior to such Change in Control occurring, plus twenty-five percent (25%)."
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "In addition, Metavante agrees to provide to Customer, at Customer's expense, all necessary assistance to facilitate the orderly transition of Services to Customer or its designee (\"Termination Assistance\")."
+  }
+ ]
+}

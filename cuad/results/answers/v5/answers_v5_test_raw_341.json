@@ -1,0 +1,26 @@
+{
+ "contract_index": 341,
+ "title": "TELKOMSALTD_01_30_2003-EX-10-LICENCE AND MAINTENANCE AGREEMENT",
+ "answers": [
+  {
+   "category": "Price Restrictions",
+   "answer": "yes",
+   "evidence": "any increase to the Maintenance Fee, caused by a combination of increases arising from: 9. 6. 1 inflation; and/or 9. 6. 2 the percentage at which the Maintenance Fee is calculated; and/or 9. 6. 3 USD/ZAR exchange rate movements, shall not be greater than the annual increase in the South African Consumer Price Index for all areas for the immediately preceding year (\"the CPI\"), as published by the Central Statistics Agency of South Africa, or its successors."
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "The Escrow Agreement provides that the Escrow Agent shall, under certain circumstances, release the Source Code and related DOCUMENTATION to TELKOM."
+  }
+ ]
+}
