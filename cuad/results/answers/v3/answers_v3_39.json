@@ -1,0 +1,211 @@
+{
+  "contract_index": 39,
+  "title": "COMMERCIALIZATION AND LICENSE AGREEMENT",
+  "answers": [
+    {
+      "category": "Document Name",
+      "answer": "yes",
+      "evidence": "COMMERCIALIZATION AND LICENSE AGREEMENT"
+    },
+    {
+      "category": "Parties",
+      "answer": "yes",
+      "evidence": "This Commercialization and License Agreement (this \"Agreement\") is made effective as of December 17, 2019 (the \"Effective Date\") by and between Vyera Pharmaceuticals, LLC, a Delaware limited liability company (\"Vyera\"), and CytoDyn Inc., a Delaware corporation (\"CytoDyn\")."
+    },
+    {
+      "category": "Agreement Date",
+      "answer": "yes",
+      "evidence": "This Commercialization and License Agreement (this \"Agreement\") is made effective as of December 17, 2019 (the \"Effective Date\")"
+    },
+    {
+      "category": "Effective Date",
+      "answer": "yes",
+      "evidence": "This Commercialization and License Agreement (this \"Agreement\") is made effective as of December 17, 2019 (the \"Effective Date\")"
+    },
+    {
+      "category": "Expiration Date",
+      "answer": "yes",
+      "evidence": "The term of this Agreement (\"Term\") shall commence upon the Effective Date and, unless earlier terminated pursuant to this Article 11, shall expire on the last day of the Royalty Term."
+    },
+    {
+      "category": "Renewal Term",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Governing Law",
+      "answer": "yes",
+      "evidence": "This Agreement and all disputes arising out of or related to this Agreement or any breach hereof shall be governed by and construed in accordance with the laws of the State of New York, without giving effect to any choice of law principles that would result in the application of the laws of any other jurisdiction."
+    },
+    {
+      "category": "Most Favored Nation",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Compete",
+      "answer": "yes",
+      "evidence": "Except as expressly required under this Agreement, Vyera hereby covenants not to Develop, Manufacture, Commercialize or otherwise exploit a Competitive Product in the Territory during the Royalty Term, including by means of an Affiliate."
+    },
+    {
+      "category": "Exclusivity",
+      "answer": "yes",
+      "evidence": "CytoDyn hereby grants to Vyera, and Vyera hereby accepts, an exclusive royalty-bearing license (or sublicense, as the case may be), under the CytoDyn Patents, the CytoDyn Know-How and the Inventions (if any) solely to Commercialize, use, have used, offer for sale and sell Licensed Products in the Field in the Territory."
+    },
+    {
+      "category": "No-Solicit Of Customers",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Competitive Restriction Exception",
+      "answer": "yes",
+      "evidence": "In the event that Vyera experiences a Change of Control with a Third Party that is actively engaged in the Development, Manufacture or Commercialization of a Competitive Product, then, Vyera shall either: (a) within ninety (90) days after the closing of such Change of Control, enter into a binding written agreement to sell, transfer, assign or divest all of Vyera's and/or its Affiliate's rights in and to such Competitive Product to a non-Affiliate Third Party and consummate such sale, transfer, assignment or divestiture of said rights not later than ninety (90) days following the date of the binding Agreement; or (b) within six (6) months after the closing of such Change of Control, terminate any and all Development, Manufacturing, Commercialization and/or other exploitation of such Competitive Product; or (c) terminate this Agreement in accordance with Section 11.2(c)."
+    },
+    {
+      "category": "No-Solicit Of Employees",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Disparagement",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Termination For Convenience",
+      "answer": "yes",
+      "evidence": "at any time following the second (2nd) anniversary of the First Commercial Sale of the Licensed Product, for any reason or no reason, upon one hundred eighty (180) days' written notice to CytoDyn."
+    },
+    {
+      "category": "Rofr/Rofo/Rofn",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Change Of Control",
+      "answer": "yes",
+      "evidence": "Vyera may not assign this Agreement, or any rights or obligations hereunder without the prior written consent of CytoDyn, not to be unreasonably withheld or delayed provided that Vyera may assign this Agreement without CytoDyn's consent to an Affiliate or to a successor to substantially all of the business of Vyera to which this Agreement relates. A Change of Control shall be deemed an assignment for purposes of this Agreement."
+    },
+    {
+      "category": "Anti-Assignment",
+      "answer": "yes",
+      "evidence": "Vyera may not assign this Agreement, or any rights or obligations hereunder without the prior written consent of CytoDyn, not to be unreasonably withheld or delayed provided that Vyera may assign this Agreement without CytoDyn's consent to an Affiliate or to a successor to substantially all of the business of Vyera to which this Agreement relates. A Change of Control shall be deemed an assignment for purposes of this Agreement."
+    },
+    {
+      "category": "Revenue/Profit Sharing",
+      "answer": "yes",
+      "evidence": "Vyera shall pay to CytoDyn royalties equal to fifty percent (50%) of Net Sales of Licensed Products in the Territory during the Royalty Term"
+    },
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "Within seven (7) days of the Effective Date, Vyera shall make an equity investment of $4,000,000 in CytoDyn (the \"Equity Investment\")"
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Ip Ownership Assignment",
+      "answer": "yes",
+      "evidence": "Vyera shall, and hereby does, assign all of its right title and interest in and to any and all Inventions to CytoDyn."
+    },
+    {
+      "category": "Joint Ip Ownership",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "License Grant",
+      "answer": "yes",
+      "evidence": "CytoDyn hereby grants to Vyera, and Vyera hereby accepts, an exclusive royalty-bearing license (or sublicense, as the case may be), under the CytoDyn Patents, the CytoDyn Know-How and the Inventions (if any) solely to Commercialize, use, have used, offer for sale and sell Licensed Products in the Field in the Territory."
+    },
+    {
+      "category": "Non-Transferable License",
+      "answer": "yes",
+      "evidence": "The licenses granted to Vyera under this Agreement shall not be transferrable and/or sublicensable without CytoDyn's written consent, which it may grant, condition or withhold in its sole discretion."
+    },
+    {
+      "category": "Affiliate License-Licensor",
+      "answer": "yes",
+      "evidence": "\"Control\" or \"Controlled\" means, with respect to any Know-How, Patent or other intellectual property right, possession (including ownership) by a Party, including its Affiliates, of the ability (without taking into account any rights granted by a Party to the other Party under the terms of this Agreement) to grant access, a license or a sublicense to such Know-How, Patent or other intellectual property right"
+    },
+    {
+      "category": "Affiliate License-Licensee",
+      "answer": "yes",
+      "evidence": "Each Party may discharge any obligation and exercise any right hereunder through delegation of its obligations or rights to any of its Affiliates."
+    },
+    {
+      "category": "Unlimited/All-You-Can-Eat-License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Irrevocable Or Perpetual License",
+      "answer": "yes",
+      "evidence": "Upon the expiration of the Royalty Term, the license granted to Vyera under Section 2.1 of this Agreement shall become non-exclusive, fully-paid, royalty free, perpetual and irrevocable."
+    },
+    {
+      "category": "Source Code Escrow",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "Vyera shall have the right to sell or otherwise dispose of any inventory of any Licensed Product on hand at the time of such termination or in the process of manufacturing provided that, Vyera shall be responsible for the payment of all obligations under Article 8 with respect to any sales of Licensed Product that occur during the subject wind-down period"
+    },
+    {
+      "category": "Audit Rights",
+      "answer": "yes",
+      "evidence": "Upon reasonable prior notice, but not more than once per Calendar Year, such records of Vyera and its Affiliates shall be available during Vyera's and its Affiliates regular business hours for a period of three (3) years from the end of the Calendar Year to which they pertain for examination at the expense of CytoDyn by an independent certified public accountant selected by CytoDyn and reasonably acceptable to Vyera, for the sole purpose of verifying the accuracy of the financial reports and correctness of the payments furnished by Vyera pursuant to this Agreement."
+    },
+    {
+      "category": "Uncapped Liability",
+      "answer": "yes",
+      "evidence": "EXCEPT FOR A PARTY'S OBLIGATIONS SET FORTH IN THIS ARTICLE 13, AND ANY BREACH OF ARTICLE 10 (CONFIDENTIALITY), IN NO EVENT WILL EITHER PARTY BE LIABLE TO THE OTHER PARTY (OR THE OTHER PARTY'S AFFILIATES OR SUBLICENSEES) IN CONNECTION WITH THIS AGREEMENT FOR LOST REVENUE, LOST PROFITS, LOST ROYALTIES, LOST SAVINGS, LOSS OF USE, DAMAGE TO GOODWILL, OR ANY CONSEQUENTIAL, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE OR INDIRECT DAMAGES IN CONNECTION WITH THIS AGREEMENT"
+    },
+    {
+      "category": "Cap On Liability",
+      "answer": "yes",
+      "evidence": "EXCEPT FOR A PARTY'S OBLIGATIONS SET FORTH IN THIS ARTICLE 13, AND ANY BREACH OF ARTICLE 10 (CONFIDENTIALITY), IN NO EVENT WILL EITHER PARTY BE LIABLE TO THE OTHER PARTY (OR THE OTHER PARTY'S AFFILIATES OR SUBLICENSEES) IN CONNECTION WITH THIS AGREEMENT FOR LOST REVENUE, LOST PROFITS, LOST ROYALTIES, LOST SAVINGS, LOSS OF USE, DAMAGE TO GOODWILL, OR ANY CONSEQUENTIAL, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE OR INDIRECT DAMAGES IN CONNECTION WITH THIS AGREEMENT"
+    },
+    {
+      "category": "Liquidated Damages",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Warranty Duration",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Insurance",
+      "answer": "yes",
+      "evidence": "Each Party, at its own expense, shall maintain comprehensive general liability, product liability and other appropriate insurance for the activities such Party undertakes pursuant to this Agreement, from reputable and financially secure insurance carriers in a form and at levels consistent with sound business practice and adequate in light of its obligations under this Agreement."
+    },
+    {
+      "category": "Covenant Not To Sue",
+      "answer": "yes",
+      "evidence": "Neither Vyera, nor any of its Affiliates shall directly or indirectly, challenge, or assist any Third Party to dispute or challenge, in a legal or administrative proceeding the patentability, enforceability or validity of any CytoDyn Patents."
+    },
+    {
+      "category": "Third Party Beneficiary",
+      "answer": "no",
+      "evidence": ""
+    }
+  ]
+}

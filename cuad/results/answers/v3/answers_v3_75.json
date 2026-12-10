@@ -1,0 +1,211 @@
+{
+  "contract_index": 75,
+  "title": "Services Agreement",
+  "answers": [
+    {
+      "category": "Document Name",
+      "answer": "yes",
+      "evidence": "This Services Agreement (this \"Agreement\") is entered into on October 1, 2019 and is made effective as of November 1, 2019 (the \"Effective Date\"), by and between [ * * * ] (the \"Provider\")"
+    },
+    {
+      "category": "Parties",
+      "answer": "yes",
+      "evidence": "by and between [ * * * ] (the \"Provider\"), and TELCOSTAR PTE, LTD., a company organized and existing under the laws of Singapore and Ability Computer & Software Industries Ltd, a company organized and existing under the laws of the State of Israel (each and both of them \"Recipient\")"
+    },
+    {
+      "category": "Agreement Date",
+      "answer": "yes",
+      "evidence": "This Services Agreement (this \"Agreement\") is entered into on October 1, 2019"
+    },
+    {
+      "category": "Effective Date",
+      "answer": "yes",
+      "evidence": "This Services Agreement (this \"Agreement\") is entered into on October 1, 2019 and is made effective as of November 1, 2019 (the \"Effective Date\")"
+    },
+    {
+      "category": "Expiration Date",
+      "answer": "yes",
+      "evidence": "This Agreement be deemed effective as of the Effective Date, Agreement and shall terminate on December 31, 2020, unless terminated earlier in accordance with Section 3.2."
+    },
+    {
+      "category": "Renewal Term",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Governing Law",
+      "answer": "yes",
+      "evidence": "This Agreement and any claim, controversy or dispute arising out of or related to this Agreement, any of the transactions contemplated hereby and/or the interpretation and enforcement of the rights and duties of the Parties, whether arising in contract, tort, equity or otherwise, shall be governed by and construed in accordance with the domestic laws of the State of Israel (including in respect of the statute of limitations or other limitations period applicable to any such claim, controversy or dispute), without giving effect to any choice or conflict of law provision or rule (whether of the State of Israel or any other jurisdiction) that would cause the application of the laws of any jurisdiction other than the State of Israel."
+    },
+    {
+      "category": "Most Favored Nation",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Compete",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Exclusivity",
+      "answer": "yes",
+      "evidence": "Provider Representatives shall be dedicated to solely providing the Services to Recipient and shall not provide any such services or resources to Provider or any other customer of Provider."
+    },
+    {
+      "category": "No-Solicit Of Customers",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Competitive Restriction Exception",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "No-Solicit Of Employees",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Disparagement",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Termination For Convenience",
+      "answer": "yes",
+      "evidence": "Each of the Recipient and the Provider may, in their sole discretion, terminate this Agreement in whole or in part, at any time without cause, and without liability except, in the case of the Recipient, for required payment for services rendered and reimbursement for authorized expenses incurred, by providing at least 90 (ninety) days' prior written notice to the other party (such date, the \"Services Termination Date\")."
+    },
+    {
+      "category": "Rofr/Rofo/Rofn",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Change Of Control",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Anti-Assignment",
+      "answer": "yes",
+      "evidence": "Provider may not assign, delegate or otherwise transfer either this Agreement or any of its rights, interests, or obligations hereunder without the prior written approval of Recipient."
+    },
+    {
+      "category": "Revenue/Profit Sharing",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Ip Ownership Assignment",
+      "answer": "yes",
+      "evidence": "Recipient shall own, and Provider hereby irrevocably assigns to the Recipient, all rights, title, and interest in any invention, technique, process, device, discovery, improvement, or know-how, whether patentable or not and all other proprietary rights, industrial rights and any other similar rights, in each case on a worldwide basis, and all copies and tangible embodiments thereof, or any part thereof, in whatever form or medium hereafter made or conceived solely or jointly by Provider while working for or on behalf of the Recipient, which relate to, is suggested by, or results from the Services."
+    },
+    {
+      "category": "Joint Ip Ownership",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "License Grant",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Transferable License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Affiliate License-Licensor",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Affiliate License-Licensee",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Unlimited/All-You-Can-Eat-License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Irrevocable Or Perpetual License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Source Code Escrow",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Audit Rights",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Uncapped Liability",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Cap On Liability",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Liquidated Damages",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Warranty Duration",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Insurance",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Covenant Not To Sue",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Third Party Beneficiary",
+      "answer": "no",
+      "evidence": ""
+    }
+  ]
+}

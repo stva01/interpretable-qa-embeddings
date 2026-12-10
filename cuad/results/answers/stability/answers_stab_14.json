@@ -1,0 +1,211 @@
+{
+  "contract_index": 14,
+  "title": "CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement",
+  "answers": [
+    {
+      "category": "Document Name",
+      "answer": "yes",
+      "evidence": "INTELLECTUAL PROPERTY AGREEMENT"
+    },
+    {
+      "category": "Parties",
+      "answer": "yes",
+      "evidence": "INTELLECTUAL PROPERTY AGREEMENT, dated as of September 30, 2019 (this \"Agreement\"), by and between NUANCE COMMUNICATIONS, INC., a Delaware corporation (\"Nuance\"), and CERENCE INC., a Delaware corporation (\"SpinCo\")"
+    },
+    {
+      "category": "Agreement Date",
+      "answer": "yes",
+      "evidence": "INTELLECTUAL PROPERTY AGREEMENT, dated as of September 30, 2019"
+    },
+    {
+      "category": "Effective Date",
+      "answer": "yes",
+      "evidence": "shall become effective when one or more counterparts have been signed by each Party and delivered to the other Party"
+    },
+    {
+      "category": "Expiration Date",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Renewal Term",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Governing Law",
+      "answer": "yes",
+      "evidence": "Any disputes relating to, arising out of or resulting from this Agreement, including to its execution, performance, or enforcement, shall be governed by, and construed in accordance with, the Laws of the State of Delaware, regardless of the Laws that might otherwise govern under applicable principles of conflicts of Laws thereof."
+    },
+    {
+      "category": "Most Favored Nation",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Compete",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Exclusivity",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "No-Solicit Of Customers",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Competitive Restriction Exception",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "No-Solicit Of Employees",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Disparagement",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Termination For Convenience",
+      "answer": "yes",
+      "evidence": "This Agreement may be terminated by Nuance at any time, in its sole discretion, prior to the Distribution"
+    },
+    {
+      "category": "Rofr/Rofo/Rofn",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Change Of Control",
+      "answer": "yes",
+      "evidence": "if any Party to this Agreement (or any of its successors or permitted assigns) (a) shall enter into a consolidation or merger transaction in which such Party is not the surviving entity and the surviving entity acquires or assumes all or substantially all of such Party's assets, (b) shall transfer all or substantially all of such Party's assets to any Person or (c) shall assign this Agreement to such Party's Affiliates, then, in each such case, the assigning Party (or its successors or permitted assigns, as applicable) shall ensure that the assignee or successor-in-interest expressly assumes in writing all of the obligations of the assigning Party under this Agreement, and the assigning Party shall not be required to seek consent, but shall provide written notice and evidence of such assignment, assumption or succession to the non-assigning Party."
+    },
+    {
+      "category": "Anti-Assignment",
+      "answer": "yes",
+      "evidence": "neither this Agreement nor any of the rights, interests or obligations under this Agreement, including the licenses granted pursuant to this Agreement, shall be assigned, in whole or in part, by operation of Law or otherwise by either Party without the prior written consent of the other Party."
+    },
+    {
+      "category": "Revenue/Profit Sharing",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Ip Ownership Assignment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Joint Ip Ownership",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "License Grant",
+      "answer": "yes",
+      "evidence": "Nuance hereby grants to SpinCo and the members of the SpinCo Group a worldwide, non-exclusive, fully paid-up, perpetual and irrevocable, transferable (subject to ARTICLE VIII), sublicensable (subject to Section 3.01(g)) license under the Nuance Patents, solely to the extent that claims of the Nuance Patents cover products or services of the SpinCo Business in the SpinCo Field of Use"
+    },
+    {
+      "category": "Non-Transferable License",
+      "answer": "yes",
+      "evidence": "neither this Agreement nor any of the rights, interests or obligations under this Agreement, including the licenses granted pursuant to this Agreement, shall be assigned, in whole or in part, by operation of Law or otherwise by either Party without the prior written consent of the other Party."
+    },
+    {
+      "category": "Affiliate License-Licensor",
+      "answer": "yes",
+      "evidence": "Nuance hereby grants to SpinCo and the members of the SpinCo Group a worldwide, non-exclusive, fully paid-up, perpetual and irrevocable, transferable (subject to ARTICLE VIII), sublicensable (subject to Section 3.01(g)) license under the Nuance Patents"
+    },
+    {
+      "category": "Affiliate License-Licensee",
+      "answer": "yes",
+      "evidence": "Nuance hereby grants to SpinCo and the members of the SpinCo Group a worldwide, non-exclusive, fully paid-up, perpetual and irrevocable, transferable (subject to ARTICLE VIII), sublicensable (subject to Section 3.01(g)) license under the Nuance Patents"
+    },
+    {
+      "category": "Unlimited/All-You-Can-Eat-License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Irrevocable Or Perpetual License",
+      "answer": "yes",
+      "evidence": "Nuance hereby grants to SpinCo and the members of the SpinCo Group a worldwide, non-exclusive, fully paid-up, perpetual and irrevocable, transferable (subject to ARTICLE VIII), sublicensable (subject to Section 3.01(g)) license under the Nuance Patents"
+    },
+    {
+      "category": "Source Code Escrow",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Audit Rights",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Uncapped Liability",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Cap On Liability",
+      "answer": "yes",
+      "evidence": "none of Nuance, SpinCo or any other member of either Group shall in any event have any Liability to the other or to any other member of the other's Group under this Agreement for any indirect, special, punitive or consequential damages, whether or not caused by or resulting from negligence or breach of obligations hereunder and whether or not informed of the possibility of the existence of such damages."
+    },
+    {
+      "category": "Liquidated Damages",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Warranty Duration",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Insurance",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Covenant Not To Sue",
+      "answer": "yes",
+      "evidence": "SpinCo agrees that it will not (i) oppose, challenge, petition to cancel, contest or threaten in any way, or assist another party in opposing, challenging, petitioning to cancel, contesting or threatening in any way, any application or registration by Nuance or its Affiliates or their respective licensees for any Nuance IP"
+    },
+    {
+      "category": "Third Party Beneficiary",
+      "answer": "no",
+      "evidence": ""
+    }
+  ]
+}

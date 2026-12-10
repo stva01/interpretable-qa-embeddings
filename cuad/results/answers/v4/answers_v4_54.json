@@ -1,0 +1,211 @@
+{
+ "contract_index": 54,
+ "title": "VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT",
+ "answers": [
+  {
+   "category": "Document Name",
+   "answer": "yes",
+   "evidence": "SUPPLY AGREEMENT"
+  },
+  {
+   "category": "Parties",
+   "answer": "yes",
+   "evidence": "by and between Vericel Corporation, a corporation organized and existing under the laws of Michigan and having a principal place of business at 64 Sidney Street, Cambridge, MA 02139 (\"Vericel\") and MediWound Ltd., a corporation organized and existing under the laws of Israel and having a principal place of business at 42 Hayarkon Street, Yavne, Israel 8122745 (\"MediWound\")"
+  },
+  {
+   "category": "Agreement Date",
+   "answer": "yes",
+   "evidence": "THIS SUPPLY AGREEMENT (the \"Agreement\") is entered into as of May 6, 2019 (the \"Effective Date\")"
+  },
+  {
+   "category": "Effective Date",
+   "answer": "yes",
+   "evidence": "THIS SUPPLY AGREEMENT (the \"Agreement\") is entered into as of May 6, 2019 (the \"Effective Date\")"
+  },
+  {
+   "category": "Expiration Date",
+   "answer": "yes",
+   "evidence": "The term of this Agreement will commence upon the Effective Date and will continue until the fifth (5th) anniversary of the Effective Date, unless earlier terminated or extended under this Article 8 (the \"Initial Term\")."
+  },
+  {
+   "category": "Renewal Term",
+   "answer": "yes",
+   "evidence": "the Agreement may be extended on a yearly basis up to ten (10) years at Vericel's sole discretion, with renewal notice to be provided to MediWound no later than twelve (12) months prior to the expiry of any yearly extension"
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "answer": "yes",
+   "evidence": "with renewal notice to be provided to MediWound no later than twelve (12) months prior to the expiry of any yearly extension"
+  },
+  {
+   "category": "Governing Law",
+   "answer": "yes",
+   "evidence": "This Agreement, and all claims arising under or in connection therewith, shall be governed by and interpreted in accordance with the substantive laws of the State of New York, without regard to conflict of law principles thereof."
+  },
+  {
+   "category": "Most Favored Nation",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Compete",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Exclusivity",
+   "answer": "yes",
+   "evidence": "During the first five (5) years of the Term, with respect to the Bulk Vehicle Gel, Intermediate Drug Product and Finished Product, Vericel shall order and purchase such Products exclusively from MediWound in accordance with the terms of this Agreement"
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Disparagement",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Termination For Convenience",
+   "answer": "yes",
+   "evidence": "Following the Initial Term, Vericel may, without penalty or prejudice to any other rights or remedies Vericel may have, in its sole discretion terminate or reduce the scope of any individual activities contemplated by this Agreement or any Additional Service or with respect to any Product or terminate this Agreement as a whole with or without cause, upon [***] prior written notice of such termination or reduction"
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Change Of Control",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Anti-Assignment",
+   "answer": "yes",
+   "evidence": "Neither this Agreement nor any interest hereunder shall be assignable by a Party without the prior written consent of the other Party"
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "In each Calendar Year following Vericel's submission of the first Rolling Forecast, Vericel shall issue Purchase Orders for at least [***] of the quantities of each Product set forth in the current Calendar Year of the Rolling Forecast (as was set forth at the Rolling Forecast submitted immediately prior to the beginning of such Calendar Year)."
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "yes",
+   "evidence": "MediWound's current Facility can fill orders from Vericel for use in the Territory up to [***] of Intermediate Drug Product, whether provided in that form or in the form of the equivalent amount of Finished Product within a calendar year (\"Maximum Capacity\")."
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "License Grant",
+   "answer": "yes",
+   "evidence": "MediWound hereby grants to Vericel a non-exclusive, sublicensable (subject to Section 4.2 of the License Agreement) license under the MediWound Technology and MediWound's interest in the Joint Technology, to Manufacture and have Manufactured Licensed Products in the Territory for use in the Field in the Territory."
+  },
+  {
+   "category": "Non-Transferable License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "answer": "yes",
+   "evidence": "Following expiration of the Royalty Term (as defined in the License Agreement) for any Licensed Product in a given country, the license granted to Vericel under Section 9.1 of this Agreement with respect to such Licensed Product in such country shall automatically become fully paid-up, perpetual, irrevocable and royalty-free."
+  },
+  {
+   "category": "Source Code Escrow",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "by transferring MediWound's applicable Third Party manufacturing relationships to Vericel"
+  },
+  {
+   "category": "Audit Rights",
+   "answer": "yes",
+   "evidence": "to enter and inspect any Facility and any related utilities and/or services used in Manufacturing Product in order to carry out a cGMP quality and compliance audit"
+  },
+  {
+   "category": "Uncapped Liability",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Cap On Liability",
+   "answer": "yes",
+   "evidence": "NEITHER PARTY SHALL BE LIABLE FOR ANY SPECIAL, INCIDENTAL, EXEMPLARY OR CONSEQUENTIAL DAMAGES OF ANY KIND (INCLUDING LOST PROFITS) REGARDLESS OF THE FORM OF ACTION, WHETHER IN CONTRACT, TORT, NEGLIGENCE, BREACH OF STATUTORY DUTY OR OTHERWISE, SUFFERED BY THE OTHER PARTY, EVEN IF THAT PARTY HAS BEEN INFORMED OF THE POSSIBILITY OF ANY SUCH DAMAGES IN ADVANCE."
+  },
+  {
+   "category": "Liquidated Damages",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Warranty Duration",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Insurance",
+   "answer": "yes",
+   "evidence": "For the duration of this Agreement and for a period of [***] following its termination, each Party agrees to obtain and maintain, during the Term, commercial general liability insurance, including product liability insurance, with reputable and financially secure insurance carriers (or pursuant to a program of self-insurance reasonably satisfactory to the other Party) to cover its indemnification obligations under Section 7.1 or Section 7.2, as applicable, in each case with limits of not less than [***] per occurrence and in the aggregate."
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "answer": "no",
+   "evidence": ""
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+  "contract_index": 78,
+  "title": "Service Agreement",
+  "answers": [
+    {
+      "category": "Document Name",
+      "answer": "yes",
+      "evidence": "SERVICE AGREEMENT"
+    },
+    {
+      "category": "Parties",
+      "answer": "yes",
+      "evidence": "THIS AGREEMENT is made on 26 September 2019 BETWEEN: (1) BICYCLETX LIMITED a company incorporated under the laws of England and Wales (Company Number 11036101) whose registered office is at Building 900 Babraham Research Campus, Babraham, Cambridgeshire, CB22 3AT, United Kingdom (the \"Company\"); and (2) NIGEL CROCKETT of (the \"Employee\")."
+    },
+    {
+      "category": "Agreement Date",
+      "answer": "yes",
+      "evidence": "THIS AGREEMENT is made on 26 September 2019"
+    },
+    {
+      "category": "Effective Date",
+      "answer": "yes",
+      "evidence": "This Agreement shall take effect 26  September 2019 (the \"Effective Date\")."
+    },
+    {
+      "category": "Expiration Date",
+      "answer": "yes",
+      "evidence": "Your employment shall commence on 26  September 2019 and shall continue unless and until either party gives notice to the other in accordance with paragraph 11 below."
+    },
+    {
+      "category": "Renewal Term",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Governing Law",
+      "answer": "yes",
+      "evidence": "This Agreement shall be governed by and interpreted in accordance with the laws of England and Wales and the parties to this Agreement submit to the exclusive jurisdiction of the Courts of England and Wales in relation to any claim, dispute or matter arising out of or relating to this Agreement."
+    },
+    {
+      "category": "Most Favored Nation",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Compete",
+      "answer": "yes",
+      "evidence": "in the Restricted Territory, compete with the business of the Company or any Group Company by being directly or indirectly employed or engaged in any capacity by any person, firm or company which engages in or provides Restricted Business or commercial activities competitive with the Restricted Business to Restricted Customers or Prospective Customers"
+    },
+    {
+      "category": "Exclusivity",
+      "answer": "yes",
+      "evidence": "You shall faithfully and diligently perform such duties as you are required to undertake from time to time and exclusively devote the whole of your working time, skills, ability and attention to the business of the Company and use your best endeavours to promote the interests and reputation of the Company and (where applicable) any Group Company."
+    },
+    {
+      "category": "No-Solicit Of Customers",
+      "answer": "yes",
+      "evidence": "in the Restricted Territory, compete with the business of the Company or any Group Company either on your own account or for any person, firm or company directly or indirectly in competition with the Restricted Business by soliciting or endeavouring to solicit or entice the business or custom of any Restricted Customer or Prospective Customer and with whom you personally dealt in respect of Restricted Business in the pursuance of the employment hereunder in the twelve (12) months prior to the Termination Date"
+    },
+    {
+      "category": "Competitive Restriction Exception",
+      "answer": "yes",
+      "evidence": "For the avoidance of doubt nothing in this paragraph 14 shall prevent you from having any dealings with any Prospective Customer or Restricted Customer in relation to any business which is not Restricted Businesses and which is not competitive with the Restricted Business, nor from continuing to deal with any Prospective Customer or Restricted Customer where you either have a social or business relationship unconnected to the Company and that relationship does not compete with the Restricted Business."
+    },
+    {
+      "category": "No-Solicit Of Employees",
+      "answer": "yes",
+      "evidence": "either on your own account or for any person, firm or company directly or indirectly solicit or entice away or endeavour to solicit or entice away any director or senior employee of the Company or any Group Company employed in a managerial, scientific or technical role with whom you have had material personal dealings in the twelve (12) months prior to the Termination Date"
+    },
+    {
+      "category": "Non-Disparagement",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Termination For Convenience",
+      "answer": "yes",
+      "evidence": "either you or the Company may terminate your employment by giving to the other not less than six months' notice in writing."
+    },
+    {
+      "category": "Rofr/Rofo/Rofn",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Change Of Control",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Anti-Assignment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Revenue/Profit Sharing",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Ip Ownership Assignment",
+      "answer": "yes",
+      "evidence": "you hereby assign and agree to assign to the Company all of your right, title and interest in any existing and future IPRs which may subsist in any Works for their full term of protection (including any extensions, revivals and renewals) together with the right to sue and claim remedies for past infringement and all materials embodying these rights to the fullest extent permitted by law in any and all countries of the world."
+    },
+    {
+      "category": "Joint Ip Ownership",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "License Grant",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Transferable License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Affiliate License-Licensor",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Affiliate License-Licensee",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Unlimited/All-You-Can-Eat-License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Irrevocable Or Perpetual License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Source Code Escrow",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Audit Rights",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Uncapped Liability",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Cap On Liability",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Liquidated Damages",
+      "answer": "yes",
+      "evidence": "If your employment is terminated on account of your death or by the Company without Cause (being for any reason not covered by paragraph 11.3), or you terminate your employment for Good Reason (as provided in paragraph 11.4), in either case outside of the Change in Control Period, then the Company shall pay you the Accrued Benefits. In addition, subject to (i) your (or your authorised representative or estate signing, if the termination is due to your death) signing a settlement agreement and a separation agreement and release (together the \"Settlement Agreements\") in a form and manner satisfactory to the Company, which shall include, without limitation, a general release of claims against the Company and all related persons and entities, a reaffirmation of all of your continuing obligations to the Company, including those set forth in paragraphs 13 - 15, and (in the case of the separation agreement and release) and a seven (7) business day revocation period; and (ii) the separation agreement and release becoming irrevocable, all within 60 days after the Termination Date (or such shorter period as set forth in the Settlement Agreements), the Company shall: (A) pay you (or your authorised representative or estate if the termination is due to your death) an amount equal to nine (9) months of your salary as of the Termination Date (which payment shall not be reduced by either the value of any salary paid to you during your notice period or by any payment in lieu of notice made pursuant to paragraph 11.2)"
+    },
+    {
+      "category": "Warranty Duration",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Insurance",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Covenant Not To Sue",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Third Party Beneficiary",
+      "answer": "no",
+      "evidence": ""
+    }
+  ]
+}

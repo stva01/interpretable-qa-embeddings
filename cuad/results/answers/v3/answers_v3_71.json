@@ -1,0 +1,211 @@
+{
+  "contract_index": 71,
+  "title": "Manufacturing and Supply Agreement",
+  "answers": [
+    {
+      "category": "Document Name",
+      "answer": "yes",
+      "evidence": "THIS MANUFACTURING AND SUPPLY AGREEMENT (this \"Agreement\"), dated as of [\u25cf] (the \"Effective Date\"), is by and between Pfizer Inc., a Delaware corporation (hereinafter \"Manufacturer\"), and Upjohn Inc., a Delaware corporation (hereinafter \"Customer\")."
+    },
+    {
+      "category": "Parties",
+      "answer": "yes",
+      "evidence": "is by and between Pfizer Inc., a Delaware corporation (hereinafter \"Manufacturer\"), and Upjohn Inc., a Delaware corporation (hereinafter \"Customer\")."
+    },
+    {
+      "category": "Agreement Date",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Effective Date",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Expiration Date",
+      "answer": "yes",
+      "evidence": "this Agreement (a) shall commence on the Effective Date and shall continue for a period of four (4) years from such date (the \"Initial Term\" of this Agreement), unless sooner terminated pursuant to Section 7.3, 7.4, 7.5, 7.6 or 7.7"
+    },
+    {
+      "category": "Renewal Term",
+      "answer": "yes",
+      "evidence": "may be extended for up to three (3) additional periods of twelve (12) months (each, an \"Extension Period\") by written notice given by Customer to Manufacturer not less than twelve (12) months prior to the expiration of the Initial Term or the applicable Extension Period, as the case may be."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Governing Law",
+      "answer": "yes",
+      "evidence": "This Agreement and all Actions (whether in contract or tort) that may be based upon, arise out of or relate to this Agreement or the negotiation, execution or performance hereof or thereof shall be governed by and construed in accordance with the Law of the State of Delaware, without regard to any Laws or principles thereof that would result in the application of the Laws of any other jurisdiction."
+    },
+    {
+      "category": "Most Favored Nation",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Compete",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Exclusivity",
+      "answer": "yes",
+      "evidence": "During the Exclusivity Period, on a Product SKU-by-Product SKU and country-by-country basis within the applicable Territory, Customer shall purchase from Manufacturer, in accordance with the terms and conditions of this Agreement, at least the Exclusive Purchase Requirement of its requirements for such Product SKU in such country"
+    },
+    {
+      "category": "No-Solicit Of Customers",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Competitive Restriction Exception",
+      "answer": "yes",
+      "evidence": "provided, however, that In-Flight or Shared Volume Products shall be excluded from the exclusivity requirements set forth in this Section 2.1(e)(i)."
+    },
+    {
+      "category": "No-Solicit Of Employees",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Disparagement",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Termination For Convenience",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Rofr/Rofo/Rofn",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Change Of Control",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Anti-Assignment",
+      "answer": "yes",
+      "evidence": "neither Party shall assign this Agreement or any rights, benefits or obligations under or relating to this Agreement, in each case whether by operation of law or otherwise, without the other Party's prior written consent (not to be unreasonably withheld, conditioned or delayed)."
+    },
+    {
+      "category": "Revenue/Profit Sharing",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "Customer shall be required to order pursuant to a Purchase Order at least the amount of Product set forth in the Firm Order for such Product in the applicable calendar month."
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "yes",
+      "evidence": "Manufacturer shall provide to Customer such quantities of Product as may be ordered by Customer pursuant to such Purchase Orders, up to one hundred ten percent (110%) of the quantity set forth in the most recent Forecast for the applicable period."
+    },
+    {
+      "category": "Ip Ownership Assignment",
+      "answer": "yes",
+      "evidence": "Manufacturer agrees to and hereby does irrevocably transfer, assign and convey, and shall cause its Personnel to irrevocably transfer, assign and convey, all rights, title and interest in and to each of the Customer-Owned Improvements and Developments to Customer free and clear of any encumbrances"
+    },
+    {
+      "category": "Joint Ip Ownership",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "License Grant",
+      "answer": "yes",
+      "evidence": "Customer hereby grants to Manufacturer a non-exclusive license during the Term to use any Customer Property and Customer-Owned Improvements and Developments solely in connection with Manufacturer performing its obligations under this Agreement or the Facility Addendum in accordance with the terms hereof or thereof, as applicable."
+    },
+    {
+      "category": "Non-Transferable License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Affiliate License-Licensor",
+      "answer": "yes",
+      "evidence": "Customer hereby grants to Manufacturer a non-exclusive license during the Term to use any Customer Property and Customer-Owned Improvements and Developments solely in connection with Manufacturer performing its obligations under this Agreement or the Facility Addendum in accordance with the terms hereof or thereof, as applicable."
+    },
+    {
+      "category": "Affiliate License-Licensee",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Unlimited/All-You-Can-Eat-License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Irrevocable Or Perpetual License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Source Code Escrow",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "Customer shall be entitled for a period of two (2) years (or such longer period in order to obtain approval for manufacture from all applicable Governmental Authorities) after receipt of such notice to receive Technical Support at Manufacturer's sole cost to enable Customer to orderly transfer production of affected Product or Products to a Customer facility or an alternative facility as designated by Customer"
+    },
+    {
+      "category": "Audit Rights",
+      "answer": "yes",
+      "evidence": "Customer or its representatives, including its external auditors, may audit such Records of Manufacturer, including all Records related to Manufacturer's compliance with applicable Laws, at any time during the Term of this Agreement or applicable Facility Addendum or the Record Retention Period, during normal business hours and upon reasonable advance written notice to Manufacturer"
+    },
+    {
+      "category": "Uncapped Liability",
+      "answer": "yes",
+      "evidence": "Except in the event of (i) Third Party Claims subject to a Party's indemnification obligations pursuant to Section 10.1, (ii) Third Party Claims subject to a Party's indemnification obligations pursuant to Section 10.2, (iii) the gross negligence, fraud or willful misconduct of a Party or its Personnel, (iv) a Party's willful breach of this Agreement, (v) a breach of Section 13 or (vi) customer liabilities pursuant to, and subject to the limitations set forth in, Section 2.5(e), neither Party's aggregate liability to the other Party (or its Personnel that are indemnitees under Section 10.1 or Section 10.2, as applicable) under this Agreement for the initial twelve (12) month period immediately following the Effective Date, and for any twelve (12) month period thereafter during the Term, shall exceed, on a cumulative basis, the amount that is one and one half (11\u20442) times the aggregate amounts paid or payable pursuant to this Agreement in the preceding twelve (12) month period preceding the loss date by Customer to Manufacturer"
+    },
+    {
+      "category": "Cap On Liability",
+      "answer": "yes",
+      "evidence": "neither Party's aggregate liability to the other Party (or its Personnel that are indemnitees under Section 10.1 or Section 10.2, as applicable) under this Agreement for the initial twelve (12) month period immediately following the Effective Date, and for any twelve (12) month period thereafter during the Term, shall exceed, on a cumulative basis, the amount that is one and one half (11\u20442) times the aggregate amounts paid or payable pursuant to this Agreement in the preceding twelve (12) month period preceding the loss date by Customer to Manufacturer"
+    },
+    {
+      "category": "Liquidated Damages",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Warranty Duration",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Insurance",
+      "answer": "yes",
+      "evidence": "During the Term, Manufacturer shall self-insure or shall provide and maintain such insurance coverage, in minimum types and amounts as described below in this Section 11."
+    },
+    {
+      "category": "Covenant Not To Sue",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Third Party Beneficiary",
+      "answer": "no",
+      "evidence": ""
+    }
+  ]
+}

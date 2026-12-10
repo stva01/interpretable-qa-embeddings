@@ -1,0 +1,116 @@
+{
+  "60": {
+    "title": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement1",
+    "n_chunks": 1,
+    "chunk_chars": [
+      16511
+    ],
+    "files": [
+      "c60_chunk0.txt"
+    ]
+  },
+  "61": {
+    "title": "ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT",
+    "n_chunks": 1,
+    "chunk_chars": [
+      18306
+    ],
+    "files": [
+      "c61_chunk0.txt"
+    ]
+  },
+  "62": {
+    "title": "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT",
+    "n_chunks": 1,
+    "chunk_chars": [
+      8526
+    ],
+    "files": [
+      "c62_chunk0.txt"
+    ]
+  },
+  "63": {
+    "title": "SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+    "n_chunks": 2,
+    "chunk_chars": [
+      19957,
+      103
+    ],
+    "files": [
+      "c63_chunk0.txt",
+      "c63_chunk1.txt"
+    ]
+  },
+  "64": {
+    "title": "GridironBionutrientsInc_20171206_8-K_EX-10.2_10972556_EX-10.2_Endorsement Agreement",
+    "n_chunks": 1,
+    "chunk_chars": [
+      3440
+    ],
+    "files": [
+      "c64_chunk0.txt"
+    ]
+  },
+  "65": {
+    "title": "ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement",
+    "n_chunks": 1,
+    "chunk_chars": [
+      12198
+    ],
+    "files": [
+      "c65_chunk0.txt"
+    ]
+  },
+  "66": {
+    "title": "VIRGINGALACTICHOLDINGS,INC_04_08_2020-EX-99.1-JOINT FILING STATEMENT",
+    "n_chunks": 1,
+    "chunk_chars": [
+      1189
+    ],
+    "files": [
+      "c66_chunk0.txt"
+    ]
+  },
+  "67": {
+    "title": "FuseMedicalInc_20190321_10-K_EX-10.43_11575454_EX-10.43_Distributor Agreement",
+    "n_chunks": 2,
+    "chunk_chars": [
+      19928,
+      12222
+    ],
+    "files": [
+      "c67_chunk0.txt",
+      "c67_chunk1.txt"
+    ]
+  },
+  "68": {
+    "title": "ASPIRITYHOLDINGSLLC_05_07_2012-EX-10.6-OUTSOURCING AGREEMENT",
+    "n_chunks": 4,
+    "chunk_chars": [
+      19472,
+      19714,
+      17818,
+      9942
+    ],
+    "files": [
+      "c68_chunk0.txt",
+      "c68_chunk1.txt",
+      "c68_chunk2.txt",
+      "c68_chunk3.txt"
+    ]
+  },
+  "69": {
+    "title": "OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT",
+    "n_chunks": 3,
+    "chunk_chars": [
+      19644,
+      19950,
+      19031
+    ],
+    "files": [
+      "c69_chunk0.txt",
+      "c69_chunk1.txt",
+      "c69_chunk2.txt"
+    ]
+  }
+}

@@ -1,0 +1,211 @@
+{
+ "contract_index": 53,
+ "title": "VerizonAbsLlc_20200123_8-K_EX-10.4_11952335_EX-10.4_Service Agreement",
+ "answers": [
+  {
+   "category": "Document Name",
+   "answer": "yes",
+   "evidence": "TRANSFER AND SERVICING AGREEMENT, dated as of January 29, 2020 (this \"Agreement\"), among VERIZON OWNER TRUST 2020-A, a Delaware statutory trust, as issuer (the \"Issuer\"), VERIZON ABS LLC, a Delaware limited liability company, as depositor (the \"Depositor\"), and Cellco Partnership d/b/a Verizon Wireless, a Delaware general partnership (\"Cellco\"), as servicer (in such capacity, the \"Servicer\"), as marketing agent (in such capacity, the \"Marketing Agent\") and as custodian (in such capacity, the \"Custodian\")."
+  },
+  {
+   "category": "Parties",
+   "answer": "yes",
+   "evidence": "TRANSFER AND SERVICING AGREEMENT, dated as of January 29, 2020 (this \"Agreement\"), among VERIZON OWNER TRUST 2020-A, a Delaware statutory trust, as issuer (the \"Issuer\"), VERIZON ABS LLC, a Delaware limited liability company, as depositor (the \"Depositor\"), and Cellco Partnership d/b/a Verizon Wireless, a Delaware general partnership (\"Cellco\"), as servicer (in such capacity, the \"Servicer\"), as marketing agent (in such capacity, the \"Marketing Agent\") and as custodian (in such capacity, the \"Custodian\")."
+  },
+  {
+   "category": "Agreement Date",
+   "answer": "yes",
+   "evidence": "TRANSFER AND SERVICING AGREEMENT, dated as of January 29, 2020 (this \"Agreement\")"
+  },
+  {
+   "category": "Effective Date",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Expiration Date",
+   "answer": "yes",
+   "evidence": "This Agreement will terminate on the earlier to occur of (a) the date upon which the last remaining Receivable is paid in full, settled, sold or written off and any amounts received are applied and (b) the Issuer is terminated under Section 8.1 of the Trust Agreement."
+  },
+  {
+   "category": "Renewal Term",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Governing Law",
+   "answer": "yes",
+   "evidence": "THIS AGREEMENT, INCLUDING THE RIGHTS AND DUTIES OF THE PARTIES HERETO, SHALL BE GOVERNED BY, AND CONSTRUED IN ACCORDANCE WITH, THE INTERNAL LAWS OF THE STATE OF NEW YORK (INCLUDING SECTIONS 5-1401 AND 5-1402 OF THE GENERAL OBLIGATIONS LAW OF THE STATE OF NEW YORK, BUT WITHOUT REGARD TO ANY OTHERWISE APPLICABLE CONFLICTS OF LAW PRINCIPLES)."
+  },
+  {
+   "category": "Most Favored Nation",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Compete",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Exclusivity",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Disparagement",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Termination For Convenience",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Change Of Control",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Anti-Assignment",
+   "answer": "yes",
+   "evidence": "Except as stated in Sections 5.3, 7.4 and 7.6, this Agreement may not be assigned by the Depositor or the Servicer without the consent of the Owner Trustee, the Indenture Trustee, the Certificateholders and the Noteholders of at least 66-2/3% of the Note Balance of the Controlling Class."
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "the Sponsor will cause the nominee of the Originators to, and the nominee of the Originators will, retain the Residual Interest on the Closing Date. \"Residual Interest\" means an \"eligible horizontal residual interest\" (as defined in the U.S. Credit Risk Retention Rules) equal to at least 5% of the fair value of all of the \"ABS interests\" (as defined in the U.S. Credit Risk Retention Rules) in the Issuer issued as part of the transactions contemplated by the Transaction Documents, determined as of the Closing Date using a fair value measurement framework under United States generally accepted accounting principles."
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "License Grant",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Transferable License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Source Code Escrow",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "On its resignation or termination, the Servicer will cooperate with the Issuer, the Owner Trustee, the Indenture Trustee and the Successor Servicer in effecting (i) the termination of its rights and obligations under this Agreement and (ii) an orderly transition of such rights and obligations to the Successor Servicer."
+  },
+  {
+   "category": "Audit Rights",
+   "answer": "yes",
+   "evidence": "Upon reasonable request not more than once during any calendar year, and with reasonable notice, the Servicer will give the Issuer, the Depositor, the Parent Support Provider, the Administrator, the Owner Trustee and the Indenture Trustee (or their representatives) access to the records and documents to conduct a review of the Servicer's performance under this Agreement."
+  },
+  {
+   "category": "Uncapped Liability",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Cap On Liability",
+   "answer": "yes",
+   "evidence": "Each party agrees that any claim that it may seek to enforce against the Depositor or the Issuer under this Agreement is limited to the Depositor Transferred Property only and is not a claim against the Depositor's or the Issuer's assets as a whole or against assets other than the Depositor Transferred Property."
+  },
+  {
+   "category": "Liquidated Damages",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Warranty Duration",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Insurance",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "answer": "yes",
+   "evidence": "The Owner Trustee and the Indenture Trustee, for the benefit of the Secured Parties, will be third-party beneficiaries of this Agreement and may enforce this Agreement against the Depositor and the Servicer."
+  }
+ ]
+}

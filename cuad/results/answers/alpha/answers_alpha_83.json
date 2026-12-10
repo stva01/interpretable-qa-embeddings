@@ -1,0 +1,211 @@
+{
+  "contract_index": 83,
+  "title": "COLLABORATION AGREEMENT",
+  "answers": [
+    {
+      "category": "Document Name",
+      "answer": "yes",
+      "evidence": "COLLABORATION AGREEMENT"
+    },
+    {
+      "category": "Parties",
+      "answer": "yes",
+      "evidence": "THIS COLLABORATION AGREEMENT (the \"Agreement\") is entered into as of November 2, 2012 (the \"Effective Date\") by and between BIOCEPT, INC., a California corporation having an address of 5810 Nancy Ridge Drive, Suite 150, San Diego, CA 92121 (\"Biocept\"), and LIFE TECHNOLOGIES  CORPORATION, a Delaware corporation having an address of 5791 Van Allen Way, Carlsbad, California 92008 (\"Life Technologies\")"
+    },
+    {
+      "category": "Agreement Date",
+      "answer": "yes",
+      "evidence": "THIS COLLABORATION AGREEMENT (the \"Agreement\") is entered into as of November 2, 2012 (the \"Effective Date\")"
+    },
+    {
+      "category": "Effective Date",
+      "answer": "yes",
+      "evidence": "THIS COLLABORATION AGREEMENT (the \"Agreement\") is entered into as of November 2, 2012 (the \"Effective Date\")"
+    },
+    {
+      "category": "Expiration Date",
+      "answer": "yes",
+      "evidence": "The term of this Agreement will commence on the Effective Date and continue for a period of three (3) years after the Effective Date (the \"Initial Term\")."
+    },
+    {
+      "category": "Renewal Term",
+      "answer": "yes",
+      "evidence": "Thereafter, this Agreement can be renewed by mutual written agreement of the parties for successive one (1) year periods (each, a \"Renewal Term\" and together with the Initial Term, the \"Term\")."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Governing Law",
+      "answer": "yes",
+      "evidence": "This Agreement and any disputes, claims, or actions related thereto shall be governed by and construed in accordance with the laws of the State of California, USA, without regard to the conflicts of law provisions thereof."
+    },
+    {
+      "category": "Most Favored Nation",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Compete",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Exclusivity",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "No-Solicit Of Customers",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Competitive Restriction Exception",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "No-Solicit Of Employees",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Disparagement",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Termination For Convenience",
+      "answer": "yes",
+      "evidence": "Both parties shall have the right to terminate this Agreement at any time, for any or for no reason, upon one hundred twenty (120) days written notice to the other party."
+    },
+    {
+      "category": "Rofr/Rofo/Rofn",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Change Of Control",
+      "answer": "yes",
+      "evidence": "In the event a party undergoes a Change of Control Event as defined in Section 14.5, the other party may terminate the Agreement upon thirty (30) days written notice to the party undergoing the Change of Control."
+    },
+    {
+      "category": "Anti-Assignment",
+      "answer": "yes",
+      "evidence": "neither this Agreement nor any rights or obligations hereunder may be assigned or otherwise transferred by either party without the prior written consent of the other party (which consent shall not be unreasonably withheld)"
+    },
+    {
+      "category": "Revenue/Profit Sharing",
+      "answer": "yes",
+      "evidence": "amounts received by Life Technologies that differ from the amounts agreed by the parties, or Medicare rates, shall be shared by the parties on the same ratio as the Technical Component/Professional Component ratio for Medicare."
+    },
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Ip Ownership Assignment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Joint Ip Ownership",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "License Grant",
+      "answer": "yes",
+      "evidence": "The parties hereby grant to each other non-exclusive, fully-paid, royalty-free licenses to utilize the other party's trademarks"
+    },
+    {
+      "category": "Non-Transferable License",
+      "answer": "yes",
+      "evidence": "Biocept hereby grants Life Technologies a non-exclusive, royalty-free, non-transferable license to use the Biocept Trademarks solely for"
+    },
+    {
+      "category": "Affiliate License-Licensor",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Affiliate License-Licensee",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Unlimited/All-You-Can-Eat-License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Irrevocable Or Perpetual License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Source Code Escrow",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Audit Rights",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Uncapped Liability",
+      "answer": "yes",
+      "evidence": "provided, however, that this Section shall neither (a) apply to any liability for damages arising from breach of any obligations of confidentiality under Article 10, nor (b) limit the indemnification obligations of the parties arising under Article 12 of this Agreement."
+    },
+    {
+      "category": "Cap On Liability",
+      "answer": "yes",
+      "evidence": "NEITHER PARTY SHALL BE ENTITLED TO RECOVER FROM THE OTHER PARTY ANY SPECIAL, INCIDENTAL, CONSEQUENTIAL OR PUNITIVE DAMAGES IN CONNECTION WITH THIS AGREEMENT OR ANY LICENSE GRANTED HEREUNDER"
+    },
+    {
+      "category": "Liquidated Damages",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Warranty Duration",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Insurance",
+      "answer": "yes",
+      "evidence": "Each party, at its own expense, shall maintain product liability and other appropriate insurance (or self- insure) in an amount consistent with industry standards during the Term and shall name the other party as an additional insured with respect to such insurance."
+    },
+    {
+      "category": "Covenant Not To Sue",
+      "answer": "yes",
+      "evidence": "Life Technologies agrees that it shall not do or suffer to be done any act or thing or undertake any action anywhere that in any manner might infringe, or impair the validity, scope, or title of Biocept in the Assay, the Selector technology or Intellectual Property Rights owned by Biocept."
+    },
+    {
+      "category": "Third Party Beneficiary",
+      "answer": "no",
+      "evidence": ""
+    }
+  ]
+}

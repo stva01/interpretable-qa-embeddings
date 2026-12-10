@@ -1,0 +1,5 @@
+loading intfloat/e5-base-v2 ...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  11%|█         | 21/199 [00:00<00:00, 191.59it/s]Loading weights:  21%|██        | 41/199 [00:00<00:00, 169.48it/s]Loading weights:  50%|█████     | 100/199 [00:00<00:00, 334.02it/s]Loading weights:  68%|██████▊   | 135/199 [00:00<00:00, 270.96it/s]Loading weights:  83%|████████▎ | 165/199 [00:00<00:00, 245.60it/s]Loading weights:  96%|█████████▌| 191/199 [00:00<00:00, 239.07it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 255.88it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (6799 > 512). Running this sequence through the model will result in indexing errors
+contracts: 410, E5 windows: 8976
+    embedded 16/8976 windows

@@ -1,0 +1,169 @@
+{
+ "contracts": [
+  {
+   "contract_index": 70,
+   "title": "MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT",
+   "n_chunks": 3,
+   "chunk_chars": [
+    19813,
+    19538,
+    10366
+   ],
+   "files": [
+    "c70_chunk0.txt",
+    "c70_chunk1.txt",
+    "c70_chunk2.txt"
+   ]
+  },
+  {
+   "contract_index": 71,
+   "title": "UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement",
+   "n_chunks": 13,
+   "chunk_chars": [
+    18068,
+    19020,
+    17415,
+    18727,
+    19914,
+    18055,
+    18859,
+    19205,
+    17061,
+    18069,
+    19206,
+    19979,
+    911
+   ],
+   "files": [
+    "c71_chunk0.txt",
+    "c71_chunk1.txt",
+    "c71_chunk2.txt",
+    "c71_chunk3.txt",
+    "c71_chunk4.txt",
+    "c71_chunk5.txt",
+    "c71_chunk6.txt",
+    "c71_chunk7.txt",
+    "c71_chunk8.txt",
+    "c71_chunk9.txt",
+    "c71_chunk10.txt",
+    "c71_chunk11.txt",
+    "c71_chunk12.txt"
+   ]
+  },
+  {
+   "contract_index": 72,
+   "title": "Antares Pharma, Inc. - Manufacturing Agreement",
+   "n_chunks": 6,
+   "chunk_chars": [
+    19673,
+    19872,
+    19778,
+    19941,
+    19743,
+    7151
+   ],
+   "files": [
+    "c72_chunk0.txt",
+    "c72_chunk1.txt",
+    "c72_chunk2.txt",
+    "c72_chunk3.txt",
+    "c72_chunk4.txt",
+    "c72_chunk5.txt"
+   ]
+  },
+  {
+   "contract_index": 73,
+   "title": "RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement",
+   "n_chunks": 2,
+   "chunk_chars": [
+    18073,
+    16266
+   ],
+   "files": [
+    "c73_chunk0.txt",
+    "c73_chunk1.txt"
+   ]
+  },
+  {
+   "contract_index": 74,
+   "title": "VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT",
+   "n_chunks": 1,
+   "chunk_chars": [
+    15116
+   ],
+   "files": [
+    "c74_chunk0.txt"
+   ]
+  },
+  {
+   "contract_index": 75,
+   "title": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT",
+   "n_chunks": 2,
+   "chunk_chars": [
+    19093,
+    7195
+   ],
+   "files": [
+    "c75_chunk0.txt",
+    "c75_chunk1.txt"
+   ]
+  },
+  {
+   "contract_index": 76,
+   "title": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement",
+   "n_chunks": 3,
+   "chunk_chars": [
+    19120,
+    19709,
+    8946
+   ],
+   "files": [
+    "c76_chunk0.txt",
+    "c76_chunk1.txt",
+    "c76_chunk2.txt"
+   ]
+  },
+  {
+   "contract_index": 77,
+   "title": "GopageCorp_20140221_10-K_EX-10.1_8432966_EX-10.1_Content License Agreement",
+   "n_chunks": 2,
+   "chunk_chars": [
+    19953,
+    19482
+   ],
+   "files": [
+    "c77_chunk0.txt",
+    "c77_chunk1.txt"
+   ]
+  },
+  {
+   "contract_index": 78,
+   "title": "BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT",
+   "n_chunks": 3,
+   "chunk_chars": [
+    19864,
+    19827,
+    17031
+   ],
+   "files": [
+    "c78_chunk0.txt",
+    "c78_chunk1.txt",
+    "c78_chunk2.txt"
+   ]
+  },
+  {
+   "contract_index": 79,
+   "title": "FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement",
+   "n_chunks": 2,
+   "chunk_chars": [
+    19943,
+    6742
+   ],
+   "files": [
+    "c79_chunk0.txt",
+    "c79_chunk1.txt"
+   ]
+  }
+ ],
+ "total_chunks": 37
+}

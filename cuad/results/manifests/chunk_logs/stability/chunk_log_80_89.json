@@ -1,0 +1,112 @@
+{
+  "contracts": [
+    {
+      "contract_index": 80,
+      "title": "TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTRUCTION AND MAINTENANCE AGREEMENT",
+      "n_chunks_read": 5,
+      "chunk_files": [
+        "c80_chunk0.txt",
+        "c80_chunk1.txt",
+        "c80_chunk2.txt",
+        "c80_chunk3.txt",
+        "c80_chunk4.txt"
+      ]
+    },
+    {
+      "contract_index": 81,
+      "title": "WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT",
+      "n_chunks_read": 1,
+      "chunk_files": [
+        "c81_chunk0.txt"
+      ]
+    },
+    {
+      "contract_index": 82,
+      "title": "INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT",
+      "n_chunks_read": 6,
+      "chunk_files": [
+        "c82_chunk0.txt",
+        "c82_chunk1.txt",
+        "c82_chunk2.txt",
+        "c82_chunk3.txt",
+        "c82_chunk4.txt",
+        "c82_chunk5.txt"
+      ]
+    },
+    {
+      "contract_index": 83,
+      "title": "BIOCEPTINC_08_19_2013-EX-10-COLLABORATION AGREEMENT",
+      "n_chunks_read": 4,
+      "chunk_files": [
+        "c83_chunk0.txt",
+        "c83_chunk1.txt",
+        "c83_chunk2.txt",
+        "c83_chunk3.txt"
+      ]
+    },
+    {
+      "contract_index": 84,
+      "title": "PACIFICSYSTEMSCONTROLTECHNOLOGYINC_08_24_2000-EX-10.53-SPONSORSHIP AGREEMENT",
+      "n_chunks_read": 1,
+      "chunk_files": [
+        "c84_chunk0.txt"
+      ]
+    },
+    {
+      "contract_index": 85,
+      "title": "NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT",
+      "n_chunks_read": 3,
+      "chunk_files": [
+        "c85_chunk0.txt",
+        "c85_chunk1.txt",
+        "c85_chunk2.txt"
+      ]
+    },
+    {
+      "contract_index": 86,
+      "title": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement1",
+      "n_chunks_read": 12,
+      "chunk_files": [
+        "c86_chunk0.txt",
+        "c86_chunk1.txt",
+        "c86_chunk2.txt",
+        "c86_chunk3.txt",
+        "c86_chunk4.txt",
+        "c86_chunk5.txt",
+        "c86_chunk6.txt",
+        "c86_chunk7.txt",
+        "c86_chunk8.txt",
+        "c86_chunk9.txt",
+        "c86_chunk10.txt",
+        "c86_chunk11.txt"
+      ]
+    },
+    {
+      "contract_index": 87,
+      "title": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2",
+      "n_chunks_read": 2,
+      "chunk_files": [
+        "c87_chunk0.txt",
+        "c87_chunk1.txt"
+      ]
+    },
+    {
+      "contract_index": 88,
+      "title": "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR",
+      "n_chunks_read": 1,
+      "chunk_files": [
+        "c88_chunk0.txt"
+      ]
+    },
+    {
+      "contract_index": 89,
+      "title": "NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_Amendment",
+      "n_chunks_read": 2,
+      "chunk_files": [
+        "c89_chunk0.txt",
+        "c89_chunk1.txt"
+      ]
+    }
+  ],
+  "total_chunks_read": 37
+}

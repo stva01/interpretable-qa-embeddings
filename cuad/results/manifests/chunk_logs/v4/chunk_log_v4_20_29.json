@@ -1,0 +1,152 @@
+{
+ "20": {
+  "title": "INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreement",
+  "n_chunks": 3,
+  "files": [
+   "c20_chunk0.txt",
+   "c20_chunk1.txt",
+   "c20_chunk2.txt"
+  ],
+  "chunk_chars": [
+   18564,
+   19907,
+   14048
+  ]
+ },
+ "21": {
+  "title": "BONTONSTORESINC_04_20_2018-EX-99.3-AGENCY AGREEMENT",
+  "n_chunks": 9,
+  "files": [
+   "c21_chunk0.txt",
+   "c21_chunk1.txt",
+   "c21_chunk2.txt",
+   "c21_chunk3.txt",
+   "c21_chunk4.txt",
+   "c21_chunk5.txt",
+   "c21_chunk6.txt",
+   "c21_chunk7.txt",
+   "c21_chunk8.txt"
+  ],
+  "chunk_chars": [
+   19849,
+   19060,
+   19288,
+   19110,
+   19250,
+   18185,
+   19975,
+   19393,
+   6764
+  ]
+ },
+ "22": {
+  "title": "ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT",
+  "n_chunks": 4,
+  "files": [
+   "c22_chunk0.txt",
+   "c22_chunk1.txt",
+   "c22_chunk2.txt",
+   "c22_chunk3.txt"
+  ],
+  "chunk_chars": [
+   19992,
+   19900,
+   19777,
+   1432
+  ]
+ },
+ "23": {
+  "title": "Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agreement",
+  "n_chunks": 1,
+  "files": [
+   "c23_chunk0.txt"
+  ],
+  "chunk_chars": [
+   6311
+  ]
+ },
+ "24": {
+  "title": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT",
+  "n_chunks": 2,
+  "files": [
+   "c24_chunk0.txt",
+   "c24_chunk1.txt"
+  ],
+  "chunk_chars": [
+   17003,
+   3951
+  ]
+ },
+ "25": {
+  "title": "BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT",
+  "n_chunks": 2,
+  "files": [
+   "c25_chunk0.txt",
+   "c25_chunk1.txt"
+  ],
+  "chunk_chars": [
+   18461,
+   2918
+  ]
+ },
+ "26": {
+  "title": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT",
+  "n_chunks": 7,
+  "files": [
+   "c26_chunk0.txt",
+   "c26_chunk1.txt",
+   "c26_chunk2.txt",
+   "c26_chunk3.txt",
+   "c26_chunk4.txt",
+   "c26_chunk5.txt",
+   "c26_chunk6.txt"
+  ],
+  "chunk_chars": [
+   19577,
+   19818,
+   19518,
+   19263,
+   18971,
+   19715,
+   9922
+  ]
+ },
+ "27": {
+  "title": "ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615_EX-10.32_Content License Agreement",
+  "n_chunks": 3,
+  "files": [
+   "c27_chunk0.txt",
+   "c27_chunk1.txt",
+   "c27_chunk2.txt"
+  ],
+  "chunk_chars": [
+   19719,
+   19241,
+   9929
+  ]
+ },
+ "28": {
+  "title": "HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT",
+  "n_chunks": 2,
+  "files": [
+   "c28_chunk0.txt",
+   "c28_chunk1.txt"
+  ],
+  "chunk_chars": [
+   19848,
+   11053
+  ]
+ },
+ "29": {
+  "title": "GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT",
+  "n_chunks": 2,
+  "files": [
+   "c29_chunk0.txt",
+   "c29_chunk1.txt"
+  ],
+  "chunk_chars": [
+   16137,
+   4639
+  ]
+ }
+}

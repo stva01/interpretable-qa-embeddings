@@ -1,0 +1,211 @@
+{
+ "contract_index": 55,
+ "title": "WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT",
+ "answers": [
+  {
+   "category": "Document Name",
+   "answer": "yes",
+   "evidence": "SERVICE AGREEMENT 1 OCTOBER 2019 WPP 2005 LIMITED and JOHN ROGERS"
+  },
+  {
+   "category": "Parties",
+   "answer": "yes",
+   "evidence": "THIS AGREEMENT is made on 1 October 2019 BETWEEN: (1) WPP 2005 LIMITED (registered number 01003653) whose registered office is at Sea Containers, 19 Upper Ground, London SE1 9GL (the Company) (2) JOHN ROGERS (the Executive)."
+  },
+  {
+   "category": "Agreement Date",
+   "answer": "yes",
+   "evidence": "THIS AGREEMENT is made on 1 October 2019"
+  },
+  {
+   "category": "Effective Date",
+   "answer": "yes",
+   "evidence": "The Appointment will begin on 27 January 2020 or such other date as the parties shall agree and when the Executive is not subject to any restrictions to prevent the commencement of his employment with the Company."
+  },
+  {
+   "category": "Expiration Date",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Renewal Term",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Governing Law",
+   "answer": "yes",
+   "evidence": "This Agreement is governed by and construed in accordance with English law, save where provided otherwise herein."
+  },
+  {
+   "category": "Most Favored Nation",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Compete",
+   "answer": "yes",
+   "evidence": "The Executive agrees and undertakes with the Company acting on behalf of itself and as agent for each Group Company that he will not in any Relevant Capacity at any time during the Restricted Period: (a) within or in relation to the Restricted Territory take any steps preparatory to or be directly or indirectly engaged, employed, interested or concerned in: (i) any Competing Business; and/or (ii) any Target Business Entity"
+  },
+  {
+   "category": "Exclusivity",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "answer": "yes",
+   "evidence": "(c) solicit or attempt to solicit, canvass, interfere with or entice away from the Company or any Relevant Group Company the custom or any prospective custom of any Client or any Prospect with a view to providing to that Client or Prospect any products or services which are the same as or materially similar to any Restricted Business in competition with the Company or any Relevant Group Company"
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "answer": "yes",
+   "evidence": "Relevant Capacity means either alone or jointly with another or others, whether as principal, agent, consultant, director, partner, shareholder, independent contractor, employee or in any other capacity, whether directly or indirectly, through any Person and whether for the Executive's own benefit or that of others (other than as a shareholder holding directly or indirectly by way of bona fide investment only and subject to prior disclosure to the Company up to 1% in nominal value of the issued share capital or other securities of any class of any company listed or dealt in on any Recognised Investment Exchange)."
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "answer": "yes",
+   "evidence": "(e) solicit, entice or encourage or attempt to solicit, entice or encourage any Key Individual to leave the employment of the Company or any Relevant Group Company (whether or not such person would commit any breach of his contract of employment by doing so)"
+  },
+  {
+   "category": "Non-Disparagement",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Termination For Convenience",
+   "answer": "yes",
+   "evidence": "The Appointment may be terminated by either party giving the other at least 12 months' notice in writing."
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Change Of Control",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Anti-Assignment",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "answer": "yes",
+   "evidence": "To the extent that ownership of Intellectual Property Rights does not vest in the Company by operation of law, the Executive hereby assigns to the Company his entire right, title and interest in all Intellectual Property Rights which arise in the course of performing his obligations under this Agreement (including all present and future copyright, and copyright revivals and extensions)."
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "License Grant",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Transferable License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Source Code Escrow",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Audit Rights",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Uncapped Liability",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Cap On Liability",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Liquidated Damages",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Warranty Duration",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Insurance",
+   "answer": "yes",
+   "evidence": "The Executive is entitled to membership of a Group income protection plan and life assurance cover, which will be paid for by the Company."
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "answer": "no",
+   "evidence": ""
+  }
+ ]
+}

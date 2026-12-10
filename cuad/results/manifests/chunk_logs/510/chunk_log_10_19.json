@@ -1,0 +1,47 @@
+{
+ "10": [
+  "c10_chunk0.txt",
+  "c10_chunk1.txt",
+  "c10_chunk2.txt",
+  "c10_chunk3.txt",
+  "c10_chunk4.txt",
+  "c10_chunk5.txt"
+ ],
+ "11": [
+  "c11_chunk0.txt",
+  "c11_chunk1.txt",
+  "c11_chunk2.txt"
+ ],
+ "12": [
+  "c12_chunk0.txt"
+ ],
+ "13": [
+  "c13_chunk0.txt"
+ ],
+ "14": [
+  "c14_chunk0.txt",
+  "c14_chunk1.txt",
+  "c14_chunk2.txt",
+  "c14_chunk3.txt"
+ ],
+ "15": [
+  "c15_chunk0.txt"
+ ],
+ "16": [
+  "c16_chunk0.txt",
+  "c16_chunk1.txt",
+  "c16_chunk2.txt",
+  "c16_chunk3.txt"
+ ],
+ "17": [
+  "c17_chunk0.txt",
+  "c17_chunk1.txt"
+ ],
+ "18": [
+  "c18_chunk0.txt",
+  "c18_chunk1.txt"
+ ],
+ "19": [
+  "c19_chunk0.txt"
+ ]
+}

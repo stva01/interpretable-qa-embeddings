@@ -1,0 +1,211 @@
+{
+  "contract_index": 34,
+  "title": "Collaboration Agreement",
+  "answers": [
+    {
+      "category": "Document Name",
+      "answer": "yes",
+      "evidence": "Exhibit 10.5 Collaboration Agreement"
+    },
+    {
+      "category": "Parties",
+      "answer": "yes",
+      "evidence": "Party A: Didi Chuxing Technology Co., Ltd. Legal Representative: Ting Chen Party B: Hunan Ruixi Financial Leasing Co., Ltd Legal Representative: Xianglong Li"
+    },
+    {
+      "category": "Agreement Date",
+      "answer": "yes",
+      "evidence": "[signature authenticated by third party document depository on December 17, 2018]"
+    },
+    {
+      "category": "Effective Date",
+      "answer": "yes",
+      "evidence": "The Agreement executed offline in paper form shall become effective upon the completion of the execution by both Parties (hereinafter referred to as the \"Effective Date\")"
+    },
+    {
+      "category": "Expiration Date",
+      "answer": "yes",
+      "evidence": "the term of the validity of this Agreement shall be one year from the effective date."
+    },
+    {
+      "category": "Renewal Term",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Governing Law",
+      "answer": "yes",
+      "evidence": "The execution, validation, interpretation, performance, modification and termination of this Agreement and the settlement of disputes under this Agreement shall be governed by the Laws of China."
+    },
+    {
+      "category": "Most Favored Nation",
+      "answer": "yes",
+      "evidence": "In case that the price and other substantive terms offered by Party B to such entity are more favorable than those enjoyed by the Driver User in any commercial cooperative relationship signed or formed between Party B and any entity, the Driver User and Party B shall amend the provisions in the Financial Leasing Agreement signed by both parties to enable the Driver User to enjoy the same or more favorable provisions as those enjoyed by such other entities, such modifications shall include but not limit to the modifications of the monthly rent terms."
+    },
+    {
+      "category": "Non-Compete",
+      "answer": "yes",
+      "evidence": "Party B or Party B's any affiliate cooperates with any entity competitive with Didi (including but not limited to Meituan, CAR, Yongche, izu, Caocao, Dida) in any form without prior written notice to and confirmation by Didi"
+    },
+    {
+      "category": "Exclusivity",
+      "answer": "yes",
+      "evidence": "Party B shall complete automobile lease transactions with Driver Users through the Platform, and enter into agreements with Driver Users by using the Financial Leasing Agreement template provided by Party A."
+    },
+    {
+      "category": "No-Solicit Of Customers",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Competitive Restriction Exception",
+      "answer": "yes",
+      "evidence": "Party B or Party B's any affiliate cooperates with any entity competitive with Didi (including but not limited to Meituan, CAR, Yongche, izu, Caocao, Dida) in any form without prior written notice to and confirmation by Didi"
+    },
+    {
+      "category": "No-Solicit Of Employees",
+      "answer": "yes",
+      "evidence": "or employ Party A's employees and their direct relative (including but not limited to the establishment of formal labor relations, labor dispatching and outsourcing services, part-time consulting, and other forms)"
+    },
+    {
+      "category": "Non-Disparagement",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Termination For Convenience",
+      "answer": "yes",
+      "evidence": "In the case of a written notice 15 days in advance from either party to the other Party And a payment of the liquidated damages of RMB10,000 (RMB TEN THOUSAND), this Agreement shall terminate as of the date of termination stated in the notice of termination."
+    },
+    {
+      "category": "Rofr/Rofo/Rofn",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Change Of Control",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Anti-Assignment",
+      "answer": "yes",
+      "evidence": "During the term of this Agreement, neither party may assign, or transfer its rights and obligations under this Agreement in whole or in part, without the prior written consent of the other party."
+    },
+    {
+      "category": "Revenue/Profit Sharing",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Price Restrictions",
+      "answer": "yes",
+      "evidence": "Party B shall ensure that the Driver User's down payment, monthly rent, last payment, deposit (fee items shall not exceed the aforementioned items) are collected only in accordance with the Financial Leasing Agreement, and the overall internal rate of return (IRR) of the financial leasing scheme shall be kept within 25%."
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "yes",
+      "evidence": "For list more products, Party B shall apply to Party A 3 working days in advance and after obtaining the consent of Party A, pay the deposit in full within 5 working days from the date of receipt of the deposit notice from Party A."
+    },
+    {
+      "category": "Ip Ownership Assignment",
+      "answer": "yes",
+      "evidence": "Party A has exclusive rights and interests in all rights, ownership, titles, interests and intellectual property rights arising from or created by the performance of this Agreement."
+    },
+    {
+      "category": "Joint Ip Ownership",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "License Grant",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Transferable License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Affiliate License-Licensor",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Affiliate License-Licensee",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Unlimited/All-You-Can-Eat-License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Irrevocable Or Perpetual License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Source Code Escrow",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "After the termination of this Agreement, Party B shall strictly perform the Financial Leasing Agreement signed with the Driver User until the lease expires."
+    },
+    {
+      "category": "Audit Rights",
+      "answer": "yes",
+      "evidence": "Party A is entitled to inspect any information and materials submitted by Party B and the information generated by the use of the Platform from time to time."
+    },
+    {
+      "category": "Uncapped Liability",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Cap On Liability",
+      "answer": "yes",
+      "evidence": "Unless any party is in violation of the confidentiality clause, in any case, neither party shall be liable for any indirect, punitive claims, or claims for losses of commercial profits, or damages for business losses of the company or any third Party Arising from this Agreement, or for any loss or inaccuracy of data of any form, whether based on Agreement, tort or any other legal principle, even though the party has been informed of the possibility of such damage."
+    },
+    {
+      "category": "Liquidated Damages",
+      "answer": "yes",
+      "evidence": "Party A is entitled to request Party B to pay the liquidated damages of an amount from RMB1,000 (RMB ONE THOUSAND) to RMB 5,000 (RMB FIVE THOUSAND) based on the consequences of the breach"
+    },
+    {
+      "category": "Warranty Duration",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Insurance",
+      "answer": "yes",
+      "evidence": "Party B shall be obliged to verify the actual use of the leased vehicles, assist and ensure that the Driver User purchases corresponding insurance according to the actual use of the leased vehicles"
+    },
+    {
+      "category": "Covenant Not To Sue",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Third Party Beneficiary",
+      "answer": "no",
+      "evidence": ""
+    }
+  ]
+}

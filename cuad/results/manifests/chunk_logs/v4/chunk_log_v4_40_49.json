@@ -1,0 +1,146 @@
+{
+  "contracts": [
+    {
+      "contract_index": 40,
+      "title": "MSCIINC_02_28_2008-EX-10.10-",
+      "n_chunks": 1,
+      "chunks": [
+        "c40_chunk0.txt"
+      ],
+      "chunk_chars": [
+        11681
+      ]
+    },
+    {
+      "contract_index": 41,
+      "title": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT",
+      "n_chunks": 8,
+      "chunks": [
+        "c41_chunk0.txt",
+        "c41_chunk1.txt",
+        "c41_chunk2.txt",
+        "c41_chunk3.txt",
+        "c41_chunk4.txt",
+        "c41_chunk5.txt",
+        "c41_chunk6.txt",
+        "c41_chunk7.txt"
+      ],
+      "chunk_chars": [
+        19036,
+        17466,
+        19764,
+        19880,
+        19881,
+        19994,
+        19439,
+        12245
+      ]
+    },
+    {
+      "contract_index": 42,
+      "title": "ImpresseCorp_20000322_S-1A_EX-10.11_5199234_EX-10.11_Co-Branding Agreement",
+      "n_chunks": 3,
+      "chunks": [
+        "c42_chunk0.txt",
+        "c42_chunk1.txt",
+        "c42_chunk2.txt"
+      ],
+      "chunk_chars": [
+        19765,
+        19684,
+        8001
+      ]
+    },
+    {
+      "contract_index": 43,
+      "title": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement",
+      "n_chunks": 2,
+      "chunks": [
+        "c43_chunk0.txt",
+        "c43_chunk1.txt"
+      ],
+      "chunk_chars": [
+        16932,
+        18507
+      ]
+    },
+    {
+      "contract_index": 44,
+      "title": "CHERRYHILLMORTGAGEINVESTMENTCORP_09_26_2013-EX-10.1-Strategic Alliance Agreement",
+      "n_chunks": 2,
+      "chunks": [
+        "c44_chunk0.txt",
+        "c44_chunk1.txt"
+      ],
+      "chunk_chars": [
+        19717,
+        7878
+      ]
+    },
+    {
+      "contract_index": 45,
+      "title": "CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement",
+      "n_chunks": 2,
+      "chunks": [
+        "c45_chunk0.txt",
+        "c45_chunk1.txt"
+      ],
+      "chunk_chars": [
+        19809,
+        8929
+      ]
+    },
+    {
+      "contract_index": 46,
+      "title": "GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT",
+      "n_chunks": 1,
+      "chunks": [
+        "c46_chunk0.txt"
+      ],
+      "chunk_chars": [
+        1652
+      ]
+    },
+    {
+      "contract_index": 47,
+      "title": "Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT",
+      "n_chunks": 3,
+      "chunks": [
+        "c47_chunk0.txt",
+        "c47_chunk1.txt",
+        "c47_chunk2.txt"
+      ],
+      "chunk_chars": [
+        19156,
+        19181,
+        8597
+      ]
+    },
+    {
+      "contract_index": 48,
+      "title": "CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT",
+      "n_chunks": 2,
+      "chunks": [
+        "c48_chunk0.txt",
+        "c48_chunk1.txt"
+      ],
+      "chunk_chars": [
+        19958,
+        16483
+      ]
+    },
+    {
+      "contract_index": 49,
+      "title": "SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement",
+      "n_chunks": 2,
+      "chunks": [
+        "c49_chunk0.txt",
+        "c49_chunk1.txt"
+      ],
+      "chunk_chars": [
+        19700,
+        2936
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+ "answers": [
+  {
+   "answer": "yes",
+   "category": "Document Name",
+   "evidence": "MANUFACTURING OUTSOURCING AGREEMENT"
+  },
+  {
+   "answer": "yes",
+   "category": "Parties",
+   "evidence": "This Manufacturing Outsourcing Agreement (The \"AGREEMENT\") is entered into on January 21st, 2002, by and between Nice Systems Ltd., an Israeli registered corporation no. 52-0036872 having its place of business at 8 Hapnina Street, P.O.B 690, Ra'anana 43107, Israel, (\"NICE\") and Flextronics Israel Ltd., an Israeli registered corporation no. 51-2933045, having its place of business at 1 Hatasiya Str., Ramat Gabriel Industrial Zone, Migdal Haemek 23108, P.O.Box 867, Israel (the \"CONTRACTOR\")."
+  },
+  {
+   "answer": "yes",
+   "category": "Agreement Date",
+   "evidence": "This Manufacturing Outsourcing Agreement (The \"AGREEMENT\") is entered into on January 21st, 2002, by and between Nice Systems Ltd."
+  },
+  {
+   "answer": "yes",
+   "category": "Effective Date",
+   "evidence": "\"EFFECTIVE DATE\" - January 21st, 2002"
+  },
+  {
+   "answer": "yes",
+   "category": "Expiration Date",
+   "evidence": "The initial term of this Agreement shall commence on the Effective Date and extend for three (3) years thereafter (\"INITIAL TERM\"), with an automatic renewal for an indefinite period of time (\"EXTENDED TERM\"), unless terminated by the parties according to Sections 16.2. or 16.3. herein."
+  },
+  {
+   "answer": "yes",
+   "category": "Renewal Term",
+   "evidence": "The initial term of this Agreement shall commence on the Effective Date and extend for three (3) years thereafter (\"INITIAL TERM\"), with an automatic renewal for an indefinite period of time (\"EXTENDED TERM\"), unless terminated by the parties according to Sections 16.2. or 16.3. herein."
+  },
+  {
+   "answer": "yes",
+   "category": "Notice Period To Terminate Renewal",
+   "evidence": "NICEshall be entitled, at its sole discretion, to terminate this Agreement, in whole or in part, at any time during the Initial Term or the Extended Term, with or without cause, upon a prior written notice of termination to Contractor of not less than forty-five (45) Days."
+  },
+  {
+   "answer": "yes",
+   "category": "Governing Law",
+   "evidence": "This Agreement shall be governed by and construed in accordance with the laws of the state of Israel, without giving effect to choice of law rules."
+  },
+  {
+   "answer": "no",
+   "category": "Most Favored Nation",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Compete",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Exclusivity",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "No-Solicit Of Customers",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Competitive Restriction Exception",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "No-Solicit Of Employees",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Disparagement",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Termination For Convenience",
+   "evidence": "NICEshall be entitled, at its sole discretion, to terminate this Agreement, in whole or in part, at any time during the Initial Term or the Extended Term, with or without cause, upon a prior written notice of termination to Contractor of not less than forty-five (45) Days."
+  },
+  {
+   "answer": "no",
+   "category": "Rofr/Rofo/Rofn",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Change Of Control",
+   "evidence": "NICE shall be entitled to terminate this Agreement upon the merger or acquisition of all or substantially all the business or assets of Contractor (except if within the Flextronix's group and provided Contractor remains an Israeli entity)."
+  },
+  {
+   "answer": "yes",
+   "category": "Anti-Assignment",
+   "evidence": "Neither party shall in any way sell, transfer, assign, sub-contract or otherwise dispose of any of the rights, privileges, duties and obligations granted or imposed upon it under this Agreement."
+  },
+  {
+   "answer": "yes",
+   "category": "Revenue/Profit Sharing",
+   "evidence": "Contractor will use its international supply chain in order to assist NICE in selling its dead inventory, which is not included in APPENDIX F, and the proceeds from such sales will be shared as follows: 10% Contractor, 90% NICE."
+  },
+  {
+   "answer": "no",
+   "category": "Price Restrictions",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Minimum Commitment",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Volume Restriction",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Ip Ownership Assignment",
+   "evidence": "\"NICE INTELLECTUAL PROPERTY\" shall mean Intellectual Property conceived, created, reduced to practice or developed by NICE and/or for NICE by a third party, and/or for NICE by Contractor (including anyone on its behalf) in accordance with this Agreement, for the purpose of performing the Manufacturing Outsourcing Services."
+  },
+  {
+   "answer": "no",
+   "category": "Joint Ip Ownership",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "License Grant",
+   "evidence": "by signing this Agreement Contractor hereby grants NICE a personal, non exclusive, non transferable, perpetual license to use such manufacturing methods."
+  },
+  {
+   "answer": "yes",
+   "category": "Non-Transferable License",
+   "evidence": "by signing this Agreement Contractor hereby grants NICE a personal, non exclusive, non transferable, perpetual license to use such manufacturing methods."
+  },
+  {
+   "answer": "no",
+   "category": "Affiliate License-Licensor",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Affiliate License-Licensee",
+   "evidence": "any manufacturing methods applied by Contractor, which are Contractor's Proprietary Information, may be used by NICE itself (including its Affiliates) (but may not be transferred/disclosed to any third party) and by signing this Agreement Contractor hereby grants NICE a personal, non exclusive, non transferable, perpetual license to use such manufacturing methods."
+  },
+  {
+   "answer": "no",
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Irrevocable Or Perpetual License",
+   "evidence": "by signing this Agreement Contractor hereby grants NICE a personal, non exclusive, non transferable, perpetual license to use such manufacturing methods."
+  },
+  {
+   "answer": "no",
+   "category": "Source Code Escrow",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Post-Termination Services",
+   "evidence": "Upon notice of termination of this Agreement for any reason whatsoever, the parties shall execute rapidly and efficiently the procedure for termination of the Manufacturing Outsourcing Services by Contractor and the transfer of production to NICE as set forth hereunder and agreed between the parties, provided that Contractor will not be required to incur additional costs for the purpose of assisting NICE in the case of termination."
+  },
+  {
+   "answer": "yes",
+   "category": "Audit Rights",
+   "evidence": "NICE shall have the rights to conduct audits of the Manufacturing Outsourcing Services and related facilities, systems, and records as set forth in this Section 10 for the purpose of auditing Contractor's compliance with the provisions of this Agreement, all subject to the limitations below."
+  },
+  {
+   "answer": "yes",
+   "category": "Uncapped Liability",
+   "evidence": "Contractor's liability to NICE for any indirect, special, incidental, exemplary or consequential damages as a result of any claim arising under this Agreement or in connection therewith, regardless of whether Contractor has been advised of the possibility of such damages, shall not exceed five million US dollars ($5,000,000) in the aggregate for all claims, except for infringement of Intellectual Property rights for which Contractor is liable under Section 12.6."
+  },
+  {
+   "answer": "yes",
+   "category": "Cap On Liability",
+   "evidence": "Contractor's liability to NICE for any indirect, special, incidental, exemplary or consequential damages as a result of any claim arising under this Agreement or in connection therewith, regardless of whether Contractor has been advised of the possibility of such damages, shall not exceed five million US dollars ($5,000,000) in the aggregate for all claims, except for infringement of Intellectual Property rights for which Contractor is liable under Section 12.6."
+  },
+  {
+   "answer": "yes",
+   "category": "Liquidated Damages",
+   "evidence": "Any delay from the Due Date of a certain Product in a certain Quarter, not due to a specific written request by NICE or otherwise deriving from a breach of NICE' undertakings hereunder and only to the extent deriving from such breach by NICE, or caused by an event of Force Majeure, and subject to the terms hereof, shall be considered a material breach of Contractor's obligations under this Agreement and shall entitle NICE to the following liquidated damages in addition to any remedy available to NICE under this Agreement or by law:"
+  },
+  {
+   "answer": "yes",
+   "category": "Warranty Duration",
+   "evidence": "\"WARRANTY PERIOD\" - Thirteen (13) months from the Shipment Date of the Product subject matter of the warranty, unless agreed otherwise by the parties in writing."
+  },
+  {
+   "answer": "yes",
+   "category": "Insurance",
+   "evidence": "Contractor shall maintain, and shall cause any subcontractors engaged by Contractor to provide services under this Agreement to maintain, at Contractor's own expense, as long as this Agreement is in effect, insurance policies of the kind and limits as set forth in APPENDIX D to this Agreement."
+  },
+  {
+   "answer": "no",
+   "category": "Covenant Not To Sue",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Third Party Beneficiary",
+   "evidence": ""
+  }
+ ],
+ "contract_index": 41,
+ "title": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT"
+}

@@ -1,0 +1,5 @@
+loading intfloat/e5-base-v2 ...
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 25/199 [00:00<00:00, 245.74it/s]Loading weights:  25%|██▌       | 50/199 [00:00<00:00, 231.52it/s]Loading weights:  37%|███▋      | 74/199 [00:00<00:00, 126.13it/s]Loading weights:  46%|████▌     | 91/199 [00:00<00:00, 117.54it/s]Loading weights:  57%|█████▋    | 114/199 [00:00<00:00, 137.37it/s]Loading weights:  65%|██████▌   | 130/199 [00:00<00:00, 120.00it/s]Loading weights:  72%|███████▏  | 144/199 [00:01<00:00, 117.02it/s]Loading weights:  79%|███████▉  | 157/199 [00:01<00:00, 90.22it/s] Loading weights:  84%|████████▍ | 168/199 [00:01<00:00, 80.81it/s]Loading weights:  89%|████████▉ | 178/199 [00:01<00:00, 78.64it/s]Loading weights: 100%|██████████| 199/199 [00:01<00:00, 116.58it/s]
+sanity: identical-text cosine 1.0000, unrelated-text cosine 0.7265
+contracts to embed: 410 / 410
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (6799 > 512). Running this sequence through the model will result in indexing errors
