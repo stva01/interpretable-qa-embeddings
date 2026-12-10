@@ -1,0 +1,26 @@
+{
+  "contract_index": 289,
+  "title": "BloomEnergyCorp_20180321_DRSA (on S-1)_EX-10_11240356_EX-10_Maintenance Agreement",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "\"Warranty Specifications\" means (a) that the Portfolio has (i) achieved the Minimum kWh as provided in Section 2.6 and (ii) performed at no less than the Minimum Efficiency Level as provided in Section 2.7"
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "no",
+      "evidence": ""
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "contract_index": 345,
+  "title": "GentechHoldingsInc_20190808_1-A_EX1A-6 MAT CTRCT_11776814_EX1A-6 MAT CTRCT_Distributor Agreement",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "yes",
+      "evidence": "Such Prices and Volume Discount Prices shall only be subject to increase once per year on each anniversary date of this Agreement, provided (i) Company provides Distributor with at least Ninety (90) days prior written notice of any such increase, and (ii) such increase does not exceed 5% of the preceding year's Prices, except for reasons of force majeure, (Chapter 10), and Volume Discount Prices nor the lowest price charged to others for the same Product."
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "Company shall be obligated to process orders accepted by Company prior to the effective date of such termination or expiration or within Ninety (90) days thereafter."
+    }
+  ]
+}

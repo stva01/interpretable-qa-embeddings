@@ -1,0 +1,26 @@
+{
+  "contract_index": 315,
+  "title": "Cerus Corporation - FIRST AMEND TO SUPPLY AND MANUFACTURING AGREEMENT",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "yes",
+      "evidence": "In no event shall any Purchase Order: require delivery of more than [*] units of [*] and [*] units of [*] in any [*] (the \"Porex Capacity Limitations\")."
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "no",
+      "evidence": ""
+    }
+  ]
+}

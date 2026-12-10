@@ -1,0 +1,26 @@
+{
+ "contract_index": 473,
+ "title": "NakedBrandGroupInc_20150731_POS AM (on S-1)_EX-10.75_9196027_EX-10.75_Endorsement Agreement",
+ "answers": [
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "Athlete will participate in at least one (1) scheduled Advisory Board meeting by phone or in-person, provided that such meeting is held in Miami on a date acceptable to Wade."
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "yes",
+   "evidence": "Wade shall be available to render services at such production day for a maximum of three (3) consecutive hours, not including scheduled breaks, during each such production day period"
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "For a period of six (6) months at the end of the Term (the \"Sell-off Period\"); provided that the Agreement was not terminated by Wade as permitted herein, Naked will have the right to continue to sell the Wade Products (defined below) for which orders have already been placed at the end of the Term on the terms and conditions herein."
+  }
+ ]
+}

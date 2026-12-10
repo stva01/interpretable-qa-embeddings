@@ -1,0 +1,26 @@
+{
+  "contract_index": 313,
+  "title": "BIOFRONTERAAG_04_29_2019-EX-4.17-SUPPLY AGREEMENT",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "CUTANEA agrees to provide Supplier with a best estimate, non-binding (except for the first six months) forecast of its Forecasted Needs for Products (including in trade/sample form) for the upcoming rolling 18-month period"
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "Upon the effective date of expiration or termination of this Agreement for any reason whatsoever, Supplier shall deliver to CUTANEA all Products Manufactured hereunder under valid Purchase Orders and shall invoice CUTANEA for such Products"
+    }
+  ]
+}

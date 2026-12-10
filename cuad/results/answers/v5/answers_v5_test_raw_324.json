@@ -1,0 +1,26 @@
+{
+ "contract_index": 324,
+ "title": "BIOPURECORP_06_30_1999-EX-10.13-AGENCY AGREEMENT",
+ "answers": [
+  {
+   "category": "Price Restrictions",
+   "answer": "yes",
+   "evidence": "Any deviation from current pricing as indicated by the Company is a violation of this contract."
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "All orders will be shipped to the Customer in minimum quantities of one box (two (2) bags)."
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "yes",
+   "evidence": "In no event will the Company be obligated to provide Products to the Agent in excess of one hundred and twenty percent (120%) of any maximum quantity specified in the applicable Business Plan"
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "no",
+   "evidence": ""
+  }
+ ]
+}

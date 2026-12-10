@@ -1,0 +1,26 @@
+{
+  "contract_index": 282,
+  "title": "KALLOINC_11_03_2011-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "committing the sale of no less than 15 Mobile Medical Clinics, 5 Mobile Clinics in twelve month period following the signing of this agreement as referred to in Schedule D, with minimum growth per annum thereafter of 20% cumulative"
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "and for a period of one year after the termination of this Agreement maintain records sufficient for Kallo to verify amounts due under this Agreement relating to the contracts, invoices, accounts, complaints, and other transactions relating to the placement and licensing of the Kallo Mobile care suite of products"
+    }
+  ]
+}

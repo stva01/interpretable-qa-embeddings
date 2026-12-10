@@ -1,0 +1,26 @@
+{
+  "contract_index": 188,
+  "title": "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "INTERSECT shall purchase [*] of its annual API requirement, from HOVIONE"
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "perform only those services and other activities mutually agreed upon by INTERSECT and HOVIONE as being necessary or advisable to comply with issued and paid for purchase orders"
+    }
+  ]
+}

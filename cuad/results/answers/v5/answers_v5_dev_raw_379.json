@@ -1,0 +1,26 @@
+{
+ "contract_index": 379,
+ "title": "EUROPEANMICROHOLDINGSINC_03_06_1998-EX-10.6-DISTRIBUTOR AGREEMENT",
+ "answers": [
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "During the Term, Distributor will make Gross Purchases in an amount at least equal to the cumulative Guaranteed Minimum Purchase amounts through committed orders placed pursuant to paragraph 3.5 and calling for shipment on or before the dates set forth in Exhibit A."
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "yes",
+   "evidence": "Distributor may distribute, license and sell up to 20% of the Product purchased from WGT directly to end-users in the Territory."
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "Any end-user licenses of the Software granted under the terms of this Agreement will survive the end of the Term in accordance with the terms of the applicable end-user license agreement."
+  }
+ ]
+}

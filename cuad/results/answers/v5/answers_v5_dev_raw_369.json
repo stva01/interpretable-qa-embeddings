@@ -1,0 +1,26 @@
+{
+ "contract_index": 369,
+ "title": "VISIUMTECHNOLOGIES,INC_10_20_2004-EX-10.20-DISTRIBUTOR AGREEMENT",
+ "answers": [
+  {
+   "category": "Price Restrictions",
+   "answer": "yes",
+   "evidence": "The Unit prices and monthly License Fees of $[*] can't be increased by WLI under the terms of this Agreement."
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "Power2Ship will maintain a minimum level of inventory of the Product for service purposes, which the parties estimate to be 1% of the aggregate number of Units active on any wireless network at any given time."
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "Upon expiration of this Agreement or termination by either party, Power2Ship may sell off any remaining inventory of the Products or Licensed Software acquired prior to termination."
+  }
+ ]
+}

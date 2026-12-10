@@ -1,0 +1,211 @@
+{
+ "contract_index": 334,
+ "title": "VitalibisInc_20180316_8-K_EX-10.2_11100168_EX-10.2_Hosting Agreement",
+ "answers": [
+  {
+   "category": "Document Name",
+   "answer": "yes",
+   "evidence": "SERVICES AND HOSTING AGREEMENT"
+  },
+  {
+   "category": "Parties",
+   "answer": "yes",
+   "evidence": "is entered into by and between VITALIBIS INC a Nevada C having its principal place of business at 5348 Vegas Drive, Las Vegas, NV 89108 (hereinafter, -Licensee\"), and VOTOCAST, Inc. a California corporation (dba, newkleus), having its principal place of business at PO Box 7302 Newport Beach, CA 92658 (hereinafter, \"VOTOCAST)"
+  },
+  {
+   "category": "Agreement Date",
+   "answer": "yes",
+   "evidence": "Date: 3-14-18 Date: 3-7-18"
+  },
+  {
+   "category": "Effective Date",
+   "answer": "yes",
+   "evidence": "The Effective Date of this Agreement shall be the later of the dates shown by the signatures below."
+  },
+  {
+   "category": "Expiration Date",
+   "answer": "yes",
+   "evidence": "This Agreement shall commence as of the Effective Date and shall continue in effect for one (I) year, unless earlier terminated as expressly provided in Sections 1.3. 10.1. or 10.2 of this Agreement"
+  },
+  {
+   "category": "Renewal Term",
+   "answer": "yes",
+   "evidence": "This Agreement shall automatically renew beyond the Initial Term for successive one (I) year terms (each, a \"Renewal Term\"), unless a Party provides the other with written notice of termination at least one hundred eighty (180) days prior to the expiration of the Initial Term or the then-current Renewal Term."
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "answer": "yes",
+   "evidence": "This Agreement shall automatically renew beyond the Initial Term for successive one (I) year terms (each, a \"Renewal Term\"), unless a Party provides the other with written notice of termination at least one hundred eighty (180) days prior to the expiration of the Initial Term or the then-current Renewal Term."
+  },
+  {
+   "category": "Governing Law",
+   "answer": "yes",
+   "evidence": "This Agreement shall be governed by the laws of the State of California without giving effect to conflict or choice of law principles."
+  },
+  {
+   "category": "Most Favored Nation",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Compete",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Exclusivity",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "answer": "yes",
+   "evidence": "Each Party agrees that during the term of this Agreement and for a period of twelve (12) consecutive months thereafter they shall not, directly, solicit, engage, compensate, induce in any way or hire for employment or other representation, any officer, employee, consultant or other representative employed or retained by the other Party or assist any other person or entity to do any of the foregoing."
+  },
+  {
+   "category": "Non-Disparagement",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Termination For Convenience",
+   "answer": "yes",
+   "evidence": "Regardless of the term, Licensee can terminate Agreement with at least one hundred eighty (180) days written notice with no further obligation."
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Change Of Control",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Anti-Assignment",
+   "answer": "yes",
+   "evidence": "Neither Party may assign this Agreement or otherwise transfer in any way any of the rights and obligations arising out of this Agreement without the prior written consent of the other Party."
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Price Restrictions",
+   "answer": "yes",
+   "evidence": "VOTOCAST expressly reserves the right to change its rates charged hereunder for the Services during any Renewal Term (as detined herein) but agrees that rates may not increase by more than ten percent (10%) during any Renewal Term."
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "answer": "yes",
+   "evidence": "Licensee hereby transfers and assigns to VOTOCAST all rights, title and interest which Licensee may have in and to the VOTOCAST Materials."
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "License Grant",
+   "answer": "yes",
+   "evidence": "VOTOCAST hereby grants to Licensee a nonexclusive, nontransferable license, to access the Services and provide Licensee's users (\"Licensee Users\") with access to the Services."
+  },
+  {
+   "category": "Non-Transferable License",
+   "answer": "yes",
+   "evidence": "Licensee may not transfer the license granted in this Agreement unless such transfer is mutually agreed upon by the Parties in a writing signed by the Parties."
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Source Code Escrow",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Audit Rights",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Uncapped Liability",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Cap On Liability",
+   "answer": "yes",
+   "evidence": "VOTOCAST'S AGGREGATE LIABILITY ARISING FROM OR RELATING TO THIS AGREEMENT OR THE USE OR INABILITY TO USE THE SERVICES SHALL BE LIMITED TO THE AMOUNT OF ALL FEES ACTUALLY RECEIVED BY VOTOCAST FROM LICENSEE UNDER THIS AGREEMENT."
+  },
+  {
+   "category": "Liquidated Damages",
+   "answer": "yes",
+   "evidence": "the Party with whom the employee accepts employment agrees to pay to the other Party as liquidated damages, an amount equal to two times that particular individual's annual salary and bonus."
+  },
+  {
+   "category": "Warranty Duration",
+   "answer": "yes",
+   "evidence": "(f) Configuration and Customization Services \u2014 Licensee has a 15 business day period directly after the production release to report any defects related to the customization services; these defects are covered under the warrant and are corrected at \"no cost\" to the customer"
+  },
+  {
+   "category": "Insurance",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "answer": "no",
+   "evidence": ""
+  }
+ ]
+}

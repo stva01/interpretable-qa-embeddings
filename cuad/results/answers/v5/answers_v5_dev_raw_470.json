@@ -1,0 +1,26 @@
+{
+  "contract_index": 470,
+  "title": "GOOSEHEADINSURANCE,INC_04_02_2018-EX-10.6-Franchise Agreement",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "The term \"Minimum Royalty\" means a minimum monthly Royalty Fee payment, beginning six (6) months after the Commencement Date, in the following amounts:"
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "Within thirty (30) days after expiration or non-renewal under this Agreement and/or default under your lease/sublease for the premises, we shall buy from you (and/or your affiliates) all assets of the Franchised Business."
+    }
+  ]
+}

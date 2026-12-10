@@ -1,0 +1,26 @@
+{
+ "contract_index": 432,
+ "title": "GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement1",
+ "answers": [
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "In no event will the number of Major Releases and Targeted Releases included as Properties licensed to Licensee under this Agreement be less than four (4) and eight (8) respectively."
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "yes",
+   "evidence": "Up to: 1 Java Game (2-D or 3-D to be mutually agreed provided that if the parties are unable to reach an agreement, Licensee's decision will prevail) 1 Java Application ('Screensaver') where feasible 5 MMS 10 Wallpapers 5 Voicetones, if talent agreements so allow"
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "Each party shall keep accurate and complete books and records as they relate hereto for the greater of three years from the Effective Date or two years from the termination or expiration of the Term."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "contract_index": 109,
+  "title": "HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1)",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "Continuing to perform, for a reasonable period (as determined by the Publishers) of up to six (6) months following the termination date, any or all of the Services then being performed by HealthGate."
+    }
+  ]
+}

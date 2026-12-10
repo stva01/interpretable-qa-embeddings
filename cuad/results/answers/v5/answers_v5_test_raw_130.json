@@ -1,0 +1,26 @@
+{
+  "contract_index": 130,
+  "title": "VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "Converge shall pay to VNE a minimum fee of Four and One-Half Million Dollars ($4,500,000) for VNE's provision of the Services during the Initial Term"
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "yes",
+      "evidence": "that would cause VNE to exceed the Quarterly Allocation for any quarter, then Converge shall pay VNE's then-current time charges"
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "no",
+      "evidence": ""
+    }
+  ]
+}

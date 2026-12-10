@@ -1,0 +1,211 @@
+{
+ "contract_index": 154,
+ "title": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+ "answers": [
+  {
+   "category": "Document Name",
+   "answer": "yes",
+   "evidence": "Software License, Customization and Maintenance Agreement"
+  },
+  {
+   "category": "Parties",
+   "answer": "yes",
+   "evidence": "This SOFTWARE LICENSE, CUSTOMIZATION AND MAINTENANCE AGREEMENT (\"Agreement\") is entered into as of the Effective Date by and between Bank of America, N.A. (\"Bank of America\"), a national banking association, and the above-named Supplier, a corporation"
+  },
+  {
+   "category": "Agreement Date",
+   "answer": "yes",
+   "evidence": "Date: 11/4/10"
+  },
+  {
+   "category": "Effective Date",
+   "answer": "yes",
+   "evidence": "Effective Date: 11/4/10"
+  },
+  {
+   "category": "Expiration Date",
+   "answer": "yes",
+   "evidence": "This Agreement shall apply and remain in effect from the Effective Date and perpetually thereafter unless terminated pursuant to the Section entitled \"Termination.\""
+  },
+  {
+   "category": "Renewal Term",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Governing Law",
+   "answer": "yes",
+   "evidence": "This Agreement shall be governed by the internal laws, and not by the laws regarding conflicts of laws, of the State of North Carolina."
+  },
+  {
+   "category": "Most Favored Nation",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Compete",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Exclusivity",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Disparagement",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Termination For Convenience",
+   "answer": "yes",
+   "evidence": "Bank of America may terminate this Agreement, an Order and/or any Customization Schedule(s) for its convenience, without cause, at any time without further charge or expense upon at least forty-five (45) calendar days prior written notice to Supplier."
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Change Of Control",
+   "answer": "yes",
+   "evidence": "Supplier shall notify Bank of America immediately In the event there is a change of control or material adverse change in Supplier's business or financial condition."
+  },
+  {
+   "category": "Anti-Assignment",
+   "answer": "yes",
+   "evidence": "Neither Party may assign this Agreement or any of the rights hereunder or delegate any of its obligations hereunder, without the prior written consent of the other Party, and any such attempted assignment shall be void"
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Price Restrictions",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Minimum Commitment",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Volume Restriction",
+   "evidence": "The supplier will provide no more than two major code releases of OPS during a calendar year without Bank of America's consent."
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "answer": "yes",
+   "evidence": "Supplier hereby assigns to Bank of America all right, title and interest (including all Intellectual Property Rights) in the Work Product."
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "License Grant",
+   "answer": "yes",
+   "evidence": "Supplier hereby grants Bank of America a nonexclusive, worldwide, irrevocable, perpetual license to install, use, execute and copy the Software described in each Product License Schedule as necessary to conduct Bank of America business in accordance with the terms and restrictions of this Section"
+  },
+  {
+   "category": "Non-Transferable License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "answer": "yes",
+   "evidence": "Supplier hereby grants Bank of America a nonexclusive, worldwide, irrevocable, perpetual license to: (a) any patents related to or necessary or desirable to use the Software to the extent such patents are now held, licensed to or hereafter acquired by Supplier, for the purpose of allowing Bank of America and its Affiliates and permitted assigns to install, copy, use, execute, modify, distribute"
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "answer": "yes",
+   "evidence": "Supplier hereby grants Bank of America a nonexclusive, worldwide, irrevocable, perpetual license to install, use, execute and copy the Software described in each Product License Schedule as necessary to conduct Bank of America business in accordance with the terms and restrictions of this Section"
+  },
+  {
+   "category": "Source Code Escrow",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Post-Termination Services",
+   "evidence": "The licenses granted in this Agreement with respect to any Licensed Program shall not terminate for any reason unless Supplier terminates the applicable Product License Schedule pursuant to Section 5.2 after Bank of America fails to pay in full the undisputed portion of license fees payable with respect to such Licensed Program under such Product License Schedule."
+  },
+  {
+   "category": "Audit Rights",
+   "answer": "yes",
+   "evidence": "Such Supplier Records referenced above may be inspected, audited and copied by Bank of America, its Representatives or by federal or state agencies having jurisdiction over Bank of America, during normal business hours and at such reasonable times as Bank of America and Supplier may determine."
+  },
+  {
+   "category": "Uncapped Liability",
+   "answer": "yes",
+   "evidence": "provided, however, that the limitations set forth in this Section shall not apply to or in any way limit the obligations of the Section entitled \"Indemnity,\" the Section entitled \"Confidentiality and Information Protection,\" or Supplier's gross negligence or willful misconduct."
+  },
+  {
+   "category": "Cap On Liability",
+   "answer": "yes",
+   "evidence": "Neither Party shall be liable to the other for any special, indirect, incidental, consequential, punitive or exemplary damages, including, but not limited to, lost profits, even if such Party alleged to be liable has knowledge of the possibility of such damages"
+  },
+  {
+   "category": "Liquidated Damages",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Warranty Duration",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Insurance",
+   "answer": "yes",
+   "evidence": "Supplier shall at its own expense secure and continuously maintain, and shall require its Subcontractors to secure and continuously maintain, throughout the Term, the following insurance with companies qualified to do business in the jurisdiction in which the services will be performed and rating A-VII or better in the current Best's Insurance Reports published by A M. Best Company"
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "answer": "no",
+   "evidence": ""
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "contract_index": 208,
+ "title": "SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT",
+ "answers": [
+  {
+   "category": "Document Name",
+   "answer": "yes",
+   "evidence": "FLEET MAINTENANCE AGREEMENT"
+  },
+  {
+   "category": "Parties",
+   "answer": "yes",
+   "evidence": "DAIRY CREST LIMITED (Company no 2085882) whose registered office is at Claygate House, Littleworth Road, Esher, Surrey KT10 9PN"
+  },
+  {
+   "category": "Agreement Date",
+   "answer": "yes",
+   "evidence": "DATED 13 October 2005"
+  },
+  {
+   "category": "Effective Date",
+   "answer": "yes",
+   "evidence": "\"Commencement Date\" means 16 October 2005."
+  },
+  {
+   "category": "Expiration Date",
+   "answer": "yes",
+   "evidence": "This Agreement shall commence on the Commencement Date and shall continue for an initial period of five years until terminated in the manner described in Clause 16 below."
+  },
+  {
+   "category": "Renewal Term",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Governing Law",
+   "answer": "yes",
+   "evidence": "This Agreement shall be governed by and construed in all respects in accordance with the law of England and Wales and both parties submit to the exclusive jurisdiction of the English Courts."
+  },
+  {
+   "category": "Most Favored Nation",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Compete",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Exclusivity",
+   "answer": "yes",
+   "evidence": "DCL shall enter into a master contract hire agreement with SEV (or SEV's nominated third party finance provider) in respect of the supply of all DCL's requirements for new small (up to 3.5t gross vehicle weight) goods vehicles for an initial period of 18 (eighteen) months from the Commencement Date."
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "answer": "yes",
+   "evidence": "From receipt of notice of termination of this Agreement. SEV agrees not to employ any person to work wholly or mainly in the provision of the Maintenance Services without the consent of DCL or any Replacement Supplier having first been obtained (provided that such consent is not unreasonably withheld or delayed)."
+  },
+  {
+   "category": "Non-Disparagement",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Termination For Convenience",
+   "answer": "yes",
+   "evidence": "Following expiry of the initial period described in Clause 15 above, DCL or SEV giving not less than six months notice in writing may terminate this Agreement."
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "answer": "yes",
+   "evidence": "DCL shall first offer all Surplus Vehicles that DCL wishes to sell for sale to SEV."
+  },
+  {
+   "category": "Change Of Control",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Anti-Assignment",
+   "answer": "yes",
+   "evidence": "Neither party shall be entitled to assign the benefit of this Agreement without the prior written consent of the other party nor shall such consent be unreasonably withheld."
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "Spare Vehicles in the ratio of one Spare Vehicle to every ten Operational Vehicles (calculated by Vehicle category, and allowing for reasonable substitutes, across the whole fleet) shall be held at each Site and are included in this Agreement in respect of Fleet Size calculations."
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "yes",
+   "evidence": "Any CDV, SGV, MGV or LGV, reported monthly by SEV as described in Clause 2.7.3 and operating in excess of 25,000 miles per annum shall be subject to an Additional Charge, calculated on a pro-rata basis, levied annually on the first day of each DCL Financial Year"
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "License Grant",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Transferable License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Source Code Escrow",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "SEV shall with effect from the Termination Date, and until such time as the plan for the handover of the Services pursuant to Clause 16.7 has been fully implemented, SEV agrees to continue the provision of the Maintenance Services to DCL in accordance with the terms and conditions of this Agreement."
+  },
+  {
+   "category": "Audit Rights",
+   "answer": "yes",
+   "evidence": "provide suitable storage for vehicle records and reports of Maintenance Services for a period of 3 years from the date the Maintenance Services took place and allow DCL access to them on request and at the end of this period deliver said documents to a designated UK location as requested by DCL"
+  },
+  {
+   "category": "Uncapped Liability",
+   "answer": "yes",
+   "evidence": "Nothing in this Agreement shall limit either party's liability to the other for death or injury resulting from its own or its employees', agents' or sub-contractors' negligence or fraudulent misrepresentation."
+  },
+  {
+   "category": "Cap On Liability",
+   "answer": "yes",
+   "evidence": "SEV's entire liability in respect of the sums payable pursuant to the indemnities contained in Clauses 13.4 and 13.5 shall be limited to the annualised value of the Maintenance Charges calculated on the Commencement Date or the last anniversary thereof, unless SEV is insured in respect of such liability, in which case SEV's liability under Clauses 13.4 and 13.5 shall be limited to the extent of such cover."
+  },
+  {
+   "category": "Liquidated Damages",
+   "answer": "yes",
+   "evidence": "issue a credit note to the Customer equal to two weeks Maintenance Charge for the Vehicle concerned"
+  },
+  {
+   "category": "Warranty Duration",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Insurance",
+   "answer": "yes",
+   "evidence": "employer's liability insurance for the minimum amount of \u00a35 million to cover injury (including death) relating to the provision of the Maintenance Services to DCL"
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "answer": "no",
+   "evidence": ""
+  }
+ ]
+}

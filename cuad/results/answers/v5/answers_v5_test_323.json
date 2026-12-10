@@ -1,0 +1,211 @@
+{
+ "contract_index": 323,
+ "title": "IPAYMENT,INC_05_14_2007-EX-10.1-SPONSORSHIP AGREEMENT",
+ "answers": [
+  {
+   "answer": "yes",
+   "category": "Document Name",
+   "evidence": "SPONSORSHIP AGREEMENT"
+  },
+  {
+   "answer": "yes",
+   "category": "Parties",
+   "evidence": "This Sponsorship Agreement (this \"Agreement\") dated as of January 29, 2007 (the \"Effective Date\") is by and between iPayment, Inc. (\"ISO\"), First Data Merchant Services Corporation (\"FDMS\"), and Wells Fargo Bank, N.A. (\"Bank\")."
+  },
+  {
+   "answer": "yes",
+   "category": "Agreement Date",
+   "evidence": "This Sponsorship Agreement (this \"Agreement\") dated as of January 29, 2007 (the \"Effective Date\")"
+  },
+  {
+   "answer": "yes",
+   "category": "Effective Date",
+   "evidence": "This Sponsorship Agreement (this \"Agreement\") dated as of January 29, 2007 (the \"Effective Date\")"
+  },
+  {
+   "answer": "yes",
+   "category": "Expiration Date",
+   "evidence": "The initial term of this Agreement shall be four (4) Processing Years commencing on the Effective Date of this Agreement and ending on June 30, 2010"
+  },
+  {
+   "answer": "yes",
+   "category": "Renewal Term",
+   "evidence": "Thereafter, this Agreement shall automatically continue in effect until either party gives the other at least six (6) months prior written notice of termination."
+  },
+  {
+   "answer": "yes",
+   "category": "Notice Period To Terminate Renewal",
+   "evidence": "Thereafter, this Agreement shall automatically continue in effect until either party gives the other at least six (6) months prior written notice of termination."
+  },
+  {
+   "answer": "yes",
+   "category": "Governing Law",
+   "evidence": "This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without giving effect to New York conflict laws."
+  },
+  {
+   "answer": "no",
+   "category": "Most Favored Nation",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Compete",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Exclusivity",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "No-Solicit Of Customers",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Competitive Restriction Exception",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "No-Solicit Of Employees",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Disparagement",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Termination For Convenience",
+   "evidence": "At any time upon one hundred eighty (180) days prior written notice to the SERVICERS with no penalty."
+  },
+  {
+   "answer": "no",
+   "category": "Rofr/Rofo/Rofn",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Change Of Control",
+   "evidence": "Upon a Change of Control of ISO with one hundred eighty (180) days prior written notice to ISO, unless the SERVICERS had previously consented to such change in control."
+  },
+  {
+   "answer": "yes",
+   "category": "Anti-Assignment",
+   "evidence": "Except as expressly set forth herein, ISO shall not assign or otherwise transfer this Agreement or any of its rights or obligations hereunder, by operation of law or otherwise, or contract with any third party (other than the third parties named herein) to perform any of its responsibilities or obligations relating to this Agreement without the prior written consent of SERVICERS, which consent will not be unreasonably withheld."
+  },
+  {
+   "answer": "yes",
+   "category": "Revenue/Profit Sharing",
+   "evidence": "\"Program Participation Fees\" shall mean all fees owed by Merchants to Bank and ISO under the applicable Merchant Processing Agreements, including the Merchant Discount Amounts or transaction fees"
+  },
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Ip Ownership Assignment",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Joint Ip Ownership",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "License Grant",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Transferable License",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Affiliate License-Licensor",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Affiliate License-Licensee",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Irrevocable Or Perpetual License",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Source Code Escrow",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "Until the completion of the Deconversion of the Merchant Portfolio, the parties shall continue to operate under the terms and conditions of this Agreement"
+  },
+  {
+   "answer": "yes",
+   "category": "Audit Rights",
+   "evidence": "ISO will, at any and all reasonable times, permit SERVICERS' employees, agents, attorneys, auditors, or bank regulators to inspect ISO's place of business to audit its operations for compliance with all Rules, laws, regulations, and directives of any governmental regulatory agency or Bank Card association, all at SERVICERS' expense."
+  },
+  {
+   "answer": "yes",
+   "category": "Uncapped Liability",
+   "evidence": "provided, however, that this limitation shall not apply to either party's obligation to indemnify the other for credit/fraud losses or Losses arising from or related to the indemnifying party's (or its agents, representatives, Merchants, Other MSP's or IC's) failure to comply with Rules."
+  },
+  {
+   "answer": "yes",
+   "category": "Cap On Liability",
+   "evidence": "shall not exceed [***] [***] times the amount of clearing/sponsorship fees paid to SERVICERS by ISO pursuant to this Agreement during the immediately preceding [***] [***] full months"
+  },
+  {
+   "answer": "no",
+   "category": "Liquidated Damages",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Warranty Duration",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Insurance",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Covenant Not To Sue",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Third Party Beneficiary",
+   "evidence": ""
+  }
+ ]
+}

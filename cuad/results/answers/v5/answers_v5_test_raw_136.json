@@ -1,0 +1,26 @@
+{
+  "contract_index": 136,
+  "title": "AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "yes",
+      "evidence": "The parties agree that the Contract Price in Schedule IV shall be firm for a minimum period of twenty-four (24) months from the Effective Date."
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "yes",
+      "evidence": "Airspan grants Distributor, and Distributor hereby accepts, a nonexclusive, non-transferable license to use, and to sublicense as set forth below, Software provided by Airspan hereunder only on a single System or unit of Equipment, as may be applicable."
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "For at least two (2) years after termination of this Agreement, Distributor will maintain its records, contracts, and accounts relating to distribution of Airspan Products, and will permit examination thereof by authorized representatives of Airspan at all reasonable times."
+    }
+  ]
+}

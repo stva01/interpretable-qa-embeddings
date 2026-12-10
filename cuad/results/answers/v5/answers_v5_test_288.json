@@ -1,0 +1,211 @@
+{
+ "contract_index": 288,
+ "title": "Loop Industries, Inc. - Marketing Agreement",
+ "answers": [
+  {
+   "answer": "yes",
+   "category": "Document Name",
+   "evidence": "MARKETING AGREEMENT"
+  },
+  {
+   "answer": "yes",
+   "category": "Parties",
+   "evidence": "between Loop Industries, Inc., a Nevada corporation with a principal place of business at 480 Fernand-Poitras, Terrebonne, Quebec, Canada (\"Loop\"), and Indorama Loop Technologies, LLC, a Delaware limited liability company with a principal place of business at [***] (\"Joint Venture Company\")"
+  },
+  {
+   "answer": "no",
+   "category": "Agreement Date",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Effective Date",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Expiration Date",
+   "evidence": "This Agreement begins on the Effective Date and shall continue indefinitely unless sooner terminated as provided in this Article 5."
+  },
+  {
+   "answer": "no",
+   "category": "Renewal Term",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Notice Period To Terminate Renewal",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Governing Law",
+   "evidence": "This Agreement shall be governed by and interpreted in accordance with the laws of the State of Delaware, United States of America, without reference to conflict-of-laws principles."
+  },
+  {
+   "answer": "no",
+   "category": "Most Favored Nation",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Compete",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Exclusivity",
+   "evidence": "Loop shall have the sole and exclusive right to enter into agreements for the sale of Loop-branded Products or any Products produced using Licensed Subject Matter, and the exclusive right to set the price and quantity to be supplied under each Loop Sales Contract"
+  },
+  {
+   "answer": "yes",
+   "category": "No-Solicit Of Customers",
+   "evidence": "Joint Venture Company shall not, and shall cause each SPV and each of their Affiliates not to, directly or indirectly, market or sell any Loop-branded Products or any Products produced using Licensed Subject Matter to any person or entity except to Authorized Customers pursuant to a Transferred Contract (the \"Marketing and Sale Restriction\")"
+  },
+  {
+   "answer": "yes",
+   "category": "Competitive Restriction Exception",
+   "evidence": "Joint Venture Company may market and solicit orders for Licensed Products produced in such Licensed Facility directly to customers and potential customers and enter into supply contracts for the sale of Loop-branded Products or any Products produced using Licensed Subject Matter produced in such Licensed Facility with customers without being restricted by the Marketing and Sale Restriction."
+  },
+  {
+   "answer": "no",
+   "category": "No-Solicit Of Employees",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Disparagement",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Termination For Convenience",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Rofr/Rofo/Rofn",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Change Of Control",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Anti-Assignment",
+   "evidence": "neither Party may assign this Agreement without the prior written consent of the other except to a person into which it has merged or who has otherwise succeeded to all or substantially all of the business and assets of the assignor, and who has assumed in writing or by operation of law its obligations under this Agreement."
+  },
+  {
+   "answer": "no",
+   "category": "Revenue/Profit Sharing",
+   "evidence": ""
+  },
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Ip Ownership Assignment",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Joint Ip Ownership",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "License Grant",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Transferable License",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Affiliate License-Licensor",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Affiliate License-Licensee",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Irrevocable Or Perpetual License",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Source Code Escrow",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Audit Rights",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Uncapped Liability",
+   "evidence": "NONE OF THE FOREGOING LIMITATIONS OF LIABILITY SET FORTH IN THIS SECTION 3.1 SHALL BE AVAILABLE TO EITHER PARTY WITH RESPECT TO A BREACH OF SECTION 4, CONFIDENTIAL INFORMATION, OR FOR CLAIMS TO THE EXTENT THEY ARISE OUT OF A PARTY'S GROSS NEGLIGENCE, FRAUD, OR WILLFUL MISCONDUCT."
+  },
+  {
+   "answer": "yes",
+   "category": "Cap On Liability",
+   "evidence": "JOINT VENTURE COMPANY'S TOTAL CUMULATIVE LIABILITY TO THE LOOP PARTIES WITH RESPECT TO A TRANSFERRED CONTRACT, IN ALL CIRCUMSTANCES AND REGARDLESS OF THE THEORY OF RECOVERY, SHALL BE LIMITED TO THE AMOUNT OF ACTUAL, DIRECT, AND DOCUMENTED DAMAGES THE APPLICABLE AUTHORIZED CUSTOMER ACTUALLY RECOVERS FROM THE LOOP PARTIES UNDER THE TRANSFERRED CONTRACT BASED SOLELY ON JOINT VENTURE COMPANY'S BREACH OF SUCH TRANSFERRED CONTRACT."
+  },
+  {
+   "answer": "no",
+   "category": "Liquidated Damages",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Warranty Duration",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Insurance",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Covenant Not To Sue",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Third Party Beneficiary",
+   "evidence": ""
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "contract_index": 198,
+  "title": "HYPERIONSOFTWARECORP_09_28_1994-EX-10.47-EXCLUSIVE DISTRIBUTOR AGREEMENT",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "yes",
+      "evidence": "Distributor must receive, for each instance, express written permission from Developer to sell Product at any price other than such Prices."
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "Distributor shall allocate a minimum of two (2) dedicated people to sell and support the Products full-time."
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "Distributor may continue running the Products solely for purposes of providing maintenance to End-Users granted licenses pursuant to an End-User License Agreement prior to termination."
+    }
+  ]
+}

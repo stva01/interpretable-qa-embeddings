@@ -1,0 +1,211 @@
+{
+ "contract_index": 381,
+ "title": "KitovPharmaLtd_20190326_20-F_EX-4.15_11584449_EX-4.15_Manufacturing Agreement",
+ "answers": [
+  {
+   "category": "Document Name",
+   "answer": "yes",
+   "evidence": "PRODUCT MANUFACTURING AGREEMENT"
+  },
+  {
+   "category": "Parties",
+   "answer": "yes",
+   "evidence": "by and between DEXCEL LTD., with its registered address at ****, Israel (\"Dexcel\") and KITOV Pharma Ltd., with its registered office at 132 Menachem Begin Road, Azrieli Center, Tel Aviv, 6701101, Israel (\"Kitov\")"
+  },
+  {
+   "category": "Agreement Date",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Effective Date",
+   "answer": "yes",
+   "evidence": "\"Effective Date\" shall mean the date of signature of the last Party to execute this Agreement."
+  },
+  {
+   "category": "Expiration Date",
+   "answer": "yes",
+   "evidence": "The Agreement shall commence on the Effective Date and remain in full force and effect for an initial term of **** from the Supply Commencement Date of the Product (\"Initial Term\")."
+  },
+  {
+   "category": "Renewal Term",
+   "answer": "yes",
+   "evidence": "the Agreement shall automatically be renewed for additional periods of **** (each, a \"Renewal Term,\" and, together with the Initial Term, the \"Term\"))"
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "answer": "yes",
+   "evidence": "unless a Party provides written notification of non-renewal to the other Party at least **** of the Initial Term or a Renewal Term."
+  },
+  {
+   "category": "Governing Law",
+   "answer": "yes",
+   "evidence": "This Agreement shall be interpreted and enforced exclusively under the laws of the State of Israel, without regard to the conflict of laws provisions thereof."
+  },
+  {
+   "category": "Most Favored Nation",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Compete",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Exclusivity",
+   "answer": "yes",
+   "evidence": "to manufacture, Label, package with the Livery, test and release the Product for shipment, exclusively for Kitov, for and during the Term"
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Disparagement",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Termination For Convenience",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Change Of Control",
+   "answer": "yes",
+   "evidence": "in the event of a Change of Control, the Party which was not subject to the Change of Control may terminate this Agreement upon six (6) months advance written notification."
+  },
+  {
+   "category": "Anti-Assignment",
+   "answer": "yes",
+   "evidence": "either Party shall be entitled to assign, delegate, and/or subcontract its rights and obligation under this Agreement, in whole or in part, to one or more of its Affiliates on prior written notice to the other Party."
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Price Restrictions",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Minimum Commitment",
+   "evidence": "Kitov shall provide Dexcel with written purchase orders meeting the Minimum Order Requirements and in a form reasonably acceptable to Dexcel"
+  },
+  {
+   "answer": "no",
+   "category": "Volume Restriction",
+   "evidence": ""
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "answer": "yes",
+   "evidence": "shall be jointly and equally (50%/50%) owned by Dexcel and Kitov (the \"Joint. IP\")"
+  },
+  {
+   "category": "License Grant",
+   "answer": "yes",
+   "evidence": "Kitov hereby grants to Dexcel a fully paid, limited license right to use all of its Confidential Information and Intellectual Property Rights"
+  },
+  {
+   "category": "Non-Transferable License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Source Code Escrow",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Post-Termination Services",
+   "evidence": "Any Confirmed Orders made by Dexcel on or before the expiration or termination of this Agreement but not yet delivered by Dexcel shall be delivered to Kitov and Kitov shall be liable to pay for the same in accordance with the provisions of the Agreement."
+  },
+  {
+   "category": "Audit Rights",
+   "answer": "yes",
+   "evidence": "Kitov shall have the right (at reasonable intervals, with reasonable prior written notice and during normal business hours, and not more often than annually) to inspect Dexcel's manufacturing facilities used in the manufacture, storage, testing, and/or release for shipment of the Product."
+  },
+  {
+   "category": "Uncapped Liability",
+   "answer": "yes",
+   "evidence": "Nothing in this Section \u200b8.7 shall operate to limit or exclude any liability under Section \u200b8.5 with respect to a Claim, or for fraud, or for breach by a Party of the provisions of Article \u200b7."
+  },
+  {
+   "category": "Cap On Liability",
+   "answer": "yes",
+   "evidence": "Dexcel's responsibility for Product supplied by it to Kitov failing to meet the Specifications shall be limited to the replacement of the Product or the refund of the Supply Price paid by Kitov for such order, as agreed by the parties, except as otherwise provided under this Agreement."
+  },
+  {
+   "category": "Liquidated Damages",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Warranty Duration",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Insurance",
+   "answer": "yes",
+   "evidence": "Each Party shall maintain (a) comprehensive general liability insurance (including without limitation, coverage for bodily injury, personal injury, property damage, casualty loss and contractual and trademark liability); and (b) product liability insurance"
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "answer": "no",
+   "evidence": ""
+  }
+ ]
+}

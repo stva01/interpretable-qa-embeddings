@@ -1,0 +1,26 @@
+{
+  "contract_index": 223,
+  "title": "CHANGEPOINTCORP_03_08_2000-EX-10.6-LICENSE AND HOSTING AGREEMENT",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "yes",
+      "evidence": "Changepoint agrees not to increase its Maintenance Fees annually by more than six percent (6%) from the fees charged in the previous Maintenance Term."
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "yes",
+      "evidence": "Corio shall not demonstrate the Software to any one Customer for more than sixty (60) days from the start of that Customer demonstration, and Corio shall not demonstrate the Software to more than ten (10) Software Users at any one time."
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "Changepoint's Software Support and Maintenance obligation shall continue after termination or expiration of this Agreement with respect to all Software Users granted access to the Software prior to termination or expiration of this Agreement for the remaining duration of each such Software Users' rights to use the Software pursuant to agreements between Corio and its Customers."
+    }
+  ]
+}

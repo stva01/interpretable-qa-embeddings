@@ -1,0 +1,211 @@
+{
+ "contract_index": 341,
+ "title": "TELKOMSALTD_01_30_2003-EX-10-LICENCE AND MAINTENANCE AGREEMENT",
+ "answers": [
+  {
+   "category": "Document Name",
+   "answer": "yes",
+   "evidence": "LICENCE AND MAINTENANCE AGREEMENT"
+  },
+  {
+   "category": "Parties",
+   "answer": "yes",
+   "evidence": "entered into by and between SYSTEMS APPLICATIONS PRODUCTS (AFRICA) (PTY) LIMITED (\"SAP AFRICA\") a company incorporated in accordance with the laws of the Republic of South Africa with offices at SAP Business Park, 1 Woodmead Drive, Woodmead, Sandton and TELKOM SOUTH AFRICA LIMITED (\"TELKOM\") a company incorporated in accordance with the laws of the Republic of South Africa with its head office at 152 Proes Street, Pretoria"
+  },
+  {
+   "category": "Agreement Date",
+   "answer": "yes",
+   "evidence": "THUS DONE AND SIGNED at Pretoria on this 31st day of March 2001"
+  },
+  {
+   "category": "Effective Date",
+   "answer": "yes",
+   "evidence": "The licence granted hereunder shall become effective upon execution of this AGREEMENT by both parties and shall endure indefinitely unless terminated under clause 6. 2."
+  },
+  {
+   "category": "Expiration Date",
+   "answer": "yes",
+   "evidence": "The licence granted hereunder shall become effective upon execution of this AGREEMENT by both parties and shall endure indefinitely unless terminated under clause 6. 2."
+  },
+  {
+   "category": "Renewal Term",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Governing Law",
+   "answer": "yes",
+   "evidence": "This AGREEMENT shall be governed by and construed under the Laws of the Republic of South Africa."
+  },
+  {
+   "category": "Most Favored Nation",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Compete",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Exclusivity",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Disparagement",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Termination For Convenience",
+   "answer": "yes",
+   "evidence": "30 (thirty) days after TELKOM gives SAP AFRICA written notice of TELKOM's wish to terminate this AGREEMENT for any reason."
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "answer": "yes",
+   "evidence": "TELKOM hereby grants SAP AFRICA the right of first refusal to any licence to, or assignment of, such TELKOM extension or TELKOM modification"
+  },
+  {
+   "category": "Change Of Control",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Anti-Assignment",
+   "answer": "yes",
+   "evidence": "Neither Party shall be entitled to cede, or delegate its rights and obligations arising from this AGREEMENT or to assign this AGREEMENT to any other person or entity without the prior written consent of the other party"
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "answer": "yes",
+   "evidence": "TELKOM shall pay to SAP AFRICA an amount equal to that percentage stipulated in 5. 3 (\"the REVENUE SHARE PERCENTAGE\"), of TELKOM'S total gross revenue that TELKOM earns or derives from commercial exploitation of the SOFTWARE licensed in terms hereof."
+  },
+  {
+   "category": "Price Restrictions",
+   "answer": "yes",
+   "evidence": "any increase to the Maintenance Fee, caused by a combination of increases arising from: 9. 6. 1 inflation; and/or 9. 6. 2 the percentage at which the Maintenance Fee is calculated; and/or 9. 6. 3 USD/ZAR exchange rate movements, shall not be greater than the annual increase in the South African Consumer Price Index for all areas for the immediately preceding year (\"the CPI\"), as published by the Central Statistics Agency of South Africa, or its successors."
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "answer": "yes",
+   "evidence": "In the event that SAP AFRICA develops jointly with TELKOM for universal application and jointly funds with TELKOM, any extension or modification to the licensed SOFTWARE, then save as may otherwise be agreed upon in writing by SAP AFRICA and TELKOM, such extensions or modifications will be the joint property of SAP AFRICA and TELKOM"
+  },
+  {
+   "category": "License Grant",
+   "answer": "yes",
+   "evidence": "SAP AFRICA grants, and TELKOM accepts a non-exclusive, non-transferable licence to USE the SOFTWARE, DOCUMENTATION and other SAP AFRICA PROPRIETARY INFORMATION at the specified DESIGNATED SITE within the TERRITORY."
+  },
+  {
+   "category": "Non-Transferable License",
+   "answer": "yes",
+   "evidence": "SAP AFRICA grants, and TELKOM accepts a non-exclusive, non-transferable licence to USE the SOFTWARE, DOCUMENTATION and other SAP AFRICA PROPRIETARY INFORMATION at the specified DESIGNATED SITE within the TERRITORY."
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "answer": "yes",
+   "evidence": "USE is deemed to occur where any such USE occurs by TELKOM, its AFFILIATES or their respective employees or BUSINESS THIRD PARTIES authorised by TELKOM in terms of formal arrangements, to USE the SOFTWARE"
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "answer": "yes",
+   "evidence": "with effect from the date when the party signing last in time appends its signature to this agreement (\"the effective date\"), and enduring in perpetuity unless terminated as provided for elsewhere in this AGREEMENT, SAP AFRICA grants, and TELKOM accepts a non-exclusive, non-transferable licence to USE the SOFTWARE, DOCUMENTATION and other SAP AFRICA PROPRIETARY INFORMATION at the specified DESIGNATED SITE within the TERRITORY."
+  },
+  {
+   "category": "Source Code Escrow",
+   "answer": "yes",
+   "evidence": "SAP Africa warrants that the entire source code for the SOFTWARE owned by or licensed by SAP AG and/or COMMERCE ONE INC.. (\"Source Code\"), together with related DOCUMENTATION as it is, or becomes available, shall be deposited into an escrow account by no later than 30 June 2001 which is maintained at Volksbank Wiesloch, Germany (the \"Escrow Agent\"), pursuant to an agreement between the Escrow Agent and SAP AG (the \"Escrow Agreement\")."
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "The Escrow Agreement provides that the Escrow Agent shall, under certain circumstances, release the Source Code and related DOCUMENTATION to TELKOM."
+  },
+  {
+   "category": "Audit Rights",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Uncapped Liability",
+   "answer": "yes",
+   "evidence": "defaulting party or any person or entity in respect of whom the defaulting party may be vicariously liable."
+  },
+  {
+   "category": "Cap On Liability",
+   "answer": "yes",
+   "evidence": "SAP AFRICA'S liability for any loss or damages of whatever nature or however arising, that may be suffered by TELKOM or AFFILIATE from USE or license of the SOFTWARE and irrespective of the number of occurrences giving rise to such liability, shall be limited to the aggregate of all License Fees paid by TELKOM to SAP AFRICA in terms of this AGREEMENT, up until the date when such damages are determined or agreed."
+  },
+  {
+   "category": "Liquidated Damages",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Warranty Duration",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Insurance",
+   "answer": "yes",
+   "evidence": "SAP AFRICA will provide and maintain insurance to cover its liability and responsibilities in terms of this AGREEMENT."
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "answer": "yes",
+   "evidence": "Should any provision contain a provision for the benefit of a third party, whether named or not, then such third party shall be entitled to accept the benefits conferred in terms thereof, within 30 days of being notified of such benefit."
+  }
+ ]
+}

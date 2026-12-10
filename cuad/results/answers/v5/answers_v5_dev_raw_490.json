@@ -1,0 +1,26 @@
+{
+ "contract_index": 490,
+ "title": "TubeMediaCorp_20060310_8-K_EX-10.1_513921_EX-10.1_Affiliate Agreement",
+ "answers": [
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "Affiliate shall actively promote the Service consistent with its business judgment, including the broadcast by each Station transmitting the Service of an average of at least ten (10) thirty (30)-second promotional announcements per week for the Service (\"Promotional Spots\") on the Station's Primary Feed, including the Station's analog signal for so long as the Station broadcasts an analog signal, on a run-of- station basis, commencing no later than the first air date of the Service on the applicable Station."
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "yes",
+   "evidence": "The signal of the Service, including any program-related data and enhancements, shall be contained in no more than a 5.0 megabits-per-second (\"mbps\") stream of data and shall consist of a resolution of no less than 480 x 720i."
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "Upon not less than thirty (30) days' prior written notice and not more than once in any calendar year, Affiliate shall have the right, at its sole cost and expense, during the Term and for one (1) year thereafter, to examine during normal business hours the books and records of Network for up to the prior calendar year and the then-current calendar year solely to the extent reasonably necessary to verify the Revenue Share Records."
+  }
+ ]
+}

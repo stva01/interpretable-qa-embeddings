@@ -1,0 +1,26 @@
+{
+  "contract_index": 192,
+  "title": "Sonos, Inc. - Manufacturing Agreement ",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "IAC agrees to fulfill all Purchase Orders in accordance with the terms of this Agreement prior to the termination or cancellation of this Agreement, even if the Delivery Dates of Products under such Purchase Orders occur after the date of expiration or termination"
+    }
+  ]
+}

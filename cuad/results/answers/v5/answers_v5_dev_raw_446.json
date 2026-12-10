@@ -1,0 +1,26 @@
+{
+ "contract_index": 446,
+ "title": "ZtoExpressCaymanInc_20160930_F-1_EX-10.10_9752871_EX-10.10_Transportation Agreement",
+ "answers": [
+  {
+   "category": "Price Restrictions",
+   "answer": "yes",
+   "evidence": "Within the contract period, Party B shall not charge the freight difference if Party A rents same-level vehicles."
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "no",
+   "evidence": ""
+  }
+ ]
+}

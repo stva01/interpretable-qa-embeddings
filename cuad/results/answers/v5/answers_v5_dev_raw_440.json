@@ -1,0 +1,26 @@
+{
+ "contract_index": 440,
+ "title": "BellringBrandsInc_20190920_S-1_EX-10.12_11817081_EX-10.12_Manufacturing Agreement1",
+ "answers": [
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "During the Term of this Agreement, Premier shall be required to purchase a Minimum Annual Order Volume (\"MAOV\") of [***] (\"Units\") for each twelve-month period commencing July 1, 2017, and for the six-month period commencing July 1, 2022 and ending December 31, 2022, Premier will be required to purchase [***] Units (the twelve-month periods and the six month period are each a \"Contract Period\")."
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "yes",
+   "evidence": "Heritage shall provide to Premier a [***] rolling production forecast which shall set forth Heritage's good faith estimated maximum monthly unit volume (\"Maximum Volume\") for each Facility during such [***] period."
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "In addition, Premier shall purchase all Products and ingredients, packaging and material Heritage has on hand and not previously billed to Premier at the time of the termination that are used solely for the production of the Products, if any exist."
+  }
+ ]
+}

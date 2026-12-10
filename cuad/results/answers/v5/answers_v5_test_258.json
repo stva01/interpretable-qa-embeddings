@@ -1,0 +1,211 @@
+{
+ "contract_index": 258,
+ "title": "RevolutionMedicinesInc_20200117_S-1_EX-10.1_11948417_EX-10.1_Development Agreement",
+ "answers": [
+  {
+   "category": "Document Name",
+   "answer": "yes",
+   "evidence": "COLLABORATIVE RESEARCH, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT"
+  },
+  {
+   "category": "Parties",
+   "answer": "yes",
+   "evidence": "by and between Revolution Medicines, Inc., a corporation organized and existing under the laws of Delaware, having its principal place of business at 700 Saginaw Dr. Redwood City, CA 94063, USA (\"RevMed\"), and Aventis, Inc., a corporation organized and existing under the laws of Pennsylvania, having offices at 55 Corporate Drive, Bridgewater, NJ 08807 (\"Sanofi\")"
+  },
+  {
+   "category": "Agreement Date",
+   "answer": "yes",
+   "evidence": "This COLLABORATIVE RESEARCH, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT (this \"Agreement\") is entered into as of June 8, 2018 (the \"Execution Date\")"
+  },
+  {
+   "category": "Effective Date",
+   "answer": "yes",
+   "evidence": "none of the terms and conditions contained in this Agreement shall be effective until the \"Effective Date,\" which is agreed and understood to mean, subject to the Closing Conditions having been fulfilled or waived in accordance with Section 13.6, the later of (A) if a determination is made pursuant to this Section 3.8 that an HSR/Antitrust Filing is not required to be made under any Antitrust Law for this Agreement, the date of such determination, or (B) if a determination is made pursuant to this Section 3.8 that an HSR/Antitrust Filing is required to be made under any Antitrust Law for this Agreement, the Antitrust Clearance Date."
+  },
+  {
+   "category": "Expiration Date",
+   "answer": "yes",
+   "evidence": "The term of this Agreement shall commence upon the Effective Date and, unless earlier terminated pursuant to this Article XII, shall continue in full force and effect until the expiration of Sanofi's payment obligations under Article IX or the Profit/Loss Share Agreement, whichever is later (the \"Term\")."
+  },
+  {
+   "category": "Renewal Term",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Governing Law",
+   "answer": "yes",
+   "evidence": "This Agreement shall be governed by and construed in accordance with the laws of the State of New York without reference to any rules of conflict of laws."
+  },
+  {
+   "category": "Most Favored Nation",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Compete",
+   "answer": "yes",
+   "evidence": "Except pursuant to or as expressly permitted by this Agreement, RevMed shall not, shall cause its Affiliates not to, conduct or agree to conduct, outside of the Collaboration, on its own or together with one or more Third Parties, the Research, Development or Commercialization of any product that contains a SHP2 Inhibitor, including any SHP1-SHP2 Dual Inhibitor that [***]."
+  },
+  {
+   "category": "Exclusivity",
+   "answer": "yes",
+   "evidence": "RevMed hereby grants to Sanofi an exclusive (even as to RevMed and its Affiliates), royalty-bearing license (which shall be sub-licensable solely as provided in Section 3.4) under the RevMed Licensed Technology, to Research, Develop, Manufacture, use, sell, offer for sale, import and otherwise Commercialize and exploit Products (including, for clarity, any Companion Diagnostics with respect to such Products) in the Field in the Licensed Territory."
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Disparagement",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Termination For Convenience",
+   "answer": "yes",
+   "evidence": "Sanofi may terminate this Agreement (A) in its entirety by providing [***] written notice of termination to RevMed or (B) on a country-by-country or Product-by-Product basis by providing [***] written notice of termination to RevMed"
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "answer": "yes",
+   "evidence": "prior to commencing any negotiations with any Third Party with regard to any SHP1-SHP2 Dual Inhibitor License Rights, RevMed shall promptly notify Sanofi in writing of such SHP1-SHP2 Dual Inhibitor Licensing Decision and provide to Sanofi a detailed summary of the data then in RevMed's Control regarding the relevant SHP1-SHP2 Dual Inhibitor."
+  },
+  {
+   "category": "Change Of Control",
+   "answer": "yes",
+   "evidence": "Sanofi will have the option to either (A) terminate this Agreement in its entirety upon written notice to RevMed provided to RevMed within [***] of the effective date of such Change of Control; or (B) [***]."
+  },
+  {
+   "category": "Anti-Assignment",
+   "answer": "yes",
+   "evidence": "Neither Party may assign this Agreement or any of its rights or obligations hereunder, except as expressly permitted hereunder, or delegate any of its obligations under this Agreement, whether by operation of law or otherwise, in whole or in part, without the consent of the other Party"
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "answer": "yes",
+   "evidence": "the Parties shall equally share the Net Profit and Net Loss (as defined in Exhibit M of the Correspondence) applicable with respect to Commercialization of Products (but, for clarity, not any costs of Development) of Products in the U.S."
+  },
+  {
+   "answer": "no",
+   "category": "Price Restrictions",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Minimum Commitment",
+   "evidence": "RevMed shall have the one-time exclusive right to elect to assume up to [***]% (but not less than [***]%) of the Detailing effort for all Products in the United States"
+  },
+  {
+   "answer": "no",
+   "category": "Volume Restriction",
+   "evidence": ""
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "answer": "yes",
+   "evidence": "Each Party shall ensure that every Third Party performing activities on behalf of such Party in connection with the Collaboration executes a binding and enforceable invention assignment agreement assigning all of such Third Party's right, title and interest in and to Program Inventions to such Party"
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "answer": "yes",
+   "evidence": "each Party shall have the right to exploit, including license, the Joint Program Technology, without a duty of accounting or any obligation to seek consent from the other Party to exploit such Joint Program Technology."
+  },
+  {
+   "category": "License Grant",
+   "answer": "yes",
+   "evidence": "RevMed hereby grants to Sanofi an exclusive (even as to RevMed and its Affiliates), royalty-bearing license (which shall be sub-licensable solely as provided in Section 3.4) under the RevMed Licensed Technology, to Research, Develop, Manufacture, use, sell, offer for sale, import and otherwise Commercialize and exploit Products (including, for clarity, any Companion Diagnostics with respect to such Products) in the Field in the Licensed Territory."
+  },
+  {
+   "category": "Non-Transferable License",
+   "answer": "yes",
+   "evidence": "Neither Party may assign this Agreement or any of its rights or obligations hereunder, except as expressly permitted hereunder, or delegate any of its obligations under this Agreement, whether by operation of law or otherwise, in whole or in part, without the consent of the other Party"
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "answer": "yes",
+   "evidence": "Sanofi may exercise its rights and perform its obligations under this Agreement by itself or through the engagement of any of its Affiliates without RevMed's consent."
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "answer": "yes",
+   "evidence": "Upon expiration of this Agreement, the licenses granted to Sanofi under Section 3.1 will become fully paid up, royalty free, perpetual and irrevocable."
+  },
+  {
+   "category": "Source Code Escrow",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Post-Termination Services",
+   "evidence": "Upon expiration of this Agreement, the licenses granted to Sanofi under Section 3.1 will become fully paid up, royalty free, perpetual and irrevocable."
+  },
+  {
+   "category": "Audit Rights",
+   "answer": "yes",
+   "evidence": "each Party shall and shall cause its Affiliates and its and their Sublicensees to permit an independent auditor of international prominence, selected by the auditing Party and reasonably acceptable to the audited Party, to audit the books and records maintained pursuant to Section 9.8 for the sole purpose of verifying for the auditing Party the accuracy of the financial reports furnished by the audited Party pursuant to this Agreement or of any payments made, or required to be made, by or to the audited Party pursuant to this Agreement or any Ancillary Agreement."
+  },
+  {
+   "category": "Uncapped Liability",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Cap On Liability",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Liquidated Damages",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Warranty Duration",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Insurance",
+   "answer": "yes",
+   "evidence": "Each Party shall procure and maintain insurance, including product liability insurance, with respect to its activities hereunder and under the Ancillary Agreements and which is consistent with normal business practices of companies similarly situated at all times during which any SHP2 Inhibitors or Product is being clinically tested in human subjects or commercially distributed or sold."
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "answer": "no",
+   "evidence": ""
+  }
+ ]
+}

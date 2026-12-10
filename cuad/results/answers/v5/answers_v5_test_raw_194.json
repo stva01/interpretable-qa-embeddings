@@ -1,0 +1,26 @@
+{
+  "contract_index": 194,
+  "title": "VAPOTHERM, INC. - Manufacturing and Supply Agreement",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "Vapotherm shall order for delivery in any given month an aggregate number of Cartridges equal to at least [* * *]% of the final amount forecast for that month in the Rolling Forecasts (that quantity, the \"Final Forecast Quantity\")"
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "yes",
+      "evidence": "Vapotherm may order for delivery in any given Quarter an aggregate quantity of Cartridge not exceeding [* * *]% of the Final Forecast Quantity. Only with Medica's written consent may Vapotherm order for delivery in any given Quarter an aggregate number of Cartridges exceeding [* * *]% of the aggregate Final Forecast Quantity for the months in such Quarter."
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "All such records shall be maintained for a period of not less than two years from the date of expiration of each Cartridge batch to which those records pertain"
+    }
+  ]
+}

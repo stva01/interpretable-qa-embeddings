@@ -1,0 +1,26 @@
+{
+  "contract_index": 115,
+  "title": "BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "yes",
+      "evidence": "there shall not be more than one (1) Purchase Price increase with respect to the same Miltenyi Product in any given Contract Year during the Term"
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "in each Calendar Month during the Term, Bellicum shall have the firm obligation to order at a minimum the amount of Miltenyi Product(s) specified for the first (1st) Calendar Month of the most recent rolling Monthly Forecast"
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "yes",
+      "evidence": "Miltenyi shall not be obligated to supply Bellicum with quantities of Miltenyi Product in excess of [...***...] percent ([...***...]%) of the most recent Forecast provided to Miltenyi"
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "no",
+      "evidence": ""
+    }
+  ]
+}

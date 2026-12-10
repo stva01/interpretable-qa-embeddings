@@ -1,0 +1,26 @@
+{
+ "contract_index": 478,
+ "title": "ParatekPharmaceuticalsInc_20170505_10-KA_EX-10.29_10323872_EX-10.29_Outsourcing Agreement",
+ "answers": [
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "yes",
+   "evidence": "If Supplier, for any reason, fails to supply at least [* * *] of the units of Product ordered by Customer pursuant to valid Purchase Orders during any period of [* * *] or longer beginning on the requested delivery date, in addition to and without limiting any other remedies available to Customer, [* * *]."
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "Supplier shall promptly cooperate with Customer to transfer and transition supply of the Products to a Third Party supplier."
+  }
+ ]
+}

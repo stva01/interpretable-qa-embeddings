@@ -1,0 +1,26 @@
+{
+  "contract_index": 337,
+  "title": "BNLFINANCIALCORP_03_30_2007-EX-10.8-OUTSOURCING AGREEMENT",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "yes",
+      "evidence": "After the initial twelve months of this Agreement, VIP may adjust the rates in Schedule A to VIP's then current standard rates for such services, provided that it provides BNL with notice of any such adjustment not less ~han thirty (30) days prior to any such adjustment and that such rates shall not increase by more than ten ( 10% ) percent per year ."
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "The minimum monthly fee shall not be less than five thousand dollars ($5,000) per month (as applicable, \"Minimum Fee\")."
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "In the event of termination under this section, VIP will give BNL, at its request and E - 9 direction, such copies of BNL data maintained on the VIIP system in a format and in a manner as designated by BNL. BNL shall pay a fee to VIP for preparing such data."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+ "contract_index": 269,
+ "title": "VgrabCommunicationsInc_20200129_10-K_EX-10.33_11958828_EX-10.33_Development Agreement",
+ "answers": [
+  {
+   "answer": "yes",
+   "category": "Document Name",
+   "evidence": "MOBILE APPLICATION DEVELOPMENT AGREEMENT"
+  },
+  {
+   "answer": "yes",
+   "category": "Parties",
+   "evidence": "BETWEEN: VGrab Asia Ltd. (hereinafter called as the \"VAL\"), located at Room E, 6th Floor, Eastern Commercial Center, 397 Hennessy Road, Hong Kong. AND: Mr. Zheng Qing, Mr. Gu Xianwin and Ms. Chen Weijie (hereinafter called as the \"Developer\")"
+  },
+  {
+   "answer": "yes",
+   "category": "Agreement Date",
+   "evidence": "is made and effective from 5th Day of March, 2019"
+  },
+  {
+   "answer": "yes",
+   "category": "Effective Date",
+   "evidence": "is made and effective from 5th Day of March, 2019"
+  },
+  {
+   "answer": "yes",
+   "category": "Expiration Date",
+   "evidence": "This Agreement will be for the maximum period of six (6) months beginning for the commencement date, renewable in accordance with the terms hereof, unless earlier terminated pursuant to this Agreement."
+  },
+  {
+   "answer": "no",
+   "category": "Renewal Term",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Notice Period To Terminate Renewal",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Governing Law",
+   "evidence": "This agreement shall be construed, interpreted and governed by and in accordance with the laws of Hong Kong."
+  },
+  {
+   "answer": "no",
+   "category": "Most Favored Nation",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Compete",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Exclusivity",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "No-Solicit Of Customers",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Competitive Restriction Exception",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "No-Solicit Of Employees",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Disparagement",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Termination For Convenience",
+   "evidence": "VAL shall, in the event of Developer committing any breach of any of the terms and conditions of this agreement or for any other reason considered as sufficient, be entitled to terminate this agreement by giving two (2) weeks' notice in writing and it is applicable only when the project is not completed."
+  },
+  {
+   "answer": "no",
+   "category": "Rofr/Rofo/Rofn",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Change Of Control",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Anti-Assignment",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Revenue/Profit Sharing",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Price Restrictions",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Minimum Commitment",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Volume Restriction",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Ip Ownership Assignment",
+   "evidence": "All rights and title to Duesey Coffee Intellectual Property created pursuant to the Project shall belong to VAL and shall be subject to the terms and conditions of this Agreement."
+  },
+  {
+   "answer": "no",
+   "category": "Joint Ip Ownership",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "License Grant",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Transferable License",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Affiliate License-Licensor",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Affiliate License-Licensee",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Irrevocable Or Perpetual License",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Source Code Escrow",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Post-Termination Services",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Audit Rights",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Uncapped Liability",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Cap On Liability",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Liquidated Damages",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Warranty Duration",
+   "evidence": "any \"bug\" will be fixed by Developer for free up to 3 months after final delivery (Bug Fixing Warranty)."
+  },
+  {
+   "answer": "no",
+   "category": "Insurance",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Covenant Not To Sue",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Third Party Beneficiary",
+   "evidence": ""
+  }
+ ]
+}

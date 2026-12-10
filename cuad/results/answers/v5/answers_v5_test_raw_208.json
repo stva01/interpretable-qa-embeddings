@@ -1,0 +1,26 @@
+{
+  "contract_index": 208,
+  "title": "SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "Spare Vehicles in the ratio of one Spare Vehicle to every ten Operational Vehicles (calculated by Vehicle category, and allowing for reasonable substitutes, across the whole fleet) shall be held at each Site and are included in this Agreement in respect of Fleet Size calculations."
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "yes",
+      "evidence": "Any CDV, SGV, MGV or LGV, reported monthly by SEV as described in Clause 2.7.3 and operating in excess of 25,000 miles per annum shall be subject to an Additional Charge, calculated on a pro-rata basis, levied annually on the first day of each DCL Financial Year"
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "SEV shall with effect from the Termination Date, and until such time as the plan for the handover of the Services pursuant to Clause 16.7 has been fully implemented, SEV agrees to continue the provision of the Maintenance Services to DCL in accordance with the terms and conditions of this Agreement."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+ "contract_index": 250,
+ "title": "QuantumGroupIncFl_20090120_8-K_EX-99.2_3672910_EX-99.2_Hosting Agreement",
+ "answers": [
+  {
+   "answer": "yes",
+   "category": "Document Name",
+   "evidence": "e-business Hosting Agreement"
+  },
+  {
+   "answer": "yes",
+   "category": "Parties",
+   "evidence": "This e-business Hosting Agreement (\"Agreement\") between International Business Machines Corporation (\"IBM\") and  The Quantum Group Inc., (\"Customer\"), sets forth the terms and conditions under which IBM will provide hosting and related services (\"Services\") to Customer."
+  },
+  {
+   "answer": "no",
+   "category": "Agreement Date",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Effective Date",
+   "evidence": "This Agreement will be effective beginning on 12:01 a.m., Eastern Time, on the day after the date of last signature to these Base Terms (\"Effective Date\")."
+  },
+  {
+   "answer": "yes",
+   "category": "Expiration Date",
+   "evidence": "months following the Hosting Service Ready Date (\"Term\"), unless terminated earlier in accordance with the terms herein."
+  },
+  {
+   "answer": "no",
+   "category": "Renewal Term",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Notice Period To Terminate Renewal",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Governing Law",
+   "evidence": "This Agreement will be governed by the substantive laws of the State of New York, without regard for its conflict of laws provisions."
+  },
+  {
+   "answer": "no",
+   "category": "Most Favored Nation",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Compete",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Exclusivity",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "No-Solicit Of Customers",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Competitive Restriction Exception",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "No-Solicit Of Employees",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Disparagement",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Termination For Convenience",
+   "evidence": "Customer may terminate this Agreement, or any portion of Services specified herein, for convenience by: providing at least sixty (60) days prior written notice to IBM; and paying the applicable early termination charges specified in Attachment C."
+  },
+  {
+   "answer": "no",
+   "category": "Rofr/Rofo/Rofn",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Change Of Control",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Anti-Assignment",
+   "evidence": "Neither party may assign this Agreement, in whole or in part, without the prior written consent of the other."
+  },
+  {
+   "answer": "no",
+   "category": "Revenue/Profit Sharing",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Price Restrictions",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Minimum Commitment",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Volume Restriction",
+   "evidence": "If Customer's Peak Bandwidth Usage for the month exceeds Committed Bandwidth, Customer will incur a Peak Bandwidth Usage charge, for the amount of usage that exceeds Committed Bandwidth, at the rate specified in Attachment C."
+  },
+  {
+   "answer": "no",
+   "category": "Ip Ownership Assignment",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Joint Ip Ownership",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "License Grant",
+   "evidence": "IBM grants Customer a nonexclusive, nontransferable, revocable license to access and use the Base Components solely in connection with the Services as provided under this Agreement."
+  },
+  {
+   "answer": "yes",
+   "category": "Non-Transferable License",
+   "evidence": "IBM grants Customer a nonexclusive, nontransferable, revocable license to access and use the Base Components solely in connection with the Services as provided under this Agreement."
+  },
+  {
+   "answer": "no",
+   "category": "Affiliate License-Licensor",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Affiliate License-Licensee",
+   "evidence": "Customer hereby grants to IBM, its Affiliates and Subcontractors all rights and licenses to, or agrees to promptly obtain and keep in effect Required Consents for all Customer Components, necessary for IBM to perform all of its obligations as set forth in this Agreement."
+  },
+  {
+   "answer": "no",
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Irrevocable Or Perpetual License",
+   "evidence": "IBM grants Customer an irrevocable, nonexclusive, worldwide, paid-up license to use, execute, reproduce, display, and perform copies of such Materials and distribute within Customer's Affiliates only."
+  },
+  {
+   "answer": "no",
+   "category": "Source Code Escrow",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Post-Termination Services",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Audit Rights",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Uncapped Liability",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Cap On Liability",
+   "evidence": "IBM is liable for no more than: indemnification payments as provided in Section 8.1; damages for bodily injury (including death) and damage to real property and tangible personal property; and the amount of any other actual direct damages, up to the greater of $100,000 or the charges paid by Customer to IBM for the Services in the twelve (12) months immediately preceding the accrual of the first claim related to the Services."
+  },
+  {
+   "answer": "yes",
+   "category": "Liquidated Damages",
+   "evidence": "In the event the Customer elects to terminate this Agreement, or any portion of the Services described herein, for convenience, Customer will pay the applicable termination charges as set forth in the table below."
+  },
+  {
+   "answer": "no",
+   "category": "Warranty Duration",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Insurance",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Covenant Not To Sue",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Third Party Beneficiary",
+   "evidence": ""
+  }
+ ]
+}

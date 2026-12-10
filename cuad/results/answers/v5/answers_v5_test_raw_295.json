@@ -1,0 +1,26 @@
+{
+  "contract_index": 295,
+  "title": "RangeResourcesLouisianaInc_20150417_8-K_EX-10.5_9045501_EX-10.5_Transportation Agreement",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "yes",
+      "evidence": "Carrier may increase the then-effective Shipper's Dedicated Rates by up to ten percent (10%) to account for such fees, charges or costs (to the extent such fees, charges or costs are attributable to Shipper Product); provided, however, the cumulative effect of all such increases pursuant to this Section 6.2 may not exceed thirty percent (30%) of the initial Shipper's Dedicated Rates (as the same may be adjusted pursuant to the Tariff from time to time)"
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "Products of the required specifications shall be Tendered for transportation in quantities of not less than 2,500 Barrels of the same specification, except that Carrier may, in its sole discretion, accept any quantity of Product if such quantity can be consolidated with other Product such that Carrier can make a single delivery of not less than 2,500 Barrels"
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "no",
+      "evidence": ""
+    }
+  ]
+}

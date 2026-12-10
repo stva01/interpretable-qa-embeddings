@@ -1,0 +1,26 @@
+{
+  "contract_index": 200,
+  "title": "ReynoldsConsumerProductsInc_20200121_S-1A_EX-10.22_11948918_EX-10.22_Service Agreement",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "yes",
+      "evidence": "RGHI shall provide the first 3,500 hours of internal labor pursuant to G1.4.1, G1.4.2, G1.4.3, and G1.4.4 at no charge; thereafter, the stated rates shall apply."
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "retain all books, records (including accountant's work papers), and other information and documents pertaining to the Business in existence on the Commencement Date and make available for inspection and copying by RGHI (at RGHI's expense) during normal business hours"
+    }
+  ]
+}

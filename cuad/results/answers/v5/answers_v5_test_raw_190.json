@@ -1,0 +1,26 @@
+{
+  "contract_index": 190,
+  "title": "TRANSPHORM,INC_02_14_2020-EX-10.12(1)-JOINT VENTURE AGREEMENT",
+  "answers": [
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "In the event that FSL/AFSL or TPH/TPH-A, as applicable, has failed to purchase its applicable number of wafers in accordance with the Business Plan, then such Party shall compensate the Company for the shortfalls in the actual revenue of the Company attributable to its failure to purchase such wafers"
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "the Company shall be dissolved and wound up unless otherwise agreed by the Parties"
+    }
+  ]
+}
