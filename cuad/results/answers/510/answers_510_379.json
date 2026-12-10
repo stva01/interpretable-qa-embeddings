@@ -1,0 +1,211 @@
+{
+  "contract_index": 379,
+  "title": "EUROPEANMICROHOLDINGSINC_03_06_1998-EX-10.6-DISTRIBUTOR AGREEMENT",
+  "answers": [
+    {
+      "category": "Document Name",
+      "answer": "yes",
+      "evidence": "DISTRIBUTOR AGREEMENT"
+    },
+    {
+      "category": "Parties",
+      "answer": "yes",
+      "evidence": "This Agreement is made and entered into effective as of November 5, 1997 (the \"effective Date), by and between WatchGuard Technologies, Inc., a Delaware corporation (\"WGT\"), and European Micro (\"Distributor\")."
+    },
+    {
+      "category": "Agreement Date",
+      "answer": "yes",
+      "evidence": "This Agreement is made and entered into effective as of November 5, 1997"
+    },
+    {
+      "category": "Effective Date",
+      "answer": "yes",
+      "evidence": "This Agreement is made and entered into effective as of November 5, 1997 (the \"effective Date)"
+    },
+    {
+      "category": "Expiration Date",
+      "answer": "yes",
+      "evidence": "The Term will commence on the Effective Date of this Agreement and will remain in effect, unless sooner terminated under paragraphs 5.2, 5.3, or 5.4, until the termination date specified in Exhibit A."
+    },
+    {
+      "category": "Renewal Term",
+      "answer": "yes",
+      "evidence": "The Term will automatically renew for successive additional periods of one (1) year each"
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "answer": "yes",
+      "evidence": "neither party provided the other party with notice of such party's intention not to renew this Agreement at least thirty (30) days prior to any year's Expiration Date"
+    },
+    {
+      "category": "Governing Law",
+      "answer": "yes",
+      "evidence": "This Agreement will be governed by and interpreted in accordance with the local laws of the State of Washington, U.S.A., without regard to its conflicts of law provisions and not including the provisions of the 1980 U.N. Convention in Contracts for the International Sale of Goods."
+    },
+    {
+      "category": "Most Favored Nation",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Compete",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Exclusivity",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "No-Solicit Of Customers",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Competitive Restriction Exception",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "No-Solicit Of Employees",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Disparagement",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Termination For Convenience",
+      "answer": "yes",
+      "evidence": "for convenience whether or not extended beyond the Initial Term, provided Distributor gives WGT thirty (30) days' advance written notice and, within such thirty (30) day period, Distributor pays to WGT a lump-sum payment equal to fifty (50%) of the unpaid balance of cumulative Guaranteed Minimum Purchase amounts."
+    },
+    {
+      "category": "Rofr/Rofo/Rofn",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Change Of Control",
+      "answer": "yes",
+      "evidence": "any material change in the general management, ownership or control of Distributor, including without limitation the sale, transfer or relinquishment by Distributor of any substantial interest in the ownership of the business to be carried on by Distributor under this Agreement, unless such change is approved in advance and in writing by an officer of WGT"
+    },
+    {
+      "category": "Anti-Assignment",
+      "answer": "yes",
+      "evidence": "Distributor will not assign all or any part of this Agreement or any of its rights under this Agreement without the prior written consent of WGT."
+    },
+    {
+      "category": "Revenue/Profit Sharing",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "During the Term, Distributor will make Gross Purchases in an amount at least equal to the cumulative Guaranteed Minimum Purchase amounts through committed orders placed pursuant to paragraph 3.5 and calling for shipment on or before the dates set forth in Exhibit A."
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "yes",
+      "evidence": "Distributor may distribute, license and sell up to 20% of the Product purchased from WGT directly to end-users in the Territory."
+    },
+    {
+      "category": "Ip Ownership Assignment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Joint Ip Ownership",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "License Grant",
+      "answer": "yes",
+      "evidence": "WGT grants to Distributor a nontransferable license to do the following in the Territory during the Term:"
+    },
+    {
+      "category": "Non-Transferable License",
+      "answer": "yes",
+      "evidence": "WGT grants to Distributor a nontransferable license to do the following in the Territory during the Term:"
+    },
+    {
+      "category": "Affiliate License-Licensor",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Affiliate License-Licensee",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Unlimited/All-You-Can-Eat-License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Irrevocable Or Perpetual License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Source Code Escrow",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "Any end-user licenses of the Software granted under the terms of this Agreement will survive the end of the Term in accordance with the terms of the applicable end-user license agreement."
+    },
+    {
+      "category": "Audit Rights",
+      "answer": "yes",
+      "evidence": "Upon WGT's request, Distributor will provide access to such records for examination, reproduction, and audit by WGT or its representatives."
+    },
+    {
+      "category": "Uncapped Liability",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Cap On Liability",
+      "answer": "yes",
+      "evidence": "WGT'S LIABILITY(WHETHER IN CONTRACT, WARRANTY, TORT (INCLUDING NEGLIGENCE WHETHER ACTIVE, PASSIVE, IMPUTED), PRODUCT LIABILITY, STRICT LIABILITY OR OTHER THEORY) UNDER THIS AGREEMENT OR WITH REGARD TO ANY PRODUCT OR OTHER ITEMS FURNISHED UNDER THIS AGREEMENT WILL IN NO EVENT EXCEED THE COMPENSATION PAID TO WGT CONCERNING SUCH PRODUCT UNDER THIS AGREEMENT."
+    },
+    {
+      "category": "Liquidated Damages",
+      "answer": "yes",
+      "evidence": "Distributor shall pay WGT fifty percent (50%) of the unpaid balance of cumulative Guaranteed Minimum Purchase amounts as liquidated damages."
+    },
+    {
+      "category": "Warranty Duration",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Insurance",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Covenant Not To Sue",
+      "answer": "yes",
+      "evidence": "Distributor will not infringe, violate or contest and will take appropriate steps and precautions for the protection of, such proprietary rights."
+    },
+    {
+      "category": "Third Party Beneficiary",
+      "answer": "no",
+      "evidence": ""
+    }
+  ]
+}

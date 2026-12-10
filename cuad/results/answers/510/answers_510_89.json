@@ -1,0 +1,211 @@
+{
+  "contract_index": 89,
+  "title": "NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_Amendment",
+  "answers": [
+    {
+      "category": "Document Name",
+      "answer": "yes",
+      "evidence": "FIRST AMENDMENT TO DISTRIBUTOR AGREEMENT"
+    },
+    {
+      "category": "Parties",
+      "answer": "yes",
+      "evidence": "is made and entered into as of the 1st day of January, 1999, by and between Peregrine/Bridge Transfer Corporation, a Delaware corporation (\"Licensor\"), and NEON Systems, Inc., a Delaware corporation (\"Licensee\")"
+    },
+    {
+      "category": "Agreement Date",
+      "answer": "yes",
+      "evidence": "THIS FIRST AMENDMENT TO DISTRIBUTOR AGREEMENT (this \"Amendment\") is made and entered into as of the 1st day of January, 1999"
+    },
+    {
+      "category": "Effective Date",
+      "answer": "yes",
+      "evidence": "The amendments to the Distributor Agreement effected by this Amendment shall be effective from and after the date hereof."
+    },
+    {
+      "category": "Expiration Date",
+      "answer": "yes",
+      "evidence": "Section 14.1 TERM. This Agreement shall be effective through and including March 31, 2004."
+    },
+    {
+      "category": "Renewal Term",
+      "answer": "yes",
+      "evidence": "Upon the expiration of such term, this Agreement will renew automatically for successive terms of one (1) year each"
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "answer": "yes",
+      "evidence": "unless either party to this Agreement delivers written notice of termination to the other party to this Agreement at least sixty (60) days prior to the end of the original or any renewal term"
+    },
+    {
+      "category": "Governing Law",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Most Favored Nation",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Compete",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Exclusivity",
+      "answer": "yes",
+      "evidence": "this Amendment shall effect a change in the nature of the distributorship granted to Licensee pursuant to the Distributor Agreement from a non-exclusive to an exclusive distributorship"
+    },
+    {
+      "category": "No-Solicit Of Customers",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Competitive Restriction Exception",
+      "answer": "yes",
+      "evidence": "provided, however, that with respect to Licensor's Partitioned Database Facility product, Licensor also may license such product to International Business Machines Corporation for sublicensing and distribution"
+    },
+    {
+      "category": "No-Solicit Of Employees",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Disparagement",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Termination For Convenience",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Rofr/Rofo/Rofn",
+      "answer": "yes",
+      "evidence": "Section 15.11 Right of First Refusal. If, at any time or from time to time during the term hereof, Licensor or any stockholder in Licensor shall have received a bona fide offer from any person or entity to sell, transfer or otherwise convey all or any stock in, or assets of, Licensor"
+    },
+    {
+      "category": "Change Of Control",
+      "answer": "yes",
+      "evidence": "Skunkware and Licensor agree that Licensor will conduct its business in the ordinary course and will not, without the prior written consent of Licensee, merge or consolidated with any other entity, sell all or substantially all of its assets"
+    },
+    {
+      "category": "Anti-Assignment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Revenue/Profit Sharing",
+      "answer": "yes",
+      "evidence": "Licensee shall pay to Licensor for each Licensed Product licensed to a Redistributor or a Customer a royalty equal to the Specified Royalty Percentage of all revenues received"
+    },
+    {
+      "category": "Price Restrictions",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "\"Annual Royalty Advance Requirement\" shall mean (i) $1,000,000 in respect of Licensee's fiscal year beginning April 1, 1999, (ii) $2,000,000 in respect of Licensee's fiscal year beginning April 1, 2000"
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Ip Ownership Assignment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Joint Ip Ownership",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "License Grant",
+      "answer": "yes",
+      "evidence": "this Amendment shall effect a change in the nature of the distributorship granted to Licensee pursuant to the Distributor Agreement from a non-exclusive to an exclusive distributorship"
+    },
+    {
+      "category": "Non-Transferable License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Affiliate License-Licensor",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Affiliate License-Licensee",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Unlimited/All-You-Can-Eat-License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Irrevocable Or Perpetual License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Source Code Escrow",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "Upon the expiration or any termination of this Agreement, Licensor shall repay to Licensee the aggregate amount of all Royalty Advances then outstanding."
+    },
+    {
+      "category": "Audit Rights",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Uncapped Liability",
+      "answer": "yes",
+      "evidence": "Notwithstanding the foregoing, the foregoing limitation on liability shall not be applicable in respect of any liability of Licensor to Licensee resulting from any misrepresentation in, or breach of, the terms of Section 6.2 hereof"
+    },
+    {
+      "category": "Cap On Liability",
+      "answer": "yes",
+      "evidence": "Notwithstanding the foregoing, the foregoing limitation on liability shall not be applicable in respect of any liability of Licensor to Licensee resulting from any misrepresentation in, or breach of, the terms of Section 6.2 hereof or in respect of Licensor's obligation to repay Royalty Advances pursuant to Section 3.2 hereof."
+    },
+    {
+      "category": "Liquidated Damages",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Warranty Duration",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Insurance",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Covenant Not To Sue",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Third Party Beneficiary",
+      "answer": "no",
+      "evidence": ""
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+ "contract_index": 441,
+ "title": "BLUEFLYINC_03_27_2002-EX-10.27-e-business Hosting Agreement",
+ "answers": [
+  {
+   "category": "Document Name",
+   "answer": "yes",
+   "evidence": "e-business Hosting Agreement"
+  },
+  {
+   "category": "Parties",
+   "answer": "yes",
+   "evidence": "Under this e-business Hosting Agreement (\"Agreement\") between International Business Machines Corporation (\"IBM\") and Bluefly, Inc. (\"Customer\"), IBM will provide Web hosting and related services (\"Services\") to Customer."
+  },
+  {
+   "category": "Agreement Date",
+   "answer": "yes",
+   "evidence": "Patrick C. Barry 1/9/02"
+  },
+  {
+   "category": "Effective Date",
+   "answer": "yes",
+   "evidence": "This Agreement will be effective beginning on 12:01 a.m., Eastern Time, on the day after the date of last signature to these Base Terms (\"Effective Date\")"
+  },
+  {
+   "category": "Expiration Date",
+   "answer": "yes",
+   "evidence": "ending on the expiration and/or termination of all Service Option Attachments"
+  },
+  {
+   "category": "Renewal Term",
+   "answer": "yes",
+   "evidence": "Each Service Option Attachment will renew automatically for an additional term equal in duration to the previous term of the applicable Service Option Attachment"
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "answer": "yes",
+   "evidence": "unless either party notifies the other party in writing at least ninety (90) days prior to the end of the then-current term for the applicable Service Option Attachment that it has elected to terminate such Service Option Attachment"
+  },
+  {
+   "category": "Governing Law",
+   "answer": "yes",
+   "evidence": "This Agreement will be governed by the substantive laws of the State of New York, without regard for its conflict of laws provisions."
+  },
+  {
+   "category": "Most Favored Nation",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Compete",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Exclusivity",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Non-Disparagement",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Termination For Convenience",
+   "answer": "yes",
+   "evidence": "Customer may terminate this Agreement (including all Service Option Attachments) or any Service Option Attachment (with the exception of any Service Option Attachment that is a prerequisite for the provision of Services under a non-terminated Service Option Attachment) for convenience at the end of any calendar month"
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Change Of Control",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Anti-Assignment",
+   "answer": "yes",
+   "evidence": "Customer will not assign this Agreement or any of its rights hereunder without the prior written consent of IBM, such consent not to be unreasonably withheld."
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Price Restrictions",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Minimum Commitment",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Volume Restriction",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "answer": "yes",
+   "evidence": "Type I Materials are those, created during the Service performance period, in which Customer will have all right, title, and interest (including ownership of copyright)."
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "License Grant",
+   "answer": "yes",
+   "evidence": "IBM grants Customer a nonexclusive, revocable license to use the Base Components solely in connection with the Services as provided under this Agreement."
+  },
+  {
+   "category": "Non-Transferable License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "answer": "yes",
+   "evidence": "IBM grants Customer an irrevocable, nonexclusive, worldwide, paid-up license to use, execute, reproduce, display, perform, and distribute, within Customer's Enterprise only, copies of Type II Materials."
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "answer": "yes",
+   "evidence": "IBM grants Customer an irrevocable, nonexclusive, worldwide, paid-up license to use, execute, reproduce, display, perform, and distribute, within Customer's Enterprise only, copies of Type II Materials."
+  },
+  {
+   "category": "Source Code Escrow",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Post-Termination Services",
+   "answer": "yes",
+   "evidence": "Upon the date of termination, all Customer payment obligations accrued hereunder through the date of termination will become due and payable."
+  },
+  {
+   "category": "Audit Rights",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Uncapped Liability",
+   "answer": "yes",
+   "evidence": "IBM is liable for no more than: a. indemnification payments as provided in Section 8.1; b. damages for bodily injury (including death) and damage to real property and tangible personal property; and c. the amount of any other actual direct damages, up to the greater of $100,000 or the charges paid by Customer to IBM for the Services in the twelve (12) months immediately preceding the accrual of the first claim related to the Services."
+  },
+  {
+   "category": "Cap On Liability",
+   "answer": "yes",
+   "evidence": "the amount of any other actual direct damages, up to the greater of $100,000 or the charges paid by Customer to IBM for the Services in the twelve (12) months immediately preceding the accrual of the first claim related to the Services"
+  },
+  {
+   "category": "Liquidated Damages",
+   "answer": "yes",
+   "evidence": "paying the applicable early termination charges, if any, specified in Attachment A and applicable Service Option Attachments"
+  },
+  {
+   "category": "Warranty Duration",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Insurance",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "answer": "no",
+   "evidence": ""
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "answer": "no",
+   "evidence": ""
+  }
+ ]
+}

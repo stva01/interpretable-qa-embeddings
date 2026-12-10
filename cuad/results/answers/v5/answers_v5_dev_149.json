@@ -1,0 +1,211 @@
+{
+ "contract_index": 149,
+ "title": "RitterPharmaceuticalsInc_20200313_S-4A_EX-10.54_12055220_EX-10.54_Development Agreement",
+ "answers": [
+  {
+   "answer": "yes",
+   "category": "Document Name",
+   "evidence": "DISTRIBUTION AND DEVELOPMENT AGREEMENT"
+  },
+  {
+   "answer": "yes",
+   "category": "Parties",
+   "evidence": "by and between Sekisui Diagnostics, LLC and its Affiliates, a Delaware limited liability company with principal offices at 4 Hartwell Place, Lexington, Massachusetts 02421 (\"Sekisui\"), and Qualigen, Inc. and its Affiliates, a Delaware corporation with principal offices at 2042 Corte Del Nogal, Carlsbad, California 92011 (\"Qualigen\" and together with Sekisui, each a \"Party\" and together the \"Parties\")"
+  },
+  {
+   "answer": "yes",
+   "category": "Agreement Date",
+   "evidence": "This Distribution and Development Agreement (this \"Agreement\") is made and entered into as of May 1, 2016"
+  },
+  {
+   "answer": "yes",
+   "category": "Effective Date",
+   "evidence": "Effective Date shall mean May 1, 2016."
+  },
+  {
+   "answer": "yes",
+   "category": "Expiration Date",
+   "evidence": "The initial term of this Agreement shall commence on the Effective Date and shall continue for a period of five (5) years unless earlier terminated pursuant to Section 14 hereof (the \"Term\")."
+  },
+  {
+   "answer": "yes",
+   "category": "Renewal Term",
+   "evidence": "The initial term of this Agreement and any renewal term thereof shall be automatically extended at the end of the initial term and any renewal term thereof for an additional one (1) year period unless either Party notifies the other Party not less than six (6) months before the end of the then in effect term of its intent to terminate this Agreement."
+  },
+  {
+   "answer": "yes",
+   "category": "Notice Period To Terminate Renewal",
+   "evidence": "unless either Party notifies the other Party not less than six (6) months before the end of the then in effect term of its intent to terminate this Agreement."
+  },
+  {
+   "answer": "yes",
+   "category": "Governing Law",
+   "evidence": "This Agreement shall be governed by, and construed and interpreted in accordance with, the laws of the State of Delaware, without reference to its conflicts of laws principles."
+  },
+  {
+   "answer": "no",
+   "category": "Most Favored Nation",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Compete",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Exclusivity",
+   "evidence": "Qualigen hereby appoints Sekisui, and Sekisui accepts the appointment to act on an exclusive basis pursuant to the terms and conditions of this Agreement, as a distributor for the sale of the Products in the Territory."
+  },
+  {
+   "answer": "yes",
+   "category": "No-Solicit Of Customers",
+   "evidence": "Sekisui shall not, and shall cause its subdistributors not to, market, rent or sell any Products to the Qualigen Retained Customers."
+  },
+  {
+   "answer": "no",
+   "category": "Competitive Restriction Exception",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "No-Solicit Of Employees",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Disparagement",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Termination For Convenience",
+   "evidence": "Sekisui may terminate this Agreement upon prior written notice (i) in the event of any failure of Qualigen to meet a milestone set forth in the Development Plan (as it may be amended by the Parties from time to time), or (ii) at any other time upon ninety (90) days' prior written notice of impending termination."
+  },
+  {
+   "answer": "yes",
+   "category": "Rofr/Rofo/Rofn",
+   "evidence": "During the Term, Sekisui shall have a right of first refusal to match the terms of any arms length, bona fide proposed Sale Transaction with a Third Party (\"Sekisui's Right of First Refusal\")."
+  },
+  {
+   "answer": "yes",
+   "category": "Change Of Control",
+   "evidence": "Either Party may terminate this Agreement (i) immediately upon written notice in the event of the closing of a Sale Transaction"
+  },
+  {
+   "answer": "yes",
+   "category": "Anti-Assignment",
+   "evidence": "The Agreement shall not be assigned and is not assignable or delegable by either Party without the written consent of the other, which consent shall not be unreasonably withheld"
+  },
+  {
+   "answer": "yes",
+   "category": "Revenue/Profit Sharing",
+   "evidence": "The price that Sekisui shall pay for the Reagent Kits Products shall be based upon a formula intended to ensure that Sekisui will receive 90% of the total Available Margin for all Products during the first 12 months of this Agreement, 70% of the total Available Margin for all Products during months 13-24 of this Agreement, and 65% of the total Available Margin for all Products thereafter."
+  },
+  {
+   "answer": "no",
+   "category": "Price Restrictions",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Minimum Commitment",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Volume Restriction",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Ip Ownership Assignment",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Joint Ip Ownership",
+   "evidence": "In the event that any Development IP is jointly invented by the Parties in accordance with applicable intellectual property laws, then the ownership of such Development IP that has been jointly invented shall be co-owned by the Parties in accordance with such applicable intellectual property laws"
+  },
+  {
+   "answer": "no",
+   "category": "License Grant",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Transferable License",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Affiliate License-Licensor",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Affiliate License-Licensee",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Irrevocable Or Perpetual License",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Source Code Escrow",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Post-Termination Services",
+   "evidence": "Sekisui shall transfer to Qualigen the ownership of any Sekisui Instruments (subject to reimbursement from Qualigen for the book value (original cost less depreciation) of such Sekisui Instruments)"
+  },
+  {
+   "answer": "yes",
+   "category": "Audit Rights",
+   "evidence": "Upon reasonable written notice (and no more often than once every 150 days), the auditing Party shall have the right, during normal business hours, to audit the books and records maintained by the audited Party pursuant to this Agreement to ensure the accuracy of all reports and payments made hereunder."
+  },
+  {
+   "answer": "no",
+   "category": "Uncapped Liability",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Cap On Liability",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Liquidated Damages",
+   "evidence": "Sekisui shall be entitled to liquidated damages in the amount of three times any and all Financing Payments made to date."
+  },
+  {
+   "answer": "yes",
+   "category": "Warranty Duration",
+   "evidence": "Qualigen shall provide to Sekisui and for the benefit of Sekisui's customers of Products a standard commercial written warranty that the Products will be free of defects in materials or workmanship starting from the date the Product has been received by Sekisui's customer and ending after the length of time stated for the applicable Product on Exhibit D hereto (the \"User Warranty\")."
+  },
+  {
+   "answer": "yes",
+   "category": "Insurance",
+   "evidence": "Qualigen, at its own expense, shall procure and maintain during the Term, insurance policies with the minimum coverages set forth below (\"Insurance\"). Sekisui shall be named as an additional insured with respect to the Insurance."
+  },
+  {
+   "answer": "yes",
+   "category": "Covenant Not To Sue",
+   "evidence": "neither Party shall register, use or claim ownership or other rights in any logo, trade name, brand name or trademark of the other Party in existence during the Term (nor any logo, trade name, brand name or trademark confusingly similar to any logo, trade name, brand name or trademark of the other Party in existence during the Term), nor assist anyone else to do so, nor make or assist in any challenge to any logo, trade name, brand name or trademark of the other Party in existence during the Term."
+  },
+  {
+   "answer": "yes",
+   "category": "Third Party Beneficiary",
+   "evidence": "Each Party's representations, warranties and/or covenants under this Agreement are solely for the benefit of the other Party and may be asserted only by the other Party and not by anyone else (including without limitation any customer of the other Party; provide, however, that end user customers may assert the User Warranty against Qualigen)."
+  }
+ ]
+}

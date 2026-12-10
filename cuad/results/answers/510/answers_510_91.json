@@ -1,0 +1,211 @@
+{
+ "answers": [
+  {
+   "answer": "yes",
+   "category": "Document Name",
+   "evidence": "SOFTWARE LICENSE AND MAINTENANCE AGREEMENT"
+  },
+  {
+   "answer": "yes",
+   "category": "Parties",
+   "evidence": "BETWEEN GARMAN ROUTING SYSTEMS, INC. (\"GARMAN\") AND SPARKLING SPRING WATER GROUP LIMITED (\"SPARKLING\")"
+  },
+  {
+   "answer": "no",
+   "category": "Agreement Date",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Effective Date",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Expiration Date",
+   "evidence": "This Agreement and the license granted under this Agreement shall remain in effect perpetually as long as fees are paid by Sparkling in accordance with the Fee Schedule and the Agreement is not otherwise terminated in accordance with this Section"
+  },
+  {
+   "answer": "yes",
+   "category": "Renewal Term",
+   "evidence": "For a renewable one-year term commencing upon the Maintenance Commencement Date, subject to payment of maintenance fees in accordance with the Fee Schedule but without additional fees or charges, Garman shall provide the following Maintenance Services:"
+  },
+  {
+   "answer": "no",
+   "category": "Notice Period To Terminate Renewal",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Governing Law",
+   "evidence": "This Agreement shall be governed by the laws of Nova Scotia and the laws of Canada applicable in Nova Scotia"
+  },
+  {
+   "answer": "no",
+   "category": "Most Favored Nation",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Non-Compete",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Exclusivity",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "No-Solicit Of Customers",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Competitive Restriction Exception",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "No-Solicit Of Employees",
+   "evidence": "During the term of this Agreement and for a period of one year thereafter, both parties agree not to hire or allow its respective affiliates to hire any employee of the other party, or any person who was an employee of the other party during the previous six months and who was directly involved in the provision of services under this Agreement"
+  },
+  {
+   "answer": "no",
+   "category": "Non-Disparagement",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Termination For Convenience",
+   "evidence": "Sparkling may terminate this Agreement at any time upon ninety (90) calendar days written notice to Garman"
+  },
+  {
+   "answer": "no",
+   "category": "Rofr/Rofo/Rofn",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Change Of Control",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Anti-Assignment",
+   "evidence": "Neither party may assign this Agreement or any rights and obligations under this Agreement to any third party without the written consent of the other party"
+  },
+  {
+   "answer": "no",
+   "category": "Revenue/Profit Sharing",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Price Restrictions",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Minimum Commitment",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Volume Restriction",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Ip Ownership Assignment",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Joint Ip Ownership",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "License Grant",
+   "evidence": "Garman hereby grants to Sparkling, for the use of Sparkling and affiliated companies of Sparkling operating at Authorized Locations, a non-transferable and non-exclusive licence to use: (i) the Software, safely in executable object code format, at each AS400 at each of the Authorized Locations; and (ii) the Documentation"
+  },
+  {
+   "answer": "yes",
+   "category": "Non-Transferable License",
+   "evidence": "Garman hereby grants to Sparkling, for the use of Sparkling and affiliated companies of Sparkling operating at Authorized Locations, a non-transferable and non-exclusive licence to use: (i) the Software, safely in executable object code format, at each AS400 at each of the Authorized Locations; and (ii) the Documentation"
+  },
+  {
+   "answer": "no",
+   "category": "Affiliate License-Licensor",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Affiliate License-Licensee",
+   "evidence": "Garman hereby grants to Sparkling, for the use of Sparkling and affiliated companies of Sparkling operating at Authorized Locations, a non-transferable and non-exclusive licence to use: (i) the Software, safely in executable object code format, at each AS400 at each of the Authorized Locations; and (ii) the Documentation"
+  },
+  {
+   "answer": "no",
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Irrevocable Or Perpetual License",
+   "evidence": "Garman hereby grants to Sparkling, a perpetual, fully paid, non-exclusive license entitling Sparkling to use and reproduce the Codes deposited with it pursuant to Section (a) to change, update, add to, or substitute the Codes, the Software or any part thereof, limited to Sparkling's needs for the use and improvement of the Software or Sparkling's operations"
+  },
+  {
+   "answer": "no",
+   "category": "Source Code Escrow",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Post-Termination Services",
+   "evidence": "If this Agreement is terminated by Sparkling, due to Garman's default, the license herein granted shall continue, but shall be converted to a perpetual license pursuant to which Sparkling shall not be required to pay any further fees to Garman hereunder, and Garman shall immediately return all fees paid under this Agreement for services not yet rendered"
+  },
+  {
+   "answer": "no",
+   "category": "Audit Rights",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Uncapped Liability",
+   "evidence": "The limitation of liability in this Section 15 shall not apply to breaches of Sections 13 and 14"
+  },
+  {
+   "answer": "yes",
+   "category": "Cap On Liability",
+   "evidence": "The exclusive remedy of either party in a claim against the other under this Agreement shall be the recovery of its direct damages"
+  },
+  {
+   "answer": "no",
+   "category": "Liquidated Damages",
+   "evidence": ""
+  },
+  {
+   "answer": "yes",
+   "category": "Warranty Duration",
+   "evidence": "For the acceptance period and for a period of one year from the Maintenance Commencement Date, and thereafter for as long as the Software is covered by Maintenance Services and is used by Sparkling in accordance with this Agreement, Garman warrants that the Software shall perform in conformance with the Specifications in all material respects"
+  },
+  {
+   "answer": "no",
+   "category": "Insurance",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Covenant Not To Sue",
+   "evidence": ""
+  },
+  {
+   "answer": "no",
+   "category": "Third Party Beneficiary",
+   "evidence": ""
+  }
+ ],
+ "contract_index": 91,
+ "title": "SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT"
+}

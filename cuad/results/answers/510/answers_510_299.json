@@ -1,0 +1,211 @@
+{
+  "contract_index": 299,
+  "title": "IpassInc_20181203_8-K_EX-99.1_11445874_EX-99.1_Reseller Agreement",
+  "answers": [
+    {
+      "category": "Document Name",
+      "answer": "yes",
+      "evidence": "CHANNEL PARTNER RESELLER AGREEMENT"
+    },
+    {
+      "category": "Parties",
+      "answer": "yes",
+      "evidence": "by and between IPASS INC., having a principal place of business at 3800 Bridge Parkway, Redwood Shores, CA 94065 (\"iPass\"), and Pareteum Corporation, having a principal business address at 100 Park Avenue, Suite 1600, New York City, New York 10017 (\"Channel Partner\")."
+    },
+    {
+      "category": "Agreement Date",
+      "answer": "yes",
+      "evidence": "By: /s/ Victor A. Bozzo By: /s/ Christine Gardner Victor A. Bozzo Christine Gardner Printed Name Printed Name Chief Executive Officer VP Finance Title Title 4/24/2018 04/25/2018 Date Date"
+    },
+    {
+      "category": "Effective Date",
+      "answer": "yes",
+      "evidence": "\"Effective Date\" means the date of last signature on this Agreement."
+    },
+    {
+      "category": "Expiration Date",
+      "answer": "yes",
+      "evidence": "This Agreement shall commence on the Effective Date and shall continue for a period of twelve (12) full calendar months (\"Initial Term\")."
+    },
+    {
+      "category": "Renewal Term",
+      "answer": "yes",
+      "evidence": "The Agreement shall automatically renew for successive one (1) year terms (each a \"Renewal Term\") unless either party provides the other party written notification of its intent to terminate the Agreement no later than sixty (60) days prior to the end of the then applicable term."
+    },
+    {
+      "category": "Notice Period To Terminate Renewal",
+      "answer": "yes",
+      "evidence": "The Agreement shall automatically renew for successive one (1) year terms (each a \"Renewal Term\") unless either party provides the other party written notification of its intent to terminate the Agreement no later than sixty (60) days prior to the end of the then applicable term."
+    },
+    {
+      "category": "Governing Law",
+      "answer": "yes",
+      "evidence": "The laws of California shall govern the construction and enforceability of the Agreement."
+    },
+    {
+      "category": "Most Favored Nation",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Compete",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Exclusivity",
+      "answer": "yes",
+      "evidence": "Channel Partner accepts iPass as the exclusive provider to Channel Partner for all services of the nature of the Services."
+    },
+    {
+      "category": "No-Solicit Of Customers",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Competitive Restriction Exception",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "No-Solicit Of Employees",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Non-Disparagement",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Termination For Convenience",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Rofr/Rofo/Rofn",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Change Of Control",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Anti-Assignment",
+      "answer": "yes",
+      "evidence": "Channel Partner may not assign the Agreement, the use of any Licensed Software or Services or its rights and obligations under the Agreement without the prior written consent of iPass."
+    },
+    {
+      "category": "Revenue/Profit Sharing",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Price Restrictions",
+      "answer": "yes",
+      "evidence": "Channel Partner shall be charged a maximum rate of [***] per User (\"Special Pricing\") for all Business Entities signed up by Channel Partner during the first three (3) full calendar months following the Effective Date (\"Introductory Period\")."
+    },
+    {
+      "category": "Minimum Commitment",
+      "answer": "yes",
+      "evidence": "\"Business Entity Minimum Monthly Commitment\" means, for each Business Entity, a minimum monthly commitment of at least 250 Users, by Channel Partner for each Business Entity."
+    },
+    {
+      "category": "Volume Restriction",
+      "answer": "yes",
+      "evidence": "install and execute the Server Software on up to three (3) designated servers and one backup server for Channel Partner and for each End User."
+    },
+    {
+      "category": "Ip Ownership Assignment",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Joint Ip Ownership",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "License Grant",
+      "answer": "yes",
+      "evidence": "iPass grants to Channel Partner a nonexclusive, terminable right to: (i) access and otherwise use the Licensed Software, and iPass Marks as provided in Exhibit F solely in furtherance of this Agreement and not for other internal business purposes, (ii) sell or re-license the Licensed Software, Documentation and Services to Business Entities and End Users, and (iii) install and execute the Server Software on up to three (3) designated servers and one backup server for Channel Partner and for each End User."
+    },
+    {
+      "category": "Non-Transferable License",
+      "answer": "yes",
+      "evidence": "Channel Partner grants to you a royalty-free, non-exclusive, non-transferable, limited license right exercisable solely during the term of this agreement to: (1) reproduce, exactly as provided by Channel Partner, object code copies of the Client Software, as needed for distribution to your End Users the iPass Software; and to install and use the iPass Licensed Software."
+    },
+    {
+      "category": "Affiliate License-Licensor",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Affiliate License-Licensee",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Unlimited/All-You-Can-Eat-License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Irrevocable Or Perpetual License",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Source Code Escrow",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Post-Termination Services",
+      "answer": "yes",
+      "evidence": "Upon termination for reasons other than material breach by iPass, all fees and expenses (including but not limited to any minimum monthly commitments) to be paid by Channel Partner to iPass shall become due and payable immediately."
+    },
+    {
+      "category": "Audit Rights",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Uncapped Liability",
+      "answer": "yes",
+      "evidence": "CHANNEL PARTNER'S PAYMENT OBLIGATIONS, LIABILITY FOR EARLY TERMINATION FEES OR CHARGES, BREACHES OF CONFIDENTIALITY BY EITHER PARTY, MISAPPROPRIATION OF INTELLECTUAL PROPERTY RIGHTS OF THE OTHER PARTY, AND THE PARTIES' INDEMNIFICATION OBLIGATIONS UNDER THIS AGREEMENT ARE EXCLUDED FROM THESE LIMITATIONS OF LIABILITY."
+    },
+    {
+      "category": "Cap On Liability",
+      "answer": "yes",
+      "evidence": "EACH PARTY'S MAXIMUM LIABILITY FOR DAMAGES CAUSED BY ITS FAILURE TO PERFORM ITS OBLIGATIONS UNDER THE AGREEMENT IS LIMITED TO: (A) PROVEN DIRECT DAMAGES FOR CLAIMS ARISING OUT OF PERSONAL INJURY OR DEATH, OR DAMAGE TO TANGIBLE PROPERTY CAUSED BY THE PARTY'S NEGLIGENT OR WILLFUL MISCONDUCT; AND (B) PROVEN DIRECT DAMAGES FOR ANY AND ALL CLAIMS ARISING FROM OR IN CONNECTION WITH OR RELATING TO THIS AGREEMENT OR THE LICENSED SOFTWARE OR SERVICES, NOT TO EXCEED AN AMOUNT EQUAL TO THE AMOUNT OF FEES ACTUALLY PAID BY CHANNEL PARTNER TO IPASS DURING THE SIX (6) MONTHS PRECEDING THE FIRST EVENT GIVING RISE TO SUCH LIABILITY."
+    },
+    {
+      "category": "Liquidated Damages",
+      "answer": "yes",
+      "evidence": "Upon termination for reasons other than material breach by iPass, all fees and expenses (including but not limited to any minimum monthly commitments) to be paid by Channel Partner to iPass shall become due and payable immediately."
+    },
+    {
+      "category": "Warranty Duration",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Insurance",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Covenant Not To Sue",
+      "answer": "no",
+      "evidence": ""
+    },
+    {
+      "category": "Third Party Beneficiary",
+      "answer": "no",
+      "evidence": ""
+    }
+  ]
+}
