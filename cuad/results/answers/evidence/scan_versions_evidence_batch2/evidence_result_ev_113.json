@@ -1,0 +1,7 @@
+{
+ "item_id": "ev_113",
+ "contract_index": 250,
+ "category": "Volume Restriction",
+ "answer": "yes",
+ "evidence": "If Customer's Peak Bandwidth Usage for the month exceeds Committed Bandwidth, Customer will incur a Peak Bandwidth Usage charge, for the amount of usage that exceeds Committed Bandwidth, at the rate specified in Attachment C."
+}

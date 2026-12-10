@@ -1,0 +1,138 @@
+[
+ {
+  "item_id": "ev_109",
+  "contract_index": 376,
+  "category": "Volume Restriction",
+  "read_files": [
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-experiments/masked_chunks/c376_chunk0_mask_ev_109.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c376_chunk1.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c376_chunk2.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c376_chunk3.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c376_chunk4.txt"
+  ]
+ },
+ {
+  "item_id": "ev_178",
+  "contract_index": 187,
+  "category": "Post-Termination Services",
+  "read_files": [
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c187_chunk0.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c187_chunk1.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c187_chunk2.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-experiments/masked_chunks/c187_chunk3_mask_ev_178.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c187_chunk4.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c187_chunk5.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c187_chunk6.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c187_chunk7.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c187_chunk8.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c187_chunk9.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c187_chunk10.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c187_chunk11.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c187_chunk12.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c187_chunk13.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c187_chunk14.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c187_chunk15.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c187_chunk16.txt"
+  ]
+ },
+ {
+  "item_id": "ev_148",
+  "contract_index": 418,
+  "category": "Affiliate License-Licensee",
+  "read_files": [
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c418_chunk0.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c418_chunk1.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c418_chunk2.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c418_chunk3.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c418_chunk4.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c418_chunk5.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-experiments/masked_chunks/c418_chunk6_mask_ev_148.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c418_chunk7.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c418_chunk8.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c418_chunk9.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c418_chunk10.txt"
+  ]
+ },
+ {
+  "item_id": "ev_027",
+  "contract_index": 237,
+  "category": "Competitive Restriction Exception",
+  "read_files": [
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-experiments/masked_chunks/c237_chunk0_mask_ev_027.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c237_chunk1.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c237_chunk2.txt"
+  ]
+ },
+ {
+  "item_id": "ev_134",
+  "contract_index": 472,
+  "category": "Non-Transferable License",
+  "read_files": [
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-experiments/masked_chunks/c472_chunk0_mask_ev_134.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c472_chunk1.txt"
+  ]
+ },
+ {
+  "item_id": "ev_083",
+  "contract_index": 310,
+  "category": "Price Restrictions",
+  "read_files": [
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-experiments/masked_chunks/c310_chunk0_mask_ev_083.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c310_chunk1.txt"
+  ]
+ },
+ {
+  "item_id": "ev_162",
+  "contract_index": 336,
+  "category": "Source Code Escrow",
+  "read_files": [
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-experiments/masked_chunks/c336_chunk0_mask_ev_162.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c336_chunk1.txt"
+  ]
+ },
+ {
+  "item_id": "ev_188",
+  "contract_index": 243,
+  "category": "Uncapped Liability",
+  "read_files": [
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c243_chunk0.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c243_chunk1.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-experiments/masked_chunks/c243_chunk2_mask_ev_188.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c243_chunk3.txt"
+  ]
+ },
+ {
+  "item_id": "ev_147",
+  "contract_index": 200,
+  "category": "Affiliate License-Licensee",
+  "read_files": [
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c200_chunk0.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c200_chunk1.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-experiments/masked_chunks/c200_chunk2_mask_ev_147.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c200_chunk3.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c200_chunk4.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c200_chunk5.txt"
+  ]
+ },
+ {
+  "item_id": "ev_096",
+  "contract_index": 490,
+  "category": "Minimum Commitment",
+  "read_files": [
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c490_chunk0.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-experiments/masked_chunks/c490_chunk1_mask_ev_096.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c490_chunk2.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c490_chunk3.txt"
+  ]
+ },
+ {
+  "item_id": "ev_052",
+  "contract_index": 483,
+  "category": "Termination For Convenience",
+  "read_files": [
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-experiments/masked_chunks/c483_chunk0_mask_ev_052.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c483_chunk1.txt",
+   "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files/cuad-510/chunks_510/c483_chunk2.txt"
+  ]
+ }
+]
