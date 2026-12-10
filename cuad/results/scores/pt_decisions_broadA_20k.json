@@ -1,0 +1,200 @@
+{
+ "method": "PT-only re-adjudication under broad-A wording; other 40 categories carried verbatim from v4 (questions byte-identical, same stability chunks, same rules). See build_broadA_20k.py header for full method, payment rule, licence rule, and triage procedure.",
+ "pt_adjudicated_contracts": [
+  1,
+  6,
+  11,
+  21,
+  33,
+  43,
+  47,
+  55,
+  70,
+  73,
+  76,
+  77,
+  78,
+  81,
+  83,
+  99
+ ],
+ "n_adjudicated": 16,
+ "answer_flips_vs_v4": [
+  11,
+  21,
+  33,
+  43,
+  47,
+  55,
+  70,
+  73,
+  77,
+  78,
+  81,
+  83,
+  99
+ ],
+ "n_answer_flips": 13,
+ "decisions": {
+  "1": {
+   "v4_answer": "yes",
+   "broadA_answer": "yes",
+   "evidence": "During the Term, and for a period of [ * ] thereafter, Google may audit Distributor's relevant records to confirm Distributor's compliance with this Agreement.",
+   "rationale": "v4 FP, stays YES; audit rights survive termination (record-keeping/audit form, unchanged from v4). Evidence re-grounded from the keep-records sentence to the audit-survival sentence."
+  },
+  "6": {
+   "v4_answer": "no",
+   "broadA_answer": "no",
+   "evidence": "",
+   "rationale": "v4 FN, stays NO; delivering property/tangible embodiments of Inventions on termination = handing back materials -- broad-A NO list"
+  },
+  "11": {
+   "v4_answer": "no",
+   "broadA_answer": "yes",
+   "evidence": "Should the Agreement expire during the period of performance, all remaining Work of each Purchase Order will be completed under the terms of the Agreement then in effect on the date of award for each respective Purchase Order, unless modified in writing by mutual consent of the parties.",
+   "rationale": "v4 FN; broad-A YES form present in CUAD GT span"
+  },
+  "21": {
+   "v4_answer": "no",
+   "broadA_answer": "yes",
+   "evidence": "To the extent that there is Merchandise remaining at the Sale Termination Date (the \"Remaining Merchandise\"), such Remaining Merchandise shall be deemed automatically transferred to Agent free and clear of all liens, claims, and encumbrances. Agent and its affiliates shall be authorized to sell or otherwise dispose of the Remaining Merchandise with all logos, brand names, and other Intellectual Property intact, and shall be authorized to advertise the sale of the Remaining Merchandise using the Intellectual Property.",
+   "rationale": "v4 FN; broad-A YES form present in CUAD GT span"
+  },
+  "33": {
+   "v4_answer": "yes",
+   "broadA_answer": "no",
+   "evidence": "",
+   "rationale": "v4 FP; CNET continued display only to meet a term quota/shortfall -- broad-A NO list ('finishing a quota or shortfall that arose during the term')"
+  },
+  "43": {
+   "v4_answer": "no",
+   "broadA_answer": "yes",
+   "evidence": "for each end user that previously downloaded a Zynga game that includes WPT's Licensed Property, and stored such Zynga game within such end user's device, WPT grants a license and right to continue to use, activate, operate, perform, store, use and display that game on the end user's device in perpetuity at no additional charge",
+   "rationale": "v4 TN; licence/right of use survives termination (end users keep using downloaded games in perpetuity) -- broad A counts surviving licences even without an obligation to act (reverses v4 NO rule 2)"
+  },
+  "47": {
+   "v4_answer": "no",
+   "broadA_answer": "yes",
+   "evidence": "If the Manufacturer terminates this Agreement or cancels any purchase order for cause pursuant to Section 8.2 Manufacturer shall not be liable for any termination or cancellation charges but Subcontractor may, at Subcontractor's sole discretion, purchase all or part of any remaining inventory.",
+   "rationale": "v4 FN; broad-A YES form present in CUAD GT span"
+  },
+  "55": {
+   "v4_answer": "no",
+   "broadA_answer": "yes",
+   "evidence": "If the Company elects to terminate the Executive's employment in this way, it will make, within 30 days, either the first instalment (of equal monthly instalments) of a, or an entire, payment in lieu of notice (Payment in Lieu) equal to the basic salary, benefit allowance and any benefits, as at the Termination Date, which the Executive would have been entitled to receive under this Agreement during the notice period referred to at sub clause 15.1",
+   "rationale": "v4 TN; payment in lieu of notice: salary+benefits for the notice period, paid after the Termination Date -- same form as c78 severance (GT YES there)"
+  },
+  "70": {
+   "v4_answer": "no",
+   "broadA_answer": "yes",
+   "evidence": "Upon termination of this Agreement, the parties shall abide by and uphold any and all rights or obligations accrued or existing as of the termination date, including, without limitation with respect to outstanding orders for Bromelain SP placed hereunder.",
+   "rationale": "v4 TN; fulfilling commitments made during the term: outstanding orders upheld after termination"
+  },
+  "73": {
+   "v4_answer": "no",
+   "broadA_answer": "yes",
+   "evidence": "In addition, for as long as there continues to exist Technical Information of use by Investor in its business, any rights or licenses Investor has in Technical Information under this Agreement shall survive termination of this IP Agreement under Article 16.00 but not termination under Articles 16.01 or 16.02 for material breach.",
+   "rationale": "v4 TN; rights/licences in Technical Information survive termination -- broad A counts surviving licences (reverses v4 NO rule 2)"
+  },
+  "76": {
+   "v4_answer": "no",
+   "broadA_answer": "no",
+   "evidence": "",
+   "rationale": "v4 FN, stays NO; 8.4(ii) accrued payments becoming due (settlement of accruals, not a termination-triggered payment) + 8.4(iv) preparing items for shipment as directed = returning materials -- both on the NO side"
+  },
+  "77": {
+   "v4_answer": "no",
+   "broadA_answer": "yes",
+   "evidence": "(c) If termination is by Licensor pursuant to Section 6.2(a), all License Fees that would have been payable through the end of the then- current Term had the Agreement not been terminated early shall become immediately due and payable.",
+   "rationale": "v4 TN; termination-triggered payment covering the post-termination remainder of the term (future-period licence fees accelerated on early termination)"
+  },
+  "78": {
+   "v4_answer": "no",
+   "broadA_answer": "yes",
+   "evidence": "the Company shall: (A) pay you (or your authorised representative or estate if the termination is due to your death) an amount equal to nine (9) months of your salary as of the Termination Date (which payment shall not be reduced by either the value of any salary paid to you during your notice period or by any payment in lieu of notice made pursuant to paragraph 11.2); and (B) pay you (or your authorised representative or estate if the termination is due to your death) an amount equal to the cost to the Company of providing you with the contractual benefits under paragraph 5 for nine (9) months or, at the Company's option, continue to provide you with such benefits for nine (9) months.",
+   "rationale": "v4 FN; payment of amounts owed after termination: 9 months salary + benefits continuation (severance)"
+  },
+  "81": {
+   "v4_answer": "no",
+   "broadA_answer": "yes",
+   "evidence": "Except in the event of termination for Customer's breach, eGain shall provide Customer with an electronic copy of the final Reports (covering the month just prior to termination of this Agreement).",
+   "rationale": "v4 FN; broad-A YES form present in CUAD GT span"
+  },
+  "83": {
+   "v4_answer": "no",
+   "broadA_answer": "yes",
+   "evidence": "To the extent any Development owned by Life Technologies relates directly to the practice of, or constitutes an improvement to, the Assay, Life Technologies hereby grants to Biocept, during the Term of this Agreement, and, except in the case of termination of this Agreement by Life Technologies for Biocept's uncured material breach, after expiration or termination of this Agreement, a non-exclusive, worldwide, royalty-free, fully-paid license, including the right to sublicense, under Life Technologies' Intellectual Property Rights in such Developments, solely to develop, make, have made, use, sell, have sold, offer for sale, import, perform and provide the Assay.",
+   "rationale": "v4 FN; licence granted 'after expiration or termination' -- survives termination"
+  },
+  "99": {
+   "v4_answer": "no",
+   "broadA_answer": "yes",
+   "evidence": "In case the Customer cancels the Agreement in accordance with Articles 13.1, 13.2, EIT will pay the Customer the amountof 3.000 \u20ac, for the non observance of the Agreement of which it is responsible.",
+   "rationale": "v4 TN; termination-triggered payment (3,000 euro on cancellation for convenience) -- payment of amounts owed after termination. NB: the 15.1 'cooperate to make possible a transfer' clause is mere cooperation (NO per broad-A NO list) and is NOT the ground for this YES"
+  }
+ },
+ "tn_contracts_checked_no_flip": [
+  2,
+  3,
+  4,
+  5,
+  7,
+  10,
+  12,
+  13,
+  14,
+  15,
+  17,
+  18,
+  19,
+  22,
+  23,
+  24,
+  25,
+  26,
+  28,
+  29,
+  32,
+  37,
+  40,
+  44,
+  45,
+  46,
+  49,
+  50,
+  51,
+  56,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  74,
+  75,
+  79,
+  84,
+  88,
+  89,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98
+ ],
+ "payment_rule": "YES iff payment triggered by termination or covering a post-termination period (severance/benefits continuation, PILON, termination fee, accelerated future-period fees, payment for post-termination performance). NO for settlement/survival of amounts accrued during the term and NO for refunds of prepayments for unperformed periods.",
+ "borderline_calls_flagged": [
+  "c99: YES rests ONLY on the 3,000 euro termination payments; the 15.1 cooperation/Transition Plan clause is mere cooperation (NO) and was not counted.",
+  "c55: PILON counted as post-termination compensation (same form as c78 severance, GT YES); CUAD labels c55 NO -- possible annotation noise, or PILON-as-notice-substitute may be judged differently.",
+  "c77: future-period licence fees accelerated on early termination counted; c89's acceleration of already-accrued sums NOT counted (accrued settlement).",
+  "c5/c89: repayments of unearned advances/royalty advances NOT counted (restitution, not amounts owed). If refunds counted, +2 FP: precision 33/47=0.702, F1 0.805.",
+  "c37: notice-period hosting services (run to, not beyond, the termination effective date) NOT counted. If counted, +1 FP: F1 0.815.",
+  "c50: Article IX records-retention survival NOT counted -- record-keeping form is unchanged from v4 (v4 said NO), so no wording-driven flip.",
+  "c76: 8.4(iv) prepare-items-for-shipment judged returning materials (NO); a transition-work reading would make it a 34th TP (recall 0.971, F1 0.840)."
+ ]
+}

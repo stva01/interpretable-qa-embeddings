@@ -1,0 +1,215 @@
+{
+ "version": "v5",
+ "changes_vs_v2": "9 category definitions amended from the alpha's actual errors; verbatim-evidence rule and ~20k chunking unchanged (chunking is a separate test, kept out of v3 so the v2-vs-v3 comparison measures the questions); see FIXLOG_v3.md",
+ "global_instruction": "For every YES, quote the clause WORD-FOR-WORD exactly as it appears in the contract. Do not paraphrase, shorten, or reword the quote. If you cannot find the exact words in the contract, answer NO.",
+ "chunking_rule": "Contracts over ~20,000 characters: split into ~20,000-char chunks at paragraph boundaries, answer all 41 questions per chunk, then OR-aggregate (YES if any chunk says YES; evidence from the chunk that said YES). Contracts under 20,000 chars: answer in one pass.",
+ "questions": [
+  {
+   "category": "Document Name",
+   "detail": "The name of the contract"
+  },
+  {
+   "category": "Parties",
+   "detail": "The two or more parties who signed the contract"
+  },
+  {
+   "category": "Agreement Date",
+   "detail": "The date of the contract. Answer YES if the contract states a date it was made or signed - including a 'made as of' date or a date in the signature block. A blank, redacted, or placeholder date ('[\u25cf]', '____') is NO.",
+   "v3_changed": true
+  },
+  {
+   "category": "Effective Date",
+   "detail": "The date when the contract is effective. Answer YES if the contract states when it becomes effective - a calendar date, or an event ('upon the Closing', 'on the date of signature'). A blank, redacted, or placeholder date ('[\u25cf]', '____') is NO. A date in the signature block or a 'made as of' date is the Agreement Date, not the Effective Date - do not count it here unless the contract also says the agreement is effective on that date.",
+   "v3_changed": true
+  },
+  {
+   "category": "Expiration Date",
+   "detail": "On what date will the contract's initial term expire? Answer YES if the contract states ANY term provision: a fixed expiry date, a term length ('ten years from the Effective Date'), an end condition ('terminates when X happens', 'until terminated'), or that the term is indefinite, perpetual, or unlimited. Answer NO only if the contract says nothing at all about its term or duration.",
+   "v3_changed": true
+  },
+  {
+   "category": "Renewal Term",
+   "detail": "What is the renewal term after the initial term expires? This includes automatic extensions and unilateral extensions with prior notice."
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "detail": "What is the notice period required to terminate renewal?"
+  },
+  {
+   "category": "Governing Law",
+   "detail": "Which state/country's law governs the interpretation of the contract?"
+  },
+  {
+   "category": "Most Favored Nation",
+   "detail": "Is there a clause that if a third party gets better terms on the licensing or sale of technology/goods/services described in the contract, the buyer of such technology/goods/services under the contract shall be entitled to those better terms?"
+  },
+  {
+   "category": "Non-Compete",
+   "detail": "Is there a restriction on the ability of a party to compete with the counterparty or operate in a certain geography or business or technology sector?\u00a0"
+  },
+  {
+   "category": "Exclusivity",
+   "detail": "Is there an exclusive dealing\u00a0 commitment with the counterparty? This includes a commitment to procure all \u201crequirements\u201d from one party of certain technology, goods, or services or a prohibition on licensing or selling technology, goods or services to third parties, or a prohibition on\u00a0 collaborating or working with other parties), whether during the contract or\u00a0 after the contract ends (or both)."
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "detail": "Is a party restricted from contracting or soliciting customers or partners of the counterparty, whether during the contract or after the contract ends (or both)?"
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "detail": "Answer YES only if the clause names a specific activity, party, product or market that is expressly PERMITTED although this contract's Non-Compete, Exclusivity or No-Solicit restriction would otherwise ban it \u2014 e.g. \"X may continue to sell Y\", \"notwithstanding the restriction, Z may\u2026\". The evidence you quote must be the permission itself, not the restriction. Answer NO if: (a) the clause only defines where the restriction applies (e.g. \"free to sell in any market which does not have another exclusive distributor\" \u2014 that is the scope of exclusivity, not an exception to it); (b) the clause only lifts the whole restriction when a condition happens (\"unless a generic is launched\", \"during a suspension period\"); (c) the clause only offers a waiver or consent mechanism (\"waivers shall not be unreasonably withheld\") without naming a permitted activity; (d) the contract has no Non-Compete, Exclusivity or No-Solicit restriction at all.",
+   "v3_changed": true,
+   "v4_changed": true
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "detail": "Is there a restriction on a party\u2019s soliciting or hiring employees and/or contractors from the\u00a0 counterparty, whether during the contract or after the contract ends (or both)?"
+  },
+  {
+   "category": "Non-Disparagement",
+   "detail": "Is there a requirement on a party not to disparage the counterparty?"
+  },
+  {
+   "category": "Termination For Convenience",
+   "detail": "Can a party terminate this\u00a0 contract without cause (solely by giving a notice and allowing a waiting\u00a0 period to expire)?"
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "detail": "Is there a clause granting one party a right of first refusal, right of first offer or right of first negotiation to purchase, license, market, or distribute equity interest, technology, assets, products or services?"
+  },
+  {
+   "category": "Change Of Control",
+   "detail": "Does one party have the right to terminate or is consent or notice required of the counterparty if such party undergoes a change of control, such as a merger, stock sale, transfer of all or substantially all of its assets or business, or assignment by operation of law?"
+  },
+  {
+   "category": "Anti-Assignment",
+   "detail": "Is consent or notice required of a party if the contract is assigned to a third party? This is about assigning the WHOLE CONTRACT. If the clause only restricts transferring a licence, answer NO here - that is Non-Transferable License.",
+   "v2_changed": true
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "detail": "Is one party required to share revenue or profit with the counterparty for any technology, goods, or\u00a0services?"
+  },
+  {
+   "category": "Price Restrictions",
+   "detail": "Is there a restriction on the ability of a party to raise or reduce prices of technology, goods, or services provided? Say YES only if the clause directly forbids changing a price ('may not change the price', 'shall not increase') or caps how much a price can change. Say NO if it only states a price, caps fees relative to third parties, gives a discretionary right to set or impose prices ('may establish maximum prices') \u2014 a discretionary right to set a price is not a restriction on changing it, even when a maximum or minimum price is named \u2014 requires the parties' mutual agreement to change a price, or describes how prices are calculated or indexed (cost or CPI formulas).",
+   "v3_changed": true,
+   "v5_changed": true
+  },
+  {
+   "category": "Minimum Commitment",
+   "detail": "Is there a minimum amount that one party must buy, do, or provide under the contract? Count any minimum \u2014 a minimum purchase quantity or amount, a minimum number of events, details, quotas, impressions or deliverables, a minimum spend, a minimum staffing level, or a minimum percentage. Look for the words 'minimum', 'at least', or 'not less than' followed by a measurable amount. Say NO if the only minimum is a financial ratio, an ownership or availability percentage, a minimum insurance coverage floor, a minimum period for retaining data or records, a minimum retention or employment period, a minimum number of operating hours, or a minimum cash or liquidity covenant. Otherwise say NO only if no minimum of any kind is stated.",
+   "v3_changed": true,
+   "v5_changed": true
+  },
+  {
+   "category": "Volume Restriction",
+   "detail": "Is there a limit on how much of a product or service one party may use, order, or provide? Count a hard cap on use, quantity or activity - a maximum number of hours, emails, appearances, orders, units, or similar. A fee increase or consent requirement if use exceeds a threshold also counts. Say NO if there is no stated maximum at all.",
+   "v3_changed": true
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "detail": "Does intellectual property created\u00a0 by one party become the property of the counterparty, either per the terms of the contract or upon the occurrence of certain events?"
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "detail": "Is there any clause providing for joint or shared ownership of intellectual property between the parties to the contract?"
+  },
+  {
+   "category": "License Grant",
+   "detail": "Does the contract contain a license granted by one party to its counterparty?"
+  },
+  {
+   "category": "Non-Transferable License",
+   "detail": "Does the contract limit the ability of a party to transfer the license being granted to a third party? This is about transferring the LICENCE itself (the right to use the IP). It is DIFFERENT from Anti-Assignment, which is about assigning the whole contract. If the clause only restricts assigning the contract, answer NO here.",
+   "v2_changed": true
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "detail": "Does the contract contain a license grant by affiliates of the licensor or that includes intellectual property of affiliates of the licensor? Direction matters: the licence must come FROM the licensor's affiliates (they grant rights to the licensee). If the licence runs the other way - TO the licensee's affiliates - answer NO here; that is Affiliate License-Licensee.",
+   "v2_changed": true
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "detail": "Does the contract contain a license grant to a licensee (incl. sublicensor) and the affiliates of such licensee/sublicensor? Direction matters: the licence must go TO the licensee's affiliates (they receive rights). If the licence comes FROM the licensor's affiliates, answer NO here; that is Affiliate License-Licensor.",
+   "v2_changed": true
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "detail": "Is there a clause granting one party an \u201centerprise,\u201d \u201call you can eat\u201d or unlimited usage license?"
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "detail": "Does the contract contain a\u00a0 license grant that is irrevocable or perpetual?"
+  },
+  {
+   "category": "Source Code Escrow",
+   "detail": "Is one party required to deposit its source code into escrow with a third party, which can be released to the counterparty upon the occurrence of certain events (bankruptcy,\u00a0 insolvency, etc.)?"
+  },
+  {
+   "category": "Post-Termination Services",
+   "detail": "Is a party subject to obligations after the termination or expiration of the contract \u2014 including continuing to supply, provide services or support after termination; transition or wind-down work performed after termination, including transferring the servicing, administration or manufacture of the thing itself; selling off remaining stock or fulfilling commitments made during the term; a licence or right of use that survives termination or is converted on termination; a last-buy, buy-back or purchase option on remaining stock; payment for services, support or transition work performed after termination; or record-keeping or audit rights that survive termination? Say NO if the only post-termination obligation is returning or destroying materials or copies (including handing back IP materials); warranty services alone; merely agreeing to cooperate or not obstruct, without doing transition work; finishing a quota or shortfall that arose during the term; or merely paying amounts owed for the period before termination, including accrued amounts, tail-period payments, termination fees, repayments or refunds, or survival of a payment duty without any post-termination work.",
+   "v3_changed": true,
+   "v4_changed": true,
+   "broadA_changed": true,
+   "v5_changed": true
+  },
+  {
+   "category": "Audit Rights",
+   "detail": "Does a party have the right to\u00a0 audit the books, records, or physical locations of the counterparty to ensure compliance with the contract?"
+  },
+  {
+   "category": "Uncapped Liability",
+   "detail": "Is a party\u2019s liability uncapped upon the breach of its obligation in the contract? This also includes uncap liability for a particular type of breach such as IP infringement or breach of confidentiality obligation."
+  },
+  {
+   "category": "Cap On Liability",
+   "detail": "Does the contract include a cap on liability upon the breach of a party\u2019s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery."
+  },
+  {
+   "category": "Liquidated Damages",
+   "detail": "Does the contract contain a clause that would award either party liquidated damages for breach or a fee upon the termination of a contract (termination fee)?"
+  },
+  {
+   "category": "Warranty Duration",
+   "detail": "What is the duration of any\u00a0 warranty against defects or errors in technology, products, or services\u00a0 provided under the contract?"
+  },
+  {
+   "category": "Insurance",
+   "detail": "Is there a requirement for insurance that must be maintained by one party for the benefit of the counterparty?"
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "detail": "Is a party restricted from contesting the validity of the counterparty\u2019s ownership of intellectual property or otherwise bringing a claim against the counterparty for matters unrelated to the contract?"
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "detail": "Is there a non-contracting party who is a beneficiary to some or all of the clauses in the contract and therefore can enforce its rights against a contracting party? The non-party must be named as an intended or third-party beneficiary AND be able to enforce the contract itself. Say NO if: the clause denies third-party rights (even if it has a carve-out for indemnified persons or affiliates); the benefit is only indemnity coverage for officers, affiliates or shareholders; the clause only says the agreement 'inures to the benefit of' successors or assigns; or the beneficiary is an affiliate, group company, successor, assign, or indemnified person of a party.",
+   "v3_changed": true
+  }
+ ],
+ "changes_vs_v3": "Exactly 2 wording changes vs v3 (stability baseline): (1) Competitive Restriction Exception detail REPLACED with the v4 wording from cuad-v4-prep-2026-11-27.md (YES only if a specific permitted activity is named; evidence must be the permission itself; NO rules for scope-definitions, whole-restriction conditions, waiver/consent without a named activity, no restriction at all). (2) Post-Termination Services: v3 wording KEPT, three NO rules ADDED \u2014 cessation is not continuing service; a surviving permission without an obligation to act is NO; mere cooperation/non-obstruction without transition work is NO (cooperation rule from cuad-v4-census-2026-11-27.md). Post-Termination A/B NOT chosen: v3 middle path kept, broad A wording untested. c41 left to the run, no rule written from it. Chunking reuses the stability run's deterministic chunks; verbatim-evidence rule unchanged.",
+ "changes_vs_v4": "Exactly 1 wording change vs v4: Post-Termination Services detail REPLACED with the broad A wording from cuad-alpha/POSTTERMINATION_BOUNDARY_2026-11-26.md line 53, verbatim (CUAD-faithful: includes payment, licence survival, buy-back/last-buy, audit/records; NO rules for return/destruction, warranty alone, mere cooperation, finishing a quota). CRE stays the v4 replacement wording. All other 40 questions identical to v4. c41 left to the run, no rule written from it.",
+ "changes_vs_510": {
+  "Post-Termination Services": {
+   "change": "Bare-payment limb removed. Payment counts ONLY when it is payment for services, support or transition work performed after termination; merely paying amounts owed for the period before termination (accrued amounts, tail-period payments, termination fees, repayments/refunds, survival of a payment duty without post-termination work) is now an explicit NO. Transition limb now says work 'performed after termination' (notice-period work, c41, is not post-termination). All other limbs (continuing supply/services, transition, sell-off, licence survival, buy-back, audit/records) and NO rules kept.",
+   "triage_evidence": "Payment-only is 40/65 (62%) of PT false alarms in the allowed set; only 16/85 TPs are payment-only. No clean sub-form separates payment-only TPs from FPs (near-identical accrued-obligation clauses on both sides) \u2014 residual label noise remains.",
+   "simulation_dev": "Flip payment-only predicted-YES to NO: dev P 0.586 -> 0.719, R 0.927 -> 0.745, F1 0.718 -> 0.732 (TP 51->41, FP 36->16, FN 4->14). Precision-for-recall trade, small F1 gain. Simulation assumes the model answers the same on the retained limbs."
+  },
+  "Price Restrictions": {
+   "change": "YES limbs unchanged (direct forbids and caps on change). NO rules sharpened: a discretionary right to set prices is now explicitly not a restriction even when a maximum/minimum price is named; a change requiring the parties' mutual agreement is now an explicit NO. Freeze/cap limb NOT dropped.",
+   "triage_evidence": "Only 3/11 FPs are the out-of-scope forms the v3 wording already excludes (discretionary c30/c470, mutual-agreement c338) \u2014 the model fired anyway, so the NO rules were not biting. The other 8 FPs are freeze/cap or direct forbids that look genuine; 4/5 TPs are also freeze/cap, so the form cannot separate them. The 'restricted party must otherwise set the price itself' hypothesis was considered and NOT adopted (untested, evidence base 5 TPs, fixes ~1 FP).",
+   "simulation_dev": "Flip only the discretionary + mutual-agreement FPs (S-Price): dev P 0.250 -> 0.300, R 0.600 unchanged, F1 0.353 -> 0.400 (FP 9->7). Dropping freeze/cap zeroes dev F1 (TP 3->0) \u2014 negative result recorded."
+  },
+  "Minimum Commitment": {
+   "change": "Broad 'any minimum' core KEPT. Added a targeted NO list for the FP causes that (nearly) never appear among TPs: financial ratio, ownership/availability percentage, minimum insurance coverage floor, minimum data-retention period, minimum retention/employment period, minimum operating hours, minimum cash/liquidity covenant. NOT rewritten as literally 'must buy from the counterparty'.",
+   "triage_evidence": "26 FPs in allowed set: events/deliverables 8, other non-purchase thresholds 10, percentages 5, staffing 1, genuine purchase 2. A literal 'must buy' rewrite would remove ~24/26 FPs but also ~33/66 TPs (lawyers mark staffing/event/impression minimums about half the time) \u2014 likely a net F1 loss.",
+   "simulation_dev": "No simulation run (cause-sort only). Expected direction: precision up from 0.667 on dev, recall largely kept (excluded causes are near-absent among TPs)."
+  },
+  "Volume Restriction": {
+   "change": "Hard-cap limb KEPT, with a scope condition added: the cap must be on the use, quantity, or provision of the contracted product or service. Same scope condition applied to the fee/consent limb (threshold must be on use of the product/service, not support hours or an unspecified allowance). Explicit NO list for financial amounts, ownership stakes, offering sizes, unrelated tallies/counts, support hours, unspecified allowances. NOT narrowed to CUAD's literal fee/consent text.",
+   "triage_evidence": "22 FPs in allowed set: other (financial/ownership/offering-size/counting) 11, hard caps 9, fee/consent 2. CUAD's literal fee/consent text describes only ~1/30 TPs (29/30 TPs are hard caps), so narrowing to it would collapse the category. The 11 'other' FPs never appear among TPs.",
+   "simulation_dev": "No simulation run (cause-sort only). Expected direction: precision up from 0.611 on dev via the 11 excluded 'other' FPs; the 9 hard-cap FPs on plausible things will likely remain (no clean separating rule)."
+  }
+ }
+}

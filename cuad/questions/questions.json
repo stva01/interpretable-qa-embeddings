@@ -1,0 +1,166 @@
+[
+ {
+  "category": "Document Name",
+  "detail": "The name of the contract"
+ },
+ {
+  "category": "Parties",
+  "detail": "The two or more parties who signed the contract"
+ },
+ {
+  "category": "Agreement Date",
+  "detail": "The date of the contract"
+ },
+ {
+  "category": "Effective Date",
+  "detail": "The date when the contract is effective\u00a0"
+ },
+ {
+  "category": "Expiration Date",
+  "detail": "On what date will the contract's initial term expire?"
+ },
+ {
+  "category": "Renewal Term",
+  "detail": "What is the renewal term after the initial term expires? This includes automatic extensions and unilateral extensions with prior notice."
+ },
+ {
+  "category": "Notice Period To Terminate Renewal",
+  "detail": "What is the notice period required to terminate renewal?"
+ },
+ {
+  "category": "Governing Law",
+  "detail": "Which state/country's law governs the interpretation of the contract?"
+ },
+ {
+  "category": "Most Favored Nation",
+  "detail": "Is there a clause that if a third party gets better terms on the licensing or sale of technology/goods/services described in the contract, the buyer of such technology/goods/services under the contract shall be entitled to those better terms?"
+ },
+ {
+  "category": "Non-Compete",
+  "detail": "Is there a restriction on the ability of a party to compete with the counterparty or operate in a certain geography or business or technology sector?\u00a0"
+ },
+ {
+  "category": "Exclusivity",
+  "detail": "Is there an exclusive dealing\u00a0 commitment with the counterparty? This includes a commitment to procure all \u201crequirements\u201d from one party of certain technology, goods, or services or a prohibition on licensing or selling technology, goods or services to third parties, or a prohibition on\u00a0 collaborating or working with other parties), whether during the contract or\u00a0 after the contract ends (or both)."
+ },
+ {
+  "category": "No-Solicit Of Customers",
+  "detail": "Is a party restricted from contracting or soliciting customers or partners of the counterparty, whether during the contract or after the contract ends (or both)?"
+ },
+ {
+  "category": "Competitive Restriction Exception",
+  "detail": "This category includes the exceptions or carveouts to Non-Compete, Exclusivity and No-Solicit of Customers above."
+ },
+ {
+  "category": "No-Solicit Of Employees",
+  "detail": "Is there a restriction on a party\u2019s soliciting or hiring employees and/or contractors from the\u00a0 counterparty, whether during the contract or after the contract ends (or both)?"
+ },
+ {
+  "category": "Non-Disparagement",
+  "detail": "Is there a requirement on a party not to disparage the counterparty?"
+ },
+ {
+  "category": "Termination For Convenience",
+  "detail": "Can a party terminate this\u00a0 contract without cause (solely by giving a notice and allowing a waiting\u00a0 period to expire)?"
+ },
+ {
+  "category": "Rofr/Rofo/Rofn",
+  "detail": "Is there a clause granting one party a right of first refusal, right of first offer or right of first negotiation to purchase, license, market, or distribute equity interest, technology, assets, products or services?"
+ },
+ {
+  "category": "Change Of Control",
+  "detail": "Does one party have the right to terminate or is consent or notice required of the counterparty if such party undergoes a change of control, such as a merger, stock sale, transfer of all or substantially all of its assets or business, or assignment by operation of law?"
+ },
+ {
+  "category": "Anti-Assignment",
+  "detail": "Is consent or notice required of a party if the contract is assigned to a third party?"
+ },
+ {
+  "category": "Revenue/Profit Sharing",
+  "detail": "Is one party required to share revenue or profit with the counterparty for any technology, goods, or\u00a0services?"
+ },
+ {
+  "category": "Price Restrictions",
+  "detail": "Is there a restriction on the\u00a0 ability of a party to raise or reduce prices of technology, goods, or\u00a0 services provided?"
+ },
+ {
+  "category": "Minimum Commitment",
+  "detail": "Is there a minimum order size or minimum amount or units per-time period that one party must buy from the counterparty under the contract?"
+ },
+ {
+  "category": "Volume Restriction",
+  "detail": "Is there a fee increase or consent requirement, etc. if one party\u2019s use of the product/services exceeds certain threshold?"
+ },
+ {
+  "category": "Ip Ownership Assignment",
+  "detail": "Does intellectual property created\u00a0 by one party become the property of the counterparty, either per the terms of the contract or upon the occurrence of certain events?"
+ },
+ {
+  "category": "Joint Ip Ownership",
+  "detail": "Is there any clause providing for joint or shared ownership of intellectual property between the parties to the contract?"
+ },
+ {
+  "category": "License Grant",
+  "detail": "Does the contract contain a license granted by one party to its counterparty?"
+ },
+ {
+  "category": "Non-Transferable License",
+  "detail": "Does the contract limit the ability of a party to transfer the license being granted to a third party?"
+ },
+ {
+  "category": "Affiliate License-Licensor",
+  "detail": "Does the contract contain a license grant by affiliates of the licensor or that includes intellectual property of affiliates of the licensor?\u00a0"
+ },
+ {
+  "category": "Affiliate License-Licensee",
+  "detail": "Does the contract contain a license grant to a licensee (incl. sublicensor) and the affiliates of such licensee/sublicensor?"
+ },
+ {
+  "category": "Unlimited/All-You-Can-Eat-License",
+  "detail": "Is there a clause granting one party an \u201centerprise,\u201d \u201call you can eat\u201d or unlimited usage license?"
+ },
+ {
+  "category": "Irrevocable Or Perpetual License",
+  "detail": "Does the contract contain a\u00a0 license grant that is irrevocable or perpetual?"
+ },
+ {
+  "category": "Source Code Escrow",
+  "detail": "Is one party required to deposit its source code into escrow with a third party, which can be released to the counterparty upon the occurrence of certain events (bankruptcy,\u00a0 insolvency, etc.)?"
+ },
+ {
+  "category": "Post-Termination Services",
+  "detail": "Is a party subject to obligations after the termination or expiration of a contract, including any post-termination transition, payment, transfer of IP, wind-down, last-buy, or similar commitments?"
+ },
+ {
+  "category": "Audit Rights",
+  "detail": "Does a party have the right to\u00a0 audit the books, records, or physical locations of the counterparty to ensure compliance with the contract?"
+ },
+ {
+  "category": "Uncapped Liability",
+  "detail": "Is a party\u2019s liability uncapped upon the breach of its obligation in the contract? This also includes uncap liability for a particular type of breach such as IP infringement or breach of confidentiality obligation."
+ },
+ {
+  "category": "Cap On Liability",
+  "detail": "Does the contract include a cap on liability upon the breach of a party\u2019s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery."
+ },
+ {
+  "category": "Liquidated Damages",
+  "detail": "Does the contract contain a clause that would award either party liquidated damages for breach or a fee upon the termination of a contract (termination fee)?"
+ },
+ {
+  "category": "Warranty Duration",
+  "detail": "What is the duration of any\u00a0 warranty against defects or errors in technology, products, or services\u00a0 provided under the contract?"
+ },
+ {
+  "category": "Insurance",
+  "detail": "Is there a requirement for insurance that must be maintained by one party for the benefit of the counterparty?"
+ },
+ {
+  "category": "Covenant Not To Sue",
+  "detail": "Is a party restricted from contesting the validity of the counterparty\u2019s ownership of intellectual property or otherwise bringing a claim against the counterparty for matters unrelated to the contract?"
+ },
+ {
+  "category": "Third Party Beneficiary",
+  "detail": "Is there a non-contracting party who is a beneficiary to some or all of the clauses in the contract and therefore can enforce its rights against a contracting party?"
+ }
+]

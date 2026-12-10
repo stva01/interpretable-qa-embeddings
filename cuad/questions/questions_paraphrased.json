@@ -1,0 +1,175 @@
+{
+ "version": "paraphrase-v1",
+ "based_on": "cuad-v5/questions_v5.1.json (v5 wording for PT/Price/MinCommit, broad-A wording for Volume, other 37 carried)",
+ "note": "Experiment (a) paraphrase stability. All 41 'detail' fields reworded with the same meaning, the same YES/NO boundary and the same NO rules. The global_instruction and chunking_rule are byte-identical to questions_v5.1.json (only the question definitions change). Illustrative example phrases and placeholder tokens are retained where they define the boundary.",
+ "global_instruction": "For every YES, quote the clause WORD-FOR-WORD exactly as it appears in the contract. Do not paraphrase, shorten, or reword the quote. If you cannot find the exact words in the contract, answer NO.",
+ "chunking_rule": "Contracts over ~20,000 characters: split into ~20,000-char chunks at paragraph boundaries, answer all 41 questions per chunk, then OR-aggregate (YES if any chunk says YES; evidence from the chunk that said YES). Contracts under 20,000 chars: answer in one pass.",
+ "questions": [
+  {
+   "category": "Document Name",
+   "detail": "What the contract is called — its title or heading as written in the document."
+  },
+  {
+   "category": "Parties",
+   "detail": "The parties to the agreement — the people or companies that entered into it and signed it."
+  },
+  {
+   "category": "Agreement Date",
+   "detail": "When the contract was made. Say YES if the document gives a date for when it was entered into or signed — that covers a 'made as of' date and a date shown where the parties signed. Say NO if the date is blank, blacked out, or just a placeholder ('[●]', '____')."
+  },
+  {
+   "category": "Effective Date",
+   "detail": "When the contract takes effect. Say YES if the document states when it comes into force — a specific calendar date, or an event such as 'upon the Closing' or 'on the date of signature'. A blank, redacted, or placeholder date ('[●]', '____') is NO. A date in the signature block, or a 'made as of' date, belongs to the Agreement Date, not this one — do not count it unless the contract also says the agreement becomes effective on that date."
+  },
+  {
+   "category": "Expiration Date",
+   "detail": "When does the first term of the contract come to an end? Say YES if the document says anything about how long the term lasts: a set end date, a length of time ('ten years from the Effective Date'), a condition that ends it ('terminates when X happens', 'until terminated'), or a statement that the term has no fixed end, is perpetual, or is unlimited. Say NO only when the contract says nothing at all about its term or how long it runs."
+  },
+  {
+   "category": "Renewal Term",
+   "detail": "How long is the term when the contract renews after the first term ends? This covers renewals that happen on their own and renewals one side can trigger by giving advance notice."
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "detail": "How much advance warning must a party give to stop the contract from renewing?"
+  },
+  {
+   "category": "Governing Law",
+   "detail": "Under the law of which state or country is this contract to be read and interpreted?"
+  },
+  {
+   "category": "Most Favored Nation",
+   "detail": "Does the contract promise that if someone else is offered better terms for the same technology, goods, or services — licensing or selling them — then the buyer under this contract gets those better terms too?"
+  },
+  {
+   "category": "Non-Compete",
+   "detail": "Does the contract stop a party from competing with the other side, or from doing business in a particular place, field, or area of technology?"
+  },
+  {
+   "category": "Exclusivity",
+   "detail": "Does a party promise to deal only with the counterparty? That covers promising to buy all of its needs for certain technology, goods, or services from that one party; being barred from licensing or selling such technology, goods, or services to anyone else; or being barred from working or teaming up with other parties — whether while the contract runs, after it ends, or both."
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "detail": "Is a party barred from approaching or winning over the other side's customers or business partners, whether while the contract runs, after it ends, or both?"
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "detail": "Say YES only when a clause names a particular activity, party, product, or market that is explicitly ALLOWED even though the contract's Non-Compete, Exclusivity, or No-Solicit rule would otherwise forbid it — for example, \"X may keep selling Y\" or \"despite the restriction, Z may…\". The passage you quote as evidence must be the allowance itself, not the restriction. Say NO when: (a) the clause merely sets out the area the restriction covers (for instance, \"free to sell in any market that has no other exclusive distributor\" — that describes how far exclusivity reaches, it is not an exception to it); (b) the clause merely ends the entire restriction once something occurs (\"unless a generic is launched\", \"during a suspension period\"); (c) the clause merely provides a way to ask for permission (\"waivers shall not be unreasonably withheld\") without naming an allowed activity; (d) the contract contains no Non-Compete, Exclusivity, or No-Solicit restriction in the first place."
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "detail": "Does the contract bar a party from recruiting or employing the other side's staff or contractors, whether while the contract runs, after it ends, or both?"
+  },
+  {
+   "category": "Non-Disparagement",
+   "detail": "Does the contract require a party not to speak badly of or run down the other side?"
+  }
+,
+  {
+   "category": "Termination For Convenience",
+   "detail": "May a party end this contract for no reason at all — simply by giving notice and letting the waiting period run out?"
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "detail": "Does the contract give one party the first chance — a right of first refusal, first offer, or first negotiation — to buy, license, market, or distribute shares, technology, assets, products, or services?"
+  },
+  {
+   "category": "Change Of Control",
+   "detail": "If one party goes through a change of control — a merger, a sale of its shares, a transfer of all or nearly all of its assets or business, or an assignment imposed by law — does the other side gain a right to end the contract, or must it be asked for consent or given notice?"
+  },
+  {
+   "category": "Anti-Assignment",
+   "detail": "Must a party get the other's permission or give the other notice before handing the contract over to a third party? This concerns passing on the ENTIRE CONTRACT. If the clause only limits transferring a licence, say NO here — that belongs under Non-Transferable License."
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "detail": "Must one party hand over a share of the money it earns — revenue or profit — from any technology, goods, or services to the other side?"
+  },
+  {
+   "category": "Price Restrictions",
+   "detail": "Does the contract limit a party's power to put prices up or bring them down for the technology, goods, or services it supplies? Say YES only when a clause outright bans a price change ('may not change the price', 'shall not increase') or puts a ceiling on how far a price may move. Say NO when the clause merely names a price; caps charges by reference to what third parties pay; grants a free choice to fix or impose prices ('may establish maximum prices') — a free choice to set a price is not a limit on changing one, even if a highest or lowest price is mentioned; requires both sides to agree before a price changes; or only explains how prices are worked out or adjusted (cost-based or CPI formulas)."
+  },
+  {
+   "category": "Minimum Commitment",
+   "detail": "Does the contract require one party to buy, do, or supply at least some amount? Count every kind of floor — a lowest purchase quantity or sum, a lowest count of events, details, quotas, impressions, or deliverables, a lowest spend, a lowest headcount, or a lowest percentage. Watch for 'minimum', 'at least', or 'not less than' followed by a measurable figure. Say NO when the only floor is a financial ratio, an ownership or availability percentage, a lowest insurance cover limit, a shortest period for keeping data or records, a shortest retention or employment period, a shortest stretch of operating hours, or a lowest cash or liquidity requirement. Otherwise, say NO only if the contract states no floor of any kind."
+  },
+  {
+   "category": "Volume Restriction",
+   "detail": "Does the contract cap how much of a product or service a party may use, order, or supply? Count a firm ceiling on use, quantity, or activity — a highest number of hours, emails, appearances, orders, units, or the like. A rise in fees, or a need to seek permission, once use passes a threshold counts too. Say NO if no ceiling of any kind is stated."
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "detail": "Does intellectual property made by one party pass into the ownership of the other side, whether under the contract's terms or when a particular event happens?"
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "detail": "Does any clause give the parties joint or shared ownership of intellectual property?"
+  },
+  {
+   "category": "License Grant",
+   "detail": "Does the contract include a licence that one party grants to the other?"
+  },
+  {
+   "category": "Non-Transferable License",
+   "detail": "Does the contract restrict a party from passing the licence it receives on to a third party? This is about transferring the LICENCE itself — the right to use the intellectual property. It is DIFFERENT from Anti-Assignment, which concerns handing over the whole contract. If the clause only limits assigning the contract, say NO here."
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "detail": "Does the contract include a licence granted by the licensor's affiliates, or covering intellectual property belonging to the licensor's affiliates? The direction matters: the licence must come FROM the licensor's affiliates, with them granting rights to the licensee. If the licence runs the other way — TO the licensee's affiliates — say NO here; that is Affiliate License-Licensee."
+  }
+,
+  {
+   "category": "Affiliate License-Licensee",
+   "detail": "Does the contract include a licence granted to a licensee (including a sublicensor) and to that licensee's or sublicensor's affiliates? The direction matters: the licence must go TO the licensee's affiliates, with them receiving the rights. If the licence comes FROM the licensor's affiliates, say NO here; that is Affiliate License-Licensor."
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "detail": "Does the contract give one party an \"enterprise\", \"all you can eat\", or unlimited-use licence?"
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "detail": "Does the contract include a licence grant that cannot be taken back or that lasts forever?"
+  },
+  {
+   "category": "Source Code Escrow",
+   "detail": "Must one party place its source code with an independent third party holding it in escrow, to be handed to the other side if a specified event occurs (bankruptcy, insolvency, or similar)?"
+  },
+  {
+   "category": "Post-Termination Services",
+   "detail": "Does a party still owe anything once the contract has ended or expired — including keeping on supplying, providing services, or giving support after termination; wind-down or handover work carried out after termination, such as moving the servicing, administration, or manufacture of the thing itself to someone else; selling off leftover stock or honouring commitments made while the contract ran; a licence or right of use that lives on after termination or is turned into something else when the contract ends; a last-buy, buy-back, or option to purchase remaining stock; payment for services, support, or handover work carried out after termination; or record-keeping or audit rights that continue after termination? Say NO when the only duty after termination is giving back or destroying materials or copies (including returning IP materials); warranty work on its own; simply promising to cooperate or not get in the way, without doing any handover work; completing a quota or shortfall that arose while the contract ran; or merely paying sums owed for the time before termination — accrued amounts, tail-period payments, termination fees, repayments or refunds, or the survival of a duty to pay where no work is done after termination."
+  },
+  {
+   "category": "Audit Rights",
+   "detail": "May a party inspect the other side's books, records, or premises to check that the contract is being followed?"
+  },
+  {
+   "category": "Uncapped Liability",
+   "detail": "Is a party's liability left without any ceiling when it breaks an obligation in the contract? That includes a ceiling lifted for a particular kind of breach, such as infringing intellectual property or breaking a confidentiality duty."
+  },
+  {
+   "category": "Cap On Liability",
+   "detail": "Does the contract put a ceiling on liability when a party breaks an obligation? That includes a deadline for the other side to bring its claims and a highest sum it can recover."
+  },
+  {
+   "category": "Liquidated Damages",
+   "detail": "Does the contract provide for one side to receive liquidated damages if the other breaks it, or a fee when the contract is brought to an end (a termination fee)?"
+  },
+  {
+   "category": "Warranty Duration",
+   "detail": "How long does any warranty last that covers defects or errors in the technology, products, or services supplied under the contract?"
+  },
+  {
+   "category": "Insurance",
+   "detail": "Must one party keep insurance in place for the other side's benefit?"
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "detail": "Is a party barred from challenging the other side's ownership of intellectual property, or from bringing claims against the other side over matters that have nothing to do with the contract?"
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "detail": "Is there someone who is not a party to the contract but still gains from some or all of its terms and can enforce those rights against a contracting party? The outsider must be named as an intended or third-party beneficiary AND be able to enforce the contract itself. Say NO when: the clause refuses third-party rights (even if it makes an exception for indemnified persons or affiliates); the benefit is only indemnity cover for officers, affiliates, or shareholders; the clause only states that the agreement 'inures to the benefit of' successors or assigns; or the beneficiary is an affiliate, group company, successor, assign, or indemnified person of a party."
+  }
+ ]
+}

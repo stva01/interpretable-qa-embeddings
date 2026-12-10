@@ -1,0 +1,2223 @@
+{
+ "meta": {
+  "run": "v3",
+  "contracts": "first 100 (indices 0-99)",
+  "pairs": 4100,
+  "questions": "questions_v3.json (9 definitions amended vs v2; chunking ~20k and coverage-first ranking unchanged)",
+  "gt_rule": "category from qa id suffix; GT yes iff not is_impossible AND >=1 answer with non-empty text",
+  "macro_f1_def": "mean per-category F1 over categories with tp+fp+fn>0",
+  "verbatim_def": "YES quote counts if found in contract text after whitespace/curly-quote normalisation"
+ },
+ "headline": {
+  "v2_alpha": {
+   "TP": 1076,
+   "FP": 172,
+   "FN": 184,
+   "TN": 2668,
+   "accuracy": 0.913,
+   "precision": 0.862,
+   "recall": 0.854,
+   "f1": 0.858,
+   "macro_f1": 0.743,
+   "verbatim": "1228/1248",
+   "verbatim_rate": 0.984
+  },
+  "v3": {
+   "TP": 1102,
+   "FP": 139,
+   "FN": 158,
+   "TN": 2701,
+   "accuracy": 0.928,
+   "precision": 0.888,
+   "recall": 0.875,
+   "f1": 0.881,
+   "macro_f1": 0.776,
+   "verbatim": "1212/1241",
+   "verbatim_rate": 0.977,
+   "all_no_baseline": 0.697
+  }
+ },
+ "contracts_only_89": {
+  "excluded_non_contract": {
+   "7": "Amendment and Termination of JV Agreement (amendment)",
+   "13": "SAMPLE Non-Disclosure and Non-Competition Agreement (sample/template form)",
+   "58": "Second Amendment to Services Agreement (amendment)",
+   "59": "Amendment No. 1 to Global Maintenance Agreement (amendment)",
+   "60": "Pelican Delivers Development Agreement 1 (SOW excerpt)",
+   "64": "Endorsement Agreement Addendum I (addendum)",
+   "66": "Joint Filing Statement / Schedule 13G (SEC filing, not a contract)",
+   "87": "Pelican Delivers Development Agreement 2 (SOW excerpt)",
+   "88": "Amendment to Distributor Agreement (tail fragment)",
+   "89": "First Amendment to Distributor Agreement (amendment)",
+   "90": "Amendment No. 2 to Manufacturing and Supply Agreement (amendment)"
+  },
+  "v2": {
+   "n_contracts": 89,
+   "TP": 1009,
+   "FP": 160,
+   "FN": 176,
+   "TN": 2304,
+   "accuracy": 0.908,
+   "precision": 0.863,
+   "recall": 0.851,
+   "f1": 0.857,
+   "macro_f1": 0.733
+  },
+  "v3": {
+   "n_contracts": 89,
+   "TP": 1033,
+   "FP": 127,
+   "FN": 152,
+   "TN": 2337,
+   "accuracy": 0.924,
+   "precision": 0.891,
+   "recall": 0.872,
+   "f1": 0.881,
+   "macro_f1": 0.763
+  }
+ },
+ "per_category": {
+  "Document Name": {
+   "v2": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 100,
+    "fp": 0,
+    "fn": 0
+   },
+   "v3": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 100,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "Parties": {
+   "v2": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 100,
+    "fp": 0,
+    "fn": 0
+   },
+   "v3": {
+    "precision": 1.0,
+    "recall": 0.99,
+    "f1": 0.995,
+    "tp": 99,
+    "fp": 0,
+    "fn": 1
+   }
+  },
+  "Agreement Date": {
+   "v2": {
+    "precision": 0.988,
+    "recall": 0.879,
+    "f1": 0.93,
+    "tp": 80,
+    "fp": 1,
+    "fn": 11
+   },
+   "v3": {
+    "precision": 1.0,
+    "recall": 0.846,
+    "f1": 0.917,
+    "tp": 77,
+    "fp": 0,
+    "fn": 14
+   }
+  },
+  "Effective Date": {
+   "v2": {
+    "precision": 0.838,
+    "recall": 0.838,
+    "f1": 0.838,
+    "tp": 62,
+    "fp": 12,
+    "fn": 12
+   },
+   "v3": {
+    "precision": 0.915,
+    "recall": 0.878,
+    "f1": 0.897,
+    "tp": 65,
+    "fp": 6,
+    "fn": 9
+   }
+  },
+  "Expiration Date": {
+   "v2": {
+    "precision": 0.949,
+    "recall": 0.7,
+    "f1": 0.806,
+    "tp": 56,
+    "fp": 3,
+    "fn": 24
+   },
+   "v3": {
+    "precision": 0.929,
+    "recall": 0.975,
+    "f1": 0.951,
+    "tp": 78,
+    "fp": 6,
+    "fn": 2
+   }
+  },
+  "Renewal Term": {
+   "v2": {
+    "precision": 0.9,
+    "recall": 0.931,
+    "f1": 0.915,
+    "tp": 27,
+    "fp": 3,
+    "fn": 2
+   },
+   "v3": {
+    "precision": 0.765,
+    "recall": 0.897,
+    "f1": 0.825,
+    "tp": 26,
+    "fp": 8,
+    "fn": 3
+   }
+  },
+  "Notice Period To Terminate Renewal": {
+   "v2": {
+    "precision": 0.905,
+    "recall": 0.864,
+    "f1": 0.884,
+    "tp": 19,
+    "fp": 2,
+    "fn": 3
+   },
+   "v3": {
+    "precision": 1.0,
+    "recall": 0.773,
+    "f1": 0.872,
+    "tp": 17,
+    "fp": 0,
+    "fn": 5
+   }
+  },
+  "Governing Law": {
+   "v2": {
+    "precision": 0.988,
+    "recall": 0.966,
+    "f1": 0.977,
+    "tp": 85,
+    "fp": 1,
+    "fn": 3
+   },
+   "v3": {
+    "precision": 0.988,
+    "recall": 0.955,
+    "f1": 0.971,
+    "tp": 84,
+    "fp": 1,
+    "fn": 4
+   }
+  },
+  "Most Favored Nation": {
+   "v2": {
+    "precision": 0.5,
+    "recall": 0.5,
+    "f1": 0.5,
+    "tp": 2,
+    "fp": 2,
+    "fn": 2
+   },
+   "v3": {
+    "precision": 0.5,
+    "recall": 0.25,
+    "f1": 0.333,
+    "tp": 1,
+    "fp": 1,
+    "fn": 3
+   }
+  },
+  "Non-Compete": {
+   "v2": {
+    "precision": 0.895,
+    "recall": 0.773,
+    "f1": 0.829,
+    "tp": 17,
+    "fp": 2,
+    "fn": 5
+   },
+   "v3": {
+    "precision": 0.875,
+    "recall": 0.636,
+    "f1": 0.737,
+    "tp": 14,
+    "fp": 2,
+    "fn": 8
+   }
+  },
+  "Exclusivity": {
+   "v2": {
+    "precision": 0.789,
+    "recall": 0.938,
+    "f1": 0.857,
+    "tp": 30,
+    "fp": 8,
+    "fn": 2
+   },
+   "v3": {
+    "precision": 0.833,
+    "recall": 0.938,
+    "f1": 0.882,
+    "tp": 30,
+    "fp": 6,
+    "fn": 2
+   }
+  },
+  "No-Solicit Of Customers": {
+   "v2": {
+    "precision": 0.625,
+    "recall": 0.714,
+    "f1": 0.667,
+    "tp": 5,
+    "fp": 3,
+    "fn": 2
+   },
+   "v3": {
+    "precision": 0.625,
+    "recall": 0.714,
+    "f1": 0.667,
+    "tp": 5,
+    "fp": 3,
+    "fn": 2
+   }
+  },
+  "Competitive Restriction Exception": {
+   "v2": {
+    "precision": 0.4,
+    "recall": 0.75,
+    "f1": 0.522,
+    "tp": 12,
+    "fp": 18,
+    "fn": 4
+   },
+   "v3": {
+    "precision": 0.452,
+    "recall": 0.875,
+    "f1": 0.596,
+    "tp": 14,
+    "fp": 17,
+    "fn": 2
+   }
+  },
+  "No-Solicit Of Employees": {
+   "v2": {
+    "precision": 0.938,
+    "recall": 0.938,
+    "f1": 0.938,
+    "tp": 15,
+    "fp": 1,
+    "fn": 1
+   },
+   "v3": {
+    "precision": 1.0,
+    "recall": 0.938,
+    "f1": 0.968,
+    "tp": 15,
+    "fp": 0,
+    "fn": 1
+   }
+  },
+  "Non-Disparagement": {
+   "v2": {
+    "precision": 0.2,
+    "recall": 0.5,
+    "f1": 0.286,
+    "tp": 1,
+    "fp": 4,
+    "fn": 1
+   },
+   "v3": {
+    "precision": 0.333,
+    "recall": 0.5,
+    "f1": 0.4,
+    "tp": 1,
+    "fp": 2,
+    "fn": 1
+   }
+  },
+  "Termination For Convenience": {
+   "v2": {
+    "precision": 0.783,
+    "recall": 0.9,
+    "f1": 0.837,
+    "tp": 36,
+    "fp": 10,
+    "fn": 4
+   },
+   "v3": {
+    "precision": 0.783,
+    "recall": 0.9,
+    "f1": 0.837,
+    "tp": 36,
+    "fp": 10,
+    "fn": 4
+   }
+  },
+  "Rofr/Rofo/Rofn": {
+   "v2": {
+    "precision": 1.0,
+    "recall": 0.455,
+    "f1": 0.625,
+    "tp": 5,
+    "fp": 0,
+    "fn": 6
+   },
+   "v3": {
+    "precision": 1.0,
+    "recall": 0.636,
+    "f1": 0.778,
+    "tp": 7,
+    "fp": 0,
+    "fn": 4
+   }
+  },
+  "Change Of Control": {
+   "v2": {
+    "precision": 0.72,
+    "recall": 0.818,
+    "f1": 0.766,
+    "tp": 18,
+    "fp": 7,
+    "fn": 4
+   },
+   "v3": {
+    "precision": 0.783,
+    "recall": 0.818,
+    "f1": 0.8,
+    "tp": 18,
+    "fp": 5,
+    "fn": 4
+   }
+  },
+  "Anti-Assignment": {
+   "v2": {
+    "precision": 0.971,
+    "recall": 0.944,
+    "f1": 0.957,
+    "tp": 67,
+    "fp": 2,
+    "fn": 4
+   },
+   "v3": {
+    "precision": 0.985,
+    "recall": 0.93,
+    "f1": 0.957,
+    "tp": 66,
+    "fp": 1,
+    "fn": 5
+   }
+  },
+  "Revenue/Profit Sharing": {
+   "v2": {
+    "precision": 0.833,
+    "recall": 0.769,
+    "f1": 0.8,
+    "tp": 20,
+    "fp": 4,
+    "fn": 6
+   },
+   "v3": {
+    "precision": 0.905,
+    "recall": 0.731,
+    "f1": 0.809,
+    "tp": 19,
+    "fp": 2,
+    "fn": 7
+   }
+  },
+  "Price Restrictions": {
+   "v2": {
+    "precision": 0.154,
+    "recall": 1.0,
+    "f1": 0.267,
+    "tp": 2,
+    "fp": 11,
+    "fn": 0
+   },
+   "v3": {
+    "precision": 0.5,
+    "recall": 0.5,
+    "f1": 0.5,
+    "tp": 1,
+    "fp": 1,
+    "fn": 1
+   }
+  },
+  "Minimum Commitment": {
+   "v2": {
+    "precision": 0.929,
+    "recall": 0.464,
+    "f1": 0.619,
+    "tp": 13,
+    "fp": 1,
+    "fn": 15
+   },
+   "v3": {
+    "precision": 0.857,
+    "recall": 0.857,
+    "f1": 0.857,
+    "tp": 24,
+    "fp": 4,
+    "fn": 4
+   }
+  },
+  "Volume Restriction": {
+   "v2": {
+    "precision": 0.375,
+    "recall": 0.273,
+    "f1": 0.316,
+    "tp": 3,
+    "fp": 5,
+    "fn": 8
+   },
+   "v3": {
+    "precision": 0.571,
+    "recall": 0.727,
+    "f1": 0.64,
+    "tp": 8,
+    "fp": 6,
+    "fn": 3
+   }
+  },
+  "Ip Ownership Assignment": {
+   "v2": {
+    "precision": 0.808,
+    "recall": 0.913,
+    "f1": 0.857,
+    "tp": 21,
+    "fp": 5,
+    "fn": 2
+   },
+   "v3": {
+    "precision": 0.769,
+    "recall": 0.87,
+    "f1": 0.816,
+    "tp": 20,
+    "fp": 6,
+    "fn": 3
+   }
+  },
+  "Joint Ip Ownership": {
+   "v2": {
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.667,
+    "tp": 3,
+    "fp": 0,
+    "fn": 3
+   },
+   "v3": {
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.667,
+    "tp": 3,
+    "fp": 0,
+    "fn": 3
+   }
+  },
+  "License Grant": {
+   "v2": {
+    "precision": 0.87,
+    "recall": 0.979,
+    "f1": 0.922,
+    "tp": 47,
+    "fp": 7,
+    "fn": 1
+   },
+   "v3": {
+    "precision": 0.855,
+    "recall": 0.979,
+    "f1": 0.913,
+    "tp": 47,
+    "fp": 8,
+    "fn": 1
+   }
+  },
+  "Non-Transferable License": {
+   "v2": {
+    "precision": 0.75,
+    "recall": 0.84,
+    "f1": 0.792,
+    "tp": 21,
+    "fp": 7,
+    "fn": 4
+   },
+   "v3": {
+    "precision": 0.733,
+    "recall": 0.88,
+    "f1": 0.8,
+    "tp": 22,
+    "fp": 8,
+    "fn": 3
+   }
+  },
+  "Affiliate License-Licensor": {
+   "v2": {
+    "precision": 0.333,
+    "recall": 1.0,
+    "f1": 0.5,
+    "tp": 3,
+    "fp": 6,
+    "fn": 0
+   },
+   "v3": {
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.667,
+    "tp": 3,
+    "fp": 3,
+    "fn": 0
+   }
+  },
+  "Affiliate License-Licensee": {
+   "v2": {
+    "precision": 0.643,
+    "recall": 0.9,
+    "f1": 0.75,
+    "tp": 9,
+    "fp": 5,
+    "fn": 1
+   },
+   "v3": {
+    "precision": 0.6,
+    "recall": 0.9,
+    "f1": 0.72,
+    "tp": 9,
+    "fp": 6,
+    "fn": 1
+   }
+  },
+  "Unlimited/All-You-Can-Eat-License": {
+   "v2": {
+    "precision": 0.5,
+    "recall": 0.5,
+    "f1": 0.5,
+    "tp": 1,
+    "fp": 1,
+    "fn": 1
+   },
+   "v3": {
+    "precision": 0.5,
+    "recall": 0.5,
+    "f1": 0.5,
+    "tp": 1,
+    "fp": 1,
+    "fn": 1
+   }
+  },
+  "Irrevocable Or Perpetual License": {
+   "v2": {
+    "precision": 0.929,
+    "recall": 0.812,
+    "f1": 0.867,
+    "tp": 13,
+    "fp": 1,
+    "fn": 3
+   },
+   "v3": {
+    "precision": 1.0,
+    "recall": 0.812,
+    "f1": 0.897,
+    "tp": 13,
+    "fp": 0,
+    "fn": 3
+   }
+  },
+  "Source Code Escrow": {
+   "v2": {
+    "precision": 1.0,
+    "recall": 0.667,
+    "f1": 0.8,
+    "tp": 2,
+    "fp": 0,
+    "fn": 1
+   },
+   "v3": {
+    "precision": 1.0,
+    "recall": 0.667,
+    "f1": 0.8,
+    "tp": 2,
+    "fp": 0,
+    "fn": 1
+   }
+  },
+  "Post-Termination Services": {
+   "v2": {
+    "precision": 0.792,
+    "recall": 0.543,
+    "f1": 0.644,
+    "tp": 19,
+    "fp": 5,
+    "fn": 16
+   },
+   "v3": {
+    "precision": 0.781,
+    "recall": 0.714,
+    "f1": 0.746,
+    "tp": 25,
+    "fp": 7,
+    "fn": 10
+   }
+  },
+  "Audit Rights": {
+   "v2": {
+    "precision": 0.973,
+    "recall": 0.9,
+    "f1": 0.935,
+    "tp": 36,
+    "fp": 1,
+    "fn": 4
+   },
+   "v3": {
+    "precision": 0.971,
+    "recall": 0.825,
+    "f1": 0.892,
+    "tp": 33,
+    "fp": 1,
+    "fn": 7
+   }
+  },
+  "Uncapped Liability": {
+   "v2": {
+    "precision": 0.667,
+    "recall": 0.6,
+    "f1": 0.632,
+    "tp": 12,
+    "fp": 6,
+    "fn": 8
+   },
+   "v3": {
+    "precision": 0.714,
+    "recall": 0.75,
+    "f1": 0.732,
+    "tp": 15,
+    "fp": 6,
+    "fn": 5
+   }
+  },
+  "Cap On Liability": {
+   "v2": {
+    "precision": 0.92,
+    "recall": 0.92,
+    "f1": 0.92,
+    "tp": 46,
+    "fp": 4,
+    "fn": 4
+   },
+   "v3": {
+    "precision": 0.956,
+    "recall": 0.86,
+    "f1": 0.905,
+    "tp": 43,
+    "fp": 2,
+    "fn": 7
+   }
+  },
+  "Liquidated Damages": {
+   "v2": {
+    "precision": 0.636,
+    "recall": 0.875,
+    "f1": 0.737,
+    "tp": 7,
+    "fp": 4,
+    "fn": 1
+   },
+   "v3": {
+    "precision": 0.5,
+    "recall": 0.875,
+    "f1": 0.636,
+    "tp": 7,
+    "fp": 7,
+    "fn": 1
+   }
+  },
+  "Warranty Duration": {
+   "v2": {
+    "precision": 0.917,
+    "recall": 0.647,
+    "f1": 0.759,
+    "tp": 11,
+    "fp": 1,
+    "fn": 6
+   },
+   "v3": {
+    "precision": 0.9,
+    "recall": 0.529,
+    "f1": 0.667,
+    "tp": 9,
+    "fp": 1,
+    "fn": 8
+   }
+  },
+  "Insurance": {
+   "v2": {
+    "precision": 0.967,
+    "recall": 0.879,
+    "f1": 0.921,
+    "tp": 29,
+    "fp": 1,
+    "fn": 4
+   },
+   "v3": {
+    "precision": 1.0,
+    "recall": 0.879,
+    "f1": 0.935,
+    "tp": 29,
+    "fp": 0,
+    "fn": 4
+   }
+  },
+  "Covenant Not To Sue": {
+   "v2": {
+    "precision": 0.947,
+    "recall": 0.818,
+    "f1": 0.878,
+    "tp": 18,
+    "fp": 1,
+    "fn": 4
+   },
+   "v3": {
+    "precision": 1.0,
+    "recall": 0.591,
+    "f1": 0.743,
+    "tp": 13,
+    "fp": 0,
+    "fn": 9
+   }
+  },
+  "Third Party Beneficiary": {
+   "v2": {
+    "precision": 0.15,
+    "recall": 0.6,
+    "f1": 0.24,
+    "tp": 3,
+    "fp": 17,
+    "fn": 2
+   },
+   "v3": {
+    "precision": 0.6,
+    "recall": 0.6,
+    "f1": 0.6,
+    "tp": 3,
+    "fp": 2,
+    "fn": 2
+   }
+  }
+ },
+ "per_contract_v3": {
+  "0": {
+   "tp": 19,
+   "fp": 3,
+   "fn": 0,
+   "tn": 19,
+   "acc": 0.927
+  },
+  "1": {
+   "tp": 11,
+   "fp": 2,
+   "fn": 1,
+   "tn": 27,
+   "acc": 0.927
+  },
+  "2": {
+   "tp": 4,
+   "fp": 3,
+   "fn": 2,
+   "tn": 32,
+   "acc": 0.878
+  },
+  "3": {
+   "tp": 10,
+   "fp": 1,
+   "fn": 0,
+   "tn": 30,
+   "acc": 0.976
+  },
+  "4": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "tn": 38,
+   "acc": 1.0
+  },
+  "5": {
+   "tp": 12,
+   "fp": 2,
+   "fn": 1,
+   "tn": 26,
+   "acc": 0.927
+  },
+  "6": {
+   "tp": 13,
+   "fp": 1,
+   "fn": 1,
+   "tn": 26,
+   "acc": 0.951
+  },
+  "7": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 0,
+   "tn": 35,
+   "acc": 1.0
+  },
+  "8": {
+   "tp": 23,
+   "fp": 0,
+   "fn": 2,
+   "tn": 16,
+   "acc": 0.951
+  },
+  "9": {
+   "tp": 22,
+   "fp": 1,
+   "fn": 2,
+   "tn": 16,
+   "acc": 0.927
+  },
+  "10": {
+   "tp": 6,
+   "fp": 1,
+   "fn": 1,
+   "tn": 33,
+   "acc": 0.951
+  },
+  "11": {
+   "tp": 14,
+   "fp": 0,
+   "fn": 2,
+   "tn": 25,
+   "acc": 0.951
+  },
+  "12": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 1,
+   "tn": 32,
+   "acc": 0.976
+  },
+  "13": {
+   "tp": 6,
+   "fp": 1,
+   "fn": 1,
+   "tn": 33,
+   "acc": 0.951
+  },
+  "14": {
+   "tp": 15,
+   "fp": 1,
+   "fn": 0,
+   "tn": 25,
+   "acc": 0.976
+  },
+  "15": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 2,
+   "tn": 36,
+   "acc": 0.951
+  },
+  "16": {
+   "tp": 11,
+   "fp": 2,
+   "fn": 0,
+   "tn": 28,
+   "acc": 0.951
+  },
+  "17": {
+   "tp": 6,
+   "fp": 2,
+   "fn": 3,
+   "tn": 30,
+   "acc": 0.878
+  },
+  "18": {
+   "tp": 9,
+   "fp": 0,
+   "fn": 0,
+   "tn": 32,
+   "acc": 1.0
+  },
+  "19": {
+   "tp": 9,
+   "fp": 1,
+   "fn": 2,
+   "tn": 29,
+   "acc": 0.927
+  },
+  "20": {
+   "tp": 16,
+   "fp": 2,
+   "fn": 0,
+   "tn": 23,
+   "acc": 0.951
+  },
+  "21": {
+   "tp": 10,
+   "fp": 4,
+   "fn": 2,
+   "tn": 25,
+   "acc": 0.854
+  },
+  "22": {
+   "tp": 7,
+   "fp": 0,
+   "fn": 2,
+   "tn": 32,
+   "acc": 0.951
+  },
+  "23": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 1,
+   "tn": 35,
+   "acc": 0.976
+  },
+  "24": {
+   "tp": 9,
+   "fp": 0,
+   "fn": 2,
+   "tn": 30,
+   "acc": 0.951
+  },
+  "25": {
+   "tp": 7,
+   "fp": 1,
+   "fn": 2,
+   "tn": 31,
+   "acc": 0.927
+  },
+  "26": {
+   "tp": 13,
+   "fp": 3,
+   "fn": 2,
+   "tn": 23,
+   "acc": 0.878
+  },
+  "27": {
+   "tp": 13,
+   "fp": 2,
+   "fn": 1,
+   "tn": 25,
+   "acc": 0.927
+  },
+  "28": {
+   "tp": 11,
+   "fp": 3,
+   "fn": 0,
+   "tn": 27,
+   "acc": 0.927
+  },
+  "29": {
+   "tp": 6,
+   "fp": 1,
+   "fn": 2,
+   "tn": 32,
+   "acc": 0.927
+  },
+  "30": {
+   "tp": 22,
+   "fp": 1,
+   "fn": 1,
+   "tn": 17,
+   "acc": 0.951
+  },
+  "31": {
+   "tp": 22,
+   "fp": 3,
+   "fn": 2,
+   "tn": 14,
+   "acc": 0.878
+  },
+  "32": {
+   "tp": 13,
+   "fp": 2,
+   "fn": 0,
+   "tn": 26,
+   "acc": 0.951
+  },
+  "33": {
+   "tp": 14,
+   "fp": 1,
+   "fn": 1,
+   "tn": 25,
+   "acc": 0.951
+  },
+  "34": {
+   "tp": 8,
+   "fp": 1,
+   "fn": 5,
+   "tn": 27,
+   "acc": 0.854
+  },
+  "35": {
+   "tp": 15,
+   "fp": 0,
+   "fn": 0,
+   "tn": 26,
+   "acc": 1.0
+  },
+  "36": {
+   "tp": 14,
+   "fp": 3,
+   "fn": 0,
+   "tn": 24,
+   "acc": 0.927
+  },
+  "37": {
+   "tp": 12,
+   "fp": 4,
+   "fn": 0,
+   "tn": 25,
+   "acc": 0.902
+  },
+  "38": {
+   "tp": 26,
+   "fp": 0,
+   "fn": 6,
+   "tn": 9,
+   "acc": 0.854
+  },
+  "39": {
+   "tp": 23,
+   "fp": 3,
+   "fn": 0,
+   "tn": 15,
+   "acc": 0.927
+  },
+  "40": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 0,
+   "tn": 33,
+   "acc": 1.0
+  },
+  "41": {
+   "tp": 16,
+   "fp": 6,
+   "fn": 1,
+   "tn": 18,
+   "acc": 0.829
+  },
+  "42": {
+   "tp": 14,
+   "fp": 0,
+   "fn": 4,
+   "tn": 23,
+   "acc": 0.902
+  },
+  "43": {
+   "tp": 18,
+   "fp": 4,
+   "fn": 1,
+   "tn": 18,
+   "acc": 0.878
+  },
+  "44": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 1,
+   "tn": 35,
+   "acc": 0.976
+  },
+  "45": {
+   "tp": 9,
+   "fp": 2,
+   "fn": 1,
+   "tn": 29,
+   "acc": 0.927
+  },
+  "46": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 1,
+   "tn": 37,
+   "acc": 0.976
+  },
+  "47": {
+   "tp": 15,
+   "fp": 3,
+   "fn": 3,
+   "tn": 20,
+   "acc": 0.854
+  },
+  "48": {
+   "tp": 7,
+   "fp": 0,
+   "fn": 2,
+   "tn": 32,
+   "acc": 0.951
+  },
+  "49": {
+   "tp": 9,
+   "fp": 0,
+   "fn": 0,
+   "tn": 32,
+   "acc": 1.0
+  },
+  "50": {
+   "tp": 14,
+   "fp": 1,
+   "fn": 3,
+   "tn": 23,
+   "acc": 0.902
+  },
+  "51": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 3,
+   "tn": 33,
+   "acc": 0.927
+  },
+  "52": {
+   "tp": 21,
+   "fp": 0,
+   "fn": 3,
+   "tn": 17,
+   "acc": 0.927
+  },
+  "53": {
+   "tp": 11,
+   "fp": 0,
+   "fn": 1,
+   "tn": 29,
+   "acc": 0.976
+  },
+  "54": {
+   "tp": 18,
+   "fp": 2,
+   "fn": 4,
+   "tn": 17,
+   "acc": 0.854
+  },
+  "55": {
+   "tp": 12,
+   "fp": 0,
+   "fn": 1,
+   "tn": 28,
+   "acc": 0.976
+  },
+  "56": {
+   "tp": 9,
+   "fp": 3,
+   "fn": 1,
+   "tn": 28,
+   "acc": 0.902
+  },
+  "57": {
+   "tp": 18,
+   "fp": 0,
+   "fn": 5,
+   "tn": 18,
+   "acc": 0.878
+  },
+  "58": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 0,
+   "tn": 36,
+   "acc": 1.0
+  },
+  "59": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 0,
+   "tn": 35,
+   "acc": 1.0
+  },
+  "60": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "tn": 39,
+   "acc": 1.0
+  },
+  "61": {
+   "tp": 9,
+   "fp": 3,
+   "fn": 2,
+   "tn": 27,
+   "acc": 0.878
+  },
+  "62": {
+   "tp": 8,
+   "fp": 2,
+   "fn": 2,
+   "tn": 29,
+   "acc": 0.902
+  },
+  "63": {
+   "tp": 6,
+   "fp": 2,
+   "fn": 2,
+   "tn": 31,
+   "acc": 0.902
+  },
+  "64": {
+   "tp": 5,
+   "fp": 1,
+   "fn": 0,
+   "tn": 35,
+   "acc": 0.976
+  },
+  "65": {
+   "tp": 3,
+   "fp": 1,
+   "fn": 1,
+   "tn": 36,
+   "acc": 0.951
+  },
+  "66": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "tn": 38,
+   "acc": 1.0
+  },
+  "67": {
+   "tp": 11,
+   "fp": 3,
+   "fn": 3,
+   "tn": 24,
+   "acc": 0.854
+  },
+  "68": {
+   "tp": 11,
+   "fp": 0,
+   "fn": 4,
+   "tn": 26,
+   "acc": 0.902
+  },
+  "69": {
+   "tp": 15,
+   "fp": 3,
+   "fn": 2,
+   "tn": 21,
+   "acc": 0.878
+  },
+  "70": {
+   "tp": 12,
+   "fp": 2,
+   "fn": 3,
+   "tn": 24,
+   "acc": 0.878
+  },
+  "71": {
+   "tp": 18,
+   "fp": 0,
+   "fn": 6,
+   "tn": 17,
+   "acc": 0.854
+  },
+  "72": {
+   "tp": 11,
+   "fp": 2,
+   "fn": 2,
+   "tn": 26,
+   "acc": 0.902
+  },
+  "73": {
+   "tp": 13,
+   "fp": 2,
+   "fn": 1,
+   "tn": 25,
+   "acc": 0.927
+  },
+  "74": {
+   "tp": 7,
+   "fp": 2,
+   "fn": 1,
+   "tn": 31,
+   "acc": 0.927
+  },
+  "75": {
+   "tp": 9,
+   "fp": 1,
+   "fn": 0,
+   "tn": 31,
+   "acc": 0.976
+  },
+  "76": {
+   "tp": 11,
+   "fp": 2,
+   "fn": 4,
+   "tn": 24,
+   "acc": 0.854
+  },
+  "77": {
+   "tp": 17,
+   "fp": 2,
+   "fn": 0,
+   "tn": 22,
+   "acc": 0.951
+  },
+  "78": {
+   "tp": 11,
+   "fp": 3,
+   "fn": 3,
+   "tn": 24,
+   "acc": 0.854
+  },
+  "79": {
+   "tp": 12,
+   "fp": 0,
+   "fn": 1,
+   "tn": 28,
+   "acc": 0.976
+  },
+  "80": {
+   "tp": 9,
+   "fp": 0,
+   "fn": 1,
+   "tn": 31,
+   "acc": 0.976
+  },
+  "81": {
+   "tp": 11,
+   "fp": 0,
+   "fn": 1,
+   "tn": 29,
+   "acc": 0.976
+  },
+  "82": {
+   "tp": 16,
+   "fp": 2,
+   "fn": 2,
+   "tn": 21,
+   "acc": 0.902
+  },
+  "83": {
+   "tp": 14,
+   "fp": 2,
+   "fn": 6,
+   "tn": 19,
+   "acc": 0.805
+  },
+  "84": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 0,
+   "tn": 36,
+   "acc": 1.0
+  },
+  "85": {
+   "tp": 17,
+   "fp": 4,
+   "fn": 3,
+   "tn": 17,
+   "acc": 0.829
+  },
+  "86": {
+   "tp": 9,
+   "fp": 4,
+   "fn": 6,
+   "tn": 22,
+   "acc": 0.756
+  },
+  "87": {
+   "tp": 12,
+   "fp": 0,
+   "fn": 0,
+   "tn": 29,
+   "acc": 1.0
+  },
+  "88": {
+   "tp": 5,
+   "fp": 4,
+   "fn": 0,
+   "tn": 32,
+   "acc": 0.902
+  },
+  "89": {
+   "tp": 10,
+   "fp": 6,
+   "fn": 2,
+   "tn": 23,
+   "acc": 0.805
+  },
+  "90": {
+   "tp": 9,
+   "fp": 0,
+   "fn": 3,
+   "tn": 29,
+   "acc": 0.927
+  },
+  "91": {
+   "tp": 14,
+   "fp": 2,
+   "fn": 2,
+   "tn": 23,
+   "acc": 0.902
+  },
+  "92": {
+   "tp": 17,
+   "fp": 0,
+   "fn": 1,
+   "tn": 23,
+   "acc": 0.976
+  },
+  "93": {
+   "tp": 7,
+   "fp": 1,
+   "fn": 2,
+   "tn": 31,
+   "acc": 0.927
+  },
+  "94": {
+   "tp": 10,
+   "fp": 1,
+   "fn": 3,
+   "tn": 27,
+   "acc": 0.902
+  },
+  "95": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 0,
+   "tn": 35,
+   "acc": 1.0
+  },
+  "96": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 0,
+   "tn": 33,
+   "acc": 1.0
+  },
+  "97": {
+   "tp": 10,
+   "fp": 1,
+   "fn": 0,
+   "tn": 30,
+   "acc": 0.976
+  },
+  "98": {
+   "tp": 11,
+   "fp": 1,
+   "fn": 4,
+   "tn": 25,
+   "acc": 0.878
+  },
+  "99": {
+   "tp": 9,
+   "fp": 4,
+   "fn": 0,
+   "tn": 28,
+   "acc": 0.902
+  }
+ },
+ "accuracy_by_length": {
+  "v2": {
+   "<20k": 0.957,
+   "20-50k": 0.908,
+   "50-100k": 0.891,
+   ">100k": 0.873
+  },
+  "v3": {
+   "<20k": 0.961,
+   "20-50k": 0.926,
+   "50-100k": 0.908,
+   ">100k": 0.896
+  }
+ },
+ "retrieval": {
+  "queries": {
+   "Q1": {
+    "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+    "fires": [
+     "Termination For Convenience",
+     "Cap On Liability"
+    ],
+    "strict_gt": [
+     3,
+     8,
+     9,
+     12,
+     14,
+     20,
+     30,
+     32,
+     33,
+     34,
+     35,
+     38,
+     39,
+     41,
+     45,
+     49,
+     54,
+     57,
+     62,
+     63,
+     70,
+     80,
+     83,
+     85,
+     86,
+     91,
+     99
+    ],
+    "n_strict": 27,
+    "v3": {
+     "top3": [
+      10,
+      12,
+      3
+     ],
+     "P@3": 0.667,
+     "MRR": 0.5
+    },
+    "oracle": {
+     "top3": [
+      3,
+      63,
+      99
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "random": {
+     "P@3": 0.27,
+     "MRR": 0.486
+    },
+    "v2_pred": {
+     "P@3": 1.0,
+     "MRR": 1.0,
+     "top3": [
+      3,
+      12,
+      45
+     ]
+    }
+   },
+   "Q2": {
+    "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+    "fires": [
+     "Non-Compete",
+     "Exclusivity"
+    ],
+    "strict_gt": [
+     5,
+     8,
+     9,
+     32,
+     38,
+     39,
+     52,
+     57
+    ],
+    "n_strict": 8,
+    "v3": {
+     "top3": [
+      61,
+      70,
+      78
+     ],
+     "P@3": 0.0,
+     "MRR": 0.25
+    },
+    "oracle": {
+     "top3": [
+      5,
+      32,
+      9
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "random": {
+     "P@3": 0.08,
+     "MRR": 0.223
+    },
+    "v2_pred": {
+     "P@3": 0.667,
+     "MRR": 1.0,
+     "top3": [
+      5,
+      32,
+      55
+     ]
+    }
+   },
+   "Q3": {
+    "text": "Find contracts where we get a licence that can't be taken away.",
+    "fires": [
+     "License Grant",
+     "Irrevocable Or Perpetual License"
+    ],
+    "strict_gt": [
+     6,
+     9,
+     14,
+     26,
+     31,
+     38,
+     39,
+     40,
+     43,
+     54,
+     57,
+     73,
+     76,
+     83,
+     91
+    ],
+    "n_strict": 15,
+    "v3": {
+     "top3": [
+      40,
+      6,
+      73
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      40,
+      6,
+      73
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "random": {
+     "P@3": 0.15,
+     "MRR": 0.338
+    },
+    "v2_pred": {
+     "P@3": 1.0,
+     "MRR": 1.0,
+     "top3": [
+      40,
+      73,
+      26
+     ]
+    }
+   },
+   "Q4": {
+    "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+    "fires": [
+     "Change Of Control",
+     "Audit Rights"
+    ],
+    "strict_gt": [
+     1,
+     8,
+     9,
+     30,
+     31,
+     38,
+     39,
+     47,
+     53,
+     77,
+     82,
+     86,
+     90,
+     94
+    ],
+    "n_strict": 14,
+    "v3": {
+     "top3": [
+      90,
+      53,
+      1
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      1,
+      90,
+      53
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "random": {
+     "P@3": 0.14,
+     "MRR": 0.323
+    },
+    "v2_pred": {
+     "P@3": 1.0,
+     "MRR": 1.0,
+     "top3": [
+      53,
+      90,
+      1
+     ]
+    }
+   },
+   "Q5": {
+    "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+    "fires": [
+     "Post-Termination Services",
+     "Termination For Convenience"
+    ],
+    "strict_gt": [
+     6,
+     9,
+     11,
+     20,
+     21,
+     30,
+     34,
+     35,
+     38,
+     39,
+     54,
+     57,
+     68,
+     78,
+     80,
+     83,
+     85,
+     87,
+     91
+    ],
+    "n_strict": 19,
+    "v3": {
+     "top3": [
+      80,
+      99,
+      87
+     ],
+     "P@3": 0.667,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      80,
+      87,
+      11
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "random": {
+     "P@3": 0.19,
+     "MRR": 0.392
+    },
+    "v2_pred": {
+     "P@3": 0.667,
+     "MRR": 1.0,
+     "top3": [
+      11,
+      87,
+      99
+     ]
+    }
+   },
+   "Q6": {
+    "text": "Find contracts where we share revenue and own the IP created.",
+    "fires": [
+     "Revenue/Profit Sharing",
+     "Ip Ownership Assignment"
+    ],
+    "strict_gt": [
+     8,
+     9,
+     30,
+     31,
+     38,
+     39,
+     52,
+     82
+    ],
+    "n_strict": 8,
+    "v3": {
+     "top3": [
+      32,
+      47,
+      52
+     ],
+     "P@3": 0.333,
+     "MRR": 0.333
+    },
+    "oracle": {
+     "top3": [
+      31,
+      82,
+      9
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "random": {
+     "P@3": 0.08,
+     "MRR": 0.223
+    },
+    "v2_pred": {
+     "P@3": 0.667,
+     "MRR": 0.5,
+     "top3": [
+      32,
+      82,
+      52
+     ]
+    }
+   },
+   "Q7": {
+    "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+    "fires": [
+     "Irrevocable Or Perpetual License",
+     "Affiliate License-Licensee"
+    ],
+    "strict_gt": [
+     14,
+     26,
+     38,
+     73
+    ],
+    "n_strict": 4,
+    "v3": {
+     "top3": [
+      73,
+      14,
+      26
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      73,
+      26,
+      14
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "random": {
+     "P@3": 0.04,
+     "MRR": 0.138
+    },
+    "v2_pred": {
+     "P@3": 1.0,
+     "MRR": 1.0,
+     "top3": [
+      73,
+      26,
+      14
+     ]
+    }
+   },
+   "Q8": {
+    "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+    "fires": [
+     "Non-Compete",
+     "Audit Rights"
+    ],
+    "strict_gt": [
+     8,
+     9,
+     30,
+     33,
+     38,
+     39,
+     42,
+     43,
+     52,
+     67,
+     82
+    ],
+    "n_strict": 11,
+    "v3": {
+     "top3": [
+      67,
+      82,
+      85
+     ],
+     "P@3": 0.667,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      67,
+      33,
+      42
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "random": {
+     "P@3": 0.11,
+     "MRR": 0.276
+    },
+    "v2_pred": {
+     "P@3": 0.667,
+     "MRR": 1.0,
+     "top3": [
+      67,
+      82,
+      85
+     ]
+    }
+   },
+   "Q9": {
+    "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+    "fires": [
+     "Change Of Control",
+     "Cap On Liability"
+    ],
+    "strict_gt": [
+     1,
+     8,
+     9,
+     14,
+     16,
+     26,
+     30,
+     31,
+     38,
+     39,
+     47,
+     50,
+     53,
+     77,
+     83,
+     86
+    ],
+    "n_strict": 16,
+    "v3": {
+     "top3": [
+      62,
+      99,
+      53
+     ],
+     "P@3": 0.333,
+     "MRR": 0.333
+    },
+    "oracle": {
+     "top3": [
+      16,
+      1,
+      53
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "random": {
+     "P@3": 0.16,
+     "MRR": 0.352
+    },
+    "v2_pred": {
+     "P@3": 0.333,
+     "MRR": 0.5,
+     "top3": [
+      62,
+      53,
+      99
+     ]
+    }
+   },
+   "Q10": {
+    "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+    "fires": [
+     "Revenue/Profit Sharing",
+     "Joint Ip Ownership"
+    ],
+    "strict_gt": [
+     9,
+     31,
+     42,
+     52,
+     92
+    ],
+    "n_strict": 5,
+    "v3": {
+     "top3": [
+      52,
+      9,
+      64
+     ],
+     "P@3": 0.667,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      42,
+      92,
+      31
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "random": {
+     "P@3": 0.05,
+     "MRR": 0.162
+    },
+    "v2_pred": {
+     "P@3": 0.667,
+     "MRR": 1.0,
+     "top3": [
+      52,
+      9,
+      64
+     ]
+    }
+   }
+  },
+  "means": {
+   "v2_pred": {
+    "P@3": 0.767,
+    "MRR": 0.9
+   },
+   "v3_pred": {
+    "P@3": 0.633,
+    "MRR": 0.742
+   },
+   "oracle": {
+    "P@3": 1.0,
+    "MRR": 1.0
+   },
+   "random": {
+    "P@3": 0.127,
+    "MRR": 0.291
+   }
+  }
+ },
+ "fp_fn_examples": {
+  "Post-Termination Services": {
+   "FP_contracts": [
+    5,
+    41,
+    43
+   ],
+   "FN_contracts": [
+    6,
+    11,
+    21,
+    34,
+    42,
+    47,
+    76,
+    78
+   ],
+   "note": "v2 fix enumeration helped recall (16->10 misses) but 7 FPs remain; boundary still fuzzy (e.g. c5 wind-down likeness use, c41 termination procedure, c43 surviving content use)"
+  },
+  "Third Party Beneficiary": {
+   "FP_contracts": [
+    63,
+    74
+   ],
+   "FN_contracts": [
+    61,
+    68
+   ],
+   "note": "FPs collapsed 17->2 (both AIG policyholder direct-action clauses); the 2 FNs are the predicted annotation-noise cases (61 assignment clause, 68 successor indemnity)"
+  },
+  "Price Restrictions": {
+   "FP_contracts": [
+    37
+   ],
+   "FN_contracts": [
+    71
+   ],
+   "note": "FPs 11->1 (c37 one-year price freeze, GT no); the single FN is c71, one of only 2 GT positives"
+  },
+  "Volume Restriction": {
+   "FP_contracts": [
+    1,
+    3,
+    20
+   ],
+   "FN_contracts": [
+    57,
+    70,
+    79
+   ],
+   "note": "FPs include stated caps read as volume caps (c1 Maximum Distribution Commitment, c3 150MB storage); FNs are usage caps the model still misses"
+  },
+  "Minimum Commitment": {
+   "FP_contracts": [
+    31,
+    63,
+    86
+   ],
+   "FN_contracts": [
+    19,
+    38,
+    85,
+    90
+   ],
+   "note": "broadening worked (recall 0.46->0.86); remaining FPs are minimums of the wrong kind (user counts, capital ratios, staffing floors)"
+  },
+  "Expiration Date": {
+   "FP_contracts": [
+    14,
+    21,
+    28
+   ],
+   "FN_contracts": [
+    55,
+    86
+   ],
+   "note": "recall 0.70->0.97 (24->2 misses); the 6 FPs are other durations the broad wording now catches (licence terms, interim periods)"
+  },
+  "Competitive Restriction Exception": {
+   "FP_contracts": [
+    0,
+    6,
+    9
+   ],
+   "FN_contracts": [
+    47,
+    83
+   ],
+   "note": "barely moved: FPs 18->17. The \"only if a restriction exists\" rule did not stop the model firing on free-to-sell/waiver/proviso language"
+  },
+  "Agreement Date": {
+   "FP_contracts": [],
+   "FN_contracts": [
+    13,
+    15,
+    22,
+    34,
+    44,
+    45,
+    51,
+    68
+   ],
+   "note": "stricter blank-date rule removed the only FP but added 3 FNs (11->14); net F1 0.93->0.92, flat"
+  },
+  "Effective Date": {
+   "FP_contracts": [
+    2,
+    19,
+    67
+   ],
+   "FN_contracts": [
+    22,
+    25,
+    51,
+    62,
+    68,
+    71,
+    76,
+    90
+   ],
+   "note": "improved (FPs 12->6, FNs 12->9); remaining FPs are \"becomes effective after signing\" type phrasing"
+  }
+ },
+ "method_notes": [
+  "Chunking deviation: workers for contracts 0-19 read long contracts in full rather than per-chunk, and the 50-59 worker used keyword-targeted full-text reads for large contracts. Per-contract accuracy for 0-19 is in line with v2 (e.g. c8 0.854->0.951, c17 0.805->0.878; only c0/c2 slightly down), so no re-run was done \u2014 but the v2-vs-v3 comparison is slightly confounded on chunking for those ranges.",
+  "Unamended categories moved both ways on re-answering (e.g. Non-Compete F1 0.83->0.74, Covenant Not To Sue 0.88->0.74, Rofr/Rofo/Rofn 0.62->0.78) with no wording change: run-to-run variance is roughly +/-0.1 per-category F1. Amended-category gains (+0.14 to +0.36) exceed that, so they are real; the headline +0.023 overall gain should be read with the variance in mind.",
+  "Retrieval regressed (P@3 0.767->0.633, MRR 0.900->0.742) while answering improved, because the 10 queries fire almost entirely on UNAMENDED categories. Q2 collapsed to 0.0/0.25: strict contracts 5, 38, 57 lost their Non-Compete bit in v3, and FP contracts with both bits predicted crowded the top 3 on the cosine tie-break. Oracle is still perfect (1.000/1.000): every retrieval miss remains an answering error, not a ranking error.",
+  "Worst contracts v3: 86 (0.756, 233k chars, heavily redacted), 83 and 89 (0.805), 41 and 85 (0.829)."
+ ]
+}

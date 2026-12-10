@@ -1,0 +1,187 @@
+{
+ "version": "v3-DRAFT",
+ "global_instruction": "For every YES, quote the clause WORD-FOR-WORD exactly as it appears in the contract. Do not paraphrase, shorten, or reword the quote. If you cannot find the exact words in the contract, answer NO. DATE RULE: a blank, redacted or '_____ day of _____' date is NO. A date in the signature block counts for Agreement Date only, not for Effective Date or Expiration Date.",
+ "chunking_rule": "Contracts over ~20,000 characters: split into ~20,000-char chunks at paragraph boundaries, answer all 41 questions per chunk, then OR-aggregate (YES if any chunk says YES; evidence from the chunk that said YES). Contracts under 20,000 chars: answer in one pass.",
+ "questions": [
+  {
+   "category": "Document Name",
+   "detail": "The name of the contract"
+  },
+  {
+   "category": "Parties",
+   "detail": "The two or more parties who signed the contract"
+  },
+  {
+   "category": "Agreement Date",
+   "detail": "The date of the contract"
+  },
+  {
+   "category": "Effective Date",
+   "detail": "The date when the contract is effective\u00a0"
+  },
+  {
+   "category": "Expiration Date",
+   "detail": "On what date will the contract's initial term expire? Count ANY stated end point: a calendar date, a term LENGTH (e.g. 'ten years from the Effective Date' or 'a term of five (5) years'), OR an event-based / conditional ending (e.g. 'continues until termination as provided below', 'terminates if the SPA is terminated', 'unless terminated as set forth in Section 6'). Answer NO only if no end point of any kind is stated.",
+   "v2_changed": true,
+   "v3_changed": true
+  },
+  {
+   "category": "Renewal Term",
+   "detail": "What is the renewal term after the initial term expires? This includes automatic extensions and unilateral extensions with prior notice."
+  },
+  {
+   "category": "Notice Period To Terminate Renewal",
+   "detail": "What is the notice period required to terminate renewal?"
+  },
+  {
+   "category": "Governing Law",
+   "detail": "Which state/country's law governs the interpretation of the contract?"
+  },
+  {
+   "category": "Most Favored Nation",
+   "detail": "Is there a clause that if a third party gets better terms on the licensing or sale of technology/goods/services described in the contract, the buyer of such technology/goods/services under the contract shall be entitled to those better terms?"
+  },
+  {
+   "category": "Non-Compete",
+   "detail": "Is there a restriction on the ability of a party to compete with the counterparty or operate in a certain geography or business or technology sector?\u00a0"
+  },
+  {
+   "category": "Exclusivity",
+   "detail": "Is there an exclusive dealing\u00a0 commitment with the counterparty? This includes a commitment to procure all \u201crequirements\u201d from one party of certain technology, goods, or services or a prohibition on licensing or selling technology, goods or services to third parties, or a prohibition on\u00a0 collaborating or working with other parties), whether during the contract or\u00a0 after the contract ends (or both)."
+  },
+  {
+   "category": "No-Solicit Of Customers",
+   "detail": "Is a party restricted from contracting or soliciting customers or partners of the counterparty, whether during the contract or after the contract ends (or both)?"
+  },
+  {
+   "category": "Competitive Restriction Exception",
+   "detail": "This category includes the exceptions or carveouts to Non-Compete, Exclusivity and No-Solicit of Customers above. Answer YES ONLY if this same contract actually contains such a restriction AND this clause carves something out of it (an exception, waiver, suspension or permitted activity under that restriction). If the contract contains no Non-Compete, Exclusivity or No-Solicit restriction, answer NO - a general freedom to sell, a waiver, or a market carve-out on its own does not count.",
+   "v3_changed": true
+  },
+  {
+   "category": "No-Solicit Of Employees",
+   "detail": "Is there a restriction on a party\u2019s soliciting or hiring employees and/or contractors from the\u00a0 counterparty, whether during the contract or after the contract ends (or both)?"
+  },
+  {
+   "category": "Non-Disparagement",
+   "detail": "Is there a requirement on a party not to disparage the counterparty?"
+  },
+  {
+   "category": "Termination For Convenience",
+   "detail": "Can a party terminate this\u00a0 contract without cause (solely by giving a notice and allowing a waiting\u00a0 period to expire)?"
+  },
+  {
+   "category": "Rofr/Rofo/Rofn",
+   "detail": "Is there a clause granting one party a right of first refusal, right of first offer or right of first negotiation to purchase, license, market, or distribute equity interest, technology, assets, products or services?"
+  },
+  {
+   "category": "Change Of Control",
+   "detail": "Does one party have the right to terminate or is consent or notice required of the counterparty if such party undergoes a change of control, such as a merger, stock sale, transfer of all or substantially all of its assets or business, or assignment by operation of law?"
+  },
+  {
+   "category": "Anti-Assignment",
+   "detail": "Is consent or notice required of a party if the contract is assigned to a third party? This is about assigning the WHOLE CONTRACT. If the clause only restricts transferring a licence, answer NO here - that is Non-Transferable License.",
+   "v2_changed": true
+  },
+  {
+   "category": "Revenue/Profit Sharing",
+   "detail": "Is one party required to share revenue or profit with the counterparty for any technology, goods, or\u00a0services?"
+  },
+  {
+   "category": "Price Restrictions",
+   "detail": "Is there a restriction on the ABILITY of a party to CHANGE prices of technology, goods, or services provided - e.g. it cannot raise or reduce prices, needs the counterparty's consent to change a price, or prices are frozen/capped against increases? A merely STATED price, a fee, a fee cap, or a most-favoured-nation style cap on fees charged to third parties does NOT count - answer NO for those.",
+   "v3_changed": true
+  },
+  {
+   "category": "Minimum Commitment",
+   "detail": "Is there a minimum that one party must meet under the contract - a minimum order size, minimum amount or units per time period, OR a minimum activity/quantity/royalty floor, e.g. a minimum number of events, calls/details, a quarterly minimum, a minimum royalty or royalty advance, a quota or a guaranteed amount? Any such minimum counts, not only minimum orders.",
+   "v3_changed": true
+  },
+  {
+   "category": "Volume Restriction",
+   "detail": "Is there a hard cap or limit on how much of the product/services a party may use, or a fee increase / consent requirement if use exceeds a threshold? Count hard caps on amount, volume or use - e.g. a maximum number of days, hours, emails, units or users. Say NO if the clause is only a minimum payment, a pricing tier, or a royalty advance tied to volume.",
+   "v3_changed": true
+  },
+  {
+   "category": "Ip Ownership Assignment",
+   "detail": "Does intellectual property created\u00a0 by one party become the property of the counterparty, either per the terms of the contract or upon the occurrence of certain events?"
+  },
+  {
+   "category": "Joint Ip Ownership",
+   "detail": "Is there any clause providing for joint or shared ownership of intellectual property between the parties to the contract?"
+  },
+  {
+   "category": "License Grant",
+   "detail": "Does the contract contain a license granted by one party to its counterparty?"
+  },
+  {
+   "category": "Non-Transferable License",
+   "detail": "Does the contract limit the ability of a party to transfer the license being granted to a third party? This is about transferring the LICENCE itself (the right to use the IP). It is DIFFERENT from Anti-Assignment, which is about assigning the whole contract. If the clause only restricts assigning the contract, answer NO here.",
+   "v2_changed": true
+  },
+  {
+   "category": "Affiliate License-Licensor",
+   "detail": "Does the contract contain a license grant BY an affiliate of the licensor - i.e. the licence must come FROM the licensor's affiliates (they grant rights to the licensee), and the affiliate must be the grantor, not the licensor itself? If the licence is granted by the licensor itself, answer NO here. If the licence runs the other way - TO the licensee's affiliates - answer NO here; that is Affiliate License-Licensee.",
+   "v2_changed": true,
+   "v3_changed": true
+  },
+  {
+   "category": "Affiliate License-Licensee",
+   "detail": "Does the contract contain a license grant to a licensee (incl. sublicensor) and the affiliates of such licensee/sublicensor? Direction matters: the licence must go TO the licensee's affiliates (they receive rights). If the licence comes FROM the licensor's affiliates, answer NO here; that is Affiliate License-Licensor.",
+   "v2_changed": true
+  },
+  {
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "detail": "Is there a clause granting one party an \u201centerprise,\u201d \u201call you can eat\u201d or unlimited usage license?"
+  },
+  {
+   "category": "Irrevocable Or Perpetual License",
+   "detail": "Does the contract contain a\u00a0 license grant that is irrevocable or perpetual?"
+  },
+  {
+   "category": "Source Code Escrow",
+   "detail": "Is one party required to deposit its source code into escrow with a third party, which can be released to the counterparty upon the occurrence of certain events (bankruptcy,\u00a0 insolvency, etc.)?"
+  },
+  {
+   "category": "Post-Termination Services",
+   "detail": "Is a party subject to obligations after the termination or expiration of the contract that involve CONTINUING TO PROVIDE SERVICES OR SUPPORT - such as post-termination transition, wind-down, continued supply or display, last-buy, or transfer of IP/documentation? Say NO if the only post-termination obligation is paying money owed, repaying an amount, or returning/destroying materials or copies. NOTE: this boundary is genuinely ambiguous in CUAD's annotations (alpha: 16 misses vs 5 false alarms) - this wording is a test, and the annotated positives should be checked before the v3 run.",
+   "v2_changed": true,
+   "v3_changed": true
+  },
+  {
+   "category": "Audit Rights",
+   "detail": "Does a party have the right to\u00a0 audit the books, records, or physical locations of the counterparty to ensure compliance with the contract?"
+  },
+  {
+   "category": "Uncapped Liability",
+   "detail": "Is a party\u2019s liability uncapped upon the breach of its obligation in the contract? This also includes uncap liability for a particular type of breach such as IP infringement or breach of confidentiality obligation."
+  },
+  {
+   "category": "Cap On Liability",
+   "detail": "Does the contract include a cap on liability upon the breach of a party\u2019s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery."
+  },
+  {
+   "category": "Liquidated Damages",
+   "detail": "Does the contract contain a clause that would award either party liquidated damages for breach or a fee upon the termination of a contract (termination fee)?"
+  },
+  {
+   "category": "Warranty Duration",
+   "detail": "What is the duration of any\u00a0 warranty against defects or errors in technology, products, or services\u00a0 provided under the contract?"
+  },
+  {
+   "category": "Insurance",
+   "detail": "Is there a requirement for insurance that must be maintained by one party for the benefit of the counterparty?"
+  },
+  {
+   "category": "Covenant Not To Sue",
+   "detail": "Is a party restricted from contesting the validity of the counterparty\u2019s ownership of intellectual property or otherwise bringing a claim against the counterparty for matters unrelated to the contract?"
+  },
+  {
+   "category": "Third Party Beneficiary",
+   "detail": "Does the contract give a person who is NOT a party to the contract an explicit right to ENFORCE the contract or a benefit under it (e.g. 'X shall be a third-party beneficiary and may enforce...')? Say YES only if a non-party is expressly given an enforceable right. Say NO if a third party is merely mentioned (e.g. in an indemnity, or as an officer/affiliate/shareholder who benefits from an indemnity), and say NO if the clause says no person other than the parties (and their affiliates/successors) is an intended beneficiary.",
+   "v3_changed": true
+  }
+ ],
+ "status": "DRAFT - not authorised, not run. Prepared 2026-11-26 from alpha (100 contracts) FP/FN evidence in cuad-alpha/score_alpha.json. Awaiting Satva go-ahead.",
+ "changes_vs_v2": "8 category definitions amended (see FIXLOG_v3_DRAFT.md); global date rule added; chunking option noted, not changed yet."
+}

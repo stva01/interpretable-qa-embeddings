@@ -1,0 +1,2275 @@
+{
+ "meta": {
+  "n_sampled": 222,
+  "note": "Original answer was YES for every sampled item. Flip = re-ask on masked text answers NO.",
+  "sample_file": "evidence_sample.json"
+ },
+ "overall": {
+  "n": 222,
+  "flips": 120,
+  "still_yes": 102,
+  "flip_rate": 0.5405405405405406
+ },
+ "per_category": {
+  "Most Favored Nation": {
+   "n": 6,
+   "flips": 5,
+   "still_yes": 1,
+   "flip_rate": 0.8333333333333334
+  },
+  "Non-Compete": {
+   "n": 6,
+   "flips": 4,
+   "still_yes": 2,
+   "flip_rate": 0.6666666666666666
+  },
+  "Exclusivity": {
+   "n": 6,
+   "flips": 2,
+   "still_yes": 4,
+   "flip_rate": 0.3333333333333333
+  },
+  "No-Solicit Of Customers": {
+   "n": 6,
+   "flips": 4,
+   "still_yes": 2,
+   "flip_rate": 0.6666666666666666
+  },
+  "Competitive Restriction Exception": {
+   "n": 12,
+   "flips": 10,
+   "still_yes": 2,
+   "flip_rate": 0.8333333333333334
+  },
+  "No-Solicit Of Employees": {
+   "n": 6,
+   "flips": 5,
+   "still_yes": 1,
+   "flip_rate": 0.8333333333333334
+  },
+  "Non-Disparagement": {
+   "n": 6,
+   "flips": 3,
+   "still_yes": 3,
+   "flip_rate": 0.5
+  },
+  "Termination For Convenience": {
+   "n": 6,
+   "flips": 5,
+   "still_yes": 1,
+   "flip_rate": 0.8333333333333334
+  },
+  "Rofr/Rofo/Rofn": {
+   "n": 6,
+   "flips": 3,
+   "still_yes": 3,
+   "flip_rate": 0.5
+  },
+  "Change Of Control": {
+   "n": 6,
+   "flips": 4,
+   "still_yes": 2,
+   "flip_rate": 0.6666666666666666
+  },
+  "Anti-Assignment": {
+   "n": 6,
+   "flips": 4,
+   "still_yes": 2,
+   "flip_rate": 0.6666666666666666
+  },
+  "Revenue/Profit Sharing": {
+   "n": 6,
+   "flips": 1,
+   "still_yes": 5,
+   "flip_rate": 0.16666666666666666
+  },
+  "Price Restrictions": {
+   "n": 12,
+   "flips": 8,
+   "still_yes": 4,
+   "flip_rate": 0.6666666666666666
+  },
+  "Minimum Commitment": {
+   "n": 12,
+   "flips": 5,
+   "still_yes": 7,
+   "flip_rate": 0.4166666666666667
+  },
+  "Volume Restriction": {
+   "n": 12,
+   "flips": 7,
+   "still_yes": 5,
+   "flip_rate": 0.5833333333333334
+  },
+  "Ip Ownership Assignment": {
+   "n": 6,
+   "flips": 3,
+   "still_yes": 3,
+   "flip_rate": 0.5
+  },
+  "Joint Ip Ownership": {
+   "n": 6,
+   "flips": 3,
+   "still_yes": 3,
+   "flip_rate": 0.5
+  },
+  "License Grant": {
+   "n": 6,
+   "flips": 1,
+   "still_yes": 5,
+   "flip_rate": 0.16666666666666666
+  },
+  "Non-Transferable License": {
+   "n": 6,
+   "flips": 1,
+   "still_yes": 5,
+   "flip_rate": 0.16666666666666666
+  },
+  "Affiliate License-Licensor": {
+   "n": 6,
+   "flips": 4,
+   "still_yes": 2,
+   "flip_rate": 0.6666666666666666
+  },
+  "Affiliate License-Licensee": {
+   "n": 6,
+   "flips": 1,
+   "still_yes": 5,
+   "flip_rate": 0.16666666666666666
+  },
+  "Unlimited/All-You-Can-Eat-License": {
+   "n": 6,
+   "flips": 3,
+   "still_yes": 3,
+   "flip_rate": 0.5
+  },
+  "Irrevocable Or Perpetual License": {
+   "n": 6,
+   "flips": 5,
+   "still_yes": 1,
+   "flip_rate": 0.8333333333333334
+  },
+  "Source Code Escrow": {
+   "n": 6,
+   "flips": 0,
+   "still_yes": 6,
+   "flip_rate": 0.0
+  },
+  "Post-Termination Services": {
+   "n": 12,
+   "flips": 6,
+   "still_yes": 6,
+   "flip_rate": 0.5
+  },
+  "Audit Rights": {
+   "n": 6,
+   "flips": 2,
+   "still_yes": 4,
+   "flip_rate": 0.3333333333333333
+  },
+  "Uncapped Liability": {
+   "n": 6,
+   "flips": 3,
+   "still_yes": 3,
+   "flip_rate": 0.5
+  },
+  "Cap On Liability": {
+   "n": 6,
+   "flips": 5,
+   "still_yes": 1,
+   "flip_rate": 0.8333333333333334
+  },
+  "Liquidated Damages": {
+   "n": 6,
+   "flips": 3,
+   "still_yes": 3,
+   "flip_rate": 0.5
+  },
+  "Insurance": {
+   "n": 6,
+   "flips": 1,
+   "still_yes": 5,
+   "flip_rate": 0.16666666666666666
+  },
+  "Covenant Not To Sue": {
+   "n": 6,
+   "flips": 3,
+   "still_yes": 3,
+   "flip_rate": 0.5
+  },
+  "Third Party Beneficiary": {
+   "n": 6,
+   "flips": 6,
+   "still_yes": 0,
+   "flip_rate": 1.0
+  }
+ },
+ "still_yes_quote_not_in_masked_text": [
+  {
+   "item_id": "ev_050",
+   "contract": 214,
+   "category": "Termination For Convenience",
+   "evidence": "NETTAXI may terminate this Agreement at any time for its convenience, for no reason or for any reason, upon sixty (60) d"
+  },
+  {
+   "item_id": "ev_072",
+   "contract": 179,
+   "category": "Revenue/Profit Sharing",
+   "evidence": "The Parties agree to reconcile revenue numbers and the revenue share calculations no later than 10 days following the en"
+  },
+  {
+   "item_id": "ev_074",
+   "contract": 496,
+   "category": "Revenue/Profit Sharing",
+   "evidence": "If any such quarterly detailed ledger statement, or the final detailed ledger statement issued by Bunker One, shows posi"
+  },
+  {
+   "item_id": "ev_124",
+   "contract": 258,
+   "category": "Joint Ip Ownership",
+   "evidence": "\"RevMed Licensed Technology\" means RevMed Background Technology, RevMed Sole Program Technology and RevMed's undivided o"
+  },
+  {
+   "item_id": "ev_135",
+   "contract": 399,
+   "category": "Non-Transferable License",
+   "evidence": "Philips and its Affiliates hereby grant to Customer under any such Intellectual Property Rights, which are applicable or"
+  },
+  {
+   "item_id": "ev_139",
+   "contract": 456,
+   "category": "Affiliate License-Licensor",
+   "evidence": "(k) \"Arizona Licensed Know-How\" means all Know-How owned by Licensing or Seller or their respective Affiliates, as of th"
+  },
+  {
+   "item_id": "ev_145",
+   "contract": 286,
+   "category": "Affiliate License-Licensee",
+   "evidence": "1.7 \"Dassault Systemes\" shall mean the entity that is a party to this Agreement and each of its Affiliates. The license "
+  },
+  {
+   "item_id": "ev_146",
+   "contract": 248,
+   "category": "Affiliate License-Licensee",
+   "evidence": "Constellation NewEnergy, Inc., a Delaware corporation, on behalf of itself and its retail affiliates and subsidiaries (c"
+  },
+  {
+   "item_id": "ev_164",
+   "contract": 302,
+   "category": "Source Code Escrow",
+   "evidence": "Ehave shall throughout the Term keep the Source Code so deposited with the Escrow Agent current by periodically submitti"
+  },
+  {
+   "item_id": "ev_166",
+   "contract": 341,
+   "category": "Source Code Escrow",
+   "evidence": "The Escrow Agreement provides that the Escrow Agent shall, under certain circumstances, release the Source Code and rela"
+  },
+  {
+   "item_id": "ev_190",
+   "contract": 418,
+   "category": "Uncapped Liability",
+   "evidence": "EXCEPT TO THE EXTENT ARISING (A) FROM A PARTY'S BREACH OF ARTICLE 10 (CONFIDENTIALITY), (B) [***] (E) FROM A PARTY'S FRA"
+  }
+ ],
+ "items": [
+  {
+   "item_id": "ev_000",
+   "contract": 319,
+   "category": "Most Favored Nation",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_001",
+   "contract": 191,
+   "category": "Most Favored Nation",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_002",
+   "contract": 298,
+   "category": "Most Favored Nation",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "at no time shall any Product price exceed the lowest price for which Zanotti sells such Product (or substantial equivalent thereof) in similar quantities to any third party.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_003",
+   "contract": 171,
+   "category": "Most Favored Nation",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_004",
+   "contract": 418,
+   "category": "Most Favored Nation",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_005",
+   "contract": 257,
+   "category": "Most Favored Nation",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_006",
+   "contract": 357,
+   "category": "Non-Compete",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_007",
+   "contract": 361,
+   "category": "Non-Compete",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_008",
+   "contract": 394,
+   "category": "Non-Compete",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_009",
+   "contract": 322,
+   "category": "Non-Compete",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "5.8.1. During the Term and for a period of four years after the termination of this Agreement, VerticalNet shall not, directly or indirectly, by itself, through its Affiliates or through any type of joint venture or similar affiliation with a third party, without prior written approval from PaperExchange, buy, sell or trade (a) paper pulp products through exchanges, auctions, or reverse auctions or any other e-commerce medium, (b) paper (other than finished paper-based products, including, but not limited to, books, stamps and labels) and copy paper (i) through exchanges, auctions or reverse auctions or (ii) in quantities greater than one ton through any e-commerce medium, (c) raw materials used to make paper packaging, including, but not limited to, linerboard, medium, other containerboard grades and corrugated sheet through exchanges, auctions, reverse auctions or any other e-commerce medium, or (d) paper rolls and reels weighing more than 50 pounds used by printers through exchanges, auctions, reverse auctions or any other e-commerce medium; provided, however, that this Section 5.8.1 [Non-Competition] shall not apply to advertisements, Storefronts or similar features on VerticalNet's Sites.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_010",
+   "contract": 109,
+   "category": "Non-Compete",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_011",
+   "contract": 268,
+   "category": "Non-Compete",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "SIGA will not, and will not permit any of its Affiliates or licensees to, Promote the Product in the Field in the Territory, except as set forth in Section 2.4.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_012",
+   "contract": 227,
+   "category": "Exclusivity",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_013",
+   "contract": 352,
+   "category": "Exclusivity",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_014",
+   "contract": 473,
+   "category": "Exclusivity",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Furthermore, Wade will not engage in any business or other transaction or have any financial or personal interest in any entity whose primary or core business is selling or manufacturing Innerwear during the Term. Endorsement of any Innerwear other than the Naked Products or Wade Products without the express written consent of Naked will constitute a material breach of this Agreement.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_015",
+   "contract": 176,
+   "category": "Exclusivity",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "ELEPHANT TALK is not allowed, without the explicit written approval of T-Mobile, to provide the ELEPHANT TALK Wholesale Services: I. to the below stated categories of companies, including companies that represent a company in one of these categories, affiliated companies and/or companies that can offer a brand from a company in one of the following categories: a) *** b) *** c) ***.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_016",
+   "contract": 254,
+   "category": "Exclusivity",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "To the extent permitted under applicable Law, Ono agrees that neither it, nor any of its Affiliates, will sell or provide the Product to any Third Party, if Ono or its relevant Affiliate knows, or has reason to know, that Products sold or provided to such Third Party may be sold or transferred, directly or indirectly, for use in the Array Territory.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_017",
+   "contract": 187,
+   "category": "Exclusivity",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "IGER will not collaborate with or perform any activities for the benefit of or grant any rights to any not-for-profit third party with respect to GERMPLASM IMPROVEMENT of COLLABORATION CROPS without the prior written consent of CERES.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_018",
+   "contract": 484,
+   "category": "No-Solicit Of Customers",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_019",
+   "contract": 165,
+   "category": "No-Solicit Of Customers",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Affiliate shall not, without the express written consent of Network 1: i. Contact or otherwise deal directly with, VISA, MasterCard or the Member Bank; or ii. Make any representations with respect to Network 1, VISA, MasterCard or the Member Bank; or iii. Make contact with or contract with any vendor of Network 1 or its subsidiaries including other Affiliate's, direct sponsored ISO/MSP's of Network 1/Member Bank, or any merchants currently processing with Network 1 or Member Bank.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_020",
+   "contract": 286,
+   "category": "No-Solicit Of Customers",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_021",
+   "contract": 282,
+   "category": "No-Solicit Of Customers",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Kallo will use its best efforts to protect these prospects from being solicited by its other Agents or distributors, and to refrain from solicitation directly by Kallo, while taking into account prospect's wishes, and in as much as allowed by applicable laws.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_022",
+   "contract": 450,
+   "category": "No-Solicit Of Customers",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_023",
+   "contract": 129,
+   "category": "No-Solicit Of Customers",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_024",
+   "contract": 233,
+   "category": "Competitive Restriction Exception",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_025",
+   "contract": 370,
+   "category": "Competitive Restriction Exception",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_026",
+   "contract": 394,
+   "category": "Competitive Restriction Exception",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_027",
+   "contract": 237,
+   "category": "Competitive Restriction Exception",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "It is understood and agreed that Dynamex may enter into an Agreement with another party to provide its services as described herein in the United States, provided however that any such agreement shall not preclude or prevent Dynamex from providing such Services to Purolator in the United States.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_028",
+   "contract": 380,
+   "category": "Competitive Restriction Exception",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_029",
+   "contract": 170,
+   "category": "Competitive Restriction Exception",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_030",
+   "contract": 248,
+   "category": "Competitive Restriction Exception",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_031",
+   "contract": 489,
+   "category": "Competitive Restriction Exception",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Nothing in this Agreement shall restrict Client (or its affiliates) from the following commerce activities in the Territory: any DVD commerce (rental or sales), sales by product Licensees via third-party commerce websites or mail order sales or similar activities.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_032",
+   "contract": 479,
+   "category": "Competitive Restriction Exception",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_033",
+   "contract": 271,
+   "category": "Competitive Restriction Exception",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_034",
+   "contract": 234,
+   "category": "Competitive Restriction Exception",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_035",
+   "contract": 177,
+   "category": "Competitive Restriction Exception",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_036",
+   "contract": 407,
+   "category": "No-Solicit Of Employees",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_037",
+   "contract": 140,
+   "category": "No-Solicit Of Employees",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_038",
+   "contract": 246,
+   "category": "No-Solicit Of Employees",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_039",
+   "contract": 175,
+   "category": "No-Solicit Of Employees",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_040",
+   "contract": 199,
+   "category": "No-Solicit Of Employees",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "You agree that from and after the date hereof, you will not solicit, entice, induce to leave employment or hire directly or indirectly, any person who has been employed by us or by our affiliates or franchisees within the previous twelve (12) month period.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_041",
+   "contract": 479,
+   "category": "No-Solicit Of Employees",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_042",
+   "contract": 280,
+   "category": "Non-Disparagement",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_043",
+   "contract": 124,
+   "category": "Non-Disparagement",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "14.7 Notwithstanding the expiry or termination of this Agreement, both Parties shall not, and shall ensure that its Representatives shall not, do any of the following: (a) make any form of representation (whether express or implied) that Allied remains under the sponsorship of or in public association with Newegg; or (b) commit any act that would reasonably be seen as disparaging (whether expressly or implicitly) the Newegg and Allied brand names, reputations or any of their respective products or offerings.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_044",
+   "contract": 145,
+   "category": "Non-Disparagement",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "neither it nor any of its Affiliates or Associates will in any manner, directly or indirectly make, or cause to be made, or in any way encourage any other person to make or cause to be made, any statement or announcement that relates to and constitutes an ad hominem attack on, or relates to and otherwise disparages, JANA, any of its members, officers or directors or any person who has served as a member, officer or director of JANA",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_045",
+   "contract": 236,
+   "category": "Non-Disparagement",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_046",
+   "contract": 102,
+   "category": "Non-Disparagement",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_047",
+   "contract": 307,
+   "category": "Non-Disparagement",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Neither the Farids Group nor any of its Affiliates shall in any manner, directly or indirectly, in any capacity or manner, make or cause to be made, or in any way encourage any other person to make or cause to be made, any public statement or public announcement, including in any document or report filed with or furnished to the SEC or through the press, media, analysts or other persons, that constitutes an ad hominem attack on or otherwise disparages, defames or slanders the Company or any of its Affiliates or any of their respective successors or current or former members, partners, officers, directors or employees",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_048",
+   "contract": 471,
+   "category": "Termination For Convenience",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_049",
+   "contract": 273,
+   "category": "Termination For Convenience",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_050",
+   "contract": 214,
+   "category": "Termination For Convenience",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "NETTAXI may terminate this Agreement at any time for its convenience, for no reason or for any reason, upon sixty (60) days prior written notice to SpinRecords.com.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_051",
+   "contract": 210,
+   "category": "Termination For Convenience",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_052",
+   "contract": 483,
+   "category": "Termination For Convenience",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_053",
+   "contract": 268,
+   "category": "Termination For Convenience",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_054",
+   "contract": 439,
+   "category": "Rofr/Rofo/Rofn",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "VS shall first notify PPD regarding the same and In the event PPD either (i) fails to respond within the Election Period or (ii) declines to include such imaging services as \"Preferred Services\" prior to termination of the Election Period, then in either such event, VS shall be permitted to pursue such relationship without being considered in violation of the Commitments or this Agreement.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_055",
+   "contract": 228,
+   "category": "Rofr/Rofo/Rofn",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_056",
+   "contract": 232,
+   "category": "Rofr/Rofo/Rofn",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_057",
+   "contract": 208,
+   "category": "Rofr/Rofo/Rofn",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_058",
+   "contract": 479,
+   "category": "Rofr/Rofo/Rofn",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "We have the right, exercisable by delivering written notice to the transferor within fifteen (15) days from the date of last delivery to us of the offer and any other documents we have requested, to purchase the Interest for the price and on the terms and conditions contained in the offer, except that we may substitute cash for any form of payment proposed in the offer, and will not be obligated to pay any \"finder's\" or broker's fees that are a part of the proposed Transfer.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_059",
+   "contract": 149,
+   "category": "Rofr/Rofo/Rofn",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "9.3. Right of First Refusal. Qualigen shall provide Sekisui with at least 30 days prior written notice and access to all due diligence materials provided to any potential acquirer, such 30 day period to commence upon the notification to Sekisui that Qualigen's board of directors has approved such Proposed Sale Transaction (as set forth in a term sheet or draft definitive agreement provided to Sekisui), subject to Sekisui's Right of First Refusal. At any time during such 30 day period, Sekisui may elect to match the terms of such proposal.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_060",
+   "contract": 496,
+   "category": "Change Of Control",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_061",
+   "contract": 370,
+   "category": "Change Of Control",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_062",
+   "contract": 437,
+   "category": "Change Of Control",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_063",
+   "contract": 153,
+   "category": "Change Of Control",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_064",
+   "contract": 271,
+   "category": "Change Of Control",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Janssen may, without such consent but with prior written notice to Company, assign, delegate and transfer this Agreement or all or any of its rights and obligations under this Agreement to (a) any Third Party that acquires substantially all Janssen's assets relating to the Product in the Territory or (b) any Affiliate of Janssen.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_065",
+   "contract": 154,
+   "category": "Change Of Control",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "upon the occurrence of a Termination Event (as defined below) with respect to either Party, the other Party may immediately terminate this Agreement, the applicable Order or any Customization Schedule that is subject of the Termination Event by providing written notice of termination. A Termination Event shall have occurred if: (a) a Party materially breaches its obligations under this Agreement, an Order or any Customization Schedule under this Agreement and the breach is not cured within thirty (30) calendar days after written notice of the breach and intent to terminate is provided by the other Party; (b) a Party becomes insolvent (generally unable to pay its debts as they became due) or the subject of a bankruptcy, conservatorship, receivership or similar proceeding, or makes a general assignment for the benefit of its creditors; (c) Supplier either: (i) merges with another entity, (ii) suffers a transfer involving fifty (50%) percent or more of any class of its voting securities or (iii) transfers all, or substantially all, of its assets;",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_066",
+   "contract": 166,
+   "category": "Anti-Assignment",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_067",
+   "contract": 458,
+   "category": "Anti-Assignment",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Any attempted assignment without such consent shall be void and of no effect. Notwithstanding anything contained in this Section to the contrary, Hydraspin may assign this Agreement upon written notice to Distributor to any entity which controls, is controlled by or under common control with Hydraspin or to any successor to or purchaser of all or substantially all of its assets or stock, by merger or otherwise.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_068",
+   "contract": 338,
+   "category": "Anti-Assignment",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_069",
+   "contract": 153,
+   "category": "Anti-Assignment",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_070",
+   "contract": 411,
+   "category": "Anti-Assignment",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Any assignment, transfer or sublicense of this Agreement by Developer without the prior written consent of El Pollo Loco.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_071",
+   "contract": 149,
+   "category": "Anti-Assignment",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_072",
+   "contract": 179,
+   "category": "Revenue/Profit Sharing",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "The Parties agree to reconcile revenue numbers and the revenue share calculations no later than 10 days following the end of each calendar month during which the Services were rendered. Programmatic/Display $ 300,000.00 90% 10%** 50% 50%",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_073",
+   "contract": 225,
+   "category": "Revenue/Profit Sharing",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Decisions regarding the distribution of profits, allocation of losses, and the requirement for Additional Capital Contributions as well as all other financial matters will be decided by a unanimous vote of the Participants.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_074",
+   "contract": 496,
+   "category": "Revenue/Profit Sharing",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "If any such quarterly detailed ledger statement, or the final detailed ledger statement issued by Bunker One, shows positive Remaining Exposure for the period covered by the statement, then Bunker One shall pay [****] percent ([****]%) of such amount to Vertex.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_075",
+   "contract": 323,
+   "category": "Revenue/Profit Sharing",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "On each Payment Date, SERVICERS shall credit ISO's Residual Account in an amount equal to all Net Program Participation Fees collected by SERVICERS since the immediately preceding Payment Date and which have not otherwise been paid to ISO.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_076",
+   "contract": 275,
+   "category": "Revenue/Profit Sharing",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_077",
+   "contract": 185,
+   "category": "Revenue/Profit Sharing",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "The respective Parties shall use their best efforts to accompany each respective Statement with payment, to Skype, if provided by the Company or Online BVI (or their associated third parties set forth above), or to the Company (or Online BVI, as applicable), if provided by Skype (or its associated third parties set forth above), as applicable, of 50% of the Adjusted Net Revenue shown on the respective Statements.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_078",
+   "contract": 446,
+   "category": "Price Restrictions",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_079",
+   "contract": 431,
+   "category": "Price Restrictions",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Designated Sponsor Products sold by Sponsor with the Promotion offer may not be sold at a higher list price than the same (or substantially similar) product(s) that do not contain the Promotion offer.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_080",
+   "contract": 439,
+   "category": "Price Restrictions",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "With respect to any Services provided to PPD hereunder, PPD shall charge each Sponsor the actual invoiced amounts charged by VS to PPD for such Services without any mark-up or administrative or other fee, unless VS has agreed otherwise in writing in the applicable Work Order.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_081",
+   "contract": 334,
+   "category": "Price Restrictions",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_082",
+   "contract": 369,
+   "category": "Price Restrictions",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_083",
+   "contract": 310,
+   "category": "Price Restrictions",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_084",
+   "contract": 136,
+   "category": "Price Restrictions",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_085",
+   "contract": 299,
+   "category": "Price Restrictions",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_086",
+   "contract": 115,
+   "category": "Price Restrictions",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "In case, after application of the applicable Discount, any Purchase Price increases [...***...] percent ([...***...]%) annually, then the Parties shall consult each other, negotiate in good faith and agree in writing upon an adaptation of the applicable Discount to stay within the capping of a [...***...] percent ([...***...]%) increase",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_087",
+   "contract": 257,
+   "category": "Price Restrictions",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_088",
+   "contract": 223,
+   "category": "Price Restrictions",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_089",
+   "contract": 341,
+   "category": "Price Restrictions",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "future increases to the Maintenance Fee shall not exceed the difference between the actual increases to the maintenance fee and the cumulative effect of the annual increases in the CPI, for the immediately preceding thirty six consecutive months period.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_090",
+   "contract": 164,
+   "category": "Minimum Commitment",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "The Distributor will employ as a minimum one full-time Lucid dedicated Product Manager sales professional, giving one hundred per cent of their time to the promotion and sale of Lucid products.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_091",
+   "contract": 148,
+   "category": "Minimum Commitment",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_092",
+   "contract": 462,
+   "category": "Minimum Commitment",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "If by the end of the Initial Term drkoop.com has not delivered the foregoing number of impressions, then, as Sponsor's sole remedy for such breach, the Term of this Agreement shall be extended until drkoop.com has satisfied its obligations under this Section.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_093",
+   "contract": 383,
+   "category": "Minimum Commitment",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_094",
+   "contract": 337,
+   "category": "Minimum Commitment",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "claims by VIP for the minimum fees and other fees and expenses owing by BNL under paragraphs 5, 15(a) and 15(c), or for a breach by BNL of VIP's proprietary rights as set forth in paragraph 13 are excluded from this paragraph II limitation except for the claims excluded by the preceding sentence, this limitation applies to all causes of action or claims in the aggregate including without limitation breach of contract, breach of warranty, negligence, strict liability, misrepresentation and other torts.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_095",
+   "contract": 459,
+   "category": "Minimum Commitment",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_096",
+   "contract": 490,
+   "category": "Minimum Commitment",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Each Station will provide Network with up to 5.0 mbps, but, at all times, not less than 2.0 mbps, for this purpose",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_097",
+   "contract": 279,
+   "category": "Minimum Commitment",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "A total of seven hundred thousand ($700,000) dollars shall be paid by Reseller in quarterly instalments of $175,000 to Diversinet on each of December 1, 2011, March 1, 2012, June 1, 2012 and September 1, 2012.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_098",
+   "contract": 248,
+   "category": "Minimum Commitment",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_099",
+   "contract": 418,
+   "category": "Minimum Commitment",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "The Minimum Cumulative Purchase Commitments for each of Contract Years [***] are binding commitments.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_100",
+   "contract": 371,
+   "category": "Minimum Commitment",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "GSK shall also use Diligent Efforts to contribute at least one ICS and/or other non-LABA compound to the collaboration for the purpose of developing a combination product",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_101",
+   "contract": 329,
+   "category": "Minimum Commitment",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_102",
+   "contract": 233,
+   "category": "Volume Restriction",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "SRP will use best efforts to secure credentials for the pre-race admissions of a maximum of four designees of Logan's to pit row and/or the garage area of each regularly scheduled or special LMSC event in which the Race Car competes.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_103",
+   "contract": 491,
+   "category": "Volume Restriction",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "CELEBRITY will be available for conference calls not to exceed five per month and at the discretion of his schedule.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_104",
+   "contract": 382,
+   "category": "Volume Restriction",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_105",
+   "contract": 364,
+   "category": "Volume Restriction",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_106",
+   "contract": 324,
+   "category": "Volume Restriction",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_107",
+   "contract": 203,
+   "category": "Volume Restriction",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_108",
+   "contract": 381,
+   "category": "Volume Restriction",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "In the event that a Kitov purchase order is greater than Kitov's Forecast by more than **** percent (****%), Dexcel shall make a good faith determination of its ability to accept such purchase order, consistent with its manufacturing schedule, the availability of the Product API and other materials, and its other planning requirements, in Dexcel's sole discretion.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_109",
+   "contract": 376,
+   "category": "Volume Restriction",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_110",
+   "contract": 299,
+   "category": "Volume Restriction",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_111",
+   "contract": 348,
+   "category": "Volume Restriction",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Metavante's obligation to provide Services shall be limited in any and all circumstances to the number of accounts processed in the three (3) -month period prior to such Change in Control occurring, plus twenty-five percent (25%).",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_112",
+   "contract": 289,
+   "category": "Volume Restriction",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_113",
+   "contract": 250,
+   "category": "Volume Restriction",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "If Customer's Peak Bandwidth Usage for the month exceeds Committed Bandwidth, Customer will incur a Peak Bandwidth Usage charge, for the amount of usage that exceeds Committed Bandwidth, at the rate specified in Attachment C.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_114",
+   "contract": 356,
+   "category": "Ip Ownership Assignment",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "shall be deemed works made for hire, and shall belong fully and exclusively to Client; and that if by operation of law such deliverables or work products are not works made for hire, CRO agrees to, and does hereby, assign to Client all right, title, and interest in such deliverables or work product, including all copyrights therein",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_115",
+   "contract": 361,
+   "category": "Ip Ownership Assignment",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Consultant agrees that all right, title, and interest in and to any material, notes, records, drawings, designs, inventions, improvements, developments, discoveries and trade secrets conceived, discovered, authored, invented, developed or reduced to practice by Consultant, solely or in collaboration with others, whether or not patentable or copyrightable, during the term of this Agreement and arising out of, or in connection with, performing the Services under this Agreement and any copyrights, patents, trade secrets, mask work rights or other intellectual property rights relating to the foregoing (collectively, \"Inventions\"), are the sole property of the Company.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_116",
+   "contract": 167,
+   "category": "Ip Ownership Assignment",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_117",
+   "contract": 332,
+   "category": "Ip Ownership Assignment",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_118",
+   "contract": 162,
+   "category": "Ip Ownership Assignment",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_119",
+   "contract": 234,
+   "category": "Ip Ownership Assignment",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "ExxonMobil will solely own Program Information, Program Patents, and copyrightable works resulting from the Program (collectively, \"Program Results\"), irrespective of whether the Program Results are conceived, created, developed or acquired by employees or other representatives of FCE, ExxonMobil, or both.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_120",
+   "contract": 473,
+   "category": "Joint Ip Ownership",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_121",
+   "contract": 464,
+   "category": "Joint Ip Ownership",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_122",
+   "contract": 290,
+   "category": "Joint Ip Ownership",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_123",
+   "contract": 371,
+   "category": "Joint Ip Ownership",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "each Party hereby consents to the assignment or license or other disposition by the other Party of its joint interests in Joint Inventions without the need to seek the consent of the other Party to such assignment or license or other disposition;",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_124",
+   "contract": 258,
+   "category": "Joint Ip Ownership",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "\"RevMed Licensed Technology\" means RevMed Background Technology, RevMed Sole Program Technology and RevMed's undivided one-half ownership of the full right, title and interest in and to the Joint Program Technology.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_125",
+   "contract": 341,
+   "category": "Joint Ip Ownership",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Notwithstanding anything to the contrary contained herein and without prejudice to SAP AFRICA'S right of pre- emption provided for in clause 8. 2, should a party (\"the acquiror\") wish to acquire for itself only, the rights (and accompanying obligations) in and to the jointly developed and funded MODIFICATION OR EXTENSION, then the acquiror shall pay to the other party (\"the divesting party\") an amount equal to the market value of such modification or extension.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_126",
+   "contract": 112,
+   "category": "License Grant",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "A 10 year exclusive, worldwide license to use, modify, reproduce, distribute, display and transmit any and all PACIFICAP ENTERTAINMENT nostalgic television show library Content.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_127",
+   "contract": 165,
+   "category": "License Grant",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_128",
+   "contract": 255,
+   "category": "License Grant",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Mercata's use of Seahawks trademarks for promotional purposes extends throughout the 1999 season.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_129",
+   "contract": 322,
+   "category": "License Grant",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "VerticalNet hereby grants to PaperExchange a non-exclusive, non-transferable license to use, reproduce, display and transmit the VerticalNet Content, solely in connection with the development, maintenance and operation of the PaperExchange Site, subject to and in accordance with the terms, conditions and provisions of this Agreement.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_130",
+   "contract": 335,
+   "category": "License Grant",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Your use of the Proprietary Marks pursuant to this Agreement does not give you any ownership interest or other interest in or to the Proprietary Marks other than the limited license granted by this Agreement.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_131",
+   "contract": 428,
+   "category": "License Grant",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Application Provider hereby grants to Excite@Home a royalty-free, non-exclusive, worldwide license to use, reproduce, distribute, transmit and publicly display the e-centives Content in accordance with this Agreement and to sub-license the Application Content to Excite@Home's wholly-owned subsidiaries or to joint ventures in which Excite@Home participates",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_132",
+   "contract": 120,
+   "category": "Non-Transferable License",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Customer shall have no right, and Customer specifically agrees not to: (i) transfer, assign or sublicense its license rights to any other person or entity, or use the Software on unauthorized or secondhand Cisco equipment, and Customer acknowledges that any attempted transfer, assignment, sublicense or use shall be void;",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_133",
+   "contract": 146,
+   "category": "Non-Transferable License",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "The Village Media Company shall not, directly or indirectly, assign, sublicense or otherwise transfer any of its rights or obligations hereunder without the prior written consent of PFHOF.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_134",
+   "contract": 472,
+   "category": "Non-Transferable License",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_135",
+   "contract": 399,
+   "category": "Non-Transferable License",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Philips and its Affiliates hereby grant to Customer under any such Intellectual Property Rights, which are applicable or used for the manufacturing of the Product, a non-exclusive, non-transferable (except in accordance with clause 18.4 (Assignment)), irrevocable, world-wide, fully paid-up license, without the right to grant sub-licenses, to make, have made, sell or commercialize in any other way the Product.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_136",
+   "contract": 211,
+   "category": "Non-Transferable License",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "VerticalNet hereby grants to Neoforma a non-exclusive, non-transferable, royalty-free, right and license to link to the VerticalNet Sites through a VerticalNet Link.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_137",
+   "contract": 192,
+   "category": "Non-Transferable License",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Sonos hereby grants to IAC and its Affiliates a non- exclusive, worldwide, nontransferable, royalty-free right and license to make copies of the software specified in the applicable Statement of Work solely as necessary to install and embed such software in the Product.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_138",
+   "contract": 228,
+   "category": "Affiliate License-Licensor",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_139",
+   "contract": 456,
+   "category": "Affiliate License-Licensor",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "(k) \"Arizona Licensed Know-How\" means all Know-How owned by Licensing or Seller or their respective Affiliates, as of the Effective Date and used or held for use in the Company Field during the five (5) years prior to the Effective Date (other than the Arizona Assigned Know- How). 4.1 Arizona Know-How Grant. Subject to the terms and conditions of this Agreement, Arizona hereby grants to the Company a perpetual, non- exclusive, royalty-free license in, to and under the Arizona Licensed Know-How for use in the Company Field throughout the world.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_140",
+   "contract": 399,
+   "category": "Affiliate License-Licensor",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_141",
+   "contract": 386,
+   "category": "Affiliate License-Licensor",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "each of the PHL Parties or its Affiliates, as applicable, shall grant to ICC and their Affiliates, as applicable, a non-exclusive - 17 - limited license (a \"License\") to use the PHL Licensed Marks solely in connection with the performance of the duties and obligations of ICC and its Affiliates, as applicable, under the Transaction Documents.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_142",
+   "contract": 185,
+   "category": "Affiliate License-Licensor",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_143",
+   "contract": 371,
+   "category": "Affiliate License-Licensor",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_144",
+   "contract": 174,
+   "category": "Affiliate License-Licensee",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "provided that any such sublicense shall terminate automatically, with no need for written notice to the sublicensee, if (a) such entity ceases to be a wholly owned subsidiary of Licensee, (b) this Agreement terminates for any reason or (c) such sublicensee materially breaches its sublicense in a manner that harms the Brand and does not cure the same within 15 days after notice from Licensor or Licensee.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_145",
+   "contract": 286,
+   "category": "Affiliate License-Licensee",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "1.7 \"Dassault Systemes\" shall mean the entity that is a party to this Agreement and each of its Affiliates. The license granted pursuant to this Section 3.3 [Limited Hosting License] shall be deemed to be automatically revoked upon termination of this Agreement. Within 2 weeks following execution of this Agreement, PlanetCAD will provide Dassault Systemes with the necessary media and licensing keys or similar authorization system (if any) to use such Server Software and Infrastructure according to the above license.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_146",
+   "contract": 248,
+   "category": "Affiliate License-Licensee",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Constellation NewEnergy, Inc., a Delaware corporation, on behalf of itself and its retail affiliates and subsidiaries (collectively, \"Constellation\"). The HOF Entities grant to Constellation a nonexclusive, nontransferable, royalty-free license to use the marks set forth on Exhibit F (\"HOF Entity Marks\") in the United States or online during the Term solely in connection with (i) Constellation's use and promotion of the designations set forth on Exhibit E in connection with commercial activations, marketing promotions, commercial programs and marketing programs related to the Village, (ii) B2B-related and B2C-related marketing activities approved by the HOF Entities and (iii) as otherwise expressly contemplated by this Agreement.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_147",
+   "contract": 200,
+   "category": "Affiliate License-Licensee",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Other than the license granted to a Party and its Affiliates pursuant to the preceding sentence, neither Party nor its Affiliates shall have any right, title or interest in the intellectual property owned by the other Party or its Affiliates.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_148",
+   "contract": 418,
+   "category": "Affiliate License-Licensee",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_149",
+   "contract": 257,
+   "category": "Affiliate License-Licensee",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Roche hereby grants to FMI a non-exclusive, royalty-free, worldwide and perpetual license, sublicensable to Affiliates, to use the Roche-Owned Advanced Genomic Analysis Results to develop, make, have made, use, offer for sale, sell, import and commercialize FMI's products and services relating to genomic analysis.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_150",
+   "contract": 230,
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "the right to transmit the Program and Promotional Works through any transmission or delivery method that exists today, or that is created in the future, to any number of devices or users, including transmission through simultaneous delivery or streaming",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_151",
+   "contract": 261,
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_152",
+   "contract": 380,
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_153",
+   "contract": 473,
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "During the Term, Naked shall have the right in the Territory to the unlimited broadcast use and re-use of the Commercial Materials in the Territory.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_154",
+   "contract": 130,
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_155",
+   "contract": 223,
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "The Components of the CHANGEPOINT Software which are licensed to Customer hereunder are the following: CHANGEPOINT, SQL edition, version 5.2, for an unlimited number of users, including the following modules:",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_156",
+   "contract": 361,
+   "category": "Irrevocable Or Perpetual License",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_157",
+   "contract": 102,
+   "category": "Irrevocable Or Perpetual License",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_158",
+   "contract": 437,
+   "category": "Irrevocable Or Perpetual License",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_159",
+   "contract": 250,
+   "category": "Irrevocable Or Perpetual License",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_160",
+   "contract": 171,
+   "category": "Irrevocable Or Perpetual License",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_161",
+   "contract": 277,
+   "category": "Irrevocable Or Perpetual License",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "each Party hereby grants to the other Party a perpetual, irrevocable, non-exclusive, worldwide, royalty-free, fully paid-up license, transferable and sublicensable, under such Party's right, title and interest in and to such Joint Invention or Joint Improvement to freely exploit such Joint Invention or Joint Improvement in such country, subject to the terms and conditions of this Agreement and the licenses granted hereunder.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_162",
+   "contract": 336,
+   "category": "Source Code Escrow",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Subject to the provisions of Clauses 6.2 and 6.3, NCC shall release the Material to a duly authorised officer of the Licensee if at any time or times any of the following events or circumstances occur, arise or become apparent:",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_163",
+   "contract": 279,
+   "category": "Source Code Escrow",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Diversinet shall, at least annually, deposit the source code in the escrow account. Costs associated with the escrow agreement shall be borne by Reseller. Reseller will be provided with a copy of any deposit correspondence and escrow agent's acceptance thereof. The escrow agreement shall provide, among other terms, that the source code shall be released to Reseller if any of the following events (collectively the \"Release Conditions\") occurs: (i) Diversinet ceases to support services at levels as stated in Schedule 5 under this Agreement that is not remedied within sixty (60) days after receipt of written notice of such failure; (ii) Diversinet makes an assignment for the benefit of creditors, or becomes subject to direct control of a trustee, receiver or similar authority, or Diversinet becomes subject to any bankruptcy or insolvency proceeding under federal or state statutes; or (iii) Diversinet suspends or ceases to carry on its business and a receiver, trustee or assignee does not carry on the business.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_164",
+   "contract": 302,
+   "category": "Source Code Escrow",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Ehave shall throughout the Term keep the Source Code so deposited with the Escrow Agent current by periodically submitting material updates to the Escrow Agent from time to time, as necessary. The parties acknowledge and agree that a \"Release Condition\" for purposes of the Escrow Agreement shall be deemed to mean any one or more of the following listed events (in addition to any other event specified as a release condition under the Escrow Agreement): (i) Ehave makes a general assignment for the benefit of creditors; (ii) Ehave voluntarily institutes any bankruptcy, insolvency, reorganization, moratorium, arrangement, readjustment or debt, dissolution, liquidation or similar proceeding relating to it under the laws of any jurisdiction, or any such proceeding is instituted against Ehave and is not dismissed within sixty (60) Business Days",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_165",
+   "contract": 109,
+   "category": "Source Code Escrow",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "29.1. HealthGate and the Publishers shall enter and maintain in force the Escrow Agreement for such period as the Publishers require. 29.2. Whenever a new version of the Proprietary Software is used for the Site, HealthGate will promptly deposit a new version of the source code and the operational documentation for that version under the same Escrow Agreement, and notify the Publishers in writing that the deposit has been made.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_166",
+   "contract": 341,
+   "category": "Source Code Escrow",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "The Escrow Agreement provides that the Escrow Agent shall, under certain circumstances, release the Source Code and related DOCUMENTATION to TELKOM. SAP Africa further warrants that SAP AG will from time to time (as soon as the relevant RELEASE and/or VERSION has been finalised) deposit into the escrow account copies of all new versions of the Source Code and related DOCUMENTATION encompassing any and all copies of all versions of the Source Code and related DOCUMENTATION encompassing any and all CORRECTION LEVELS.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_167",
+   "contract": 223,
+   "category": "Source Code Escrow",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "The escrow agreement shall contain, at a minimum, the terms and conditions set forth in this Section 12. Corio shall bear all fees, expenses and other charges to open and maintain such escrow account. If a Release Condition (as defined in Section 12.2 of this Agreement) occurs and the Escrow Agent provides the Source Code to Corio under the escrow agreement, Corio agrees to hold the Source Code in strict confidence, and not to use the Source Code for any purpose other than those purposes set forth under Section 12.3 of this Agreement.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_168",
+   "contract": 274,
+   "category": "Post-Termination Services",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_169",
+   "contract": 449,
+   "category": "Post-Termination Services",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_170",
+   "contract": 476,
+   "category": "Post-Termination Services",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_171",
+   "contract": 465,
+   "category": "Post-Termination Services",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "After termination of this Agreement, ANTHEMIC may not design new merchandise that includes the Sponsor's name, logo, or other identifying characteristics for the 2015 Event but may produce additional previously designed and approved merchandise.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_172",
+   "contract": 244,
+   "category": "Post-Termination Services",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "At the Company's request and expense, during and after the term of this Agreement, Consultant will assist and cooperate with the Company in all respects and will execute documents, and, subject to the reasonable availability of Consultant, give testimony and take such further acts reasonably requested by the Company to enable the Company to acquire, transfer, maintain, perfect and enforce its Intellectual Property Rights and other legal protections for the Innovations.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_173",
+   "contract": 182,
+   "category": "Post-Termination Services",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_174",
+   "contract": 279,
+   "category": "Post-Termination Services",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "During the Term and for seven (7) years after the expiration or termination of this Agreement, or such longer period as required by applicable law, Reseller agrees to maintain complete books, records and accounts relevant to the computation of and accounting for the amounts payable under this Agreement. Reseller agrees to allow Diversinet or its agents and representatives the right to examine and audit such books, records and accounts during Reseller's normal business hours for no more than once per calendar quarter upon reasonable notice.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_175",
+   "contract": 339,
+   "category": "Post-Termination Services",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_176",
+   "contract": 121,
+   "category": "Post-Termination Services",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_177",
+   "contract": 408,
+   "category": "Post-Termination Services",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Upon such expiration or termination, the Agent will purchase any remaining inventory of the Additional Roundup Products, including any components thereof, at cost.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_178",
+   "contract": 187,
+   "category": "Post-Termination Services",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Such inspection rights shall terminate, with respect to each RESEARCH PROJECT, on the third anniversary of the expiration or termination of such RESEARCH PROJECT.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_179",
+   "contract": 171,
+   "category": "Post-Termination Services",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "After \"Source Code Access Conditions\" is met, LICENSEE shall have the right to use, modify, reproduce and have reproduced Object Code from Licensed Source Code to develop, use, market, distribute, and to maintain and support the Licensed Technology in the Licensee Product.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_180",
+   "contract": 391,
+   "category": "Audit Rights",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_181",
+   "contract": 458,
+   "category": "Audit Rights",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_182",
+   "contract": 440,
+   "category": "Audit Rights",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Upon reasonable notice, Heritage shall allow, and Heritage shall ensure that Japer allows, Premier access to such records during normal working hours.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_183",
+   "contract": 444,
+   "category": "Audit Rights",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Eutectix will also provide Liquidmetal or its designee from time to time with reasonable access to Eutectix's facility and the facilities of its sub-suppliers and other subcontractors to permit Liquidmetal to inspect the production, handling, and storage of Liquidmetal Products and the Licensed Equipment and inventories of raw materials and components.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_184",
+   "contract": 479,
+   "category": "Audit Rights",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "13.1 Company's Right to Inspect the Franchise. To determine whether you and the Franchise are complying with this Agreement and the specifications, standards, and operating procedures we prescribe for the operation of the Franchise, we or our agents have the right, at any reasonable time and without advance notice to you, to: (1) inspect the Premises; (2) observe the operations of the Franchise for such consecutive or intermittent periods as we deem necessary; (3) interview personnel of the Franchise; (4) interview customers of the Franchise; and (5) inspect and copy any books, records and documents relating to the operation of the Franchise.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_185",
+   "contract": 154,
+   "category": "Audit Rights",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "During regular business hours but no more frequently than once a year, Bank of America may, at Its sole expense, perform a confidential audit of Supplier's operations as they pertain to the Products or services provided under this Agreement.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_186",
+   "contract": 210,
+   "category": "Uncapped Liability",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_187",
+   "contract": 286,
+   "category": "Uncapped Liability",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "EXCEPT FOR LIABILITY ARISING FROM SECTION 9.3  [Intellectual Property Infringement], IN NO EVENT SHALL EITHER PARTY BE LIABLE TO THE OTHER FOR ANY INDIRECT, SPECIAL, INCIDENTAL, PUNITIVE OR CONSEQUENTIAL DAMAGES, LOSSES, OR EXPENSES INCLUDING, BUT NOT LIMITED TO, LOSS OF USE, LOSS OF PROFITS, OR LOSS OF GOODWILL, EVEN IF THAT PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LOSS OR DAMAGE.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_188",
+   "contract": 243,
+   "category": "Uncapped Liability",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_189",
+   "contract": 299,
+   "category": "Uncapped Liability",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_190",
+   "contract": 418,
+   "category": "Uncapped Liability",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "EXCEPT TO THE EXTENT ARISING (A) FROM A PARTY'S BREACH OF ARTICLE 10 (CONFIDENTIALITY), (B) [***] (E) FROM A PARTY'S FRAUD, GROSS NEGLIGENCE OR WILLFUL MISCONDUCT OR (F) IN CONNECTION WITH A PARTY'S INDEMNIFICATION OBLIGATIONS UNDER ARTICLE 12 (INDEMNIFICATION; INSURANCE), IN NO EVENT WILL EITHER PARTY BE LIABLE TO THE OTHER PARTY FOR ANY LOST PROFITS, INDIRECT, SPECIAL, INCIDENTAL, EXEMPLARY OR CONSEQUENTIAL DAMAGES OF ANY KIND ARISING OUT OF OR IN CONNECTION WITH THIS AGREEMENT, HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY (WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY OR OTHERWISE).",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_191",
+   "contract": 223,
+   "category": "Uncapped Liability",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "EXCEPT FOR ANY CLAIM FOR BREACH OF SECTION 5.2 (UNAUTHORIZED DISCLOSURE OF CONFIDENTIAL INFORMATION), OR FOR BREACH OF SECTION 6.4(A) (INTELLECTUAL PROPERTY INDEMNITY)",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_192",
+   "contract": 331,
+   "category": "Cap On Liability",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_193",
+   "contract": 206,
+   "category": "Cap On Liability",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_194",
+   "contract": 370,
+   "category": "Cap On Liability",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_195",
+   "contract": 242,
+   "category": "Cap On Liability",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "9.3 LIMITATION OF LIABILITY. EXCEPT (I) WITH RESPECT TO ANY BREACH OF ARTICLE 8 (CONFIDENTIALITY), (II) FOR THIRD PARTY PENALTIES, COSTS AND EXPENSES AS SET FORTH IN SECTION 2.9, OR (III) FOR [***], TO THE MAXIMUM EXTENT PERMITTED BY LAW, (A) NEITHER PARTY SHALL BE LIABLE TO THE OTHER PARTY FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL OR PUNITIVE DAMAGES, WHETHER LIABILITY IS ASSERTED IN CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, OR ANY OTHER THEORY OR FORM OF ACTION, EVEN IF SUCH PARTY HAS BEEN ADVISED OF THE POSSIBILITY THEREOF; AND (B) SUTRO'S LIABITY TO SUTROVAX FOR THIRD PARTY PENALTIES, COSTS AND EXPENSES UNDER SECTION 2.9 SHALL NOT EXCEED [***].",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_196",
+   "contract": 152,
+   "category": "Cap On Liability",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_197",
+   "contract": 312,
+   "category": "Cap On Liability",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_198",
+   "contract": 325,
+   "category": "Liquidated Damages",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_199",
+   "contract": 266,
+   "category": "Liquidated Damages",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "The Company may terminate this Agreement in accordance with the immediately preceding sentence but with less than six (6) months' prior written notice to Contractor; provided, that in such event, the Company shall pay Contractor an amount equal to the Termination Fee.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_200",
+   "contract": 337,
+   "category": "Liquidated Damages",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_201",
+   "contract": 302,
+   "category": "Liquidated Damages",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_202",
+   "contract": 479,
+   "category": "Liquidated Damages",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "In the event that we terminate this Agreement under this Section or other applicable provisions of this Agreement,  The Termination Fee shall be payable by you in addition to any damages payable to us, including loss of future revenues, resulting from your improper or wrongful breach or other termination of this Agreement.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_203",
+   "contract": 171,
+   "category": "Liquidated Damages",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "If D2 fails to correct Defects according to the schedule specified in this Article 6,  The \"late fee\" shall equal to 50% (fifty percent) of the runtime license fees paid to D2 for the previous two calendar quarters equally divided over 180 (one hundred eighty) days.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_204",
+   "contract": 319,
+   "category": "Insurance",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "(b) Racing shall obtain and maintain pursuant to the terms of this Agreement, at its sole expense, the following types of insurance coverage, with minimum limits as set forth below:",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_205",
+   "contract": 126,
+   "category": "Insurance",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_206",
+   "contract": 205,
+   "category": "Insurance",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "and within thirty (30) days from the date hereof, Company will submit to Pey Dirt a fully paid policy or certificate of insurance naming Pey Dirt, Pey Dirt's agent and Manning as additional insured parties, requiring that the insurer shall not terminate or materially modify such without written notice to Pey Dirt at least twenty (20) days in advance thereof.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_207",
+   "contract": 170,
+   "category": "Insurance",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Within five (5) business days of the date on which this Agreement is fully executed, PAPA JOHN'S shall submit to ABG a certificate of insurance naming each of ABG, CELEBRITY and Authentic Brands Group, LLC as additional insureds (\"COI\"), which COI, or a renewal or replacement thereof, shall remain in force at all times during the Insurance Period, and shall require the insurer to provide at least thirty (30) days' prior written notice to PAPA JOHN'S, and all additional insureds, of any termination, cancellation or modification thereof.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_208",
+   "contract": 177,
+   "category": "Insurance",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Commencing as of the Effective Date and thereafter during the Development Term, and subject to Section 12.3.2 below, each Party will carry and maintain, at its own expense, insurance coverage of the kind and with liability limits that, at a minimum, satisfy the requirements of Section 12.3.2, to protect itself and the other Party against any claims or liabilities that may arise from the conduct of the Clinical Trials and all other rights and obligations hereunder with insurers with a minimum \"A-\" A.M. Best rating.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_209",
+   "contract": 245,
+   "category": "Insurance",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Pfizer and its Affiliates will be an additional insured on Exact's commercial general liability and products liability policies, and be provided with a waiver of subrogation.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_210",
+   "contract": 249,
+   "category": "Covenant Not To Sue",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_211",
+   "contract": 345,
+   "category": "Covenant Not To Sue",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_212",
+   "contract": 265,
+   "category": "Covenant Not To Sue",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "The Distributor will not challenge any intellectual property rights claimed by JRVS in such trademarks.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_213",
+   "contract": 456,
+   "category": "Covenant Not To Sue",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Without limitation to the foregoing, Arizona shall not file applications to register any Company Licensed IP or assist any person in doing the same, or contest, challenge, or otherwise take any action adverse to the Company's and its Affiliates' ownership of or rights in and to the Company Licensed IP, or assist any person in doing the same.",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_214",
+   "contract": 355,
+   "category": "Covenant Not To Sue",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_215",
+   "contract": 470,
+   "category": "Covenant Not To Sue",
+   "flipped": false,
+   "result_answer": "yes",
+   "result_evidence": "Neither you nor any of your owners, principals, or other persons acting on your behalf will directly or indirectly contest the validity or our ownership of the Proprietary Marks, nor will you, directly or indirectly, seek to register the Proprietary Marks with any government agency (unless we have given you our express prior written consent to do so).",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_216",
+   "contract": 280,
+   "category": "Third Party Beneficiary",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_217",
+   "contract": 351,
+   "category": "Third Party Beneficiary",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_218",
+   "contract": 138,
+   "category": "Third Party Beneficiary",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_219",
+   "contract": 307,
+   "category": "Third Party Beneficiary",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_220",
+   "contract": 341,
+   "category": "Third Party Beneficiary",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  },
+  {
+   "item_id": "ev_221",
+   "contract": 479,
+   "category": "Third Party Beneficiary",
+   "flipped": true,
+   "result_answer": "no",
+   "result_evidence": "",
+   "n_occurrences_masked": 1
+  }
+ ]
+}

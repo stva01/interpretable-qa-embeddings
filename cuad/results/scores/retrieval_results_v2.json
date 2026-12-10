@@ -1,0 +1,535 @@
+{
+ "queries": {
+  "Q1": {
+   "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+   "fires": [
+    "Termination For Convenience",
+    "Cap On Liability"
+   ],
+   "strict_gt": [
+    3,
+    8,
+    9
+   ],
+   "cosine_only": {
+    "A": {
+     "P@3": 1.0,
+     "MRR": 1.0,
+     "top3": [
+      3,
+      8,
+      9
+     ]
+    },
+    "B": {
+     "P@3": 1.0,
+     "MRR": 1.0,
+     "top3": [
+      3,
+      9,
+      8
+     ]
+    }
+   },
+   "coverage_first": {
+    "A": {
+     "top3": [
+      3,
+      8,
+      9
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0,
+     "order": [
+      3,
+      8,
+      9,
+      6,
+      1,
+      0,
+      2,
+      4,
+      5,
+      7
+     ],
+     "coverage_top3": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "B": {
+     "top3": [
+      3,
+      9,
+      8
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0,
+     "order": [
+      3,
+      9,
+      8,
+      1,
+      6,
+      0,
+      2,
+      4,
+      5,
+      7
+     ],
+     "coverage_top3": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "Q2": {
+   "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+   "fires": [
+    "Non-Compete",
+    "Exclusivity"
+   ],
+   "strict_gt": [
+    5,
+    8,
+    9
+   ],
+   "cosine_only": {
+    "A": {
+     "P@3": 1.0,
+     "MRR": 1.0,
+     "top3": [
+      5,
+      8,
+      9
+     ]
+    },
+    "B": {
+     "P@3": 1.0,
+     "MRR": 1.0,
+     "top3": [
+      5,
+      9,
+      8
+     ]
+    }
+   },
+   "coverage_first": {
+    "A": {
+     "top3": [
+      5,
+      8,
+      9
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0,
+     "order": [
+      5,
+      8,
+      9,
+      6,
+      1,
+      0,
+      2,
+      3,
+      4,
+      7
+     ],
+     "coverage_top3": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "B": {
+     "top3": [
+      5,
+      9,
+      8
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0,
+     "order": [
+      5,
+      9,
+      8,
+      6,
+      0,
+      1,
+      2,
+      3,
+      4,
+      7
+     ],
+     "coverage_top3": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "Q3": {
+   "text": "Find contracts where we get a licence that can't be taken away.",
+   "fires": [
+    "License Grant",
+    "Irrevocable Or Perpetual License"
+   ],
+   "strict_gt": [
+    6,
+    9
+   ],
+   "cosine_only": {
+    "A": {
+     "P@3": 0.667,
+     "MRR": 1.0,
+     "top3": [
+      6,
+      9,
+      5
+     ]
+    },
+    "B": {
+     "P@3": 0.667,
+     "MRR": 1.0,
+     "top3": [
+      6,
+      9,
+      1
+     ]
+    }
+   },
+   "coverage_first": {
+    "A": {
+     "top3": [
+      6,
+      9,
+      5
+     ],
+     "P@3": 0.667,
+     "MRR": 1.0,
+     "order": [
+      6,
+      9,
+      5,
+      1,
+      0,
+      8,
+      2,
+      3,
+      4,
+      7
+     ],
+     "coverage_top3": [
+      1.0,
+      1.0,
+      0.5
+     ]
+    },
+    "B": {
+     "top3": [
+      6,
+      9,
+      1
+     ],
+     "P@3": 0.667,
+     "MRR": 1.0,
+     "order": [
+      6,
+      9,
+      1,
+      5,
+      0,
+      8,
+      2,
+      3,
+      4,
+      7
+     ],
+     "coverage_top3": [
+      1.0,
+      1.0,
+      0.5
+     ]
+    }
+   }
+  },
+  "Q4": {
+   "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+   "fires": [
+    "Change Of Control",
+    "Audit Rights"
+   ],
+   "strict_gt": [
+    1,
+    8,
+    9
+   ],
+   "cosine_only": {
+    "A": {
+     "P@3": 1.0,
+     "MRR": 1.0,
+     "top3": [
+      1,
+      9,
+      8
+     ]
+    },
+    "B": {
+     "P@3": 1.0,
+     "MRR": 1.0,
+     "top3": [
+      1,
+      9,
+      8
+     ]
+    }
+   },
+   "coverage_first": {
+    "A": {
+     "top3": [
+      1,
+      9,
+      8
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0,
+     "order": [
+      1,
+      9,
+      8,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "coverage_top3": [
+      1.0,
+      1.0,
+      0.5
+     ]
+    },
+    "B": {
+     "top3": [
+      1,
+      9,
+      8
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0,
+     "order": [
+      1,
+      9,
+      8,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "coverage_top3": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   }
+  },
+  "Q5": {
+   "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+   "fires": [
+    "Post-Termination Services",
+    "Termination For Convenience"
+   ],
+   "strict_gt": [
+    6,
+    9
+   ],
+   "cosine_only": {
+    "A": {
+     "P@3": 0.333,
+     "MRR": 0.333,
+     "top3": [
+      3,
+      7,
+      6
+     ]
+    },
+    "B": {
+     "P@3": 0.667,
+     "MRR": 0.5,
+     "top3": [
+      3,
+      6,
+      9
+     ]
+    }
+   },
+   "coverage_first": {
+    "A": {
+     "top3": [
+      3,
+      6,
+      0
+     ],
+     "P@3": 0.333,
+     "MRR": 0.5,
+     "order": [
+      3,
+      6,
+      0,
+      8,
+      9,
+      7,
+      2,
+      5,
+      1,
+      4
+     ],
+     "coverage_top3": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "B": {
+     "top3": [
+      6,
+      9,
+      3
+     ],
+     "P@3": 0.667,
+     "MRR": 1.0,
+     "order": [
+      6,
+      9,
+      3,
+      0,
+      8,
+      1,
+      2,
+      4,
+      5,
+      7
+     ],
+     "coverage_top3": [
+      1.0,
+      1.0,
+      0.5
+     ]
+    }
+   }
+  },
+  "Q6": {
+   "text": "Find contracts where we share revenue and own the IP created.",
+   "fires": [
+    "Revenue/Profit Sharing",
+    "Ip Ownership Assignment"
+   ],
+   "strict_gt": [
+    8,
+    9
+   ],
+   "cosine_only": {
+    "A": {
+     "P@3": 0.667,
+     "MRR": 1.0,
+     "top3": [
+      8,
+      6,
+      9
+     ]
+    },
+    "B": {
+     "P@3": 0.667,
+     "MRR": 1.0,
+     "top3": [
+      9,
+      8,
+      6
+     ]
+    }
+   },
+   "coverage_first": {
+    "A": {
+     "top3": [
+      8,
+      6,
+      9
+     ],
+     "P@3": 0.667,
+     "MRR": 1.0,
+     "order": [
+      8,
+      6,
+      9,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "coverage_top3": [
+      1.0,
+      0.5,
+      0.5
+     ]
+    },
+    "B": {
+     "top3": [
+      9,
+      8,
+      6
+     ],
+     "P@3": 0.667,
+     "MRR": 1.0,
+     "order": [
+      9,
+      8,
+      6,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "coverage_top3": [
+      1.0,
+      1.0,
+      0.5
+     ]
+    }
+   }
+  }
+ },
+ "means": {
+  "cosine_only_A": {
+   "P@3": 0.778,
+   "MRR": 0.889
+  },
+  "cosine_only_B": {
+   "P@3": 0.834,
+   "MRR": 0.917
+  },
+  "coverage_first_A": {
+   "P@3": 0.778,
+   "MRR": 0.917
+  },
+  "coverage_first_B": {
+   "P@3": 0.834,
+   "MRR": 1.0
+  }
+ }
+}

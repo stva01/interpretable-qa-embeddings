@@ -1,0 +1,4489 @@
+{
+ "meta": {
+  "run": "v4",
+  "contracts": "first 100 (indices 0-99)",
+  "pairs": 4100,
+  "questions": "questions_v4.json: EXACTLY 2 wording changes vs v3/stability \u2014 (1) Competitive Restriction Exception detail REPLACED with v4 wording; (2) Post-Termination Services: v3 wording KEPT + 3 NO rules added (cessation, surviving permission without obligation, mere cooperation without transition work). Post-Termination A/B NOT chosen (v3 middle path kept, broad A untested). c41 left to the run.",
+  "chunking": "reused stability run's deterministic chunks (320 chunk files, manifest-verified); workers answered ONLY from chunk files",
+  "gt_rule": "category from qa id suffix; GT yes iff not is_impossible AND >=1 answer with non-empty text",
+  "macro_f1_def": "mean per-category F1 over categories with tp+fp+fn>0",
+  "verbatim_def": "YES quote counts if found in contract text after whitespace/curly-quote normalisation",
+  "retrieval": "same 10 queries as v3/stability; 32 Y/N dims only; coverage-first ranking (coverage desc, cosine desc, contract index asc)"
+ },
+ "headline": {
+  "TP": 1109,
+  "FP": 137,
+  "FN": 151,
+  "TN": 2703,
+  "accuracy": 0.9298,
+  "precision": 0.89,
+  "recall": 0.8802,
+  "f1": 0.8851,
+  "macro_f1": 0.7832,
+  "verbatim": "1246/1246",
+  "verbatim_rate": 1.0,
+  "verbatim_bad": 0,
+  "all_no_baseline": 0.6927
+ },
+ "contracts_only_89": {
+  "excluded_non_contract": {
+   "7": "Amendment and Termination of JV Agreement (amendment)",
+   "13": "SAMPLE Non-Disclosure and Non-Competition Agreement (sample/template form)",
+   "58": "Second Amendment to Services Agreement (amendment)",
+   "59": "Amendment No. 1 to Global Maintenance Agreement (amendment)",
+   "60": "Pelican Delivers Development Agreement 1 (SOW excerpt)",
+   "64": "Endorsement Agreement Addendum I (addendum)",
+   "66": "Joint Filing Statement / Schedule 13G (SEC filing, not a contract)",
+   "87": "Pelican Delivers Development Agreement 2 (SOW excerpt)",
+   "88": "Amendment to Distributor Agreement (tail fragment)",
+   "89": "First Amendment to Distributor Agreement (amendment)",
+   "90": "Amendment No. 2 to Manufacturing and Supply Agreement (amendment)"
+  },
+  "n_contracts": 89,
+  "TP": 1038,
+  "FP": 125,
+  "FN": 147,
+  "TN": 2339,
+  "accuracy": 0.9255,
+  "precision": 0.8925,
+  "recall": 0.8759,
+  "f1": 0.8842
+ },
+ "per_category": {
+  "Document Name": {
+   "tp": 100,
+   "fp": 0,
+   "fn": 0,
+   "tn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "Parties": {
+   "tp": 98,
+   "fp": 0,
+   "fn": 2,
+   "tn": 0,
+   "precision": 1.0,
+   "recall": 0.98,
+   "f1": 0.9899
+  },
+  "Agreement Date": {
+   "tp": 79,
+   "fp": 0,
+   "fn": 12,
+   "tn": 9,
+   "precision": 1.0,
+   "recall": 0.8681,
+   "f1": 0.9294
+  },
+  "Effective Date": {
+   "tp": 68,
+   "fp": 7,
+   "fn": 6,
+   "tn": 19,
+   "precision": 0.9067,
+   "recall": 0.9189,
+   "f1": 0.9128
+  },
+  "Expiration Date": {
+   "tp": 77,
+   "fp": 6,
+   "fn": 3,
+   "tn": 14,
+   "precision": 0.9277,
+   "recall": 0.9625,
+   "f1": 0.9448
+  },
+  "Renewal Term": {
+   "tp": 28,
+   "fp": 8,
+   "fn": 1,
+   "tn": 63,
+   "precision": 0.7778,
+   "recall": 0.9655,
+   "f1": 0.8615
+  },
+  "Notice Period To Terminate Renewal": {
+   "tp": 20,
+   "fp": 2,
+   "fn": 2,
+   "tn": 76,
+   "precision": 0.9091,
+   "recall": 0.9091,
+   "f1": 0.9091
+  },
+  "Governing Law": {
+   "tp": 85,
+   "fp": 1,
+   "fn": 3,
+   "tn": 11,
+   "precision": 0.9884,
+   "recall": 0.9659,
+   "f1": 0.977
+  },
+  "Most Favored Nation": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 2,
+   "tn": 96,
+   "precision": 1.0,
+   "recall": 0.5,
+   "f1": 0.6667
+  },
+  "Non-Compete": {
+   "tp": 18,
+   "fp": 2,
+   "fn": 4,
+   "tn": 76,
+   "precision": 0.9,
+   "recall": 0.8182,
+   "f1": 0.8571
+  },
+  "Exclusivity": {
+   "tp": 28,
+   "fp": 5,
+   "fn": 4,
+   "tn": 63,
+   "precision": 0.8485,
+   "recall": 0.875,
+   "f1": 0.8615
+  },
+  "No-Solicit Of Customers": {
+   "tp": 5,
+   "fp": 2,
+   "fn": 2,
+   "tn": 91,
+   "precision": 0.7143,
+   "recall": 0.7143,
+   "f1": 0.7143
+  },
+  "Competitive Restriction Exception": {
+   "tp": 10,
+   "fp": 3,
+   "fn": 6,
+   "tn": 81,
+   "precision": 0.7692,
+   "recall": 0.625,
+   "f1": 0.6897
+  },
+  "No-Solicit Of Employees": {
+   "tp": 15,
+   "fp": 0,
+   "fn": 1,
+   "tn": 84,
+   "precision": 1.0,
+   "recall": 0.9375,
+   "f1": 0.9677
+  },
+  "Non-Disparagement": {
+   "tp": 1,
+   "fp": 2,
+   "fn": 1,
+   "tn": 96,
+   "precision": 0.3333,
+   "recall": 0.5,
+   "f1": 0.4
+  },
+  "Termination For Convenience": {
+   "tp": 35,
+   "fp": 10,
+   "fn": 5,
+   "tn": 50,
+   "precision": 0.7778,
+   "recall": 0.875,
+   "f1": 0.8235
+  },
+  "Rofr/Rofo/Rofn": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 5,
+   "tn": 89,
+   "precision": 1.0,
+   "recall": 0.5455,
+   "f1": 0.7059
+  },
+  "Change Of Control": {
+   "tp": 17,
+   "fp": 5,
+   "fn": 5,
+   "tn": 73,
+   "precision": 0.7727,
+   "recall": 0.7727,
+   "f1": 0.7727
+  },
+  "Anti-Assignment": {
+   "tp": 65,
+   "fp": 1,
+   "fn": 6,
+   "tn": 28,
+   "precision": 0.9848,
+   "recall": 0.9155,
+   "f1": 0.9489
+  },
+  "Revenue/Profit Sharing": {
+   "tp": 21,
+   "fp": 5,
+   "fn": 5,
+   "tn": 69,
+   "precision": 0.8077,
+   "recall": 0.8077,
+   "f1": 0.8077
+  },
+  "Price Restrictions": {
+   "tp": 1,
+   "fp": 5,
+   "fn": 1,
+   "tn": 93,
+   "precision": 0.1667,
+   "recall": 0.5,
+   "f1": 0.25
+  },
+  "Minimum Commitment": {
+   "tp": 24,
+   "fp": 6,
+   "fn": 4,
+   "tn": 66,
+   "precision": 0.8,
+   "recall": 0.8571,
+   "f1": 0.8276
+  },
+  "Volume Restriction": {
+   "tp": 9,
+   "fp": 11,
+   "fn": 2,
+   "tn": 78,
+   "precision": 0.45,
+   "recall": 0.8182,
+   "f1": 0.5806
+  },
+  "Ip Ownership Assignment": {
+   "tp": 21,
+   "fp": 4,
+   "fn": 2,
+   "tn": 73,
+   "precision": 0.84,
+   "recall": 0.913,
+   "f1": 0.875
+  },
+  "Joint Ip Ownership": {
+   "tp": 3,
+   "fp": 1,
+   "fn": 3,
+   "tn": 93,
+   "precision": 0.75,
+   "recall": 0.5,
+   "f1": 0.6
+  },
+  "License Grant": {
+   "tp": 47,
+   "fp": 9,
+   "fn": 1,
+   "tn": 43,
+   "precision": 0.8393,
+   "recall": 0.9792,
+   "f1": 0.9038
+  },
+  "Non-Transferable License": {
+   "tp": 20,
+   "fp": 10,
+   "fn": 5,
+   "tn": 65,
+   "precision": 0.6667,
+   "recall": 0.8,
+   "f1": 0.7273
+  },
+  "Affiliate License-Licensor": {
+   "tp": 1,
+   "fp": 5,
+   "fn": 2,
+   "tn": 92,
+   "precision": 0.1667,
+   "recall": 0.3333,
+   "f1": 0.2222
+  },
+  "Affiliate License-Licensee": {
+   "tp": 9,
+   "fp": 4,
+   "fn": 1,
+   "tn": 86,
+   "precision": 0.6923,
+   "recall": 0.9,
+   "f1": 0.7826
+  },
+  "Unlimited/All-You-Can-Eat-License": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 1,
+   "tn": 98,
+   "precision": 1.0,
+   "recall": 0.5,
+   "f1": 0.6667
+  },
+  "Irrevocable Or Perpetual License": {
+   "tp": 13,
+   "fp": 1,
+   "fn": 3,
+   "tn": 83,
+   "precision": 0.9286,
+   "recall": 0.8125,
+   "f1": 0.8667
+  },
+  "Source Code Escrow": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "tn": 97,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "Post-Termination Services": {
+   "tp": 27,
+   "fp": 7,
+   "fn": 8,
+   "tn": 58,
+   "precision": 0.7941,
+   "recall": 0.7714,
+   "f1": 0.7826
+  },
+  "Audit Rights": {
+   "tp": 37,
+   "fp": 0,
+   "fn": 3,
+   "tn": 60,
+   "precision": 1.0,
+   "recall": 0.925,
+   "f1": 0.961
+  },
+  "Uncapped Liability": {
+   "tp": 13,
+   "fp": 4,
+   "fn": 7,
+   "tn": 76,
+   "precision": 0.7647,
+   "recall": 0.65,
+   "f1": 0.7027
+  },
+  "Cap On Liability": {
+   "tp": 35,
+   "fp": 2,
+   "fn": 15,
+   "tn": 48,
+   "precision": 0.9459,
+   "recall": 0.7,
+   "f1": 0.8046
+  },
+  "Liquidated Damages": {
+   "tp": 7,
+   "fp": 6,
+   "fn": 1,
+   "tn": 86,
+   "precision": 0.5385,
+   "recall": 0.875,
+   "f1": 0.6667
+  },
+  "Warranty Duration": {
+   "tp": 10,
+   "fp": 1,
+   "fn": 7,
+   "tn": 82,
+   "precision": 0.9091,
+   "recall": 0.5882,
+   "f1": 0.7143
+  },
+  "Insurance": {
+   "tp": 29,
+   "fp": 0,
+   "fn": 4,
+   "tn": 67,
+   "precision": 1.0,
+   "recall": 0.8788,
+   "f1": 0.9355
+  },
+  "Covenant Not To Sue": {
+   "tp": 18,
+   "fp": 0,
+   "fn": 4,
+   "tn": 78,
+   "precision": 1.0,
+   "recall": 0.8182,
+   "f1": 0.9
+  },
+  "Third Party Beneficiary": {
+   "tp": 3,
+   "fp": 2,
+   "fn": 2,
+   "tn": 93,
+   "precision": 0.6,
+   "recall": 0.6,
+   "f1": 0.6
+  }
+ },
+ "per_contract_v4": {
+  "0": {
+   "tp": 18,
+   "fp": 1,
+   "fn": 1,
+   "tn": 21,
+   "accuracy": 0.9512,
+   "chars": 54290,
+   "title": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT"
+  },
+  "1": {
+   "tp": 10,
+   "fp": 3,
+   "fn": 2,
+   "tn": 26,
+   "accuracy": 0.878,
+   "chars": 70383,
+   "title": "WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT"
+  },
+  "2": {
+   "tp": 4,
+   "fp": 3,
+   "fn": 2,
+   "tn": 32,
+   "accuracy": 0.878,
+   "chars": 11475,
+   "title": "LohaCompanyltd_20191209_F-1_EX-10.16_11917878_EX-10.16_Supply Agreement"
+  },
+  "3": {
+   "tp": 10,
+   "fp": 2,
+   "fn": 0,
+   "tn": 29,
+   "accuracy": 0.9512,
+   "chars": 15176,
+   "title": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING AGREEMENT"
+  },
+  "4": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "tn": 38,
+   "accuracy": 1.0,
+   "chars": 1081,
+   "title": "NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT"
+  },
+  "5": {
+   "tp": 13,
+   "fp": 3,
+   "fn": 0,
+   "tn": 25,
+   "accuracy": 0.9268,
+   "chars": 24632,
+   "title": "ADAMSGOLFINC_03_21_2005-EX-10.17-ENDORSEMENT AGREEMENT"
+  },
+  "6": {
+   "tp": 13,
+   "fp": 0,
+   "fn": 1,
+   "tn": 27,
+   "accuracy": 0.9756,
+   "chars": 18403,
+   "title": "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT"
+  },
+  "7": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 0,
+   "tn": 35,
+   "accuracy": 1.0,
+   "chars": 8257,
+   "title": "VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT"
+  },
+  "8": {
+   "tp": 20,
+   "fp": 2,
+   "fn": 5,
+   "tn": 14,
+   "accuracy": 0.8293,
+   "chars": 175580,
+   "title": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement"
+  },
+  "9": {
+   "tp": 22,
+   "fp": 1,
+   "fn": 2,
+   "tn": 16,
+   "accuracy": 0.9268,
+   "chars": 145168,
+   "title": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT "
+  },
+  "10": {
+   "tp": 6,
+   "fp": 1,
+   "fn": 1,
+   "tn": 33,
+   "accuracy": 0.9512,
+   "chars": 111249,
+   "title": "MetLife, Inc. - Remarketing Agreement"
+  },
+  "11": {
+   "tp": 14,
+   "fp": 0,
+   "fn": 2,
+   "tn": 25,
+   "accuracy": 0.9512,
+   "chars": 37829,
+   "title": "FTENETWORKS,INC_02_18_2016-EX-99.4-STRATEGIC ALLIANCE AGREEMENT"
+  },
+  "12": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 3,
+   "tn": 32,
+   "accuracy": 0.9268,
+   "chars": 12555,
+   "title": "DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREEMENT"
+  },
+  "13": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 1,
+   "tn": 34,
+   "accuracy": 0.9756,
+   "chars": 6772,
+   "title": "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3"
+  },
+  "14": {
+   "tp": 13,
+   "fp": 0,
+   "fn": 2,
+   "tn": 26,
+   "accuracy": 0.9512,
+   "chars": 62170,
+   "title": "CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectual Property Agreement"
+  },
+  "15": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 3,
+   "tn": 36,
+   "accuracy": 0.9268,
+   "chars": 4871,
+   "title": "ThriventVariableInsuranceAccountB_20190701_N-6_EX-99.D(IV)_11720968_EX-99.D(IV)_Endorsement Agreement"
+  },
+  "16": {
+   "tp": 10,
+   "fp": 3,
+   "fn": 1,
+   "tn": 27,
+   "accuracy": 0.9024,
+   "chars": 61710,
+   "title": "ReynoldsConsumerProductsInc_20191115_S-1_EX-10.18_11896469_EX-10.18_Supply Agreement"
+  },
+  "17": {
+   "tp": 6,
+   "fp": 2,
+   "fn": 3,
+   "tn": 30,
+   "accuracy": 0.878,
+   "chars": 23845,
+   "title": "IntegrityFunds_20200121_485BPOS_EX-99.E UNDR CONTR_11948727_EX-99.E UNDR CONTR_Service Agreement"
+  },
+  "18": {
+   "tp": 9,
+   "fp": 0,
+   "fn": 0,
+   "tn": 32,
+   "accuracy": 1.0,
+   "chars": 23282,
+   "title": "PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT"
+  },
+  "19": {
+   "tp": 10,
+   "fp": 1,
+   "fn": 1,
+   "tn": 29,
+   "accuracy": 0.9512,
+   "chars": 8380,
+   "title": "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement"
+  },
+  "20": {
+   "tp": 16,
+   "fp": 2,
+   "fn": 0,
+   "tn": 23,
+   "accuracy": 0.9512,
+   "chars": 52967,
+   "title": "INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreement"
+  },
+  "21": {
+   "tp": 10,
+   "fp": 2,
+   "fn": 2,
+   "tn": 27,
+   "accuracy": 0.9024,
+   "chars": 161626,
+   "title": "BONTONSTORESINC_04_20_2018-EX-99.3-AGENCY AGREEMENT"
+  },
+  "22": {
+   "tp": 7,
+   "fp": 0,
+   "fn": 2,
+   "tn": 32,
+   "accuracy": 0.9512,
+   "chars": 61392,
+   "title": "ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT"
+  },
+  "23": {
+   "tp": 4,
+   "fp": 1,
+   "fn": 2,
+   "tn": 34,
+   "accuracy": 0.9268,
+   "chars": 6341,
+   "title": "Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agreement"
+  },
+  "24": {
+   "tp": 9,
+   "fp": 1,
+   "fn": 2,
+   "tn": 29,
+   "accuracy": 0.9268,
+   "chars": 20983,
+   "title": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT"
+  },
+  "25": {
+   "tp": 9,
+   "fp": 3,
+   "fn": 0,
+   "tn": 29,
+   "accuracy": 0.9268,
+   "chars": 21450,
+   "title": "BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT"
+  },
+  "26": {
+   "tp": 12,
+   "fp": 1,
+   "fn": 3,
+   "tn": 25,
+   "accuracy": 0.9024,
+   "chars": 127205,
+   "title": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT"
+  },
+  "27": {
+   "tp": 13,
+   "fp": 0,
+   "fn": 1,
+   "tn": 27,
+   "accuracy": 0.9756,
+   "chars": 49191,
+   "title": "ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615_EX-10.32_Content License Agreement"
+  },
+  "28": {
+   "tp": 11,
+   "fp": 3,
+   "fn": 0,
+   "tn": 27,
+   "accuracy": 0.9268,
+   "chars": 30968,
+   "title": "HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT"
+  },
+  "29": {
+   "tp": 6,
+   "fp": 1,
+   "fn": 2,
+   "tn": 32,
+   "accuracy": 0.9268,
+   "chars": 20805,
+   "title": "GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT"
+  },
+  "30": {
+   "tp": 21,
+   "fp": 2,
+   "fn": 2,
+   "tn": 16,
+   "accuracy": 0.9024,
+   "chars": 152649,
+   "title": "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement1"
+  },
+  "31": {
+   "tp": 23,
+   "fp": 3,
+   "fn": 1,
+   "tn": 14,
+   "accuracy": 0.9024,
+   "chars": 62324,
+   "title": "CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT"
+  },
+  "32": {
+   "tp": 13,
+   "fp": 1,
+   "fn": 0,
+   "tn": 27,
+   "accuracy": 0.9756,
+   "chars": 17917,
+   "title": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT"
+  },
+  "33": {
+   "tp": 14,
+   "fp": 2,
+   "fn": 1,
+   "tn": 24,
+   "accuracy": 0.9268,
+   "chars": 25288,
+   "title": "CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT"
+  },
+  "34": {
+   "tp": 13,
+   "fp": 3,
+   "fn": 0,
+   "tn": 25,
+   "accuracy": 0.9268,
+   "chars": 73890,
+   "title": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement"
+  },
+  "35": {
+   "tp": 15,
+   "fp": 0,
+   "fn": 0,
+   "tn": 26,
+   "accuracy": 1.0,
+   "chars": 22288,
+   "title": "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement"
+  },
+  "36": {
+   "tp": 13,
+   "fp": 1,
+   "fn": 1,
+   "tn": 26,
+   "accuracy": 0.9512,
+   "chars": 117478,
+   "title": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT"
+  },
+  "37": {
+   "tp": 12,
+   "fp": 3,
+   "fn": 0,
+   "tn": 26,
+   "accuracy": 0.9268,
+   "chars": 32680,
+   "title": "BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT"
+  },
+  "38": {
+   "tp": 27,
+   "fp": 0,
+   "fn": 5,
+   "tn": 9,
+   "accuracy": 0.878,
+   "chars": 81926,
+   "title": "ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT"
+  },
+  "39": {
+   "tp": 23,
+   "fp": 0,
+   "fn": 0,
+   "tn": 18,
+   "accuracy": 1.0,
+   "chars": 159488,
+   "title": "CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement"
+  },
+  "40": {
+   "tp": 7,
+   "fp": 1,
+   "fn": 1,
+   "tn": 32,
+   "accuracy": 0.9512,
+   "chars": 11770,
+   "title": "MSCIINC_02_28_2008-EX-10.10-"
+  },
+  "41": {
+   "tp": 17,
+   "fp": 7,
+   "fn": 0,
+   "tn": 17,
+   "accuracy": 0.8293,
+   "chars": 148163,
+   "title": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT"
+  },
+  "42": {
+   "tp": 17,
+   "fp": 0,
+   "fn": 1,
+   "tn": 23,
+   "accuracy": 0.9756,
+   "chars": 47639,
+   "title": "ImpresseCorp_20000322_S-1A_EX-10.11_5199234_EX-10.11_Co-Branding Agreement"
+  },
+  "43": {
+   "tp": 17,
+   "fp": 3,
+   "fn": 2,
+   "tn": 19,
+   "accuracy": 0.878,
+   "chars": 35504,
+   "title": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement"
+  },
+  "44": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 1,
+   "tn": 35,
+   "accuracy": 0.9756,
+   "chars": 27741,
+   "title": "CHERRYHILLMORTGAGEINVESTMENTCORP_09_26_2013-EX-10.1-Strategic Alliance Agreement"
+  },
+  "45": {
+   "tp": 9,
+   "fp": 1,
+   "fn": 1,
+   "tn": 30,
+   "accuracy": 0.9512,
+   "chars": 28804,
+   "title": "CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement"
+  },
+  "46": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 1,
+   "tn": 37,
+   "accuracy": 0.9756,
+   "chars": 1660,
+   "title": "GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT"
+  },
+  "47": {
+   "tp": 14,
+   "fp": 2,
+   "fn": 4,
+   "tn": 21,
+   "accuracy": 0.8537,
+   "chars": 47001,
+   "title": "Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT"
+  },
+  "48": {
+   "tp": 9,
+   "fp": 1,
+   "fn": 0,
+   "tn": 31,
+   "accuracy": 0.9756,
+   "chars": 36602,
+   "title": "CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT"
+  },
+  "49": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 1,
+   "tn": 32,
+   "accuracy": 0.9756,
+   "chars": 22721,
+   "title": "SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement"
+  },
+  "50": {
+   "tp": 13,
+   "fp": 0,
+   "fn": 4,
+   "tn": 24,
+   "accuracy": 0.9024,
+   "chars": 63217,
+   "title": "ConformisInc_20191101_10-Q_EX-10.6_11861402_EX-10.6_Development Agreement"
+  },
+  "51": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 3,
+   "tn": 33,
+   "accuracy": 0.9268,
+   "chars": 29599,
+   "title": "Principal Life Insurance Company - Broker Dealer Marketing and Servicing Agreement"
+  },
+  "52": {
+   "tp": 23,
+   "fp": 0,
+   "fn": 1,
+   "tn": 17,
+   "accuracy": 0.9756,
+   "chars": 46255,
+   "title": "LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement"
+  },
+  "53": {
+   "tp": 11,
+   "fp": 1,
+   "fn": 1,
+   "tn": 28,
+   "accuracy": 0.9512,
+   "chars": 289615,
+   "title": "VerizonAbsLlc_20200123_8-K_EX-10.4_11952335_EX-10.4_Service Agreement"
+  },
+  "54": {
+   "tp": 19,
+   "fp": 0,
+   "fn": 3,
+   "tn": 19,
+   "accuracy": 0.9268,
+   "chars": 102006,
+   "title": "VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT"
+  },
+  "55": {
+   "tp": 11,
+   "fp": 0,
+   "fn": 2,
+   "tn": 28,
+   "accuracy": 0.9512,
+   "chars": 65547,
+   "title": "WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT"
+  },
+  "56": {
+   "tp": 9,
+   "fp": 1,
+   "fn": 1,
+   "tn": 30,
+   "accuracy": 0.9512,
+   "chars": 40442,
+   "title": "WASTE2ENERGYHOLDINGS,INC_06_03_2010-EX-10.2-STRATEGIC ALLIANCE AGREEMENT"
+  },
+  "57": {
+   "tp": 22,
+   "fp": 1,
+   "fn": 1,
+   "tn": 17,
+   "accuracy": 0.9512,
+   "chars": 84618,
+   "title": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT"
+  },
+  "58": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 0,
+   "tn": 36,
+   "accuracy": 1.0,
+   "chars": 5466,
+   "title": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_SECONDAMENDMENT"
+  },
+  "59": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 0,
+   "tn": 35,
+   "accuracy": 1.0,
+   "chars": 16870,
+   "title": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement2"
+  },
+  "60": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "tn": 39,
+   "accuracy": 1.0,
+   "chars": 16590,
+   "title": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement1"
+  },
+  "61": {
+   "tp": 7,
+   "fp": 2,
+   "fn": 4,
+   "tn": 28,
+   "accuracy": 0.8537,
+   "chars": 18445,
+   "title": "ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT"
+  },
+  "62": {
+   "tp": 7,
+   "fp": 2,
+   "fn": 3,
+   "tn": 29,
+   "accuracy": 0.878,
+   "chars": 8599,
+   "title": "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT"
+  },
+  "63": {
+   "tp": 6,
+   "fp": 3,
+   "fn": 2,
+   "tn": 30,
+   "accuracy": 0.878,
+   "chars": 20121,
+   "title": "SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT"
+  },
+  "64": {
+   "tp": 5,
+   "fp": 1,
+   "fn": 0,
+   "tn": 35,
+   "accuracy": 0.9756,
+   "chars": 3456,
+   "title": "GridironBionutrientsInc_20171206_8-K_EX-10.2_10972556_EX-10.2_Endorsement Agreement"
+  },
+  "65": {
+   "tp": 4,
+   "fp": 0,
+   "fn": 0,
+   "tn": 37,
+   "accuracy": 1.0,
+   "chars": 12260,
+   "title": "ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_9963189_EX-10.13_Outsourcing Agreement"
+  },
+  "66": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "tn": 38,
+   "accuracy": 1.0,
+   "chars": 1194,
+   "title": "VIRGINGALACTICHOLDINGS,INC_04_08_2020-EX-99.1-JOINT FILING STATEMENT"
+  },
+  "67": {
+   "tp": 11,
+   "fp": 3,
+   "fn": 3,
+   "tn": 24,
+   "accuracy": 0.8537,
+   "chars": 32502,
+   "title": "FuseMedicalInc_20190321_10-K_EX-10.43_11575454_EX-10.43_Distributor Agreement"
+  },
+  "68": {
+   "tp": 11,
+   "fp": 0,
+   "fn": 4,
+   "tn": 26,
+   "accuracy": 0.9024,
+   "chars": 67111,
+   "title": "ASPIRITYHOLDINGSLLC_05_07_2012-EX-10.6-OUTSOURCING AGREEMENT"
+  },
+  "69": {
+   "tp": 15,
+   "fp": 3,
+   "fn": 2,
+   "tn": 21,
+   "accuracy": 0.878,
+   "chars": 58860,
+   "title": "OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT"
+  },
+  "70": {
+   "tp": 11,
+   "fp": 3,
+   "fn": 4,
+   "tn": 23,
+   "accuracy": 0.8293,
+   "chars": 49915,
+   "title": "MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT"
+  },
+  "71": {
+   "tp": 19,
+   "fp": 0,
+   "fn": 5,
+   "tn": 17,
+   "accuracy": 0.878,
+   "chars": 225094,
+   "title": "UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement"
+  },
+  "72": {
+   "tp": 11,
+   "fp": 2,
+   "fn": 2,
+   "tn": 26,
+   "accuracy": 0.9024,
+   "chars": 106786,
+   "title": "Antares Pharma, Inc. - Manufacturing Agreement"
+  },
+  "73": {
+   "tp": 13,
+   "fp": 0,
+   "fn": 1,
+   "tn": 27,
+   "accuracy": 0.9756,
+   "chars": 34461,
+   "title": "RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement"
+  },
+  "74": {
+   "tp": 7,
+   "fp": 2,
+   "fn": 1,
+   "tn": 31,
+   "accuracy": 0.9268,
+   "chars": 15202,
+   "title": "VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAPITAL MAINTENANCE AGREEMENT"
+  },
+  "75": {
+   "tp": 9,
+   "fp": 0,
+   "fn": 0,
+   "tn": 32,
+   "accuracy": 1.0,
+   "chars": 26346,
+   "title": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT"
+  },
+  "76": {
+   "tp": 12,
+   "fp": 1,
+   "fn": 3,
+   "tn": 25,
+   "accuracy": 0.9024,
+   "chars": 47889,
+   "title": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement"
+  },
+  "77": {
+   "tp": 17,
+   "fp": 1,
+   "fn": 0,
+   "tn": 23,
+   "accuracy": 0.9756,
+   "chars": 39622,
+   "title": "GopageCorp_20140221_10-K_EX-10.1_8432966_EX-10.1_Content License Agreement"
+  },
+  "78": {
+   "tp": 11,
+   "fp": 1,
+   "fn": 3,
+   "tn": 26,
+   "accuracy": 0.9024,
+   "chars": 57041,
+   "title": "BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT"
+  },
+  "79": {
+   "tp": 11,
+   "fp": 2,
+   "fn": 2,
+   "tn": 26,
+   "accuracy": 0.9024,
+   "chars": 26753,
+   "title": "FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorship Agreement"
+  },
+  "80": {
+   "tp": 10,
+   "fp": 5,
+   "fn": 0,
+   "tn": 26,
+   "accuracy": 0.878,
+   "chars": 94266,
+   "title": "TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTRUCTION AND MAINTENANCE AGREEMENT"
+  },
+  "81": {
+   "tp": 10,
+   "fp": 0,
+   "fn": 2,
+   "tn": 29,
+   "accuracy": 0.9512,
+   "chars": 19257,
+   "title": "WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT"
+  },
+  "82": {
+   "tp": 16,
+   "fp": 3,
+   "fn": 2,
+   "tn": 20,
+   "accuracy": 0.878,
+   "chars": 116873,
+   "title": "INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT"
+  },
+  "83": {
+   "tp": 14,
+   "fp": 4,
+   "fn": 6,
+   "tn": 17,
+   "accuracy": 0.7561,
+   "chars": 79052,
+   "title": "BIOCEPTINC_08_19_2013-EX-10-COLLABORATION AGREEMENT"
+  },
+  "84": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 0,
+   "tn": 36,
+   "accuracy": 1.0,
+   "chars": 4066,
+   "title": "PACIFICSYSTEMSCONTROLTECHNOLOGYINC_08_24_2000-EX-10.53-SPONSORSHIP AGREEMENT"
+  },
+  "85": {
+   "tp": 17,
+   "fp": 4,
+   "fn": 3,
+   "tn": 17,
+   "accuracy": 0.8293,
+   "chars": 48612,
+   "title": "NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT"
+  },
+  "86": {
+   "tp": 12,
+   "fp": 5,
+   "fn": 3,
+   "tn": 21,
+   "accuracy": 0.8049,
+   "chars": 233248,
+   "title": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement1"
+  },
+  "87": {
+   "tp": 12,
+   "fp": 0,
+   "fn": 0,
+   "tn": 29,
+   "accuracy": 1.0,
+   "chars": 32093,
+   "title": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2"
+  },
+  "88": {
+   "tp": 5,
+   "fp": 5,
+   "fn": 0,
+   "tn": 31,
+   "accuracy": 0.878,
+   "chars": 8113,
+   "title": "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR"
+  },
+  "89": {
+   "tp": 10,
+   "fp": 6,
+   "fn": 2,
+   "tn": 23,
+   "accuracy": 0.8049,
+   "chars": 21994,
+   "title": "NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_Amendment"
+  },
+  "90": {
+   "tp": 11,
+   "fp": 0,
+   "fn": 1,
+   "tn": 29,
+   "accuracy": 0.9756,
+   "chars": 45846,
+   "title": "Columbia Laboratories, (Bermuda) Ltd. - AMEND NO. 2 TO MANUFACTURING AND SUPPLY AGREEMENT"
+  },
+  "91": {
+   "tp": 15,
+   "fp": 2,
+   "fn": 1,
+   "tn": 23,
+   "accuracy": 0.9268,
+   "chars": 27714,
+   "title": "SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT"
+  },
+  "92": {
+   "tp": 17,
+   "fp": 0,
+   "fn": 1,
+   "tn": 23,
+   "accuracy": 0.9756,
+   "chars": 49518,
+   "title": "N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT"
+  },
+  "93": {
+   "tp": 7,
+   "fp": 1,
+   "fn": 2,
+   "tn": 31,
+   "accuracy": 0.9268,
+   "chars": 70631,
+   "title": "NUVEEN - REMARKETING AGREEMENT"
+  },
+  "94": {
+   "tp": 10,
+   "fp": 1,
+   "fn": 3,
+   "tn": 27,
+   "accuracy": 0.9024,
+   "chars": 18069,
+   "title": "ArconicRolledProductsCorp_20191217_10-12B_EX-2.7_11923804_EX-2.7_Trademark License Agreement"
+  },
+  "95": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 0,
+   "tn": 35,
+   "accuracy": 1.0,
+   "chars": 9700,
+   "title": "SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT INCOME MAINTENANCE AGREEMENT"
+  },
+  "96": {
+   "tp": 7,
+   "fp": 0,
+   "fn": 1,
+   "tn": 33,
+   "accuracy": 0.9756,
+   "chars": 37683,
+   "title": "WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-10.3-Yield Maintenance Agreement"
+  },
+  "97": {
+   "tp": 9,
+   "fp": 1,
+   "fn": 1,
+   "tn": 30,
+   "accuracy": 0.9512,
+   "chars": 14979,
+   "title": "REWALKROBOTICSLTD_07_10_2014-EX-10.2-STRATEGIC ALLIANCE AGREEMENT"
+  },
+  "98": {
+   "tp": 13,
+   "fp": 1,
+   "fn": 2,
+   "tn": 25,
+   "accuracy": 0.9268,
+   "chars": 52008,
+   "title": "PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement"
+  },
+  "99": {
+   "tp": 9,
+   "fp": 4,
+   "fn": 0,
+   "tn": 28,
+   "accuracy": 0.9024,
+   "chars": 30309,
+   "title": "FerroglobePlc_20150624_F-4A_EX-10.20_9154746_EX-10.20_Outsourcing Agreement"
+  }
+ },
+ "accuracy_by_length": {
+  "<20k": {
+   "n_contracts": 28,
+   "accuracy": 0.9547,
+   "tp": 178,
+   "fp": 23,
+   "fn": 29,
+   "tn": 918
+  },
+  "20-50k": {
+   "n_contracts": 38,
+   "accuracy": 0.9326,
+   "tp": 435,
+   "fp": 55,
+   "fn": 50,
+   "tn": 1018
+  },
+  "50-100k": {
+   "n_contracts": 19,
+   "accuracy": 0.9089,
+   "tp": 264,
+   "fp": 31,
+   "fn": 40,
+   "tn": 444
+  },
+  ">100k": {
+   "n_contracts": 15,
+   "accuracy": 0.9024,
+   "tp": 232,
+   "fp": 28,
+   "fn": 32,
+   "tn": 323
+  }
+ },
+ "retrieval": {
+  "queries": {
+   "Q1": {
+    "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+    "fires": [
+     "Termination For Convenience",
+     "Cap On Liability"
+    ],
+    "strict_gt": [
+     3,
+     8,
+     9,
+     12,
+     14,
+     20,
+     30,
+     32,
+     33,
+     34,
+     35,
+     38,
+     39,
+     41,
+     45,
+     49,
+     54,
+     57,
+     62,
+     63,
+     70,
+     80,
+     83,
+     85,
+     86,
+     91,
+     99
+    ],
+    "n_strict": 27,
+    "random": {
+     "P@3": 0.27,
+     "MRR": 0.4863
+    },
+    "v4": {
+     "top3": [
+      10,
+      3,
+      45
+     ],
+     "P@3": 0.6667,
+     "MRR": 0.5
+    },
+    "oracle": {
+     "top3": [
+      3,
+      63,
+      99
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q2": {
+    "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+    "fires": [
+     "Non-Compete",
+     "Exclusivity"
+    ],
+    "strict_gt": [
+     5,
+     8,
+     9,
+     32,
+     38,
+     39,
+     52,
+     57
+    ],
+    "n_strict": 8,
+    "random": {
+     "P@3": 0.08,
+     "MRR": 0.2232
+    },
+    "v4": {
+     "top3": [
+      32,
+      70,
+      5
+     ],
+     "P@3": 0.6667,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      5,
+      32,
+      9
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q3": {
+    "text": "Find contracts where we get a licence that can't be taken away.",
+    "fires": [
+     "License Grant",
+     "Irrevocable Or Perpetual License"
+    ],
+    "strict_gt": [
+     6,
+     9,
+     14,
+     26,
+     31,
+     38,
+     39,
+     40,
+     43,
+     54,
+     57,
+     73,
+     76,
+     83,
+     91
+    ],
+    "n_strict": 15,
+    "random": {
+     "P@3": 0.15,
+     "MRR": 0.3376
+    },
+    "v4": {
+     "top3": [
+      40,
+      6,
+      26
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      40,
+      6,
+      73
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q4": {
+    "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+    "fires": [
+     "Change Of Control",
+     "Audit Rights"
+    ],
+    "strict_gt": [
+     1,
+     8,
+     9,
+     30,
+     31,
+     38,
+     39,
+     47,
+     53,
+     77,
+     82,
+     86,
+     90,
+     94
+    ],
+    "n_strict": 14,
+    "random": {
+     "P@3": 0.14,
+     "MRR": 0.323
+    },
+    "v4": {
+     "top3": [
+      90,
+      53,
+      1
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      1,
+      90,
+      53
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q5": {
+    "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+    "fires": [
+     "Post-Termination Services",
+     "Termination For Convenience"
+    ],
+    "strict_gt": [
+     6,
+     9,
+     11,
+     20,
+     21,
+     30,
+     34,
+     35,
+     38,
+     39,
+     54,
+     57,
+     68,
+     78,
+     80,
+     83,
+     85,
+     87,
+     91
+    ],
+    "n_strict": 19,
+    "random": {
+     "P@3": 0.19,
+     "MRR": 0.3921
+    },
+    "v4": {
+     "top3": [
+      87,
+      16,
+      35
+     ],
+     "P@3": 0.6667,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      80,
+      87,
+      11
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q6": {
+    "text": "Find contracts where we share revenue and own the IP created.",
+    "fires": [
+     "Revenue/Profit Sharing",
+     "Ip Ownership Assignment"
+    ],
+    "strict_gt": [
+     8,
+     9,
+     30,
+     31,
+     38,
+     39,
+     52,
+     82
+    ],
+    "n_strict": 8,
+    "random": {
+     "P@3": 0.08,
+     "MRR": 0.2232
+    },
+    "v4": {
+     "top3": [
+      32,
+      82,
+      41
+     ],
+     "P@3": 0.3333,
+     "MRR": 0.5
+    },
+    "oracle": {
+     "top3": [
+      31,
+      82,
+      9
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q7": {
+    "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+    "fires": [
+     "Irrevocable Or Perpetual License",
+     "Affiliate License-Licensee"
+    ],
+    "strict_gt": [
+     14,
+     26,
+     38,
+     73
+    ],
+    "n_strict": 4,
+    "random": {
+     "P@3": 0.04,
+     "MRR": 0.1383
+    },
+    "v4": {
+     "top3": [
+      26,
+      73,
+      14
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      73,
+      26,
+      14
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q8": {
+    "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+    "fires": [
+     "Non-Compete",
+     "Audit Rights"
+    ],
+    "strict_gt": [
+     8,
+     9,
+     30,
+     33,
+     38,
+     39,
+     42,
+     43,
+     52,
+     67,
+     82
+    ],
+    "n_strict": 11,
+    "random": {
+     "P@3": 0.11,
+     "MRR": 0.276
+    },
+    "v4": {
+     "top3": [
+      67,
+      70,
+      42
+     ],
+     "P@3": 0.6667,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      67,
+      33,
+      42
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q9": {
+    "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+    "fires": [
+     "Change Of Control",
+     "Cap On Liability"
+    ],
+    "strict_gt": [
+     1,
+     8,
+     9,
+     14,
+     16,
+     26,
+     30,
+     31,
+     38,
+     39,
+     47,
+     50,
+     53,
+     77,
+     83,
+     86
+    ],
+    "n_strict": 16,
+    "random": {
+     "P@3": 0.16,
+     "MRR": 0.3518
+    },
+    "v4": {
+     "top3": [
+      99,
+      53,
+      1
+     ],
+     "P@3": 0.6667,
+     "MRR": 0.5
+    },
+    "oracle": {
+     "top3": [
+      16,
+      1,
+      53
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q10": {
+    "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+    "fires": [
+     "Revenue/Profit Sharing",
+     "Joint Ip Ownership"
+    ],
+    "strict_gt": [
+     9,
+     31,
+     42,
+     52,
+     92
+    ],
+    "n_strict": 5,
+    "random": {
+     "P@3": 0.05,
+     "MRR": 0.1617
+    },
+    "v4": {
+     "top3": [
+      83,
+      9,
+      52
+     ],
+     "P@3": 0.6667,
+     "MRR": 0.5
+    },
+    "oracle": {
+     "top3": [
+      42,
+      92,
+      31
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   }
+  },
+  "means": {
+   "v4_pred": {
+    "P@3": 0.7333,
+    "MRR": 0.8
+   },
+   "oracle": {
+    "P@3": 1.0,
+    "MRR": 1.0
+   },
+   "random": {
+    "P@3": 0.127,
+    "MRR": 0.2913
+   },
+   "stab_pred": {
+    "P@3": 0.667,
+    "MRR": 0.875
+   },
+   "v3_pred": {
+    "P@3": 0.633,
+    "MRR": 0.742
+   }
+  }
+ },
+ "fp_fn_examples": {
+  "Document Name": {
+   "fp": [],
+   "fn": []
+  },
+  "Parties": {
+   "fp": [],
+   "fn": [
+    {
+     "contract": 2
+    },
+    {
+     "contract": 15
+    }
+   ]
+  },
+  "Agreement Date": {
+   "fp": [],
+   "fn": [
+    {
+     "contract": 13
+    },
+    {
+     "contract": 15
+    },
+    {
+     "contract": 22
+    },
+    {
+     "contract": 44
+    },
+    {
+     "contract": 45
+    },
+    {
+     "contract": 51
+    },
+    {
+     "contract": 68
+    },
+    {
+     "contract": 71
+    },
+    {
+     "contract": 76
+    },
+    {
+     "contract": 91
+    },
+    {
+     "contract": 93
+    },
+    {
+     "contract": 94
+    }
+   ]
+  },
+  "Effective Date": {
+   "fp": [
+    {
+     "contract": 2,
+     "evidence": "The Contract becomes effective after signed by both parties."
+    },
+    {
+     "contract": 19,
+     "evidence": "This Agreement shall not be considered accepted, approved or otherwise effective until signed by the appropriate parties."
+    },
+    {
+     "contract": 48,
+     "evidence": "The Owner authorizes Curo Management, LLC, to act, and Curo Management, LLC, agrees to act, as an independent contractor, as the Servicer effective upon the date hereof."
+    },
+    {
+     "contract": 67,
+     "evidence": "This agreement begins on the Commencement Date"
+    },
+    {
+     "contract": 82,
+     "evidence": "The license hereby granted shall commence on the date the Franchised Restaurant opens for business (the \"Commencement Date\")"
+    },
+    {
+     "contract": 86,
+     "evidence": "The Agreement enters into force on the Signing Date; it will have a duration of [*****] as from the Start Date (the \"Initial Term\")."
+    },
+    {
+     "contract": 89,
+     "evidence": "The amendments to the Distributor Agreement effected by this Amendment shall be effective from and after the date hereof."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 22
+    },
+    {
+     "contract": 51
+    },
+    {
+     "contract": 62
+    },
+    {
+     "contract": 68
+    },
+    {
+     "contract": 71
+    },
+    {
+     "contract": 94
+    }
+   ]
+  },
+  "Expiration Date": {
+   "fp": [
+    {
+     "contract": 21,
+     "evidence": "the GOB Sale shall commence at each Store on a date determined by Agent in its sole discretion after the occurrence of the Closing (the \"Sale Commencement Date\") and shall end at each Store no later than August 31, 2018 (the \"Sale Termination Date\""
+    },
+    {
+     "contract": 28,
+     "evidence": "\"Interim Period\" means a period of four (4) years commencing from the Effective Date of this Agreement."
+    },
+    {
+     "contract": 70,
+     "evidence": "This Agreement as amended shall continue in force until terminated in accordance with the provisions of Section 10."
+    },
+    {
+     "contract": 82,
+     "evidence": "shall continue for the period of years set forth on SCHEDULE 1 hereto (the \"Term\")"
+    },
+    {
+     "contract": 88,
+     "evidence": "During the initial one year period beginning on the Amendment Date, Distributor shall be the only distributor appointed by NETGEAR in [*]"
+    },
+    {
+     "contract": 99,
+     "evidence": "The present Agreement is effective as from 1 January 2009. It is established by calendar year and renewed tacitly every year."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 12
+    },
+    {
+     "contract": 23
+    },
+    {
+     "contract": 55
+    }
+   ]
+  },
+  "Renewal Term": {
+   "fp": [
+    {
+     "contract": 20,
+     "evidence": "The initial term of this Agreement shall be five (5) years from the date of execution and may be extended subject to satisfactory agreement on ongoing commercial terms, to be agreed two (2) months prior to the expiration of this Agreement."
+    },
+    {
+     "contract": 21,
+     "evidence": "(as may be extended by written agreement of the Parties, the \"Designation Rights Termination Date\")"
+    },
+    {
+     "contract": 25,
+     "evidence": "The Term may be extended with the unanimous consent of all Members."
+    },
+    {
+     "contract": 61,
+     "evidence": "This agreement may be renewed upon mutual, written agreement of the parties."
+    },
+    {
+     "contract": 69,
+     "evidence": "may be renewed for successive one (1) year terms pursuant to mutual written agreement of the parties"
+    },
+    {
+     "contract": 83,
+     "evidence": "Thereafter, this Agreement can be renewed by mutual written agreement of the parties for successive one (1) year periods"
+    },
+    {
+     "contract": 88,
+     "evidence": "Following the [*], for any extension or renewal term, Distributor's appointment as Distributor shall be non-exclusive and NETGEAR may appoint other distributors in [*] at its sole discretion."
+    },
+    {
+     "contract": 97,
+     "evidence": "After the Initial Term, this Agreement may only be renewed if authorized officers of ARGO and YEC agree in writing at least thirty (30) days before the expiration of the Initial Term or any renewal term to a renewal, including the period of the renewal term."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 67
+    }
+   ]
+  },
+  "Notice Period To Terminate Renewal": {
+   "fp": [
+    {
+     "contract": 17,
+     "evidence": "This Agreement is terminable with respect to the Fund, without penalty, (a) on 60 days' written notice, by vote of a majority of the Qualified Trustees or by vote of a majority (as defined in the 1940 Act) of the outstanding voting securities of the Fund or (b) on 90 days' written notice by Integrity."
+    },
+    {
+     "contract": 30,
+     "evidence": "You must give us written notice of your desire to exercise your option not more than twelve (12) months and not less than nine (9) months before this Agreement expires."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 67
+    },
+    {
+     "contract": 74
+    }
+   ]
+  },
+  "Governing Law": {
+   "fp": [
+    {
+     "contract": 88,
+     "evidence": "is governed by the laws of the State of California except that body of law dealing with conflicts of law."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 8
+    },
+    {
+     "contract": 62
+    },
+    {
+     "contract": 89
+    }
+   ]
+  },
+  "Most Favored Nation": {
+   "fp": [],
+   "fn": [
+    {
+     "contract": 27
+    },
+    {
+     "contract": 54
+    }
+   ]
+  },
+  "Non-Compete": {
+   "fp": [
+    {
+     "contract": 70,
+     "evidence": "or sell Bromelain SP for utilization as an ingredient of any product which directly or indirectly competes with the Product."
+    },
+    {
+     "contract": 85,
+     "evidence": "ALFA AESAR agrees not to manufacture, buy, sell, distribute, deal in or be the agent for any products with the specifications of any of the Products, excluding any preexisting ALFA AESAR products."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 33
+    },
+    {
+     "contract": 43
+    },
+    {
+     "contract": 56
+    },
+    {
+     "contract": 61
+    }
+   ]
+  },
+  "Exclusivity": {
+   "fp": [
+    {
+     "contract": 33,
+     "evidence": "During the Term, CNET will not enter into more than two other agreements under which CNET receives consideration from a Competing Computer Products Retailer for displaying permanent links to or other fixed promotions for such Competing Computer Products Retailer on any CNET Site"
+    },
+    {
+     "contract": 43,
+     "evidence": "WPT or its affiliates shall not authorize a Zynga Competitor to commercially exploit the Licensed Property in connection with social poker gaming via a license similar to the license granted herein for the Term."
+    },
+    {
+     "contract": 56,
+     "evidence": "W2E agrees not to engage in business dealings, discussions, or otherwise work directly with any third parties introduced to W2E through SHBV, or to exploit any pre-existing relationship of SHBV with any third party that has been represented to W2E by SHBV, without the prior consent and/or direct participation of SHBV."
+    },
+    {
+     "contract": 61,
+     "evidence": "AVDU will not seek to acquire any technologies presented to AVDU by UTK directly from the technology developer for a period of 24 months following the termination of this Strategic Alliance agreement."
+    },
+    {
+     "contract": 99,
+     "evidence": "GROUP VILLAR MIR demands the Customer to use the management services of the group, developed and maintained by EIT, andsubcontract the management of its IT infrastructure to EIT."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 26
+    },
+    {
+     "contract": 83
+    },
+    {
+     "contract": 86
+    },
+    {
+     "contract": 97
+    }
+   ]
+  },
+  "No-Solicit Of Customers": {
+   "fp": [
+    {
+     "contract": 31,
+     "evidence": "Under no circumstances shall Commerce One contact Corio Customers regarding a non-ASP license sale, unless requested to do so by Corio."
+    },
+    {
+     "contract": 78,
+     "evidence": "in the Restricted Territory, compete with the business of the Company or any Group Company either on your own account or for any person, firm or company directly or indirectly in competition with the Restricted Business by soliciting or endeavouring to solicit or entice the business or custom of any Restricted Customer or Prospective Customer and with whom you personally dealt in respect of Restricted Business in the pursuance of the employment hereunder in the twelve (12) months prior to the Termination Date;"
+    }
+   ],
+   "fn": [
+    {
+     "contract": 29
+    },
+    {
+     "contract": 38
+    }
+   ]
+  },
+  "Competitive Restriction Exception": {
+   "fp": [
+    {
+     "contract": 28,
+     "evidence": "except to the extent materially consistent in type and scope with HERC's operations immediately prior to the date of this IPA"
+    },
+    {
+     "contract": 85,
+     "evidence": "ALFA AESAR agrees not to manufacture, buy, sell, distribute, deal in or be the agent for any products with the specifications of any of the Products, excluding any preexisting ALFA AESAR products."
+    },
+    {
+     "contract": 89,
+     "evidence": "provided, however, that with respect to Licensor's Partitioned Database Facility product, Licensor also may license such product to International Business Machines Corporation for sublicensing and distribution"
+    }
+   ],
+   "fn": [
+    {
+     "contract": 8
+    },
+    {
+     "contract": 36
+    },
+    {
+     "contract": 38
+    },
+    {
+     "contract": 72
+    },
+    {
+     "contract": 82
+    },
+    {
+     "contract": 83
+    }
+   ]
+  },
+  "No-Solicit Of Employees": {
+   "fp": [],
+   "fn": [
+    {
+     "contract": 71
+    }
+   ]
+  },
+  "Non-Disparagement": {
+   "fp": [
+    {
+     "contract": 5,
+     "evidence": "makes any statements in derogation, in any material respect, of ADAMS GOLF or any of its affiliates or any of their respective PRODUCT or services"
+    },
+    {
+     "contract": 45,
+     "evidence": "Affiliate agrees not to use the Licensed Materials in any manner that is disparaging or that otherwise portrays Chase in a negative light."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 82
+    }
+   ]
+  },
+  "Termination For Convenience": {
+   "fp": [
+    {
+     "contract": 10,
+     "evidence": "the Company may remove any or all of the Remarketing Agents, by giving five (5) Business Days' prior written notice to the Stock Purchase Contract Agent and, in the case of a removal, to the Remarketing Agents"
+    },
+    {
+     "contract": 16,
+     "evidence": "(b) a termination date elected by a Party in a written notice delivered to the other Party any time after the expiration of the last Purchase Schedule;"
+    },
+    {
+     "contract": 17,
+     "evidence": "This Agreement is terminable with respect to the Fund, without penalty, (a) on 60 days' written notice, by vote of a majority of the Qualified Trustees or by vote of a majority (as defined in the 1940 Act) of the outstanding voting securities of the Fund or (b) on 90 days' written notice by Integrity."
+    },
+    {
+     "contract": 29,
+     "evidence": "Either Party shall have the right to terminate this Agreement with notice, and the effective date of termination shall be the date such notice is received (by mail, overnight delivery, or fax) by the terminated Party."
+    },
+    {
+     "contract": 37,
+     "evidence": "TrueLink will continue to provide the requested Hosting Services and Support Services until the last day of the month following the month in which Client provides TrueLink with a written notice of its election to terminate this Agreement."
+    },
+    {
+     "contract": 67,
+     "evidence": "shall continue for an initial term of one (1) years (Initial Term) and indefinitely after that until terminated by either party giving at least twelve (12) months' prior written notice to expire on or after the expiry date of the initial term."
+    },
+    {
+     "contract": 74,
+     "evidence": "AIG shall have the absolute right to terminate this Agreement upon thirty (30) days' prior written notice to the Company, which notice shall state the effective date of termination (the \"Termination Date\")"
+    },
+    {
+     "contract": 79,
+     "evidence": "ten (10) business days written notice to the other Party whenever the notifying Party in its sole discretion determines that the continuation of the Agreement will damage its reputation or good will"
+    },
+    {
+     "contract": 93,
+     "evidence": "The Fund may remove the Remarketing Agent with respect to the VRRM-MFP Shares by giving at least 60 days' prior written notice to the Remarketing Agent (and will provide prior notice also to the Calculation and Paying Agent, if any)"
+    },
+    {
+     "contract": 98,
+     "evidence": "and shall continue in full force and effect thereafter until terminated by either Party by providing thirty (30) calendar days' prior written notice of termination to the other Party"
+    }
+   ],
+   "fn": [
+    {
+     "contract": 14
+    },
+    {
+     "contract": 21
+    },
+    {
+     "contract": 23
+    },
+    {
+     "contract": 30
+    },
+    {
+     "contract": 63
+    }
+   ]
+  },
+  "Rofr/Rofo/Rofn": {
+   "fp": [],
+   "fn": [
+    {
+     "contract": 50
+    },
+    {
+     "contract": 61
+    },
+    {
+     "contract": 73
+    },
+    {
+     "contract": 78
+    },
+    {
+     "contract": 83
+    }
+   ]
+  },
+  "Change Of Control": {
+   "fp": [
+    {
+     "contract": 41,
+     "evidence": "NICE shall be entitled to terminate this Agreement upon the merger or acquisition of all or substantially all the business or assets of Contractor (except if within the Flextronix's group and provided Contractor remains an Israeli entity)."
+    },
+    {
+     "contract": 57,
+     "evidence": "Reseller is merged or consolidated with any other entity or there is a substantial change in the management or control of Reseller"
+    },
+    {
+     "contract": 62,
+     "evidence": "in case of a merger or change of key management or control"
+    },
+    {
+     "contract": 63,
+     "evidence": "AIG agrees not to terminate this Agreement unless (a) AIG significantly modifies the corporate structure or ownership of the Company, or (b) AIG sells the Company to an acquirer"
+    },
+    {
+     "contract": 99,
+     "evidence": "Absorption or fusion of EIT by other companies. In this case, the Customer can decide if he wants to continue working with the new company, which will have to continue rendering all the services convened in this Agreement, in the same conditions."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 8
+    },
+    {
+     "contract": 26
+    },
+    {
+     "contract": 50
+    },
+    {
+     "contract": 86
+    },
+    {
+     "contract": 94
+    }
+   ]
+  },
+  "Anti-Assignment": {
+   "fp": [
+    {
+     "contract": 88,
+     "evidence": "This Agreement may not be assigned by either party without prior written permission from the other party, which permission shall not be unreasonably withheld or delayed."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 1
+    },
+    {
+     "contract": 15
+    },
+    {
+     "contract": 17
+    },
+    {
+     "contract": 29
+    },
+    {
+     "contract": 89
+    },
+    {
+     "contract": 96
+    }
+   ]
+  },
+  "Revenue/Profit Sharing": {
+   "fp": [
+    {
+     "contract": 25,
+     "evidence": "Plus (10%) Of Any Generated Gross Revenue From Awarded Contract, In Addition to The Total Contributions."
+    },
+    {
+     "contract": 32,
+     "evidence": "The total sum of Service Fee shall be equal to the amount of profits gained by Party A or its subsidiaries who have accepted Party B's Services."
+    },
+    {
+     "contract": 79,
+     "evidence": "co-venture arrangement (% of every purchase of in store apps goes to Association)"
+    },
+    {
+     "contract": 80,
+     "evidence": "the owner shall share with the other Parties hereto any net proceeds, or costs, of such sale or disposition received, or expended, by the owner, to the extent allocable to the Capital Costs, in the proportions set forth in Schedule B."
+    },
+    {
+     "contract": 83,
+     "evidence": "amounts received by Life Technologies that differ from the amounts agreed by the parties, or Medicare rates, shall be shared by the parties on the same ratio as the Technical Component/Professional Component ratio for Medicare."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 12
+    },
+    {
+     "contract": 17
+    },
+    {
+     "contract": 47
+    },
+    {
+     "contract": 61
+    },
+    {
+     "contract": 69
+    }
+   ]
+  },
+  "Price Restrictions": {
+   "fp": [
+    {
+     "contract": 30,
+     "evidence": "you must not set your prices below the minimum level that we have established, and not above the maximum level that we have established."
+    },
+    {
+     "contract": 34,
+     "evidence": "Party B shall ensure that the Driver User's down payment, monthly rent, last payment, deposit (fee items shall not exceed the aforementioned items) are collected only in accordance with the Financial Leasing Agreement, and the overall internal rate of return (IRR) of the financial leasing scheme shall be kept within 25%."
+    },
+    {
+     "contract": 37,
+     "evidence": "TrueLink agrees that the costs for any Hosting Services will not increase for a period of one year from the date of this Agreement"
+    },
+    {
+     "contract": 70,
+     "evidence": "CBC may increase the prices only pursuant to an increase in its cost of manufacturing of the Bromelain SP."
+    },
+    {
+     "contract": 86,
+     "evidence": "Escalation is subject to a [*****] for Stock, Clause 1.1 of the Exhibit 14, and Standard Exchange services, Clause 1.2 of the Exhibit 14."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 0
+    }
+   ]
+  },
+  "Minimum Commitment": {
+   "fp": [
+    {
+     "contract": 25,
+     "evidence": "provided by three qualified assigned Borrowmoney.com, inc. employees/personal"
+    },
+    {
+     "contract": 31,
+     "evidence": "No Application Management Revenue shall be due for any Corio Customer subscriptions utilizing the initial 3000 Software User licenses granted herein, subject to a minimum limitation of 40 Authorized Software Users per Customer"
+    },
+    {
+     "contract": 63,
+     "evidence": "The Specified Minimum Percentage shall initially equal 350% of the Company's Company Action Level RBC."
+    },
+    {
+     "contract": 80,
+     "evidence": "Initial Equipped Capacity of the APCN 2 shall be at least 80Gbit/s."
+    },
+    {
+     "contract": 86,
+     "evidence": "(iii) the operation by the Company of at least one (1) Aircraft;"
+    },
+    {
+     "contract": 89,
+     "evidence": "\"Annual Royalty Advance Requirement\" shall mean (i) $1,000,000 in respect of Licensee's fiscal year beginning April 1, 1999, (ii) $2,000,000 in respect of Licensee's fiscal year beginning April 1, 2000, (iii) $3,000,000 in respect of Licensee's fiscal year beginning April 1, 2001, (iv) $4,000,000 in respect of Licensee's fiscal year beginning April 1, 2002 and (v) $5,000,000 in respect of Licensee's fiscal year beginning April 1, 2003."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 19
+    },
+    {
+     "contract": 38
+    },
+    {
+     "contract": 85
+    },
+    {
+     "contract": 90
+    }
+   ]
+  },
+  "Volume Restriction": {
+   "fp": [
+    {
+     "contract": 1,
+     "evidence": " \"Maximum Distribution Commitment\" means [* ] , as may be increased by Google pursuant to Clause 4.2 (Maximum Distribution Commitment)."
+    },
+    {
+     "contract": 3,
+     "evidence": "up to 150 MB of mirrored computer storage on the Hosting Computer"
+    },
+    {
+     "contract": 23,
+     "evidence": "any text, graphic or page design or programming requiring more than two rounds of textual or graphical revisions"
+    },
+    {
+     "contract": 24,
+     "evidence": "the estimated presence days of those employees in any case will be less than 183 days in the aggregate in any 12 months"
+    },
+    {
+     "contract": 31,
+     "evidence": "Up to 5 individuals can be designated as \"Registered Customers\" to contact Commerce One for Support services."
+    },
+    {
+     "contract": 34,
+     "evidence": "For each payment of RMB 100,000, Party B can list up to 100 vehicles on Party A's platform (for example, if Party B wishes to list 275 vehicles, it shall pay RMB 300,000."
+    },
+    {
+     "contract": 37,
+     "evidence": "Client shall not engage in the practice commonly known as \"spamming\" pursuant to the rights granted hereunder. This includes but is not limited to, the following: posting an article or advertisement to more than ten (10) news groups, forums, e-mail mailings lists or other similar groups or lists; or sending unsolicited mass e-mailings to more than twenty-five (25) e-mail users, if such unsolicited e-mailings provoke complaint."
+    },
+    {
+     "contract": 69,
+     "evidence": "HSNS may make a reasonable number of copies (not more than five (5)) of the Application for archival purposes"
+    },
+    {
+     "contract": 72,
+     "evidence": "Antares shall not be obligated to fill any portion of any Purchase Order to the extent the volumes in such Purchase Order exceed the volumes set forth in the most recent Binding Forecast (such excess amount, the \"Excess Order\")."
+    },
+    {
+     "contract": 83,
+     "evidence": "if Life Technologies at any time obtains, in any jurisdiction, any right, title or interest in any mark, symbol or phrase which shall be identical to, similar to or likely to be confused with any Biocept Trademark or any translation thereof, then Life Technologies shall have acted or shall act as an agent and for the benefit of Biocept for the limited purpose of obtaining such registrations and assigning such registration (and all right, title and interest in such mark, symbol or phrase) to Biocept."
+    },
+    {
+     "contract": 85,
+     "evidence": "\"Research Quantities\" means, in the case of nanomaterials and coated nanomaterials, quantities purchased and distributed in individual orders of 54 kilograms or less, and, in the case of dispersions of nanomaterials, quantities purchased and distributed in individual orders of 60 kilograms or less."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 70
+    },
+    {
+     "contract": 79
+    }
+   ]
+  },
+  "Ip Ownership Assignment": {
+   "fp": [
+    {
+     "contract": 34,
+     "evidence": "Party A has exclusive rights and interests in all rights, ownership, titles, interests and intellectual property rights arising from or created by the performance of this Agreement."
+    },
+    {
+     "contract": 41,
+     "evidence": "\"NICE INTELLECTUAL PROPERTY\" shall mean Intellectual Property conceived, created, reduced to practice or developed by NICE and/or for NICE by a third party, and/or for NICE by Contractor (including anyone on its behalf) in accordance with this Agreement, for the purpose of performing the Manufacturing Outsourcing Services."
+    },
+    {
+     "contract": 47,
+     "evidence": "all inventions, discoveries, and trade secrets whether or not patentable, that are made by Subcontractor or Manufacturer, either alone or with others, in the course of its performance of its obligations under this Agreement (collectively, \"Inventions\") will become the exclusive property of Subcontractor."
+    },
+    {
+     "contract": 69,
+     "evidence": "HSNS hereby assigns all right, title and interest in and to any customization, enhancement, amendment or changes made by or for HSNS pursuant to this Agreement"
+    }
+   ],
+   "fn": [
+    {
+     "contract": 9
+    },
+    {
+     "contract": 38
+    }
+   ]
+  },
+  "Joint Ip Ownership": {
+   "fp": [
+    {
+     "contract": 83,
+     "evidence": "during the Term Biocept hereby grants Life Technologies a non-exclusive, royalty-free, non-transferable license to use the Biocept Trademarks"
+    }
+   ],
+   "fn": [
+    {
+     "contract": 31
+    },
+    {
+     "contract": 42
+    },
+    {
+     "contract": 92
+    }
+   ]
+  },
+  "License Grant": {
+   "fp": [
+    {
+     "contract": 3,
+     "evidence": "use of the Microsoft Windows NT Server 4.0 or higher operating system software for the Hosting Computer and the Hosted Site"
+    },
+    {
+     "contract": 16,
+     "evidence": "intellectual property that Buyer has represented and warranted to Seller is owned by Buyer and which Buyer has licensed to Seller to manufacture the product for Buyer"
+    },
+    {
+     "contract": 41,
+     "evidence": "Contractor hereby grants NICE a personal, non exclusive, non transferable, perpetual license to use such manufacturing methods."
+    },
+    {
+     "contract": 47,
+     "evidence": "all licenses of Subcontractor's patents, trademarks, software, trade secrets or other intellectual property (collectively the \"Intellectual Property\") of Subcontractor, granted expressly or otherwise to Manufacturer under the terms of this Agreement"
+    },
+    {
+     "contract": 62,
+     "evidence": "Dragon Systems hereby grants MMI the rights to copy in printed or electronic form the master materials according to the forecasted numbers given to MMI by Dragon Systems."
+    },
+    {
+     "contract": 64,
+     "evidence": "\"Licensed Products\" shall mean BlackMP Living Water, BlackMP Concentrate, Zezel Probiotic Water, Zayin Sports Water, Gridiron CBD H2O Probiotics\u2122 Water, Gridiron MVP\u2122 and Gridiron MVP\u2122 Concentrate using the Pro Football Legends Logo on the Licensed Products' affixed labels, hang-tags or packaging."
+    },
+    {
+     "contract": 80,
+     "evidence": "The Terminal Parties hereby grant to the Parties accessing APCN 2 at their respective terminal station, the right of use in the relevant Segment T"
+    },
+    {
+     "contract": 88,
+     "evidence": "The initial Discount offered Distributor for purchase or license of NETGEAR Products included on the NETGEAR Price List in effect on the Effective Date of this Agreement is [*] off of the then current NETGEAR list price."
+    },
+    {
+     "contract": 89,
+     "evidence": "Any and all references in the Distributor Agreement to the rights granted to Licensee as non-exclusive rights are hereby amended to provide that such rights are 3 exclusive rights (including without limitation such references in Sections 2.1 (Use of Master Copy), 2.2 (Sublicensing) and 2.8 (Trademarks and Copyright)"
+    }
+   ],
+   "fn": [
+    {
+     "contract": 46
+    }
+   ]
+  },
+  "Non-Transferable License": {
+   "fp": [
+    {
+     "contract": 0,
+     "evidence": "Distributor shall have no right to sublicense the Names"
+    },
+    {
+     "contract": 1,
+     "evidence": "provide, sell, license, distribute, lease, lend, or disclose the Products to any third party"
+    },
+    {
+     "contract": 5,
+     "evidence": "Neither ADAMS GOLF nor CONSULTANT shall have the right to grant sublicenses hereunder"
+    },
+    {
+     "contract": 20,
+     "evidence": "IntriCon may not assign or transfer any of its rights or obligations under this Agreement without the prior written consent of Dynamic Hearing. Likewise, Dynamic Hearing may not assign or transfer any of its rights or obligations under this Agreement without the prior written consent of IntriCon."
+    },
+    {
+     "contract": 28,
+     "evidence": "HERC may not assign, transfer, sublicense or delegate any of its rights hereunder or delegate its obligations hereunder without the prior written consent of HSI, and any such purported assignment, transfer, sublicense or delegation, in the absence of such consent, shall be void and without effect."
+    },
+    {
+     "contract": 41,
+     "evidence": "Contractor hereby grants NICE a personal, non exclusive, non transferable, perpetual license to use such manufacturing methods."
+    },
+    {
+     "contract": 67,
+     "evidence": "The Distributor shall not sub-license, transfer or otherwise deal with the rights of use of the Trade Marks granted under this agreement."
+    },
+    {
+     "contract": 80,
+     "evidence": "Transfer of a Party's Allocated Capacity to its Subsidiary or its Parent Company or the Subsidiary of the Party's Parent Company is allowed provided that the capacity transferred is in multiples of the MIU and that the recipient of the transferred capacity is a Carrier."
+    },
+    {
+     "contract": 82,
+     "evidence": "Nothing in any Registered User Agreement shall be construed as giving the Franchisee the right to transfer or sublicense the Franchisee's right to use the Burger King Marks."
+    },
+    {
+     "contract": 94,
+     "evidence": "the licenses granted herein shall not be transferrable or sublicensable to Affiliates of such Person unless such Affiliates were Affiliates of Licensee prior to such Change of Control."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 9
+    },
+    {
+     "contract": 30
+    },
+    {
+     "contract": 53
+    },
+    {
+     "contract": 54
+    },
+    {
+     "contract": 79
+    }
+   ]
+  },
+  "Affiliate License-Licensor": {
+   "fp": [
+    {
+     "contract": 8,
+     "evidence": " \"Dova Trademarks and Copyrights\" shall mean the logos, trade dress, slogans, domain names and housemarks of Dova or any of its Affiliates as may appear on any Product Materials or Product Labeling"
+    },
+    {
+     "contract": 9,
+     "evidence": "used or held for use by PPI or any of its Affiliates in connection with the Products in the Territory"
+    },
+    {
+     "contract": 26,
+     "evidence": "Effective as of the Initial Closing Date, the Seller hereby grants (and will cause each other Seller Party to grant following each applicable Closing Date), to the Purchaser Licensees an irrevocable (except as expressly set forth herein), perpetual, non-sublicenseable (except as expressly set forth herein), fully paid-up, royalty-free, worldwide, non-transferable (except as expressly set forth herein), non-exclusive license, under the Licensed Patents:"
+    },
+    {
+     "contract": 40,
+     "evidence": "\"MS Licensed Materials\" means collectively, to the extent owned by a member of the MS Provider Group, any hardware settings and configurations, generic software libraries and routines, and generic document templates not separately commercialized by the MS Provider Group (as defined below) and used by MSCI prior to the Trigger Date."
+    },
+    {
+     "contract": 43,
+     "evidence": "Zynga grants to WPT a non-exclusive, non- assignable, non-sublicensable, royalty-free, paid up, limited worldwide license to use and display Zynga's Licensed Property solely as necessary to perform WPT's obligations under this Agreement and as specifically described on Exhibit A, in any and all media now known or hereafter devised, for the Term (subject to Section 7.e. of Additional Provisions)."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 38
+    },
+    {
+     "contract": 71
+    }
+   ]
+  },
+  "Affiliate License-Licensee": {
+   "fp": [
+    {
+     "contract": 41,
+     "evidence": "may be used by NICE itself (including its Affiliates) (but may not be transferred/disclosed to any third party) and by signing this Agreement Contractor hereby grants NICE a personal, non exclusive, non transferable, perpetual license to use such manufacturing methods."
+    },
+    {
+     "contract": 43,
+     "evidence": "WPT grants to Zynga a non-exclusive, non-assignable, non-sublicensable, royalty-free, paid up, limited license in the Territory to use and display WPT's Licensed Property solely as necessary to perform Zynga's obligations under this Agreement and as specifically described on Exhibit A, for the Term."
+    },
+    {
+     "contract": 85,
+     "evidence": "NTC hereby grants to ALFA AESAR, and its subsidiaries and affiliates, the exclusive right to market, sell and distribute Research Quantities of the Products within the Territory"
+    },
+    {
+     "contract": 91,
+     "evidence": "Garman hereby grants to Sparkling, for the use of Sparkling and affiliated companies of Sparkling operating at Authorized Locations, a non-transferable and non-exclusive licence to use: (i) the Software, safely in executable object code format, at each AS400 at each of the Authorized Locations; and (ii) the Documentation."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 50
+    }
+   ]
+  },
+  "Unlimited/All-You-Can-Eat-License": {
+   "fp": [],
+   "fn": [
+    {
+     "contract": 69
+    }
+   ]
+  },
+  "Irrevocable Or Perpetual License": {
+   "fp": [
+    {
+     "contract": 80,
+     "evidence": "IRU: Indefeasible Right of Use which does not convey ownership and voting rights in the management of the APCN 2."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 57
+    },
+    {
+     "contract": 76
+    },
+    {
+     "contract": 83
+    }
+   ]
+  },
+  "Source Code Escrow": {
+   "fp": [],
+   "fn": []
+  },
+  "Post-Termination Services": {
+   "fp": [
+    {
+     "contract": 1,
+     "evidence": "Distributor will keep and maintain complete and accurate books, records, and accounts relating to this Agreement."
+    },
+    {
+     "contract": 8,
+     "evidence": "such examination shall not take place more often than once per every twelve (12) months during the Term and once during the one (1) year period following the end of the Term"
+    },
+    {
+     "contract": 16,
+     "evidence": "products and other materials manufactured or maintained by Seller in inventory for sale to Buyer that Buyer is obligated to purchase under a Purchase Schedule"
+    },
+    {
+     "contract": 33,
+     "evidence": "If CNET fails to provide the Retail Impressions required by the preceding sentence during the Term, then CNET will continue to display Retail Impressions in accordance with this Agreement following the Term (notwithstanding the termination or expiration of the Term) until the required number of Retail Impressions has been delivered."
+    },
+    {
+     "contract": 41,
+     "evidence": "Upon notice of termination of this Agreement for any reason whatsoever, the parties shall execute rapidly and efficiently the procedure for termination of the Manufacturing Outsourcing Services by Contractor and the transfer of production to NICE as set forth hereunder and agreed between the parties, provided that Contractor will not be required to incur additional costs for the purpose of assisting NICE in the case of termination."
+    },
+    {
+     "contract": 72,
+     "evidence": "Except with respect to AMAG's right to sell off existing inventory as set forth in Section 7.6(d), the Parties acknowledge and agree that following any expiration or termination of this Agreement, all rights and licenses granted to AMAG under this Agreement or the Development and License Agreement shall terminate and AMAG shall cease using and selling any Products, sample Products or Trainers."
+    },
+    {
+     "contract": 86,
+     "evidence": "The Advanced Pool Stock is governed by this Agreement until it is (i) either returned to the Repairer at the Expiry Date, (ii) purchased by Company in accordance with Clause 6 hereunder, or (iii) upon redelivery of the Advanced Pool Stock to Repairer after the termination of this Agreement pursuant to Clause 16 of this Agreement."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 6
+    },
+    {
+     "contract": 11
+    },
+    {
+     "contract": 21
+    },
+    {
+     "contract": 47
+    },
+    {
+     "contract": 76
+    },
+    {
+     "contract": 78
+    },
+    {
+     "contract": 81
+    },
+    {
+     "contract": 83
+    }
+   ]
+  },
+  "Audit Rights": {
+   "fp": [],
+   "fn": [
+    {
+     "contract": 11
+    },
+    {
+     "contract": 17
+    },
+    {
+     "contract": 24
+    }
+   ]
+  },
+  "Uncapped Liability": {
+   "fp": [
+    {
+     "contract": 36,
+     "evidence": "provided, however, that in no event shall this limitation of liability apply to any claims, liabilities, losses, damages, or expenses, direct or indirect, arising out of or related to this Agreement brought by the actions of Schoolpop pursuant to paragraphs 4(e), 4(i), 4(k), 4(p), 5(a), 5(b), 6(b), 7(a), 7(d), 14(d.iii), 9(f) and Sections 2, 3 11, 12, and 13, and Exhibit 1 of this Agreement."
+    },
+    {
+     "contract": 41,
+     "evidence": "Contractor's liability to NICE for any indirect, special, incidental, exemplary or consequential damages as a result of any claim arising under this Agreement or in connection therewith, regardless of whether Contractor has been advised of the possibility of such damages, shall not exceed five million US dollars ($5,000,000) in the aggregate for all claims, except for infringement of Intellectual Property rights for which Contractor is liable under Section 12.6."
+    },
+    {
+     "contract": 89,
+     "evidence": "Notwithstanding the foregoing, the foregoing limitation on liability shall not be applicable in respect of any liability of Licensor to Licensee resulting from any misrepresentation in, or breach of, the terms of Section 6.2 hereof or in respect of Licensor's obligation to repay Royalty Advances pursuant to Section 3.2 hereof."
+    },
+    {
+     "contract": 91,
+     "evidence": "The limitation of liability in this Section 15 shall not apply to breaches of Sections 13 and 14."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 24
+    },
+    {
+     "contract": 50
+    },
+    {
+     "contract": 52
+    },
+    {
+     "contract": 70
+    },
+    {
+     "contract": 81
+    },
+    {
+     "contract": 85
+    },
+    {
+     "contract": 98
+    }
+   ]
+  },
+  "Cap On Liability": {
+   "fp": [
+    {
+     "contract": 2,
+     "evidence": "The penalty, however, shall not exceed 5% of the total value of the goods involved in the late delivery."
+    },
+    {
+     "contract": 89,
+     "evidence": "Notwithstanding the foregoing, the foregoing limitation on liability shall not be applicable in respect of any liability of Licensor to Licensee resulting from any misrepresentation in, or breach of, the terms of Section 6.2 hereof or in respect of Licensor's obligation to repay Royalty Advances pursuant to Section 3.2 hereof."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 8
+    },
+    {
+     "contract": 12
+    },
+    {
+     "contract": 14
+    },
+    {
+     "contract": 16
+    },
+    {
+     "contract": 26
+    },
+    {
+     "contract": 40
+    },
+    {
+     "contract": 43
+    },
+    {
+     "contract": 47
+    },
+    {
+     "contract": 49
+    },
+    {
+     "contract": 62
+    },
+    {
+     "contract": 63
+    },
+    {
+     "contract": 70
+    },
+    {
+     "contract": 72
+    },
+    {
+     "contract": 83
+    },
+    {
+     "contract": 86
+    }
+   ]
+  },
+  "Liquidated Damages": {
+   "fp": [
+    {
+     "contract": 2,
+     "evidence": "The rate of penalty is charged at 0.5% for every seven days, odd days less than seven days should be counted as seven days."
+    },
+    {
+     "contract": 5,
+     "evidence": "Upon such termination, CONSULTANT shall be required to repay ADAMS GOLF for that period of the Agreement not performed by CONSULTANT."
+    },
+    {
+     "contract": 53,
+     "evidence": "On any Payment Date on and after the Payment Date in February 2021, the Class A Certificateholder (for as long as the Class A Certificateholder is an Originator or an Affiliate of the Originators), with the consent of the Administrator, on behalf of the Issuer, shall have the option to redeem the Notes, in whole but not in part (the \"Optional Redemption\"), with a required Make-Whole Payment."
+    },
+    {
+     "contract": 77,
+     "evidence": "If termination is by Licensor pursuant to Section 6.2(a), all License Fees that would have been payable through the end of the then- current Term had the Agreement not been terminated early shall become immediately due and payable."
+    },
+    {
+     "contract": 86,
+     "evidence": "the Repairer shall invoice to the Company an early termination fee equivalent to [*****], which shall be paid within [*****] as from the issuance date of the said invoice and/or set off against any outstanding or due payment to the Company, at the Repairer's discretion."
+    },
+    {
+     "contract": 99,
+     "evidence": "In case the Customer cancels the Agreement in accordance with Articles 13.1, 13.2, EIT will pay the Customer the amountof 3.000 \u20ac, for the non observance of the Agreement of which it is responsible."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 8
+    }
+   ]
+  },
+  "Warranty Duration": {
+   "fp": [
+    {
+     "contract": 76,
+     "evidence": "Manufacturer warrants to EMV that the Products assembled or manufactured by Manufacturer will (i) conform in all respects to their Specifications; (ii) will be merchantable, of good material and workmanship, with respect to such assembly or manufacture under normal use and service for three (3) years from the manufacture and assembly of the Products, not including the easily worn parts, list to be confirmed by both parties."
+    }
+   ],
+   "fn": [
+    {
+     "contract": 1
+    },
+    {
+     "contract": 2
+    },
+    {
+     "contract": 47
+    },
+    {
+     "contract": 54
+    },
+    {
+     "contract": 70
+    },
+    {
+     "contract": 71
+    },
+    {
+     "contract": 85
+    }
+   ]
+  },
+  "Insurance": {
+   "fp": [],
+   "fn": [
+    {
+     "contract": 10
+    },
+    {
+     "contract": 51
+    },
+    {
+     "contract": 55
+    },
+    {
+     "contract": 68
+    }
+   ]
+  },
+  "Covenant Not To Sue": {
+   "fp": [],
+   "fn": [
+    {
+     "contract": 67
+    },
+    {
+     "contract": 78
+    },
+    {
+     "contract": 93
+    },
+    {
+     "contract": 98
+    }
+   ]
+  },
+  "Third Party Beneficiary": {
+   "fp": [
+    {
+     "contract": 63,
+     "evidence": "Any policyholder holding a policy issued by the Company prior to the termination of this Agreement shall have the right to demand that the Company enforce the Company's rights under paragraphs 1, 4 and 5 of this Agreement"
+    },
+    {
+     "contract": 74,
+     "evidence": "Any policyholder holding a policy issued by the Company prior to the termination of this Agreement shall have the right to demand that the Company enforce the Company's rights under paragraphs 1, 3 and 4 of this Agreement, and, if the Company fails or refuses to take timely action to enforce such rights or the Company defaults in any claim or other payment owed to any such policyholder when due, such policyholder may proceed directly against AIG to enforce the Company's rights under paragraphs 1, 3 and 4 of this Agreement"
+    }
+   ],
+   "fn": [
+    {
+     "contract": 61
+    },
+    {
+     "contract": 68
+    }
+   ]
+  }
+ },
+ "comparison": {
+  "headline": {
+   "v3": {
+    "TP": 1102,
+    "FP": 139,
+    "FN": 158,
+    "TN": 2701,
+    "accuracy": 0.928,
+    "precision": 0.888,
+    "recall": 0.875,
+    "f1": 0.881,
+    "macro_f1": 0.776,
+    "verbatim": "1212/1241",
+    "verbatim_rate": 0.977,
+    "all_no_baseline": 0.697
+   },
+   "stab": {
+    "TP": 1109,
+    "FP": 161,
+    "FN": 151,
+    "TN": 2679,
+    "accuracy": 0.924,
+    "precision": 0.873,
+    "recall": 0.88,
+    "f1": 0.877,
+    "macro_f1": 0.773,
+    "macro_f1_n_categories": 41,
+    "verbatim": "1221/1270",
+    "verbatim_rate": 0.961,
+    "all_no_baseline": 0.693
+   },
+   "v4": {
+    "TP": 1109,
+    "FP": 137,
+    "FN": 151,
+    "TN": 2703,
+    "accuracy": 0.9298,
+    "precision": 0.89,
+    "recall": 0.8802,
+    "f1": 0.8851,
+    "macro_f1": 0.7832,
+    "verbatim": "1246/1246",
+    "verbatim_rate": 1.0,
+    "verbatim_bad": 0,
+    "all_no_baseline": 0.6927
+   }
+  },
+  "per_category": {
+   "Document Name": {
+    "v3": {
+     "f1": 1.0,
+     "tp": 100,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "stab": {
+     "f1": 1.0,
+     "tp": 100,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "v4": {
+     "tp": 100,
+     "fp": 0,
+     "fn": 0,
+     "tn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   },
+   "Parties": {
+    "v3": {
+     "f1": 0.995,
+     "tp": 99,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.99
+    },
+    "stab": {
+     "f1": 0.995,
+     "tp": 99,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.99
+    },
+    "v4": {
+     "tp": 98,
+     "fp": 0,
+     "fn": 2,
+     "tn": 0,
+     "precision": 1.0,
+     "recall": 0.98,
+     "f1": 0.9899
+    }
+   },
+   "Agreement Date": {
+    "v3": {
+     "f1": 0.917,
+     "tp": 77,
+     "fp": 0,
+     "fn": 14,
+     "precision": 1.0,
+     "recall": 0.846
+    },
+    "stab": {
+     "f1": 0.929,
+     "tp": 79,
+     "fp": 0,
+     "fn": 12,
+     "precision": 1.0,
+     "recall": 0.868
+    },
+    "v4": {
+     "tp": 79,
+     "fp": 0,
+     "fn": 12,
+     "tn": 9,
+     "precision": 1.0,
+     "recall": 0.8681,
+     "f1": 0.9294
+    }
+   },
+   "Effective Date": {
+    "v3": {
+     "f1": 0.897,
+     "tp": 65,
+     "fp": 6,
+     "fn": 9,
+     "precision": 0.915,
+     "recall": 0.878
+    },
+    "stab": {
+     "f1": 0.899,
+     "tp": 67,
+     "fp": 8,
+     "fn": 7,
+     "precision": 0.893,
+     "recall": 0.905
+    },
+    "v4": {
+     "tp": 68,
+     "fp": 7,
+     "fn": 6,
+     "tn": 19,
+     "precision": 0.9067,
+     "recall": 0.9189,
+     "f1": 0.9128
+    }
+   },
+   "Expiration Date": {
+    "v3": {
+     "f1": 0.951,
+     "tp": 78,
+     "fp": 6,
+     "fn": 2,
+     "precision": 0.929,
+     "recall": 0.975
+    },
+    "stab": {
+     "f1": 0.945,
+     "tp": 77,
+     "fp": 6,
+     "fn": 3,
+     "precision": 0.928,
+     "recall": 0.963
+    },
+    "v4": {
+     "tp": 77,
+     "fp": 6,
+     "fn": 3,
+     "tn": 14,
+     "precision": 0.9277,
+     "recall": 0.9625,
+     "f1": 0.9448
+    }
+   },
+   "Renewal Term": {
+    "v3": {
+     "f1": 0.825,
+     "tp": 26,
+     "fp": 8,
+     "fn": 3,
+     "precision": 0.765,
+     "recall": 0.897
+    },
+    "stab": {
+     "f1": 0.866,
+     "tp": 29,
+     "fp": 9,
+     "fn": 0,
+     "precision": 0.763,
+     "recall": 1.0
+    },
+    "v4": {
+     "tp": 28,
+     "fp": 8,
+     "fn": 1,
+     "tn": 63,
+     "precision": 0.7778,
+     "recall": 0.9655,
+     "f1": 0.8615
+    }
+   },
+   "Notice Period To Terminate Renewal": {
+    "v3": {
+     "f1": 0.872,
+     "tp": 17,
+     "fp": 0,
+     "fn": 5,
+     "precision": 1.0,
+     "recall": 0.773
+    },
+    "stab": {
+     "f1": 0.93,
+     "tp": 20,
+     "fp": 1,
+     "fn": 2,
+     "precision": 0.952,
+     "recall": 0.909
+    },
+    "v4": {
+     "tp": 20,
+     "fp": 2,
+     "fn": 2,
+     "tn": 76,
+     "precision": 0.9091,
+     "recall": 0.9091,
+     "f1": 0.9091
+    }
+   },
+   "Governing Law": {
+    "v3": {
+     "f1": 0.971,
+     "tp": 84,
+     "fp": 1,
+     "fn": 4,
+     "precision": 0.988,
+     "recall": 0.955
+    },
+    "stab": {
+     "f1": 0.977,
+     "tp": 85,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.988,
+     "recall": 0.966
+    },
+    "v4": {
+     "tp": 85,
+     "fp": 1,
+     "fn": 3,
+     "tn": 11,
+     "precision": 0.9884,
+     "recall": 0.9659,
+     "f1": 0.977
+    }
+   },
+   "Most Favored Nation": {
+    "v3": {
+     "f1": 0.333,
+     "tp": 1,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.5,
+     "recall": 0.25
+    },
+    "stab": {
+     "f1": 0.571,
+     "tp": 2,
+     "fp": 1,
+     "fn": 2,
+     "precision": 0.667,
+     "recall": 0.5
+    },
+    "v4": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 2,
+     "tn": 96,
+     "precision": 1.0,
+     "recall": 0.5,
+     "f1": 0.6667
+    }
+   },
+   "Non-Compete": {
+    "v3": {
+     "f1": 0.737,
+     "tp": 14,
+     "fp": 2,
+     "fn": 8,
+     "precision": 0.875,
+     "recall": 0.636
+    },
+    "stab": {
+     "f1": 0.714,
+     "tp": 15,
+     "fp": 5,
+     "fn": 7,
+     "precision": 0.75,
+     "recall": 0.682
+    },
+    "v4": {
+     "tp": 18,
+     "fp": 2,
+     "fn": 4,
+     "tn": 76,
+     "precision": 0.9,
+     "recall": 0.8182,
+     "f1": 0.8571
+    }
+   },
+   "Exclusivity": {
+    "v3": {
+     "f1": 0.882,
+     "tp": 30,
+     "fp": 6,
+     "fn": 2,
+     "precision": 0.833,
+     "recall": 0.938
+    },
+    "stab": {
+     "f1": 0.831,
+     "tp": 27,
+     "fp": 6,
+     "fn": 5,
+     "precision": 0.818,
+     "recall": 0.844
+    },
+    "v4": {
+     "tp": 28,
+     "fp": 5,
+     "fn": 4,
+     "tn": 63,
+     "precision": 0.8485,
+     "recall": 0.875,
+     "f1": 0.8615
+    }
+   },
+   "No-Solicit Of Customers": {
+    "v3": {
+     "f1": 0.667,
+     "tp": 5,
+     "fp": 3,
+     "fn": 2,
+     "precision": 0.625,
+     "recall": 0.714
+    },
+    "stab": {
+     "f1": 0.75,
+     "tp": 6,
+     "fp": 3,
+     "fn": 1,
+     "precision": 0.667,
+     "recall": 0.857
+    },
+    "v4": {
+     "tp": 5,
+     "fp": 2,
+     "fn": 2,
+     "tn": 91,
+     "precision": 0.7143,
+     "recall": 0.7143,
+     "f1": 0.7143
+    }
+   },
+   "Competitive Restriction Exception": {
+    "v3": {
+     "f1": 0.596,
+     "tp": 14,
+     "fp": 17,
+     "fn": 2,
+     "precision": 0.452,
+     "recall": 0.875
+    },
+    "stab": {
+     "f1": 0.565,
+     "tp": 13,
+     "fp": 17,
+     "fn": 3,
+     "precision": 0.433,
+     "recall": 0.812
+    },
+    "v4": {
+     "tp": 10,
+     "fp": 3,
+     "fn": 6,
+     "tn": 81,
+     "precision": 0.7692,
+     "recall": 0.625,
+     "f1": 0.6897
+    }
+   },
+   "No-Solicit Of Employees": {
+    "v3": {
+     "f1": 0.968,
+     "tp": 15,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.938
+    },
+    "stab": {
+     "f1": 0.968,
+     "tp": 15,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.938
+    },
+    "v4": {
+     "tp": 15,
+     "fp": 0,
+     "fn": 1,
+     "tn": 84,
+     "precision": 1.0,
+     "recall": 0.9375,
+     "f1": 0.9677
+    }
+   },
+   "Non-Disparagement": {
+    "v3": {
+     "f1": 0.4,
+     "tp": 1,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.333,
+     "recall": 0.5
+    },
+    "stab": {
+     "f1": 0.4,
+     "tp": 1,
+     "fp": 2,
+     "fn": 1,
+     "precision": 0.333,
+     "recall": 0.5
+    },
+    "v4": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 1,
+     "tn": 96,
+     "precision": 0.3333,
+     "recall": 0.5,
+     "f1": 0.4
+    }
+   },
+   "Termination For Convenience": {
+    "v3": {
+     "f1": 0.837,
+     "tp": 36,
+     "fp": 10,
+     "fn": 4,
+     "precision": 0.783,
+     "recall": 0.9
+    },
+    "stab": {
+     "f1": 0.809,
+     "tp": 36,
+     "fp": 13,
+     "fn": 4,
+     "precision": 0.735,
+     "recall": 0.9
+    },
+    "v4": {
+     "tp": 35,
+     "fp": 10,
+     "fn": 5,
+     "tn": 50,
+     "precision": 0.7778,
+     "recall": 0.875,
+     "f1": 0.8235
+    }
+   },
+   "Rofr/Rofo/Rofn": {
+    "v3": {
+     "f1": 0.778,
+     "tp": 7,
+     "fp": 0,
+     "fn": 4,
+     "precision": 1.0,
+     "recall": 0.636
+    },
+    "stab": {
+     "f1": 0.625,
+     "tp": 5,
+     "fp": 0,
+     "fn": 6,
+     "precision": 1.0,
+     "recall": 0.455
+    },
+    "v4": {
+     "tp": 6,
+     "fp": 0,
+     "fn": 5,
+     "tn": 89,
+     "precision": 1.0,
+     "recall": 0.5455,
+     "f1": 0.7059
+    }
+   },
+   "Change Of Control": {
+    "v3": {
+     "f1": 0.8,
+     "tp": 18,
+     "fp": 5,
+     "fn": 4,
+     "precision": 0.783,
+     "recall": 0.818
+    },
+    "stab": {
+     "f1": 0.783,
+     "tp": 18,
+     "fp": 6,
+     "fn": 4,
+     "precision": 0.75,
+     "recall": 0.818
+    },
+    "v4": {
+     "tp": 17,
+     "fp": 5,
+     "fn": 5,
+     "tn": 73,
+     "precision": 0.7727,
+     "recall": 0.7727,
+     "f1": 0.7727
+    }
+   },
+   "Anti-Assignment": {
+    "v3": {
+     "f1": 0.957,
+     "tp": 66,
+     "fp": 1,
+     "fn": 5,
+     "precision": 0.985,
+     "recall": 0.93
+    },
+    "stab": {
+     "f1": 0.949,
+     "tp": 65,
+     "fp": 1,
+     "fn": 6,
+     "precision": 0.985,
+     "recall": 0.915
+    },
+    "v4": {
+     "tp": 65,
+     "fp": 1,
+     "fn": 6,
+     "tn": 28,
+     "precision": 0.9848,
+     "recall": 0.9155,
+     "f1": 0.9489
+    }
+   },
+   "Revenue/Profit Sharing": {
+    "v3": {
+     "f1": 0.809,
+     "tp": 19,
+     "fp": 2,
+     "fn": 7,
+     "precision": 0.905,
+     "recall": 0.731
+    },
+    "stab": {
+     "f1": 0.84,
+     "tp": 21,
+     "fp": 3,
+     "fn": 5,
+     "precision": 0.875,
+     "recall": 0.808
+    },
+    "v4": {
+     "tp": 21,
+     "fp": 5,
+     "fn": 5,
+     "tn": 69,
+     "precision": 0.8077,
+     "recall": 0.8077,
+     "f1": 0.8077
+    }
+   },
+   "Price Restrictions": {
+    "v3": {
+     "f1": 0.5,
+     "tp": 1,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.5
+    },
+    "stab": {
+     "f1": 0.286,
+     "tp": 1,
+     "fp": 4,
+     "fn": 1,
+     "precision": 0.2,
+     "recall": 0.5
+    },
+    "v4": {
+     "tp": 1,
+     "fp": 5,
+     "fn": 1,
+     "tn": 93,
+     "precision": 0.1667,
+     "recall": 0.5,
+     "f1": 0.25
+    }
+   },
+   "Minimum Commitment": {
+    "v3": {
+     "f1": 0.857,
+     "tp": 24,
+     "fp": 4,
+     "fn": 4,
+     "precision": 0.857,
+     "recall": 0.857
+    },
+    "stab": {
+     "f1": 0.881,
+     "tp": 26,
+     "fp": 5,
+     "fn": 2,
+     "precision": 0.839,
+     "recall": 0.929
+    },
+    "v4": {
+     "tp": 24,
+     "fp": 6,
+     "fn": 4,
+     "tn": 66,
+     "precision": 0.8,
+     "recall": 0.8571,
+     "f1": 0.8276
+    }
+   },
+   "Volume Restriction": {
+    "v3": {
+     "f1": 0.64,
+     "tp": 8,
+     "fp": 6,
+     "fn": 3,
+     "precision": 0.571,
+     "recall": 0.727
+    },
+    "stab": {
+     "f1": 0.615,
+     "tp": 8,
+     "fp": 7,
+     "fn": 3,
+     "precision": 0.533,
+     "recall": 0.727
+    },
+    "v4": {
+     "tp": 9,
+     "fp": 11,
+     "fn": 2,
+     "tn": 78,
+     "precision": 0.45,
+     "recall": 0.8182,
+     "f1": 0.5806
+    }
+   },
+   "Ip Ownership Assignment": {
+    "v3": {
+     "f1": 0.816,
+     "tp": 20,
+     "fp": 6,
+     "fn": 3,
+     "precision": 0.769,
+     "recall": 0.87
+    },
+    "stab": {
+     "f1": 0.816,
+     "tp": 20,
+     "fp": 6,
+     "fn": 3,
+     "precision": 0.769,
+     "recall": 0.87
+    },
+    "v4": {
+     "tp": 21,
+     "fp": 4,
+     "fn": 2,
+     "tn": 73,
+     "precision": 0.84,
+     "recall": 0.913,
+     "f1": 0.875
+    }
+   },
+   "Joint Ip Ownership": {
+    "v3": {
+     "f1": 0.667,
+     "tp": 3,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.5
+    },
+    "stab": {
+     "f1": 0.727,
+     "tp": 4,
+     "fp": 1,
+     "fn": 2,
+     "precision": 0.8,
+     "recall": 0.667
+    },
+    "v4": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 3,
+     "tn": 93,
+     "precision": 0.75,
+     "recall": 0.5,
+     "f1": 0.6
+    }
+   },
+   "License Grant": {
+    "v3": {
+     "f1": 0.913,
+     "tp": 47,
+     "fp": 8,
+     "fn": 1,
+     "precision": 0.855,
+     "recall": 0.979
+    },
+    "stab": {
+     "f1": 0.913,
+     "tp": 47,
+     "fp": 8,
+     "fn": 1,
+     "precision": 0.855,
+     "recall": 0.979
+    },
+    "v4": {
+     "tp": 47,
+     "fp": 9,
+     "fn": 1,
+     "tn": 43,
+     "precision": 0.8393,
+     "recall": 0.9792,
+     "f1": 0.9038
+    }
+   },
+   "Non-Transferable License": {
+    "v3": {
+     "f1": 0.8,
+     "tp": 22,
+     "fp": 8,
+     "fn": 3,
+     "precision": 0.733,
+     "recall": 0.88
+    },
+    "stab": {
+     "f1": 0.84,
+     "tp": 21,
+     "fp": 4,
+     "fn": 4,
+     "precision": 0.84,
+     "recall": 0.84
+    },
+    "v4": {
+     "tp": 20,
+     "fp": 10,
+     "fn": 5,
+     "tn": 65,
+     "precision": 0.6667,
+     "recall": 0.8,
+     "f1": 0.7273
+    }
+   },
+   "Affiliate License-Licensor": {
+    "v3": {
+     "f1": 0.667,
+     "tp": 3,
+     "fp": 3,
+     "fn": 0,
+     "precision": 0.5,
+     "recall": 1.0
+    },
+    "stab": {
+     "f1": 0.308,
+     "tp": 2,
+     "fp": 8,
+     "fn": 1,
+     "precision": 0.2,
+     "recall": 0.667
+    },
+    "v4": {
+     "tp": 1,
+     "fp": 5,
+     "fn": 2,
+     "tn": 92,
+     "precision": 0.1667,
+     "recall": 0.3333,
+     "f1": 0.2222
+    }
+   },
+   "Affiliate License-Licensee": {
+    "v3": {
+     "f1": 0.72,
+     "tp": 9,
+     "fp": 6,
+     "fn": 1,
+     "precision": 0.6,
+     "recall": 0.9
+    },
+    "stab": {
+     "f1": 0.75,
+     "tp": 9,
+     "fp": 5,
+     "fn": 1,
+     "precision": 0.643,
+     "recall": 0.9
+    },
+    "v4": {
+     "tp": 9,
+     "fp": 4,
+     "fn": 1,
+     "tn": 86,
+     "precision": 0.6923,
+     "recall": 0.9,
+     "f1": 0.7826
+    }
+   },
+   "Unlimited/All-You-Can-Eat-License": {
+    "v3": {
+     "f1": 0.5,
+     "tp": 1,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.5
+    },
+    "stab": {
+     "f1": 0.5,
+     "tp": 1,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.5
+    },
+    "v4": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 1,
+     "tn": 98,
+     "precision": 1.0,
+     "recall": 0.5,
+     "f1": 0.6667
+    }
+   },
+   "Irrevocable Or Perpetual License": {
+    "v3": {
+     "f1": 0.897,
+     "tp": 13,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.812
+    },
+    "stab": {
+     "f1": 0.897,
+     "tp": 13,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.812
+    },
+    "v4": {
+     "tp": 13,
+     "fp": 1,
+     "fn": 3,
+     "tn": 83,
+     "precision": 0.9286,
+     "recall": 0.8125,
+     "f1": 0.8667
+    }
+   },
+   "Source Code Escrow": {
+    "v3": {
+     "f1": 0.8,
+     "tp": 2,
+     "fp": 0,
+     "fn": 1,
+     "precision": 1.0,
+     "recall": 0.667
+    },
+    "stab": {
+     "f1": 1.0,
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "v4": {
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "tn": 97,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   },
+   "Post-Termination Services": {
+    "v3": {
+     "f1": 0.746,
+     "tp": 25,
+     "fp": 7,
+     "fn": 10,
+     "precision": 0.781,
+     "recall": 0.714
+    },
+    "stab": {
+     "f1": 0.743,
+     "tp": 26,
+     "fp": 9,
+     "fn": 9,
+     "precision": 0.743,
+     "recall": 0.743
+    },
+    "v4": {
+     "tp": 27,
+     "fp": 7,
+     "fn": 8,
+     "tn": 58,
+     "precision": 0.7941,
+     "recall": 0.7714,
+     "f1": 0.7826
+    }
+   },
+   "Audit Rights": {
+    "v3": {
+     "f1": 0.892,
+     "tp": 33,
+     "fp": 1,
+     "fn": 7,
+     "precision": 0.971,
+     "recall": 0.825
+    },
+    "stab": {
+     "f1": 0.937,
+     "tp": 37,
+     "fp": 2,
+     "fn": 3,
+     "precision": 0.949,
+     "recall": 0.925
+    },
+    "v4": {
+     "tp": 37,
+     "fp": 0,
+     "fn": 3,
+     "tn": 60,
+     "precision": 1.0,
+     "recall": 0.925,
+     "f1": 0.961
+    }
+   },
+   "Uncapped Liability": {
+    "v3": {
+     "f1": 0.732,
+     "tp": 15,
+     "fp": 6,
+     "fn": 5,
+     "precision": 0.714,
+     "recall": 0.75
+    },
+    "stab": {
+     "f1": 0.541,
+     "tp": 10,
+     "fp": 7,
+     "fn": 10,
+     "precision": 0.588,
+     "recall": 0.5
+    },
+    "v4": {
+     "tp": 13,
+     "fp": 4,
+     "fn": 7,
+     "tn": 76,
+     "precision": 0.7647,
+     "recall": 0.65,
+     "f1": 0.7027
+    }
+   },
+   "Cap On Liability": {
+    "v3": {
+     "f1": 0.905,
+     "tp": 43,
+     "fp": 2,
+     "fn": 7,
+     "precision": 0.956,
+     "recall": 0.86
+    },
+    "stab": {
+     "f1": 0.8,
+     "tp": 36,
+     "fp": 4,
+     "fn": 14,
+     "precision": 0.9,
+     "recall": 0.72
+    },
+    "v4": {
+     "tp": 35,
+     "fp": 2,
+     "fn": 15,
+     "tn": 48,
+     "precision": 0.9459,
+     "recall": 0.7,
+     "f1": 0.8046
+    }
+   },
+   "Liquidated Damages": {
+    "v3": {
+     "f1": 0.636,
+     "tp": 7,
+     "fp": 7,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.875
+    },
+    "stab": {
+     "f1": 0.7,
+     "tp": 7,
+     "fp": 5,
+     "fn": 1,
+     "precision": 0.583,
+     "recall": 0.875
+    },
+    "v4": {
+     "tp": 7,
+     "fp": 6,
+     "fn": 1,
+     "tn": 86,
+     "precision": 0.5385,
+     "recall": 0.875,
+     "f1": 0.6667
+    }
+   },
+   "Warranty Duration": {
+    "v3": {
+     "f1": 0.667,
+     "tp": 9,
+     "fp": 1,
+     "fn": 8,
+     "precision": 0.9,
+     "recall": 0.529
+    },
+    "stab": {
+     "f1": 0.759,
+     "tp": 11,
+     "fp": 1,
+     "fn": 6,
+     "precision": 0.917,
+     "recall": 0.647
+    },
+    "v4": {
+     "tp": 10,
+     "fp": 1,
+     "fn": 7,
+     "tn": 82,
+     "precision": 0.9091,
+     "recall": 0.5882,
+     "f1": 0.7143
+    }
+   },
+   "Insurance": {
+    "v3": {
+     "f1": 0.935,
+     "tp": 29,
+     "fp": 0,
+     "fn": 4,
+     "precision": 1.0,
+     "recall": 0.879
+    },
+    "stab": {
+     "f1": 0.952,
+     "tp": 30,
+     "fp": 0,
+     "fn": 3,
+     "precision": 1.0,
+     "recall": 0.909
+    },
+    "v4": {
+     "tp": 29,
+     "fp": 0,
+     "fn": 4,
+     "tn": 67,
+     "precision": 1.0,
+     "recall": 0.8788,
+     "f1": 0.9355
+    }
+   },
+   "Covenant Not To Sue": {
+    "v3": {
+     "f1": 0.743,
+     "tp": 13,
+     "fp": 0,
+     "fn": 9,
+     "precision": 1.0,
+     "recall": 0.591
+    },
+    "stab": {
+     "f1": 0.778,
+     "tp": 14,
+     "fp": 0,
+     "fn": 8,
+     "precision": 1.0,
+     "recall": 0.636
+    },
+    "v4": {
+     "tp": 18,
+     "fp": 0,
+     "fn": 4,
+     "tn": 78,
+     "precision": 1.0,
+     "recall": 0.8182,
+     "f1": 0.9
+    }
+   },
+   "Third Party Beneficiary": {
+    "v3": {
+     "f1": 0.6,
+     "tp": 3,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.6,
+     "recall": 0.6
+    },
+    "stab": {
+     "f1": 0.6,
+     "tp": 3,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.6,
+     "recall": 0.6
+    },
+    "v4": {
+     "tp": 3,
+     "fp": 2,
+     "fn": 2,
+     "tn": 93,
+     "precision": 0.6,
+     "recall": 0.6,
+     "f1": 0.6
+    }
+   }
+  },
+  "retrieval_means": {
+   "v4_pred": {
+    "P@3": 0.7333,
+    "MRR": 0.8
+   },
+   "oracle": {
+    "P@3": 1.0,
+    "MRR": 1.0
+   },
+   "random": {
+    "P@3": 0.127,
+    "MRR": 0.2913
+   },
+   "stab_pred": {
+    "P@3": 0.667,
+    "MRR": 0.875
+   },
+   "v3_pred": {
+    "P@3": 0.633,
+    "MRR": 0.742
+   }
+  },
+  "cre": {
+   "v3": {
+    "f1": 0.596,
+    "tp": 14,
+    "fp": 17,
+    "fn": 2,
+    "precision": 0.452,
+    "recall": 0.875
+   },
+   "stab": {
+    "f1": 0.565,
+    "tp": 13,
+    "fp": 17,
+    "fn": 3,
+    "precision": 0.433,
+    "recall": 0.812
+   },
+   "v4": {
+    "tp": 10,
+    "fp": 3,
+    "fn": 6,
+    "tn": 81,
+    "precision": 0.7692,
+    "recall": 0.625,
+    "f1": 0.6897
+   },
+   "census_prediction_literal_application": {
+    "tp": 10,
+    "fp": 4,
+    "fn": 6,
+    "f1": 0.67,
+    "note": "from cuad-v4-census-2026-11-27.md: applying v4 wording literally to v3's 31 evidence quotes"
+   },
+   "gt_positives": 16
+  },
+  "post_termination": {
+   "v3": {
+    "f1": 0.746,
+    "tp": 25,
+    "fp": 7,
+    "fn": 10,
+    "precision": 0.781,
+    "recall": 0.714
+   },
+   "stab": {
+    "f1": 0.743,
+    "tp": 26,
+    "fp": 9,
+    "fn": 9,
+    "precision": 0.743,
+    "recall": 0.743
+   },
+   "v4": {
+    "tp": 27,
+    "fp": 7,
+    "fn": 8,
+    "tn": 58,
+    "precision": 0.7941,
+    "recall": 0.7714,
+    "f1": 0.7826
+   },
+   "census_note": "two NO rules fix 2 of 5 identifiable v3 FPs (c5, c43); cooperation rule fixes c99; c41/c72 not fixed by any drafted rule"
+  },
+  "answer_flips_v4_vs_stab": 154
+ },
+ "worst_contracts_v4": [
+  {
+   "contract": 83,
+   "tp": 14,
+   "fp": 4,
+   "fn": 6,
+   "tn": 17,
+   "accuracy": 0.7561,
+   "chars": 79052,
+   "title": "BIOCEPTINC_08_19_2013-EX-10-COLLABORATION AGREEMENT"
+  },
+  {
+   "contract": 86,
+   "tp": 12,
+   "fp": 5,
+   "fn": 3,
+   "tn": 21,
+   "accuracy": 0.8049,
+   "chars": 233248,
+   "title": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement1"
+  },
+  {
+   "contract": 89,
+   "tp": 10,
+   "fp": 6,
+   "fn": 2,
+   "tn": 23,
+   "accuracy": 0.8049,
+   "chars": 21994,
+   "title": "NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_Amendment"
+  },
+  {
+   "contract": 8,
+   "tp": 20,
+   "fp": 2,
+   "fn": 5,
+   "tn": 14,
+   "accuracy": 0.8293,
+   "chars": 175580,
+   "title": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement"
+  },
+  {
+   "contract": 41,
+   "tp": 17,
+   "fp": 7,
+   "fn": 0,
+   "tn": 17,
+   "accuracy": 0.8293,
+   "chars": 148163,
+   "title": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT"
+  },
+  {
+   "contract": 70,
+   "tp": 11,
+   "fp": 3,
+   "fn": 4,
+   "tn": 23,
+   "accuracy": 0.8293,
+   "chars": 49915,
+   "title": "MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT"
+  }
+ ],
+ "best_contracts_v4": [
+  {
+   "contract": 4,
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "tn": 38,
+   "accuracy": 1.0,
+   "chars": 1081,
+   "title": "NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT"
+  },
+  {
+   "contract": 7,
+   "tp": 6,
+   "fp": 0,
+   "fn": 0,
+   "tn": 35,
+   "accuracy": 1.0,
+   "chars": 8257,
+   "title": "VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT"
+  },
+  {
+   "contract": 18,
+   "tp": 9,
+   "fp": 0,
+   "fn": 0,
+   "tn": 32,
+   "accuracy": 1.0,
+   "chars": 23282,
+   "title": "PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT"
+  },
+  {
+   "contract": 35,
+   "tp": 15,
+   "fp": 0,
+   "fn": 0,
+   "tn": 26,
+   "accuracy": 1.0,
+   "chars": 22288,
+   "title": "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement"
+  },
+  {
+   "contract": 39,
+   "tp": 23,
+   "fp": 0,
+   "fn": 0,
+   "tn": 18,
+   "accuracy": 1.0,
+   "chars": 159488,
+   "title": "CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement"
+  },
+  {
+   "contract": 58,
+   "tp": 5,
+   "fp": 0,
+   "fn": 0,
+   "tn": 36,
+   "accuracy": 1.0,
+   "chars": 5466,
+   "title": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_SECONDAMENDMENT"
+  }
+ ],
+ "compliance": {
+  "chunk_logs_vs_manifest": {
+   "manifest_total_chunks": 320,
+   "logs": {
+    "0_9": {
+     "parsed": 10,
+     "matches_manifest": true
+    },
+    "10_19": {
+     "parsed": 10,
+     "matches_manifest": true
+    },
+    "20_29": {
+     "parsed": 10,
+     "matches_manifest": true
+    },
+    "30_39": {
+     "parsed": 10,
+     "matches_manifest": true
+    },
+    "40_49": {
+     "parsed": 10,
+     "matches_manifest": true
+    },
+    "50_59": {
+     "parsed": 10,
+     "matches_manifest": true
+    },
+    "60_69": {
+     "parsed": 10,
+     "matches_manifest": true
+    },
+    "70_79": {
+     "parsed": 10,
+     "matches_manifest": true
+    },
+    "80_89": {
+     "parsed": 10,
+     "matches_manifest": true
+    },
+    "90_99": {
+     "parsed": 10,
+     "matches_manifest": true
+    }
+   }
+  },
+  "answer_files_validated": 100,
+  "verbatim_bad_quotes": []
+ },
+ "method_notes": [
+  "verbatim checked against FULL contract text from CUAD data (same rule as v3/stability)",
+  "random retrieval expectation recomputed analytically and verified to reproduce stability's random values",
+  "strict_gt recomputed from CUAD ground truth and verified to match stability's strict_gt for all 10 queries"
+ ]
+}

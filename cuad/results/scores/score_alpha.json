@@ -1,0 +1,3496 @@
+{
+ "meta": {
+  "run": "alpha",
+  "contracts": "0-99 (100 contracts, 4100 pairs)",
+  "protocol": "v2 (questions_v2.json)",
+  "date": "2026-11-26"
+ },
+ "headline": {
+  "TP": 1076,
+  "FP": 172,
+  "FN": 184,
+  "TN": 2668,
+  "accuracy": 0.913,
+  "precision": 0.862,
+  "recall": 0.854,
+  "f1": 0.858,
+  "macro_f1": 0.743,
+  "all_no_baseline": 0.696,
+  "verbatim": "1228/1248",
+  "verbatim_rate": 0.984
+ },
+ "pilot_v2_10_contracts": {
+  "TP": 120,
+  "FP": 13,
+  "FN": 12,
+  "TN": 265,
+  "accuracy": 0.939,
+  "precision": 0.902,
+  "recall": 0.909,
+  "f1": 0.906
+ },
+ "new_90_contracts_10_99": {
+  "TP": 956,
+  "FP": 159,
+  "FN": 172,
+  "TN": 2403,
+  "accuracy": 0.91,
+  "precision": 0.857,
+  "recall": 0.848,
+  "f1": 0.852
+ },
+ "pilot_v2_comparison": {
+  "accuracy": 0.939,
+  "precision": 0.902,
+  "recall": 0.909,
+  "f1": 0.906,
+  "macro_f1": 0.807,
+  "verbatim_rate": 0.962
+ },
+ "accuracy_by_length": {
+  "<20k": {
+   "n": 28,
+   "mean_accuracy": 0.957,
+   "min": 0.854,
+   "max": 1.0
+  },
+  "20-50k": {
+   "n": 38,
+   "mean_accuracy": 0.908,
+   "min": 0.756,
+   "max": 1.0
+  },
+  "50-100k": {
+   "n": 19,
+   "mean_accuracy": 0.891,
+   "min": 0.805,
+   "max": 0.976
+  },
+  ">100k": {
+   "n": 15,
+   "mean_accuracy": 0.873,
+   "min": 0.732,
+   "max": 0.951
+  }
+ },
+ "per_contract": {
+  "0": {
+   "tp": 18,
+   "fp": 1,
+   "fn": 1,
+   "tn": 21,
+   "acc": 0.951,
+   "title": "LIMEENERGYCO_09_09_1999-EX-10-DISTRIBUTOR AGREEMENT"
+  },
+  "1": {
+   "tp": 12,
+   "fp": 4,
+   "fn": 0,
+   "tn": 25,
+   "acc": 0.902,
+   "title": "WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTIO"
+  },
+  "2": {
+   "tp": 5,
+   "fp": 2,
+   "fn": 1,
+   "tn": 33,
+   "acc": 0.927,
+   "title": "LohaCompanyltd_20191209_F-1_EX-10.16_11917878_EX-10.16_Suppl"
+  },
+  "3": {
+   "tp": 10,
+   "fp": 0,
+   "fn": 0,
+   "tn": 31,
+   "acc": 1.0,
+   "title": "CENTRACKINTERNATIONALINC_10_29_1999-EX-10.3-WEB SITE HOSTING"
+  },
+  "4": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "tn": 38,
+   "acc": 1.0,
+   "title": "NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT"
+  },
+  "5": {
+   "tp": 11,
+   "fp": 2,
+   "fn": 2,
+   "tn": 26,
+   "acc": 0.902,
+   "title": "ADAMSGOLFINC_03_21_2005-EX-10.17-ENDORSEMENT AGREEMENT"
+  },
+  "6": {
+   "tp": 13,
+   "fp": 1,
+   "fn": 1,
+   "tn": 26,
+   "acc": 0.951,
+   "title": "KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMEN"
+  },
+  "7": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 1,
+   "tn": 35,
+   "acc": 0.976,
+   "title": "VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT"
+  },
+  "8": {
+   "tp": 21,
+   "fp": 2,
+   "fn": 4,
+   "tn": 14,
+   "acc": 0.854,
+   "title": "DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10."
+  },
+  "9": {
+   "tp": 22,
+   "fp": 1,
+   "fn": 2,
+   "tn": 16,
+   "acc": 0.927,
+   "title": "PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DIST"
+  },
+  "10": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 2,
+   "tn": 34,
+   "acc": 0.951,
+   "title": "MetLife, Inc. - Remarketing Agreement"
+  },
+  "11": {
+   "tp": 15,
+   "fp": 0,
+   "fn": 1,
+   "tn": 25,
+   "acc": 0.976,
+   "title": "FTENETWORKS,INC_02_18_2016-EX-99.4-STRATEGIC ALLIANCE AGREEM"
+  },
+  "12": {
+   "tp": 7,
+   "fp": 0,
+   "fn": 2,
+   "tn": 32,
+   "acc": 0.951,
+   "title": "DOMINIADVISORTRUST_02_18_2005-EX-99.(H)(2)-SPONSORSHIP AGREE"
+  },
+  "13": {
+   "tp": 6,
+   "fp": 1,
+   "fn": 1,
+   "tn": 33,
+   "acc": 0.951,
+   "title": "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10."
+  },
+  "14": {
+   "tp": 13,
+   "fp": 0,
+   "fn": 2,
+   "tn": 26,
+   "acc": 0.951,
+   "title": "CerenceInc_20191002_8-K_EX-10.4_11827494_EX-10.4_Intellectua"
+  },
+  "15": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 2,
+   "tn": 36,
+   "acc": 0.951,
+   "title": "ThriventVariableInsuranceAccountB_20190701_N-6_EX-99.D(IV)_1"
+  },
+  "16": {
+   "tp": 10,
+   "fp": 2,
+   "fn": 1,
+   "tn": 28,
+   "acc": 0.927,
+   "title": "ReynoldsConsumerProductsInc_20191115_S-1_EX-10.18_11896469_E"
+  },
+  "17": {
+   "tp": 7,
+   "fp": 6,
+   "fn": 2,
+   "tn": 26,
+   "acc": 0.805,
+   "title": "IntegrityFunds_20200121_485BPOS_EX-99.E UNDR CONTR_11948727_"
+  },
+  "18": {
+   "tp": 9,
+   "fp": 3,
+   "fn": 0,
+   "tn": 29,
+   "acc": 0.927,
+   "title": "PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERT"
+  },
+  "19": {
+   "tp": 10,
+   "fp": 1,
+   "fn": 1,
+   "tn": 29,
+   "acc": 0.951,
+   "title": "SIBANNAC,INC_12_04_2017-EX-2.1-Strategic Alliance Agreement"
+  },
+  "20": {
+   "tp": 15,
+   "fp": 0,
+   "fn": 1,
+   "tn": 25,
+   "acc": 0.976,
+   "title": "INTRICONCORP_03_10_2009-EX-10.22-Strategic Alliance Agreemen"
+  },
+  "21": {
+   "tp": 10,
+   "fp": 2,
+   "fn": 2,
+   "tn": 27,
+   "acc": 0.902,
+   "title": "BONTONSTORESINC_04_20_2018-EX-99.3-AGENCY AGREEMENT"
+  },
+  "22": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 1,
+   "tn": 32,
+   "acc": 0.976,
+   "title": "ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENAN"
+  },
+  "23": {
+   "tp": 5,
+   "fp": 1,
+   "fn": 1,
+   "tn": 34,
+   "acc": 0.951,
+   "title": "Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agree"
+  },
+  "24": {
+   "tp": 9,
+   "fp": 1,
+   "fn": 2,
+   "tn": 29,
+   "acc": 0.927,
+   "title": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT"
+  },
+  "25": {
+   "tp": 9,
+   "fp": 2,
+   "fn": 0,
+   "tn": 30,
+   "acc": 0.951,
+   "title": "BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMEN"
+  },
+  "26": {
+   "tp": 12,
+   "fp": 2,
+   "fn": 3,
+   "tn": 24,
+   "acc": 0.878,
+   "title": "ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPER"
+  },
+  "27": {
+   "tp": 11,
+   "fp": 3,
+   "fn": 3,
+   "tn": 24,
+   "acc": 0.854,
+   "title": "ChinaRealEstateInformationCorp_20090929_F-1_EX-10.32_4771615"
+  },
+  "28": {
+   "tp": 11,
+   "fp": 4,
+   "fn": 0,
+   "tn": 26,
+   "acc": 0.902,
+   "title": "HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROP"
+  },
+  "29": {
+   "tp": 6,
+   "fp": 1,
+   "fn": 2,
+   "tn": 32,
+   "acc": 0.927,
+   "title": "GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEME"
+  },
+  "30": {
+   "tp": 19,
+   "fp": 3,
+   "fn": 4,
+   "tn": 15,
+   "acc": 0.829,
+   "title": "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10."
+  },
+  "31": {
+   "tp": 23,
+   "fp": 2,
+   "fn": 1,
+   "tn": 15,
+   "acc": 0.927,
+   "title": "CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT"
+  },
+  "32": {
+   "tp": 12,
+   "fp": 2,
+   "fn": 1,
+   "tn": 26,
+   "acc": 0.927,
+   "title": "TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT"
+  },
+  "33": {
+   "tp": 13,
+   "fp": 2,
+   "fn": 2,
+   "tn": 24,
+   "acc": 0.902,
+   "title": "CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT"
+  },
+  "34": {
+   "tp": 13,
+   "fp": 8,
+   "fn": 0,
+   "tn": 20,
+   "acc": 0.805,
+   "title": "SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreem"
+  },
+  "35": {
+   "tp": 15,
+   "fp": 1,
+   "fn": 0,
+   "tn": 25,
+   "acc": 0.976,
+   "title": "HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_117"
+  },
+  "36": {
+   "tp": 14,
+   "fp": 6,
+   "fn": 0,
+   "tn": 21,
+   "acc": 0.854,
+   "title": "LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT"
+  },
+  "37": {
+   "tp": 12,
+   "fp": 4,
+   "fn": 0,
+   "tn": 25,
+   "acc": 0.902,
+   "title": "BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOS"
+  },
+  "38": {
+   "tp": 27,
+   "fp": 0,
+   "fn": 5,
+   "tn": 9,
+   "acc": 0.878,
+   "title": "ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMEN"
+  },
+  "39": {
+   "tp": 22,
+   "fp": 2,
+   "fn": 1,
+   "tn": 16,
+   "acc": 0.927,
+   "title": "CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Ag"
+  },
+  "40": {
+   "tp": 8,
+   "fp": 1,
+   "fn": 0,
+   "tn": 32,
+   "acc": 0.976,
+   "title": "MSCIINC_02_28_2008-EX-10.10-"
+  },
+  "41": {
+   "tp": 17,
+   "fp": 8,
+   "fn": 0,
+   "tn": 16,
+   "acc": 0.805,
+   "title": "NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT"
+  },
+  "42": {
+   "tp": 15,
+   "fp": 0,
+   "fn": 3,
+   "tn": 23,
+   "acc": 0.927,
+   "title": "ImpresseCorp_20000322_S-1A_EX-10.11_5199234_EX-10.11_Co-Bran"
+  },
+  "43": {
+   "tp": 18,
+   "fp": 4,
+   "fn": 1,
+   "tn": 18,
+   "acc": 0.878,
+   "title": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293"
+  },
+  "44": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 1,
+   "tn": 35,
+   "acc": 0.976,
+   "title": "CHERRYHILLMORTGAGEINVESTMENTCORP_09_26_2013-EX-10.1-Strategi"
+  },
+  "45": {
+   "tp": 8,
+   "fp": 1,
+   "fn": 2,
+   "tn": 30,
+   "acc": 0.927,
+   "title": "CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affi"
+  },
+  "46": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 1,
+   "tn": 37,
+   "acc": 0.976,
+   "title": "GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING A"
+  },
+  "47": {
+   "tp": 14,
+   "fp": 3,
+   "fn": 4,
+   "tn": 20,
+   "acc": 0.829,
+   "title": "Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEM"
+  },
+  "48": {
+   "tp": 7,
+   "fp": 2,
+   "fn": 2,
+   "tn": 30,
+   "acc": 0.902,
+   "title": "CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT"
+  },
+  "49": {
+   "tp": 7,
+   "fp": 1,
+   "fn": 2,
+   "tn": 31,
+   "acc": 0.927,
+   "title": "SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affili"
+  },
+  "50": {
+   "tp": 12,
+   "fp": 0,
+   "fn": 5,
+   "tn": 24,
+   "acc": 0.878,
+   "title": "ConformisInc_20191101_10-Q_EX-10.6_11861402_EX-10.6_Developm"
+  },
+  "51": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 3,
+   "tn": 33,
+   "acc": 0.927,
+   "title": "Principal Life Insurance Company - Broker Dealer Marketing a"
+  },
+  "52": {
+   "tp": 20,
+   "fp": 1,
+   "fn": 4,
+   "tn": 16,
+   "acc": 0.878,
+   "title": "LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_E"
+  },
+  "53": {
+   "tp": 10,
+   "fp": 1,
+   "fn": 2,
+   "tn": 28,
+   "acc": 0.927,
+   "title": "VerizonAbsLlc_20200123_8-K_EX-10.4_11952335_EX-10.4_Service "
+  },
+  "54": {
+   "tp": 19,
+   "fp": 3,
+   "fn": 3,
+   "tn": 16,
+   "acc": 0.854,
+   "title": "VERICELCORP_08_06_2019-EX-10.10-SUPPLY AGREEMENT"
+  },
+  "55": {
+   "tp": 11,
+   "fp": 3,
+   "fn": 2,
+   "tn": 25,
+   "acc": 0.878,
+   "title": "WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT"
+  },
+  "56": {
+   "tp": 9,
+   "fp": 1,
+   "fn": 1,
+   "tn": 30,
+   "acc": 0.951,
+   "title": "WASTE2ENERGYHOLDINGS,INC_06_03_2010-EX-10.2-STRATEGIC ALLIAN"
+  },
+  "57": {
+   "tp": 20,
+   "fp": 1,
+   "fn": 3,
+   "tn": 17,
+   "acc": 0.902,
+   "title": "WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT"
+  },
+  "58": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 0,
+   "tn": 36,
+   "acc": 1.0,
+   "title": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV"
+  },
+  "59": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 1,
+   "tn": 35,
+   "acc": 0.976,
+   "title": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agr"
+  },
+  "60": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 0,
+   "tn": 39,
+   "acc": 1.0,
+   "title": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Dev"
+  },
+  "61": {
+   "tp": 7,
+   "fp": 1,
+   "fn": 4,
+   "tn": 29,
+   "acc": 0.878,
+   "title": "ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT"
+  },
+  "62": {
+   "tp": 6,
+   "fp": 2,
+   "fn": 4,
+   "tn": 29,
+   "acc": 0.854,
+   "title": "DRAGONSYSTEMSINC_01_08_1999-EX-10.17-OUTSOURCING AGREEMENT"
+  },
+  "63": {
+   "tp": 6,
+   "fp": 2,
+   "fn": 2,
+   "tn": 31,
+   "acc": 0.902,
+   "title": "SEPARATEACCOUNTIIOFAGL_05_02_2011-EX-99.(J)(4)-UNCONDITIONAL"
+  },
+  "64": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 0,
+   "tn": 36,
+   "acc": 1.0,
+   "title": "GridironBionutrientsInc_20171206_8-K_EX-10.2_10972556_EX-10."
+  },
+  "65": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 1,
+   "tn": 37,
+   "acc": 0.976,
+   "title": "ImperialGardenResortInc_20161028_DRS (on F-1)_EX-10.13_99631"
+  },
+  "66": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "tn": 38,
+   "acc": 1.0,
+   "title": "VIRGINGALACTICHOLDINGS,INC_04_08_2020-EX-99.1-JOINT FILING S"
+  },
+  "67": {
+   "tp": 10,
+   "fp": 3,
+   "fn": 4,
+   "tn": 24,
+   "acc": 0.829,
+   "title": "FuseMedicalInc_20190321_10-K_EX-10.43_11575454_EX-10.43_Dist"
+  },
+  "68": {
+   "tp": 8,
+   "fp": 1,
+   "fn": 7,
+   "tn": 25,
+   "acc": 0.805,
+   "title": "ASPIRITYHOLDINGSLLC_05_07_2012-EX-10.6-OUTSOURCING AGREEMENT"
+  },
+  "69": {
+   "tp": 14,
+   "fp": 3,
+   "fn": 3,
+   "tn": 21,
+   "acc": 0.854,
+   "title": "OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT"
+  },
+  "70": {
+   "tp": 11,
+   "fp": 1,
+   "fn": 4,
+   "tn": 25,
+   "acc": 0.878,
+   "title": "MEDIWOUNDLTD_01_15_2014-EX-10.6-SUPPLY AGREEMENT"
+  },
+  "71": {
+   "tp": 20,
+   "fp": 0,
+   "fn": 4,
+   "tn": 17,
+   "acc": 0.902,
+   "title": "UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturi"
+  },
+  "72": {
+   "tp": 11,
+   "fp": 2,
+   "fn": 2,
+   "tn": 26,
+   "acc": 0.902,
+   "title": "Antares Pharma, Inc. - Manufacturing Agreement"
+  },
+  "73": {
+   "tp": 12,
+   "fp": 0,
+   "fn": 2,
+   "tn": 27,
+   "acc": 0.951,
+   "title": "RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-"
+  },
+  "74": {
+   "tp": 5,
+   "fp": 3,
+   "fn": 3,
+   "tn": 30,
+   "acc": 0.854,
+   "title": "VARIABLESEPARATEACCOUNT_04_30_2014-EX-13.C-UNCONDITIONAL CAP"
+  },
+  "75": {
+   "tp": 9,
+   "fp": 1,
+   "fn": 0,
+   "tn": 31,
+   "acc": 0.976,
+   "title": "ABILITYINC_06_15_2020-EX-4.25-SERVICES AGREEMENT"
+  },
+  "76": {
+   "tp": 11,
+   "fp": 1,
+   "fn": 4,
+   "tn": 25,
+   "acc": 0.878,
+   "title": "ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement"
+  },
+  "77": {
+   "tp": 17,
+   "fp": 0,
+   "fn": 0,
+   "tn": 24,
+   "acc": 1.0,
+   "title": "GopageCorp_20140221_10-K_EX-10.1_8432966_EX-10.1_Content Lic"
+  },
+  "78": {
+   "tp": 11,
+   "fp": 3,
+   "fn": 3,
+   "tn": 24,
+   "acc": 0.854,
+   "title": "BICYCLETHERAPEUTICSPLC_03_10_2020-EX-10.11-SERVICE AGREEMENT"
+  },
+  "79": {
+   "tp": 11,
+   "fp": 2,
+   "fn": 2,
+   "tn": 26,
+   "acc": 0.902,
+   "title": "FreezeTagInc_20180411_8-K_EX-10.1_11139603_EX-10.1_Sponsorsh"
+  },
+  "80": {
+   "tp": 10,
+   "fp": 4,
+   "fn": 0,
+   "tn": 27,
+   "acc": 0.902,
+   "title": "TELEGLOBEINTERNATIONALHOLDINGSLTD_03_29_2004-EX-10.10-CONSTR"
+  },
+  "81": {
+   "tp": 11,
+   "fp": 0,
+   "fn": 1,
+   "tn": 29,
+   "acc": 0.976,
+   "title": "WEBHELPCOMINC_03_22_2000-EX-10.8-HOSTING AGREEMENT"
+  },
+  "82": {
+   "tp": 14,
+   "fp": 2,
+   "fn": 4,
+   "tn": 21,
+   "acc": 0.854,
+   "title": "INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEME"
+  },
+  "83": {
+   "tp": 15,
+   "fp": 2,
+   "fn": 5,
+   "tn": 19,
+   "acc": 0.829,
+   "title": "BIOCEPTINC_08_19_2013-EX-10-COLLABORATION AGREEMENT"
+  },
+  "84": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 0,
+   "tn": 36,
+   "acc": 1.0,
+   "title": "PACIFICSYSTEMSCONTROLTECHNOLOGYINC_08_24_2000-EX-10.53-SPONS"
+  },
+  "85": {
+   "tp": 15,
+   "fp": 5,
+   "fn": 5,
+   "tn": 16,
+   "acc": 0.756,
+   "title": "NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGR"
+  },
+  "86": {
+   "tp": 10,
+   "fp": 6,
+   "fn": 5,
+   "tn": 20,
+   "acc": 0.732,
+   "title": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agr"
+  },
+  "87": {
+   "tp": 11,
+   "fp": 0,
+   "fn": 1,
+   "tn": 29,
+   "acc": 0.976,
+   "title": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Dev"
+  },
+  "88": {
+   "tp": 4,
+   "fp": 3,
+   "fn": 1,
+   "tn": 33,
+   "acc": 0.902,
+   "title": "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR"
+  },
+  "89": {
+   "tp": 10,
+   "fp": 6,
+   "fn": 2,
+   "tn": 23,
+   "acc": 0.805,
+   "title": "NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_Amen"
+  },
+  "90": {
+   "tp": 11,
+   "fp": 2,
+   "fn": 1,
+   "tn": 27,
+   "acc": 0.927,
+   "title": "Columbia Laboratories, (Bermuda) Ltd. - AMEND NO. 2 TO MANUF"
+  },
+  "91": {
+   "tp": 13,
+   "fp": 2,
+   "fn": 3,
+   "tn": 23,
+   "acc": 0.878,
+   "title": "SPARKLINGSPRINGWATERHOLDINGSLTD_07_03_2002-EX-10.13-SOFTWARE"
+  },
+  "92": {
+   "tp": 16,
+   "fp": 0,
+   "fn": 2,
+   "tn": 23,
+   "acc": 0.951,
+   "title": "N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT"
+  },
+  "93": {
+   "tp": 6,
+   "fp": 3,
+   "fn": 3,
+   "tn": 29,
+   "acc": 0.854,
+   "title": "NUVEEN - REMARKETING AGREEMENT"
+  },
+  "94": {
+   "tp": 9,
+   "fp": 1,
+   "fn": 4,
+   "tn": 27,
+   "acc": 0.878,
+   "title": "ArconicRolledProductsCorp_20191217_10-12B_EX-2.7_11923804_EX"
+  },
+  "95": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 0,
+   "tn": 35,
+   "acc": 1.0,
+   "title": "SECURIANFUNDSTRUST_05_01_2012-EX-99.28.H.9-NET INVESTMENT IN"
+  },
+  "96": {
+   "tp": 8,
+   "fp": 2,
+   "fn": 0,
+   "tn": 31,
+   "acc": 0.951,
+   "title": "WELLSFARGOMORTGAGEBACKEDSECURITIES2006-6TRUST_05_11_2006-EX-"
+  },
+  "97": {
+   "tp": 10,
+   "fp": 0,
+   "fn": 0,
+   "tn": 31,
+   "acc": 1.0,
+   "title": "REWALKROBOTICSLTD_07_10_2014-EX-10.2-STRATEGIC ALLIANCE AGRE"
+  },
+  "98": {
+   "tp": 12,
+   "fp": 2,
+   "fn": 3,
+   "tn": 24,
+   "acc": 0.878,
+   "title": "PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-"
+  },
+  "99": {
+   "tp": 9,
+   "fp": 5,
+   "fn": 0,
+   "tn": 27,
+   "acc": 0.878,
+   "title": "FerroglobePlc_20150624_F-4A_EX-10.20_9154746_EX-10.20_Outsou"
+  }
+ },
+ "per_category": {
+  "Document Name": {
+   "tp": 100,
+   "fp": 0,
+   "fn": 0,
+   "tn": 0,
+   "gt_pos": 100,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "Parties": {
+   "tp": 100,
+   "fp": 0,
+   "fn": 0,
+   "tn": 0,
+   "gt_pos": 100,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "Agreement Date": {
+   "tp": 80,
+   "fp": 1,
+   "fn": 11,
+   "tn": 8,
+   "gt_pos": 91,
+   "precision": 0.988,
+   "recall": 0.879
+  },
+  "Effective Date": {
+   "tp": 62,
+   "fp": 12,
+   "fn": 12,
+   "tn": 14,
+   "gt_pos": 74,
+   "precision": 0.838,
+   "recall": 0.838
+  },
+  "Expiration Date": {
+   "tp": 56,
+   "fp": 3,
+   "fn": 24,
+   "tn": 17,
+   "gt_pos": 80,
+   "precision": 0.949,
+   "recall": 0.7
+  },
+  "Renewal Term": {
+   "tp": 27,
+   "fp": 3,
+   "fn": 2,
+   "tn": 68,
+   "gt_pos": 29,
+   "precision": 0.9,
+   "recall": 0.931
+  },
+  "Notice Period To Terminate Renewal": {
+   "tp": 19,
+   "fp": 2,
+   "fn": 3,
+   "tn": 76,
+   "gt_pos": 22,
+   "precision": 0.905,
+   "recall": 0.864
+  },
+  "Governing Law": {
+   "tp": 85,
+   "fp": 1,
+   "fn": 3,
+   "tn": 11,
+   "gt_pos": 88,
+   "precision": 0.988,
+   "recall": 0.966
+  },
+  "Most Favored Nation": {
+   "tp": 2,
+   "fp": 2,
+   "fn": 2,
+   "tn": 94,
+   "gt_pos": 4,
+   "precision": 0.5,
+   "recall": 0.5
+  },
+  "Non-Compete": {
+   "tp": 17,
+   "fp": 2,
+   "fn": 5,
+   "tn": 76,
+   "gt_pos": 22,
+   "precision": 0.895,
+   "recall": 0.773
+  },
+  "Exclusivity": {
+   "tp": 30,
+   "fp": 8,
+   "fn": 2,
+   "tn": 60,
+   "gt_pos": 32,
+   "precision": 0.789,
+   "recall": 0.938
+  },
+  "No-Solicit Of Customers": {
+   "tp": 5,
+   "fp": 3,
+   "fn": 2,
+   "tn": 90,
+   "gt_pos": 7,
+   "precision": 0.625,
+   "recall": 0.714
+  },
+  "Competitive Restriction Exception": {
+   "tp": 12,
+   "fp": 18,
+   "fn": 4,
+   "tn": 66,
+   "gt_pos": 16,
+   "precision": 0.4,
+   "recall": 0.75
+  },
+  "No-Solicit Of Employees": {
+   "tp": 15,
+   "fp": 1,
+   "fn": 1,
+   "tn": 83,
+   "gt_pos": 16,
+   "precision": 0.938,
+   "recall": 0.938
+  },
+  "Non-Disparagement": {
+   "tp": 1,
+   "fp": 4,
+   "fn": 1,
+   "tn": 94,
+   "gt_pos": 2,
+   "precision": 0.2,
+   "recall": 0.5
+  },
+  "Termination For Convenience": {
+   "tp": 36,
+   "fp": 10,
+   "fn": 4,
+   "tn": 50,
+   "gt_pos": 40,
+   "precision": 0.783,
+   "recall": 0.9
+  },
+  "Rofr/Rofo/Rofn": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 6,
+   "tn": 89,
+   "gt_pos": 11,
+   "precision": 1.0,
+   "recall": 0.455
+  },
+  "Change Of Control": {
+   "tp": 18,
+   "fp": 7,
+   "fn": 4,
+   "tn": 71,
+   "gt_pos": 22,
+   "precision": 0.72,
+   "recall": 0.818
+  },
+  "Anti-Assignment": {
+   "tp": 67,
+   "fp": 2,
+   "fn": 4,
+   "tn": 27,
+   "gt_pos": 71,
+   "precision": 0.971,
+   "recall": 0.944
+  },
+  "Revenue/Profit Sharing": {
+   "tp": 20,
+   "fp": 4,
+   "fn": 6,
+   "tn": 70,
+   "gt_pos": 26,
+   "precision": 0.833,
+   "recall": 0.769
+  },
+  "Price Restrictions": {
+   "tp": 2,
+   "fp": 11,
+   "fn": 0,
+   "tn": 87,
+   "gt_pos": 2,
+   "precision": 0.154,
+   "recall": 1.0
+  },
+  "Minimum Commitment": {
+   "tp": 13,
+   "fp": 1,
+   "fn": 15,
+   "tn": 71,
+   "gt_pos": 28,
+   "precision": 0.929,
+   "recall": 0.464
+  },
+  "Volume Restriction": {
+   "tp": 3,
+   "fp": 5,
+   "fn": 8,
+   "tn": 84,
+   "gt_pos": 11,
+   "precision": 0.375,
+   "recall": 0.273
+  },
+  "Ip Ownership Assignment": {
+   "tp": 21,
+   "fp": 5,
+   "fn": 2,
+   "tn": 72,
+   "gt_pos": 23,
+   "precision": 0.808,
+   "recall": 0.913
+  },
+  "Joint Ip Ownership": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 3,
+   "tn": 94,
+   "gt_pos": 6,
+   "precision": 1.0,
+   "recall": 0.5
+  },
+  "License Grant": {
+   "tp": 47,
+   "fp": 7,
+   "fn": 1,
+   "tn": 45,
+   "gt_pos": 48,
+   "precision": 0.87,
+   "recall": 0.979
+  },
+  "Non-Transferable License": {
+   "tp": 21,
+   "fp": 7,
+   "fn": 4,
+   "tn": 68,
+   "gt_pos": 25,
+   "precision": 0.75,
+   "recall": 0.84
+  },
+  "Affiliate License-Licensor": {
+   "tp": 3,
+   "fp": 6,
+   "fn": 0,
+   "tn": 91,
+   "gt_pos": 3,
+   "precision": 0.333,
+   "recall": 1.0
+  },
+  "Affiliate License-Licensee": {
+   "tp": 9,
+   "fp": 5,
+   "fn": 1,
+   "tn": 85,
+   "gt_pos": 10,
+   "precision": 0.643,
+   "recall": 0.9
+  },
+  "Unlimited/All-You-Can-Eat-License": {
+   "tp": 1,
+   "fp": 1,
+   "fn": 1,
+   "tn": 97,
+   "gt_pos": 2,
+   "precision": 0.5,
+   "recall": 0.5
+  },
+  "Irrevocable Or Perpetual License": {
+   "tp": 13,
+   "fp": 1,
+   "fn": 3,
+   "tn": 83,
+   "gt_pos": 16,
+   "precision": 0.929,
+   "recall": 0.812
+  },
+  "Source Code Escrow": {
+   "tp": 2,
+   "fp": 0,
+   "fn": 1,
+   "tn": 97,
+   "gt_pos": 3,
+   "precision": 1.0,
+   "recall": 0.667
+  },
+  "Post-Termination Services": {
+   "tp": 19,
+   "fp": 5,
+   "fn": 16,
+   "tn": 60,
+   "gt_pos": 35,
+   "precision": 0.792,
+   "recall": 0.543
+  },
+  "Audit Rights": {
+   "tp": 36,
+   "fp": 1,
+   "fn": 4,
+   "tn": 59,
+   "gt_pos": 40,
+   "precision": 0.973,
+   "recall": 0.9
+  },
+  "Uncapped Liability": {
+   "tp": 12,
+   "fp": 6,
+   "fn": 8,
+   "tn": 74,
+   "gt_pos": 20,
+   "precision": 0.667,
+   "recall": 0.6
+  },
+  "Cap On Liability": {
+   "tp": 46,
+   "fp": 4,
+   "fn": 4,
+   "tn": 46,
+   "gt_pos": 50,
+   "precision": 0.92,
+   "recall": 0.92
+  },
+  "Liquidated Damages": {
+   "tp": 7,
+   "fp": 4,
+   "fn": 1,
+   "tn": 88,
+   "gt_pos": 8,
+   "precision": 0.636,
+   "recall": 0.875
+  },
+  "Warranty Duration": {
+   "tp": 11,
+   "fp": 1,
+   "fn": 6,
+   "tn": 82,
+   "gt_pos": 17,
+   "precision": 0.917,
+   "recall": 0.647
+  },
+  "Insurance": {
+   "tp": 29,
+   "fp": 1,
+   "fn": 4,
+   "tn": 66,
+   "gt_pos": 33,
+   "precision": 0.967,
+   "recall": 0.879
+  },
+  "Covenant Not To Sue": {
+   "tp": 18,
+   "fp": 1,
+   "fn": 4,
+   "tn": 77,
+   "gt_pos": 22,
+   "precision": 0.947,
+   "recall": 0.818
+  },
+  "Third Party Beneficiary": {
+   "tp": 3,
+   "fp": 17,
+   "fn": 2,
+   "tn": 78,
+   "gt_pos": 5,
+   "precision": 0.15,
+   "recall": 0.6
+  }
+ },
+ "retrieval": {
+  "queries": {
+   "Q1": {
+    "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+    "fires": [
+     "Termination For Convenience",
+     "Cap On Liability"
+    ],
+    "source": "pilot",
+    "strict_gt": [
+     3,
+     8,
+     9,
+     12,
+     14,
+     20,
+     30,
+     32,
+     33,
+     34,
+     35,
+     38,
+     39,
+     41,
+     45,
+     49,
+     54,
+     57,
+     62,
+     63,
+     70,
+     80,
+     83,
+     85,
+     86,
+     91,
+     99
+    ],
+    "n_strict": 27,
+    "random_P@3": 0.27,
+    "random_MRR": 0.486,
+    "pred": {
+     "top3": [
+      3,
+      12,
+      45
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      3,
+      63,
+      99
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q2": {
+    "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+    "fires": [
+     "Non-Compete",
+     "Exclusivity"
+    ],
+    "source": "pilot",
+    "strict_gt": [
+     5,
+     8,
+     9,
+     32,
+     38,
+     39,
+     52,
+     57
+    ],
+    "n_strict": 8,
+    "random_P@3": 0.08,
+    "random_MRR": 0.223,
+    "pred": {
+     "top3": [
+      5,
+      32,
+      55
+     ],
+     "P@3": 0.667,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      5,
+      32,
+      9
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q3": {
+    "text": "Find contracts where we get a licence that can't be taken away.",
+    "fires": [
+     "License Grant",
+     "Irrevocable Or Perpetual License"
+    ],
+    "source": "pilot",
+    "strict_gt": [
+     6,
+     9,
+     14,
+     26,
+     31,
+     38,
+     39,
+     40,
+     43,
+     54,
+     57,
+     73,
+     76,
+     83,
+     91
+    ],
+    "n_strict": 15,
+    "random_P@3": 0.15,
+    "random_MRR": 0.338,
+    "pred": {
+     "top3": [
+      40,
+      73,
+      26
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      40,
+      6,
+      73
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q4": {
+    "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+    "fires": [
+     "Change Of Control",
+     "Audit Rights"
+    ],
+    "source": "pilot",
+    "strict_gt": [
+     1,
+     8,
+     9,
+     30,
+     31,
+     38,
+     39,
+     47,
+     53,
+     77,
+     82,
+     86,
+     90,
+     94
+    ],
+    "n_strict": 14,
+    "random_P@3": 0.14,
+    "random_MRR": 0.323,
+    "pred": {
+     "top3": [
+      53,
+      90,
+      1
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      1,
+      90,
+      53
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q5": {
+    "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+    "fires": [
+     "Post-Termination Services",
+     "Termination For Convenience"
+    ],
+    "source": "pilot",
+    "strict_gt": [
+     6,
+     9,
+     11,
+     20,
+     21,
+     30,
+     34,
+     35,
+     38,
+     39,
+     54,
+     57,
+     68,
+     78,
+     80,
+     83,
+     85,
+     87,
+     91
+    ],
+    "n_strict": 19,
+    "random_P@3": 0.19,
+    "random_MRR": 0.392,
+    "pred": {
+     "top3": [
+      11,
+      87,
+      99
+     ],
+     "P@3": 0.667,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      80,
+      87,
+      11
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q6": {
+    "text": "Find contracts where we share revenue and own the IP created.",
+    "fires": [
+     "Revenue/Profit Sharing",
+     "Ip Ownership Assignment"
+    ],
+    "source": "pilot",
+    "strict_gt": [
+     8,
+     9,
+     30,
+     31,
+     38,
+     39,
+     52,
+     82
+    ],
+    "n_strict": 8,
+    "random_P@3": 0.08,
+    "random_MRR": 0.223,
+    "pred": {
+     "top3": [
+      32,
+      82,
+      52
+     ],
+     "P@3": 0.667,
+     "MRR": 0.5
+    },
+    "oracle": {
+     "top3": [
+      31,
+      82,
+      9
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q7": {
+    "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+    "fires": [
+     "Irrevocable Or Perpetual License",
+     "Affiliate License-Licensee"
+    ],
+    "source": "NEW alpha",
+    "strict_gt": [
+     14,
+     26,
+     38,
+     73
+    ],
+    "n_strict": 4,
+    "random_P@3": 0.04,
+    "random_MRR": 0.138,
+    "pred": {
+     "top3": [
+      73,
+      26,
+      14
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      73,
+      26,
+      14
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q8": {
+    "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+    "fires": [
+     "Non-Compete",
+     "Audit Rights"
+    ],
+    "source": "NEW alpha",
+    "strict_gt": [
+     8,
+     9,
+     30,
+     33,
+     38,
+     39,
+     42,
+     43,
+     52,
+     67,
+     82
+    ],
+    "n_strict": 11,
+    "random_P@3": 0.11,
+    "random_MRR": 0.276,
+    "pred": {
+     "top3": [
+      67,
+      82,
+      85
+     ],
+     "P@3": 0.667,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      67,
+      33,
+      42
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q9": {
+    "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+    "fires": [
+     "Change Of Control",
+     "Cap On Liability"
+    ],
+    "source": "NEW alpha",
+    "strict_gt": [
+     1,
+     8,
+     9,
+     14,
+     16,
+     26,
+     30,
+     31,
+     38,
+     39,
+     47,
+     50,
+     53,
+     77,
+     83,
+     86
+    ],
+    "n_strict": 16,
+    "random_P@3": 0.16,
+    "random_MRR": 0.352,
+    "pred": {
+     "top3": [
+      62,
+      53,
+      99
+     ],
+     "P@3": 0.333,
+     "MRR": 0.5
+    },
+    "oracle": {
+     "top3": [
+      16,
+      1,
+      53
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   },
+   "Q10": {
+    "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+    "fires": [
+     "Revenue/Profit Sharing",
+     "Joint Ip Ownership"
+    ],
+    "source": "NEW alpha",
+    "strict_gt": [
+     9,
+     31,
+     42,
+     52,
+     92
+    ],
+    "n_strict": 5,
+    "random_P@3": 0.05,
+    "random_MRR": 0.162,
+    "pred": {
+     "top3": [
+      52,
+      9,
+      64
+     ],
+     "P@3": 0.667,
+     "MRR": 1.0
+    },
+    "oracle": {
+     "top3": [
+      42,
+      92,
+      31
+     ],
+     "P@3": 1.0,
+     "MRR": 1.0
+    }
+   }
+  },
+  "means": {
+   "pred_10q": {
+    "P@3": 0.767,
+    "MRR": 0.9
+   },
+   "oracle_10q": {
+    "P@3": 1.0,
+    "MRR": 1.0
+   },
+   "pred_6pilot_q": {
+    "P@3": 0.834,
+    "MRR": 0.917
+   },
+   "oracle_6pilot_q": {
+    "P@3": 1.0,
+    "MRR": 1.0
+   },
+   "random_10q": {
+    "P@3": 0.127,
+    "MRR": 0.291
+   }
+  }
+ },
+ "fp_examples": [
+  {
+   "contract": 0,
+   "category": "Competitive Restriction Exception",
+   "evidence": "Distributor shall be free to sell to its customers in any market which does not have another exclusive distributor."
+  },
+  {
+   "contract": 1,
+   "category": "Agreement Date",
+   "evidence": "effective as of 1 August 2011 (the  \"Effective Date\")"
+  },
+  {
+   "contract": 1,
+   "category": "Exclusivity",
+   "evidence": "Beginning on the Launch Date and continuing throughout the Term,  Distributor shall ensure that [ * ]Distributor App distributed by or on behalf of Distributor is bundled with the Distribution Products as  set out in this Agreement."
+  },
+  {
+   "contract": 1,
+   "category": "Competitive Restriction Exception",
+   "evidence": "provided, however,  that Distributor's obligations under Clause 3.5 (Exclusivity) shall not apply in respect of the relevant country or territory during any  period of Special Suspension."
+  },
+  {
+   "contract": 1,
+   "category": "Non-Transferable License",
+   "evidence": "(c) except as  expressly set out in this Agreement, provide, sell, license, distribute, lease, lend, or disclose the Products to any third party"
+  },
+  {
+   "contract": 2,
+   "category": "Cap On Liability",
+   "evidence": "The penalty, however, shall not exceed 5% of the total value of the goods involved in the late delivery."
+  },
+  {
+   "contract": 2,
+   "category": "Liquidated Damages",
+   "evidence": "The rate of penalty is charged at 0.5% for every seven days, odd days less than seven days should be counted as seven days."
+  },
+  {
+   "contract": 5,
+   "category": "Non-Disparagement",
+   "evidence": "D.makes any statements in derogation, in any material respect, of ADAMS GOLF or any of its affiliates or any of their respective PRODUCT or  services and such statement is made to the general public or becomes a matter of public knowledge,"
+  },
+  {
+   "contract": 5,
+   "category": "Non-Transferable License",
+   "evidence": "Neither ADAMS GOLF nor CONSULTANT shall have the right to grant sublicenses hereunder or to assign, alienate or otherwise transfer any of its rights or obligations hereunder."
+  },
+  {
+   "contract": 6,
+   "category": "Competitive Restriction Exception",
+   "evidence": "Subject to written waivers that may be provided by the Company upon request, which shall not be unreasonably withheld, Consultant agrees that, during the term of this Agreement, Consultant will not directly or indirectly (i) participate in the formation of any business or commercial entity in the Fi"
+  },
+  {
+   "contract": 8,
+   "category": "Affiliate License-Licensor",
+   "evidence": "Valeant shall have the non-exclusive right to use the Dova Trademarks and Copyrights solely on Product Materials in order to perform the Valeant Activities and solely in accordance with the terms and conditions of this Agreement."
+  },
+  {
+   "contract": 8,
+   "category": "Third Party Beneficiary",
+   "evidence": "Except as set forth in ARTICLE 11, no Person other than Dova or Valeant (and their respective Affiliates and permitted successors and assignees hereunder) shall be deemed an intended beneficiary hereunder or have any right to enforce any obligation of this Agreement."
+  },
+  {
+   "contract": 9,
+   "category": "Competitive Restriction Exception",
+   "evidence": "EKR shall not, during [**], market, distribute or sell a Competing Product in the Territory unless during such time an A/B rated generic product of the Product(s) is launched in such country of the Territory or in the event this Agreement is terminated or EKR exercises its rights under Section 17.4 "
+  },
+  {
+   "contract": 13,
+   "category": "Competitive Restriction Exception",
+   "evidence": "Member covenants and agrees that during the term of the Franchise Agreement, except as otherwise approved in writing by Franchisor, Member shall not, either directly or indirectly, for itself, or through, on behalf of, or in conjunction with any person, persons, partnership, corporation, or entity: "
+  },
+  {
+   "contract": 16,
+   "category": "Termination For Convenience",
+   "evidence": "The \"Term\" of this Agreement will commence on the Effective Date and will end on the earlier of: (a) the first anniversary of the expiration date of the last Purchase Schedule (as defined in this next Section); (b) a termination date elected by a Party in a written notice delivered to the other Part"
+  },
+  {
+   "contract": 16,
+   "category": "License Grant",
+   "evidence": "intellectual property that Buyer has represented and warranted to Seller is owned by Buyer and which Buyer has licensed to Seller to manufacture the product for Buyer."
+  },
+  {
+   "contract": 17,
+   "category": "Effective Date",
+   "evidence": "In Witness Whereof, the parties hereto have caused this Agreement to be executed as of the date first set forth herein."
+  },
+  {
+   "contract": 17,
+   "category": "Notice Period To Terminate Renewal",
+   "evidence": "This Agreement is terminable with respect to the Fund, without penalty, (a) on 60 days' written notice, by vote of a majority of the Qualified Trustees or by vote of a majority (as defined in the 1940 Act) of the outstanding voting securities of the Fund or (b) on 90 days' written notice by Integrit"
+  },
+  {
+   "contract": 17,
+   "category": "Competitive Restriction Exception",
+   "evidence": "The Fund recognizes that governors, officers, and employees of Integrity may from time to time serve as directors, officers, and employees of corporations and business trusts (including other investment companies) and that Integrity or its affiliates may enter into distribution or other agreements w"
+  },
+  {
+   "contract": 17,
+   "category": "Termination For Convenience",
+   "evidence": "This Agreement is terminable with respect to the Fund, without penalty, (a) on 60 days' written notice, by vote of a majority of the Qualified Trustees or by vote of a majority (as defined in the 1940 Act) of the outstanding voting securities of the Fund or (b) on 90 days' written notice by Integrit"
+  },
+  {
+   "contract": 17,
+   "category": "Price Restrictions",
+   "evidence": "Shares sold to dealers shall be for resale by such dealers only at the public offering price(s) set forth in the Fund's then current Registration Statement."
+  },
+  {
+   "contract": 17,
+   "category": "Third Party Beneficiary",
+   "evidence": "This agreement of indemnity will inure exclusively to Integrity's benefit, to the benefit of its several officers and governors, and their respective estates, and to the benefit of the controlling persons and their successors."
+  },
+  {
+   "contract": 18,
+   "category": "Competitive Restriction Exception",
+   "evidence": "The Parties agree that the relationship contemplated by this Agreement is a nonexclusive engagement/venture and that each Party now renders and may continue to render consulting services and/or sell or provide products to other companies that may or may not conduct activities similar to those of eac"
+  },
+  {
+   "contract": 18,
+   "category": "Anti-Assignment",
+   "evidence": "Marv in this Agreement gives its written consent for Premier to assign its rights in the 2010 Agreement/2020 Agreement to THI"
+  },
+  {
+   "contract": 18,
+   "category": "Third Party Beneficiary",
+   "evidence": "In addition to the 5% amount calculated pursuant to the preceding paragraph, there shall be an identical 5% amount to be paid from THI, per Premier's consideration, to certain shareholders of Premier, as identified by Premier, as of a record date to be determined in the future, on an annual basis, c"
+  },
+  {
+   "contract": 19,
+   "category": "Effective Date",
+   "evidence": "This agreement is made and entered into this 30th day of November, 2017 by and between Bravatek Solutions, Inc., a corporation organized under the laws of the State of Colorado, (\"Bravatek\"), with an address at 2028 E. Ben White Blvd., Unit #240-2835, Austin, Texas, 78741, and Sibannac, Inc. (\"COMPA"
+  },
+  {
+   "contract": 21,
+   "category": "Effective Date",
+   "evidence": "This Agency Agreement (\"Agreement\") is made as of April 18, 2018"
+  },
+  {
+   "contract": 21,
+   "category": "Expiration Date",
+   "evidence": "shall end at each Store no later than August 31, 2018 (the \"Sale Termination Date\", and the period from the Sale Commencement Date to the Sale Termination Date as to each Store being the \"Sale Term\")"
+  },
+  {
+   "contract": 23,
+   "category": "Effective Date",
+   "evidence": "This Website Design, Development and Hosting Agreement the (\"Agreement\") is entered into on January 11, 2018 by and between Natalija Tunevic, director of FreeCook (hereinafter referred to as \"Client\") and Mitchell Vitalis, director of Mitchell's Web Advance, PLC (hereinafter referred to as \"Company\""
+  },
+  {
+   "contract": 24,
+   "category": "Third Party Beneficiary",
+   "evidence": "Mobimagic shall indemnify and hold harmless PC Financial and its officers, direct0l8 and Affiliates, (\"PCF Indemnified Parties\") against any cost, penalty, loss or damage arising out of or related to the Services, or Mobimagic's breach of this Agreement or applicable law."
+  },
+  {
+   "contract": 25,
+   "category": "Renewal Term",
+   "evidence": "The Term may be extended with the unanimous consent of all Members."
+  },
+  {
+   "contract": 25,
+   "category": "Competitive Restriction Exception",
+   "evidence": "Provided a Member has the consent of the majority of the other Members, the Members to this Agreement and their respective affiliates may have interests in businesses other than the Venture."
+  },
+  {
+   "contract": 26,
+   "category": "Affiliate License-Licensor",
+   "evidence": "the Seller hereby grants (and will cause each other Seller Party to grant following each applicable Closing Date), to the Purchaser Licensees an irrevocable (except as expressly set forth herein), perpetual, non-sublicenseable (except as expressly set forth herein), fully paid-up, royalty-free, worl"
+  },
+  {
+   "contract": 26,
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "evidence": "the Seller hereby grants to the Purchaser Assignees, and hereby agrees to cause the other Seller Parties to grant to the Purchaser Assignees, an unlimited, exclusive, irrevocable, assignable, transferable, sublicenseable, worldwide, perpetual, royalty-free, fully-paid up license to use, exploit, and"
+  },
+  {
+   "contract": 27,
+   "category": "Non-Disparagement",
+   "evidence": "Licensee shall not knowingly (a) use the Licensed Domain Names in any manner that tarnishes, degrades, disparages or reflects adversely on Licensor or Licensor's business or reputation"
+  },
+  {
+   "contract": 27,
+   "category": "Price Restrictions",
+   "evidence": "such fees shall not exceed the fees charged by Licensor to unaffiliated third parties for use of the Licensed Content, taking into account any other consideration received by Licensor (including, but not limited to, discounted services offerings from the third party)"
+  },
+  {
+   "contract": 27,
+   "category": "Third Party Beneficiary",
+   "evidence": "Except for the provisions of Article VII relating to indemnified parties, this Agreement shall be binding upon and inure solely to the benefit of the Parties and their respective successors and permitted assigns and nothing herein, express or implied (including the provisions of Article VII relating"
+  },
+  {
+   "contract": 28,
+   "category": "Expiration Date",
+   "evidence": "\"Interim Period\" means a period of four (4) years commencing from the Effective Date of this Agreement."
+  },
+  {
+   "contract": 28,
+   "category": "Competitive Restriction Exception",
+   "evidence": "During the Interim Period, neither HERC nor any of its affiliates or subsidiaries shall, directly or indirectly, engage in the business of renting or leasing cars, crossovers or light trucks (including sport utility vehicles and light commercial vehicles) in [any country in which THC or any of its a"
+  },
+  {
+   "contract": 28,
+   "category": "Non-Transferable License",
+   "evidence": "HERC may not assign, transfer, sublicense or delegate any of its rights hereunder or delegate its obligations hereunder without the prior written consent of HSI, and any such purported assignment, transfer, sublicense or delegation, in the absence of such consent, shall be void and without effect."
+  },
+  {
+   "contract": 28,
+   "category": "Third Party Beneficiary",
+   "evidence": "Except as otherwise provided hereunder in Section 5.2 and Section 5.3 with respect to indemnified parties, nothing contained in this Agreement shall be construed to create any third-party beneficiary rights in any individual."
+  },
+  {
+   "contract": 29,
+   "category": "Termination For Convenience",
+   "evidence": "Either Party shall have the right to terminate this Agreement with notice, and the effective date of termination shall be the date such notice is received (by mail, overnight delivery, or fax) by the terminated Party."
+  },
+  {
+   "contract": 30,
+   "category": "Notice Period To Terminate Renewal",
+   "evidence": "You must give us written notice of your desire to exercise your option not more than twelve (12) months and not less than nine (9) months before this Agreement expires."
+  },
+  {
+   "contract": 30,
+   "category": "Competitive Restriction Exception",
+   "evidence": "except as permitted by any Franchise Agreements that remain in effect between you and us."
+  },
+  {
+   "contract": 30,
+   "category": "Price Restrictions",
+   "evidence": "We may, from time to time, but only to the extent permitted by law, establish and impose maximum and minimum prices for the goods and services that you are permitted to sell or offer to sell."
+  },
+  {
+   "contract": 31,
+   "category": "Exclusivity",
+   "evidence": "Under no circumstances shall Commerce One contact Corio Customers regarding a non-ASP license sale, unless requested to do so by Corio. Further, if a Corio Customer contacts Commerce One to purchase the Software license independent of the Corio Services, Commerce One shall immediately refer that Cus"
+  },
+  {
+   "contract": 31,
+   "category": "No-Solicit Of Customers",
+   "evidence": "Under no circumstances shall Commerce One contact Corio Customers regarding a non-ASP license sale, unless requested to do so by Corio. Further, if a Corio Customer contacts Commerce One to purchase the Software license independent of the Corio Services, Commerce One shall immediately refer that Cus"
+  },
+  {
+   "contract": 32,
+   "category": "Competitive Restriction Exception",
+   "evidence": "Party A shall not establish any same or similar cooperative relationship with any third party in respect of such businesses nor shall it make any same or similar arrangement, unless with the prior written consent of Party B."
+  },
+  {
+   "contract": 32,
+   "category": "Revenue/Profit Sharing",
+   "evidence": "The total sum of Service Fee shall be equal to the amount of profits gained by Party A or its subsidiaries who have accepted Party B's Services."
+  },
+  {
+   "contract": 33,
+   "category": "Exclusivity",
+   "evidence": "During the Term, CNET will not enter into more than two other agreements under which CNET receives consideration from a Competing Computer Products Retailer for displaying permanent links to or other fixed promotions for such Competing Computer Products Retailer on any CNET Site"
+  },
+  {
+   "contract": 33,
+   "category": "Post-Termination Services",
+   "evidence": "If CNET fails to provide the Retail Impressions required by the preceding sentence during the Term, then CNET will continue to display Retail Impressions in accordance with this Agreement following the Term (notwithstanding the termination or expiration of the Term) until the required number of Reta"
+  },
+  {
+   "contract": 34,
+   "category": "Exclusivity",
+   "evidence": "Party B shall complete automobile lease transactions with Driver Users through the Platform, and enter into agreements with Driver Users by using the Financial Leasing Agreement template provided by Party A."
+  },
+  {
+   "contract": 34,
+   "category": "Competitive Restriction Exception",
+   "evidence": "Party B or Party B's any affiliate cooperates with any entity competitive with Didi (including but not limited to Meituan, CAR, Yongche, izu, Caocao, Dida) in any form without prior written notice to and confirmation by Didi"
+  },
+  {
+   "contract": 34,
+   "category": "No-Solicit Of Employees",
+   "evidence": "or employ Party A's employees and their direct relative (including but not limited to the establishment of formal labor relations, labor dispatching and outsourcing services, part-time consulting, and other forms)"
+  },
+  {
+   "contract": 34,
+   "category": "Price Restrictions",
+   "evidence": "Party B shall ensure that the Driver User's down payment, monthly rent, last payment, deposit (fee items shall not exceed the aforementioned items) are collected only in accordance with the Financial Leasing Agreement, and the overall internal rate of return (IRR) of the financial leasing scheme sha"
+  },
+  {
+   "contract": 34,
+   "category": "Volume Restriction",
+   "evidence": "For list more products, Party B shall apply to Party A 3 working days in advance and after obtaining the consent of Party A, pay the deposit in full within 5 working days from the date of receipt of the deposit notice from Party A."
+  },
+  {
+   "contract": 34,
+   "category": "Ip Ownership Assignment",
+   "evidence": "Party A has exclusive rights and interests in all rights, ownership, titles, interests and intellectual property rights arising from or created by the performance of this Agreement."
+  },
+  {
+   "contract": 34,
+   "category": "Audit Rights",
+   "evidence": "Party A is entitled to inspect any information and materials submitted by Party B and the information generated by the use of the Platform from time to time."
+  },
+  {
+   "contract": 34,
+   "category": "Insurance",
+   "evidence": "Party B shall be obliged to verify the actual use of the leased vehicles, assist and ensure that the Driver User purchases corresponding insurance according to the actual use of the leased vehicles"
+  },
+  {
+   "contract": 35,
+   "category": "Third Party Beneficiary",
+   "evidence": "Reseller shall defend, indemnify and hold harmless Supplier and its employees, officers, directors, suppliers, and successors from and against any third-party claim, suit, proceeding, damages, losses and/or liability arising from or related to (i) Reseller's breach of any provision of this Agreement"
+  },
+  {
+   "contract": 36,
+   "category": "Non-Disparagement",
+   "evidence": "Schoolpop and AEIS each represents and warrants that participation in the Program shall at all times conform to the highest standards of business ethics and practices and at no time will they permit any act to be done by their employees or representatives that will damage the name, reputation or goo"
+  },
+  {
+   "contract": 36,
+   "category": "License Grant",
+   "evidence": "All use of Marks and Proprietary Designations of AEIS, American Express and Maritz Inc. requires prior written approval from AEIS and use of the Marks shall follow and be subject to requirements issued by AEIS and attached hereto as Exhibit 4 and 4.A and 4.B, including any such Marks used by Schoolp"
+  },
+  {
+   "contract": 36,
+   "category": "Affiliate License-Licensor",
+   "evidence": "All use of Marks and Proprietary Designations of AEIS, American Express and Maritz Inc. requires prior written approval from AEIS and use of the Marks shall follow and be subject to requirements issued by AEIS and attached hereto as Exhibit 4 and 4.A and 4.B, including any such Marks used by Schoolp"
+  },
+  {
+   "contract": 36,
+   "category": "Uncapped Liability",
+   "evidence": "provided, however, that in no event shall this limitation of liability apply to any claims, liabilities, losses, damages, or expenses, direct or indirect, arising out of or related to this Agreement brought by the actions of Schoolpop pursuant to paragraphs 4(e), 4(i), 4(k), 4(p), 5(a), 5(b), 6(b), "
+  },
+  {
+   "contract": 36,
+   "category": "Liquidated Damages",
+   "evidence": "AEIS reserves the right to assess a penalty, (\"Card Inventory Penalty\") of sixteen and one-half cents ($0.165) per Card for such difference as detailed in Examples 1 and 2 below."
+  },
+  {
+   "contract": 36,
+   "category": "Third Party Beneficiary",
+   "evidence": "This Agreement may be assigned by AEIS to any parent, subsidiary, affiliated or associate corporation without Seller's consent and shall, whether or not so assigned, inure to the benefit of any AEIS parent, subsidiary, associate or affiliate thereof which pays or becomes liable upon any Cards delive"
+  },
+  {
+   "contract": 37,
+   "category": "Most Favored Nation",
+   "evidence": "TrueLink agrees that the costs for any Hosting Services will not increase for a period of one year from the date of this Agreement and that rates charged for Hosting Services will not exceed that charged by TrueLink to any other party."
+  },
+  {
+   "contract": 37,
+   "category": "Termination For Convenience",
+   "evidence": "TrueLink will continue to provide the requested Hosting Services and Support Services until the last day of the month following the month in which Client provides TrueLink with a written notice of its election to terminate this Agreement."
+  },
+  {
+   "contract": 37,
+   "category": "Price Restrictions",
+   "evidence": "TrueLink agrees that the costs for any Hosting Services will not increase for a period of one year from the date of this Agreement and that rates charged for Hosting Services will not exceed that charged by TrueLink to any other party."
+  },
+  {
+   "contract": 37,
+   "category": "Uncapped Liability",
+   "evidence": "IN NO EVENT SHALL TRUELINK'S LIABILITY FOR ANY MATTER ARISING UNDER OR RELATED TO SECTION 3, 4, 7 AND 11 THIS AGREEMENT (OTHER THAN DUE TO A BREACH RESULTING FROM TRUELINK'S GROSS NEGLIGENCE OR WILLFUL MISCONDUCT) EXCEED THE TOTAL COMPENSATION PAID FOR HOSTING AND SUPPORT SERVICES OVER THE IMMEDIATE"
+  },
+  {
+   "contract": 39,
+   "category": "Competitive Restriction Exception",
+   "evidence": "Nothing in this Agreement is intended to, nor shall it, prevent CytoDyn from (i) Developing, Manufacturing and or Commercializing leronlimab inside or outside of the Territory for use outside of the Field or (ii) Developing or Manufacturing leronlimab inside or outside of the Territory for Commercia"
+  },
+  {
+   "contract": 39,
+   "category": "Affiliate License-Licensor",
+   "evidence": "\"Control\" or \"Controlled\" means, with respect to any Know-How, Patent or other intellectual property right, possession (including ownership) by a Party, including its Affiliates, of the ability (without taking into account any rights granted by a Party to the other Party under the terms of this Agre"
+  },
+  {
+   "contract": 40,
+   "category": "Affiliate License-Licensor",
+   "evidence": "\"MS Licensed Materials\" means collectively, to the extent owned by a member of the MS Provider Group, any hardware settings and configurations, generic software libraries and routines, and generic document templates not separately commercialized by the MS Provider Group (as defined below) and used b"
+  },
+  {
+   "contract": 41,
+   "category": "Change Of Control",
+   "evidence": "NICE shall be entitled to terminate this Agreement upon the merger or acquisition of all or substantially all the business or assets of Contractor (except if within the Flextronix's group and provided Contractor remains an Israeli entity)."
+  },
+  {
+   "contract": 41,
+   "category": "Price Restrictions",
+   "evidence": "Product pricing shall remain firm for Products for each Quarter, except as follows or as set forth in Sections, 2.2, 2.3, 2.4, 3.5, 3.8, 3.11, 8.1, 8.3, and hereunder in the various subsections of Section 8.2:"
+  },
+  {
+   "contract": 41,
+   "category": "Ip Ownership Assignment",
+   "evidence": "For the purposes hereof, \"NICE INTELLECTUAL PROPERTY\" shall mean Intellectual Property conceived, created, reduced to practice or developed by NICE and/or for NICE by a third party, and/or for NICE by Contractor (including anyone on its behalf) in accordance with this Agreement, for the purpose of p"
+  },
+  {
+   "contract": 41,
+   "category": "License Grant",
+   "evidence": "Contractor hereby grants NICE a personal, non exclusive, non transferable, perpetual license to use such manufacturing methods."
+  },
+  {
+   "contract": 41,
+   "category": "Non-Transferable License",
+   "evidence": "Contractor hereby grants NICE a personal, non exclusive, non transferable, perpetual license to use such manufacturing methods."
+  },
+  {
+   "contract": 41,
+   "category": "Affiliate License-Licensee",
+   "evidence": "Notwithstanding the aforesaid, it is agreed that any manufacturing methods applied by Contractor, which are Contractor's Proprietary Information, may be used by NICE itself (including its Affiliates) (but may not be transferred/disclosed to any third party) and by signing this Agreement Contractor h"
+  },
+  {
+   "contract": 41,
+   "category": "Post-Termination Services",
+   "evidence": "It is clarified that upon termination, for any reason whatsoever, Contractor shall still be obligated to supply warranty services according to this Agreement to all Products supplied, this for the duration of the Warranty Period for each Product and the relevant provisions of this Agreement applying"
+  },
+  {
+   "contract": 41,
+   "category": "Uncapped Liability",
+   "evidence": "Contractor's liability to NICE for any indirect, special, incidental, exemplary or consequential damages as a result of any claim arising under this Agreement or in connection therewith, regardless of whether Contractor has been advised of the possibility of such damages, shall not exceed five milli"
+  },
+  {
+   "contract": 43,
+   "category": "Exclusivity",
+   "evidence": "WPT or its affiliates shall not authorize a Zynga Competitor to commercially exploit the Licensed Property in connection with social poker gaming via a license similar to the license granted herein for the Term."
+  },
+  {
+   "contract": 43,
+   "category": "Change Of Control",
+   "evidence": "Without the prior written consent of the other party, neither party shall assign or transfer any of its rights or obligations hereunder, in whole or in part, to any third party, and any purported assignment without such prior written consent shall be null and void and of no force and effect; except "
+  },
+  {
+   "contract": 43,
+   "category": "Affiliate License-Licensor",
+   "evidence": "Subject to the terms and conditions of this Agreement, Zynga grants to WPT a non-exclusive, non- assignable, non-sublicensable, royalty-free, paid up, limited worldwide license to use and display Zynga's Licensed Property solely as necessary to perform WPT's obligations under this Agreement and as s"
+  },
+  {
+   "contract": 43,
+   "category": "Affiliate License-Licensee",
+   "evidence": "Subject to the terms and conditions of this Agreement, WPT grants to Zynga a non-exclusive, non-assignable, non-sublicensable, royalty-free, paid up, limited license in the Territory to use and display WPT's Licensed Property solely as necessary to perform Zynga's obligations under this Agreement an"
+  },
+  {
+   "contract": 45,
+   "category": "No-Solicit Of Customers",
+   "evidence": "Chase shall only use the list for the sole purpose of administering the program and monitoring proper usage, and will not poach or contact subaffiliates directly."
+  },
+  {
+   "contract": 47,
+   "category": "Termination For Convenience",
+   "evidence": "Manufacturer Termination Without Cause. If the Manufacturer terminates this Agreement or cancels any purchase order without cause pursuant to Section 8.2, Subcontractor will stop all shipments and retain all inventory."
+  },
+  {
+   "contract": 47,
+   "category": "Ip Ownership Assignment",
+   "evidence": "all inventions, discoveries, and trade secrets whether or not patentable, that are made by Subcontractor or Manufacturer, either alone or with others, in the course of its performance of its obligations under this Agreement (collectively, \"Inventions\") will become the exclusive property of Subcontra"
+  },
+  {
+   "contract": 47,
+   "category": "License Grant",
+   "evidence": "all licenses of Subcontractor's patents, trademarks, software, trade secrets or other intellectual property (collectively the \"Intellectual Property\") of Subcontractor, granted expressly or otherwise to Manufacturer under the terms of this Agreement or any other Agreement between Subcontractor and M"
+  },
+  {
+   "contract": 48,
+   "category": "Effective Date",
+   "evidence": "This SERVICING AGREEMENT (this \"Agreement\") is entered into as of April 8, 2020, by and between CURO RECEIVABLES FINANCE II, LLC, a Delaware limited liability company (the \"Owner\"), and CURO MANAGEMENT, LLC, a Delaware limited liability company, as servicer (the \"Servicer\")."
+  },
+  {
+   "contract": 48,
+   "category": "Cap On Liability",
+   "evidence": "Except as provided in Section 13(b), neither the Servicer nor any of the directors, officers, partners, members, managers, employees, or agents of the Servicer in its capacity as Servicer shall be under any liability to the Owner or any other Person for any action taken or for refraining from the ta"
+  },
+  {
+   "contract": 49,
+   "category": "Third Party Beneficiary",
+   "evidence": "The Affiliate shall guarantee the above named properties of its Web sites and will pay defense costs and indemnify and keep fully indemnified the Software Publisher and element 5, its subsidiaries and its and their directors, officers, employees and agents upon demand from any and all claims, demand"
+  },
+  {
+   "contract": 52,
+   "category": "Competitive Restriction Exception",
+   "evidence": "Nothing in this Agreement shall be construed as restricting LEA's right or ability to acquire, license, develop, manufacture or distribute for itself, or have others acquire, license, develop, manufacture or distribute for LEA, adult education products and services, or technology performing the same"
+  },
+  {
+   "contract": 53,
+   "category": "Effective Date",
+   "evidence": "In consideration of the Issuer's delivery to the Depositor of the Notes, the Class A Certificate and the Class B Certificate, effective on the Closing Date, the Depositor transfers and absolutely assigns to the Issuer, without recourse (other than the Depositor's obligations under this Agreement), a"
+  },
+  {
+   "contract": 54,
+   "category": "Competitive Restriction Exception",
+   "evidence": "During the first five (5) years of the Term, with respect to the Bulk Vehicle Gel, Intermediate Drug Product and Finished Product, Vericel shall order and purchase such Products exclusively from MediWound in accordance with the terms of this Agreement; provided, however, Vericel may Manufacture or h"
+  },
+  {
+   "contract": 54,
+   "category": "Price Restrictions",
+   "evidence": "MediWound may increase the Supply Price for a Calendar Year if the United States Producer Price Index (Chemical Manufacturing) published by the Bureau of Labor Statistics (the \"PPI\") [***] and (b) in the event the PPI [***]."
+  },
+  {
+   "contract": 54,
+   "category": "Affiliate License-Licensee",
+   "evidence": "All uses of the Licensed Trademarks by Vericel (and its Affiliates, Sublicensees and Distributors) in connection with the Manufacture of Licensed Products in or for the Territory shall be in accordance with Regulatory Approvals and all applicable Laws and MediWound's quality control guidelines for t"
+  },
+  {
+   "contract": 55,
+   "category": "Exclusivity",
+   "evidence": "During the Appointment, the Executive may not accept any employment with or appointment to any office, whether paid or unpaid, in relation to anybody, whether corporate or not (other than a Group Company), or directly or indirectly be interested in any manner in any other business except:"
+  },
+  {
+   "contract": 55,
+   "category": "Post-Termination Services",
+   "evidence": "The Executive shall promptly transfer to the Company all IP Materials in his possession or under his control as at the Termination Date, or at any time when the Company requests."
+  },
+  {
+   "contract": 55,
+   "category": "Third Party Beneficiary",
+   "evidence": "Each Group Company shall have the right under the Contracts (Rights of Third Parties) Act 1999 to enforce the rights bestowed on it by this Agreement."
+  },
+  {
+   "contract": 56,
+   "category": "Ip Ownership Assignment",
+   "evidence": "any improvements, enhancements, modifications or developments to a Party's intellectual property shall automatically vest in that Party irrespective of who generates the relevant improvement, enhancement, modification or development."
+  },
+  {
+   "contract": 57,
+   "category": "Change Of Control",
+   "evidence": "Reseller is merged or consolidated with any other entity or there is a substantial change in the management or control of Reseller"
+  },
+  {
+   "contract": 61,
+   "category": "Effective Date",
+   "evidence": "This Strategic Alliance Agreement is made and entered into this 9th day of September 2005, by and between UTEK Corporation (\"UTK\"), 202 South Wheeler Street, Plant City, Florida 33566 a Delaware corporation, and World Energy Solutions, (\"AVDU\"), 3900A 31st Street North, St. Petersburg, Florida, a Fl"
+  },
+  {
+   "contract": 62,
+   "category": "Change Of Control",
+   "evidence": "Both parties may terminate the Agreement with immediate effect\n\n- -        of either party breaches a material term of the Agreement\n\n- -        in case of a merger or change of key management or control\n\n- -        in case of bankruptcy or similar."
+  },
+  {
+   "contract": 62,
+   "category": "License Grant",
+   "evidence": "Dragon Systems hereby grants MMI the rights to copy in printed or electronic form the master materials according to the forecasted numbers given to MMI by Dragon Systems."
+  },
+  {
+   "contract": 63,
+   "category": "Change Of Control",
+   "evidence": "To the extent not terminated previously by AIG pursuant to the foregoing, this Agreement will terminate automatically one year after the closing of any sale of the Company by AIG, and all provisions hereof will be of no further force and effect."
+  },
+  {
+   "contract": 63,
+   "category": "Third Party Beneficiary",
+   "evidence": "Any policyholder holding a policy issued by the Company prior to the termination of this Agreement shall have the right to demand that the Company enforce the Company's rights under paragraphs 1, 4 and 5 of this Agreement, and, if the Company fails or refuses to take timely action to enforce such ri"
+  },
+  {
+   "contract": 67,
+   "category": "Effective Date",
+   "evidence": "This agreement begins on the Commencement Date and, subject to clause 11.2, shall continue for an initial term of one (1) years (Initial Term)"
+  },
+  {
+   "contract": 67,
+   "category": "Termination For Convenience",
+   "evidence": "This agreement begins on the Commencement Date and, subject to clause 11.2, shall continue for an initial term of one (1) years (Initial Term) and indefinitely after that until terminated by either party giving at least twelve (12) months' prior written notice to expire on or after the expiry date o"
+  },
+  {
+   "contract": 67,
+   "category": "Non-Transferable License",
+   "evidence": "The Distributor shall not sub-license, transfer or otherwise deal with the rights of use of the Trade Marks granted under this agreement."
+  },
+  {
+   "contract": 68,
+   "category": "Non-Disparagement",
+   "evidence": "The Contractor will not make use of the Company's logo, corporate colors, trademarks or trade names in any manner that would reasonably be expected to disparage or damage such marks or the reputation of the Company or diminish the Company's goodwill."
+  },
+  {
+   "contract": 69,
+   "category": "Renewal Term",
+   "evidence": "This Agreement shall continue for a term set forth in Exhibit B, and may be renewed for successive one (1) year terms pursuant to mutual written agreement of the parties, unless terminated earlier pursuant to this Section 12.1."
+  },
+  {
+   "contract": 69,
+   "category": "Volume Restriction",
+   "evidence": "YEAR 2 - Annual minimum payment ($250,000.00), plus a percentage increase in the annual minimum payment equal to 50% of the difference between the number of emails sent by HSNS on behalf of Outsourcing Customers in the first six months of Year 1 and the second six months of Year 1, up to a maximum Y"
+  },
+  {
+   "contract": 69,
+   "category": "Ip Ownership Assignment",
+   "evidence": "HSNS hereby assigns all right, title and interest in and to any customization, enhancement, amendment or changes made by or for HSNS pursuant to this Agreement, and hereby waives any and all moral rights that HSNS may retain in and to such customizations, enhancements, amendment and changes."
+  },
+  {
+   "contract": 70,
+   "category": "Price Restrictions",
+   "evidence": "CBC may increase the prices only pursuant to an increase in its cost of manufacturing of the Bromelain SP."
+  },
+  {
+   "contract": 72,
+   "category": "Volume Restriction",
+   "evidence": "Antares shall not be obligated to fill any portion of any Purchase Order to the extent the volumes in such Purchase Order exceed the volumes set forth in the most recent Binding Forecast (such excess amount, the \"Excess Order\")."
+  },
+  {
+   "contract": 72,
+   "category": "Post-Termination Services",
+   "evidence": "Antares shall not take any further action in connection with any such questions or complaints without the consent of AMAG, but shall cooperate in the investigation and closure of any such questions or complaints at the request of AMAG."
+  },
+  {
+   "contract": 74,
+   "category": "Termination For Convenience",
+   "evidence": "AIG shall have the absolute right to terminate this Agreement upon thirty (30) days' prior written notice to the Company, which notice shall state the effective date of termination (the \"Termination Date\")"
+  },
+  {
+   "contract": 74,
+   "category": "Change Of Control",
+   "evidence": "To the extent not terminated previously by AIG pursuant to the foregoing, this Agreement will terminate automatically one year after the closing of any sale of the Company by AIG, and all provisions hereof will be of no further force and effect."
+  },
+  {
+   "contract": 74,
+   "category": "Third Party Beneficiary",
+   "evidence": "Any policyholder holding a policy issued by the Company prior to the termination of this Agreement shall have the right to demand that the Company enforce the Company's rights under paragraphs 1, 3 and 4 of this Agreement, and, if the Company fails or refuses to take timely action to enforce such ri"
+  },
+  {
+   "contract": 75,
+   "category": "Non-Compete",
+   "evidence": "Provider Representatives shall be dedicated to solely providing the Services to Recipient and shall not provide any such services or resources to Provider or any other customer of Provider."
+  },
+  {
+   "contract": 76,
+   "category": "Warranty Duration",
+   "evidence": "Manufacturer warrants to EMV that the Products assembled or manufactured by Manufacturer will (i) conform in all respects to their Specifications; (ii) will be merchantable, of good material and workmanship, with respect to such assembly or manufacture under normal use and service for three (3) year"
+  },
+  {
+   "contract": 78,
+   "category": "Exclusivity",
+   "evidence": "You shall not, without the prior written consent of the Company, either solely or jointly, directly or indirectly, carry on or be engaged, concerned or interested in any other trade or business, including, but not limited to, carrying on business with the Company's suppliers or dealers"
+  },
+  {
+   "contract": 78,
+   "category": "No-Solicit Of Customers",
+   "evidence": "in the Restricted Territory, compete with the business of the Company or any Group Company either on your own account or for any person, firm or company directly or indirectly in competition with the Restricted Business by soliciting or endeavouring to solicit or entice the business or custom of any"
+  },
+  {
+   "contract": 78,
+   "category": "Third Party Beneficiary",
+   "evidence": "Save in respect of any rights conferred by this Agreement on any Group Company (which such Group Company shall be entitled to enforce), a person who is not a party to this Agreement may not under the Contracts (Rights of Third Parties) Act 1999 enforce any of the terms contained within this Agreemen"
+  },
+  {
+   "contract": 79,
+   "category": "Termination For Convenience",
+   "evidence": "Before expiration of the Term, either Party may terminate this Agreement upon: (i) any material breach of the Agreement by the other Party, if such breach is not remedied to the reasonable satisfaction of the non-breaching Party within ten (10) business days after written notice; (ii) ten (10) busin"
+  },
+  {
+   "contract": 79,
+   "category": "Revenue/Profit Sharing",
+   "evidence": "Promotions That Give Back webpage Description: 3-4 lines that outline the relationship with Association and co-venture arrangement (% of every purchase of in store apps goes to Association)"
+  },
+  {
+   "contract": 80,
+   "category": "Most Favored Nation",
+   "evidence": "The facilities provided pursuant to Subparagraph 15.1 shall be suitable for extending capacity in the APCN 2 of all payload types as defined in Subparagraph 15.3 and shall be furnished and maintained on terms and conditions which shall be no less favorable than those granted to another Carrier for t"
+  },
+  {
+   "contract": 80,
+   "category": "Revenue/Profit Sharing",
+   "evidence": "Parties will receive revenues in accordance with Schedule C."
+  },
+  {
+   "contract": 80,
+   "category": "License Grant",
+   "evidence": "The Terminal Parties hereby grant to the Parties accessing APCN 2 at their respective terminal station, the right of use in the relevant Segment T (hereinafter referred to as \"Terminal Station Right of Use\") on the terms and conditions stated in this Paragraph 11, to the extent required for the use "
+  },
+  {
+   "contract": 80,
+   "category": "Irrevocable Or Perpetual License",
+   "evidence": "Once the Equipped Capacity is expanded to six (6) times of Initial Equipped Capacity or three (3) years after the RFS date whichever comes first unless an earlier date is approved by the Management Committee, any Party is entitled to sell IRU to other Carriers from its Allocated Capacity on a privat"
+  },
+  {
+   "contract": 82,
+   "category": "Effective Date",
+   "evidence": "The license  hereby  granted  shall  commence on the date the Franchised  Restaurant opens for business (the \"Commencement Date\")"
+  },
+  {
+   "contract": 82,
+   "category": "Non-Transferable License",
+   "evidence": "Nothing in any Registered  User  Agreement  shall be construed as giving the Franchisee the right to transfer or sublicense  the  Franchisee's  right to use the Burger King Marks."
+  },
+  {
+   "contract": 83,
+   "category": "Renewal Term",
+   "evidence": "Thereafter, this Agreement can be renewed by mutual written agreement of the parties for successive one (1) year periods (each, a \"Renewal Term\" and together with the Initial Term, the \"Term\")."
+  },
+  {
+   "contract": 83,
+   "category": "Revenue/Profit Sharing",
+   "evidence": "amounts received by Life Technologies that differ from the amounts agreed by the parties, or Medicare rates, shall be shared by the parties on the same ratio as the Technical Component/Professional Component ratio for Medicare."
+  },
+  {
+   "contract": 85,
+   "category": "Effective Date",
+   "evidence": "THIS AGREEMENT, dated as of October 24, 2005"
+  },
+  {
+   "contract": 85,
+   "category": "Non-Compete",
+   "evidence": "ALFA AESAR agrees not to manufacture, buy, sell, distribute, deal in or be the agent for any products with the specifications of any of the Products, excluding any preexisting ALFA AESAR products."
+  },
+  {
+   "contract": 85,
+   "category": "Competitive Restriction Exception",
+   "evidence": "ALFA AESAR agrees not to manufacture, buy, sell, distribute, deal in or be the agent for any products with the specifications of any of the Products, excluding any preexisting ALFA AESAR products."
+  },
+  {
+   "contract": 85,
+   "category": "Price Restrictions",
+   "evidence": "NTC may increase the Product Price set forth in Schedule A at the end of the first full calendar year of this Agreement and from year to year thereafter, by providing ALFA AESAR with 90 days prior written notice"
+  },
+  {
+   "contract": 85,
+   "category": "Affiliate License-Licensee",
+   "evidence": "NTC hereby grants to ALFA AESAR, and its subsidiaries and affiliates, the exclusive right to market, sell and distribute Research Quantities of the Products within the Territory"
+  },
+  {
+   "contract": 86,
+   "category": "Effective Date",
+   "evidence": "The Agreement enters into force on the Signing Date; it will have a duration of [*****] as from the Start Date (the \"Initial Term\")."
+  },
+  {
+   "contract": 86,
+   "category": "Price Restrictions",
+   "evidence": "Escalation is subject to a [*****] for Stock, Clause 1.1 of the Exhibit 14, and Standard Exchange services, Clause 1.2 of the Exhibit 14."
+  },
+  {
+   "contract": 86,
+   "category": "Volume Restriction",
+   "evidence": "In case MRR is above RRR, the Repairer shall invoice an amount equal to the price set out in Clauses 2.2 and 3 of the Exhibit 14 (\"Price conditions\"), multiplied by the Aircraft fleet FH accrued during the [*****] reference period, multiplied by the difference between the MRR and the RRR"
+  },
+  {
+   "contract": 86,
+   "category": "Uncapped Liability",
+   "evidence": "OF THE REPAIRER FOR DEATH OR PERSONAL INJURY ARISING OUT OF NEGLIGENCE OR MISCONDUCT,, OR FOR ANY OTHER LIABILITY WHICH CANNOT BE EXCLUDED OR LIMITED BY LAW."
+  },
+  {
+   "contract": 86,
+   "category": "Liquidated Damages",
+   "evidence": "the Repairer shall invoice to the Company an early termination fee equivalent to [*****], which shall be paid within [*****] as from the issuance date of the said invoice and/or set off against any outstanding or due payment to the Company, at the Repairer's discretion."
+  },
+  {
+   "contract": 86,
+   "category": "Third Party Beneficiary",
+   "evidence": "There are no beneficiaries of this Agreement other than the Parties hereto and their Affiliates and Subcontractors to the extent provided herein."
+  },
+  {
+   "contract": 88,
+   "category": "Governing Law",
+   "evidence": "This Agreement, including its attachment and order acknowledgments under the Agreement, constitutes the entire agreement between Distributor and NETGEAR with respect to the purchase, resale and distribution of the Products and is governed by the laws of the State of California except that body of la"
+  },
+  {
+   "contract": 88,
+   "category": "Competitive Restriction Exception",
+   "evidence": "The foregoing notwithstanding, during the [*] and any          subsequent period, NETGEAR reserves the right to sell or license          Products in [*] to customers other than distributors such as, but not          limited to resellers who procure Products at centralized locations for          resa"
+  },
+  {
+   "contract": 88,
+   "category": "Anti-Assignment",
+   "evidence": "This Agreement may not be assigned by either party without prior written permission from the other party, which permission shall not be unreasonably withheld or delayed."
+  },
+  {
+   "contract": 89,
+   "category": "Effective Date",
+   "evidence": "The amendments to the Distributor Agreement effected by this Amendment shall be effective from and after the date hereof."
+  },
+  {
+   "contract": 89,
+   "category": "Competitive Restriction Exception",
+   "evidence": "provided, however, that with respect to Licensor's Partitioned Database Facility product, Licensor also may license such product to International Business Machines Corporation for sublicensing and distribution"
+  },
+  {
+   "contract": 89,
+   "category": "Minimum Commitment",
+   "evidence": "\"Annual Royalty Advance Requirement\" shall mean (i) $1,000,000 in respect of Licensee's fiscal year beginning April 1, 1999, (ii) $2,000,000 in respect of Licensee's fiscal year beginning April 1, 2000, (iii) $3,000,000 in respect of Licensee's fiscal year beginning April 1, 2001, (iv) $4,000,000 in"
+  },
+  {
+   "contract": 89,
+   "category": "License Grant",
+   "evidence": "exclusive rights (including without limitation such references in Sections 2.1 (Use of Master Copy), 2.2 (Sublicensing) and 2.8 (Trademarks and Copyright).)"
+  },
+  {
+   "contract": 89,
+   "category": "Uncapped Liability",
+   "evidence": "Notwithstanding the foregoing, the foregoing limitation on liability shall not be applicable in respect of any liability of Licensor to Licensee resulting from any misrepresentation in, or breach of, the terms of Section 6.2 hereof or in respect of Licensor's obligation to repay Royalty Advances pur"
+  },
+  {
+   "contract": 89,
+   "category": "Cap On Liability",
+   "evidence": "Notwithstanding the foregoing, the foregoing limitation on liability shall not be applicable in respect of any liability of Licensor to Licensee resulting from any misrepresentation in, or breach of, the terms of Section 6.2 hereof or in respect of Licensor's obligation to repay Royalty Advances pur"
+  },
+  {
+   "contract": 90,
+   "category": "Price Restrictions",
+   "evidence": "the [***] of Exhibit A shall only be amended to reflect the change in rate of the Consumer Price Index as published by the UK Office of National Statistics all item data series D7BT (the \"CPI\")"
+  },
+  {
+   "contract": 90,
+   "category": "Volume Restriction",
+   "evidence": "In the event that any actual volume of Product purchased by Juniper in any calendar year means that a different purchase price should have applied to such volume of Product purchased in that calendar year (as calculated in accordance with the pricing model set out in Exhibit A), Fleet shall notify J"
+  },
+  {
+   "contract": 91,
+   "category": "Affiliate License-Licensee",
+   "evidence": "Garman hereby grants to Sparkling, for the use of Sparkling and affiliated companies of Sparkling operating at Authorized Locations, a non-transferable and non-exclusive licence to use: (i) the Software, safely in executable object code format, at each AS400 at each of the Authorized Locations; and "
+  },
+  {
+   "contract": 91,
+   "category": "Uncapped Liability",
+   "evidence": "The limitation of liability in this Section 15 shall not apply to breaches of Sections 13 and 14."
+  },
+  {
+   "contract": 93,
+   "category": "Termination For Convenience",
+   "evidence": "The Remarketing Agent may resign and be discharged from its duties and obligations hereunder with respect to the VRRM-MFP Shares by giving 90 days' prior written notice to the Fund and the Calculation and Paying Agent."
+  },
+  {
+   "contract": 93,
+   "category": "Cap On Liability",
+   "evidence": "in such proportion so that the Remarketing Agent is responsible for that portion represented by the percentage that the Remarketing Agent's fee (calculated for a one year period) with respect to such remarketing bears to the aggregate liquidation preference of such VRRM-MFP Shares being remarketed b"
+  },
+  {
+   "contract": 93,
+   "category": "Third Party Beneficiary",
+   "evidence": "This Agreement shall inure to the benefit of and be binding upon the Fund, the Investment Adviser and the Remarketing Agent and their respective permitted successors and assigns, and, subject to Section 23, will not confer any benefit upon any other person, partnership, association or corporation ot"
+  },
+  {
+   "contract": 94,
+   "category": "Non-Transferable License",
+   "evidence": "the licenses granted herein shall not be transferrable or sublicensable to Affiliates of such Person unless such Affiliates were Affiliates of Licensee prior to such Change of Control."
+  },
+  {
+   "contract": 96,
+   "category": "Covenant Not To Sue",
+   "evidence": "UBS AG covenants and agrees that it will not institute against or join any other person in instituting against the Counterparty any bankruptcy, reorganization, arrangement, insolvency, winding up or liquidation proceedings, or other proceedings under any United States federal or state law, or other "
+  },
+  {
+   "contract": 96,
+   "category": "Third Party Beneficiary",
+   "evidence": "it will indemnify and hold harmless the Depositor, its respective directors or officers and any person controlling the Depositor, from and against any and all losses, claims, damages and liabilities (any \"Damage\") caused by any untrue statement or alleged untrue statement of a material fact containe"
+  },
+  {
+   "contract": 98,
+   "category": "Termination For Convenience",
+   "evidence": "This Agreement shall commence on the Effective Date and continue in full force and effect until the end of the fifteenth (15th) Contract Year, and shall continue in full force and effect thereafter until terminated by either Party by providing thirty (30) calendar days' prior written notice of termi"
+  },
+  {
+   "contract": 98,
+   "category": "Third Party Beneficiary",
+   "evidence": "No Third Party Beneficiaries. Except for Persons indemnified hereunder, this Agreement is not for the benefit of any third party and nothing herein, expressed or implied, confers any right or remedy upon any Person not a party hereto other than Persons which become successors or assigns pursuant the"
+  },
+  {
+   "contract": 99,
+   "category": "Expiration Date",
+   "evidence": "The present Agreement is effective as from 1 January 2009. It is established by calendar year and renewed tacitly every year."
+  },
+  {
+   "contract": 99,
+   "category": "Exclusivity",
+   "evidence": "GROUP VILLAR MIR demands the Customer to use the management services of the group, developed and maintained by EIT, andsubcontract the management of its IT infrastructure to EIT."
+  },
+  {
+   "contract": 99,
+   "category": "Change Of Control",
+   "evidence": "Absorption or fusion of EIT by other companies. In this case, the Customer can decide if he wants to continue working with the new company, which will have to continue rendering all the services convened in this Agreement, in the same conditions."
+  },
+  {
+   "contract": 99,
+   "category": "Post-Termination Services",
+   "evidence": "In case of expiration or termination of the present Agreement, the Customer and EIT will cooperate, in good faith, to make possible a transfer, in due form to the Customer or to a third party, chosen by the Customer, for the provision of the services defined in this Agreement. For that purpose, the "
+  },
+  {
+   "contract": 99,
+   "category": "Liquidated Damages",
+   "evidence": "In case the Customer cancels the Agreement in accordance with Articles 13.1, 13.2, EIT will pay the Customer the amountof 3.000 \u20ac, for the non observance of the Agreement of which it is responsible."
+  }
+ ],
+ "fn_examples": [
+  {
+   "contract": 0,
+   "category": "Post-Termination Services",
+   "gt_text": "Upon the expiration or termination of                   this  Agreement,  pursuant to Section  4.1 or 4.2 hereof,  the                   Company may, at its option to be  exercised  within 30 days of                   the date of the termination of this Agreement, and in its sole                   d"
+  },
+  {
+   "contract": 2,
+   "category": "Warranty Duration",
+   "gt_text": "Within 7 days after the arrival of the goods at destination, should the quality, specification, or quantity be found not in conformity with the stipulations of the Contract except those claims for which the insurance company or the owners of the vessel are liable, the Buyers, on the strength of the "
+  },
+  {
+   "contract": 5,
+   "category": "Minimum Commitment",
+   "gt_text": "In each and every calendar year of this Agreement, CONSULTANT shall achieve a satisfactory record of play in a minimum of [* ****] professional golf association events on the SPGA and/or PGA tour (which shall include both the PGA and SPGA Tour Skins Games)."
+  },
+  {
+   "contract": 5,
+   "category": "Volume Restriction",
+   "gt_text": "During  the term of this Agreement, CONSULTANT  shall make himself available on not more than [*****]  days for television and radio commercials, photo shoots, modeling and  promotional appearances compatible with CONSULTANT'S  own practice, play and personal time requirements."
+  },
+  {
+   "contract": 6,
+   "category": "Expiration Date",
+   "gt_text": "This Agreement will commence on the Effective Date and will continue until termination as provided below."
+  },
+  {
+   "contract": 7,
+   "category": "Expiration Date",
+   "gt_text": "This Amendment shall only become effective upon the VNBJ Closing with respect to Article 1.1 and the VNBZ Closing with respect to Article 1.2, and shall terminate without any force or effect in the event that the VNBJ SPA and the VNBZ SPA are terminated in accordance with the terms thereof."
+  },
+  {
+   "contract": 8,
+   "category": "Change Of Control",
+   "gt_text": "Notwithstanding the foregoing, (a) either Party may, without the other Party's consent, assign this Agreement and its rights and obligations hereunder in whole or in part to an Affiliate; and (b) Dova may assign this Agreement to a successor in interest in connection with the sale or other transfer "
+  },
+  {
+   "contract": 8,
+   "category": "Minimum Commitment",
+   "gt_text": "If the aggregate actual number of Details for the Product made by the Sales Representatives for a Calendar Quarter is less than the Quarterly Minimum Details for such Calendar Quarter, then in calculating the promotion fee due under Section 6.1.1, the Applicable Percentage for such Calendar Quarter "
+  },
+  {
+   "contract": 8,
+   "category": "Uncapped Liability",
+   "gt_text": "THE FOREGOING SENTENCE SHALL NOT LIMIT (1) THE OBLIGATIONS OF EITHER PARTY TO INDEMNIFY THE OTHER PARTY FROM AND AGAINST THIRD PARTY CLAIMS UNDER SECTION 11.1 OR 11.2, AS APPLICABLE, OR (2) DAMAGES AVAILABLE FOR A PARTY'S BREACH OF THE CONFIDENTIALITY AND NON-USE OBLIGATIONS IN ARTICLE 9."
+  },
+  {
+   "contract": 8,
+   "category": "Liquidated Damages",
+   "gt_text": "Solely in the event that Dova has terminated this Agreement pursuant to Section 12.3.1 and notwithstanding anything else herein, in consideration of the promotion services performed by Valeant during the Term, with respect to the Tail Period, Dova shall make payments to Valeant in an amount equal to"
+  },
+  {
+   "contract": 9,
+   "category": "Ip Ownership Assignment",
+   "gt_text": "Upon termination of this Agreement for any reason except by EKR pursuant to Section 16.1(a), EKR shall promptly transfer the Transferred NDA and related regulatory documentation to PPI in accordance with Section 17.1(e)."
+  },
+  {
+   "contract": 9,
+   "category": "Non-Transferable License",
+   "gt_text": "EKR may appoint sub-distributors under this Agreement provided that EKR:\n\n  (a) informs PPI of the identity of any Third Party sub-distributor (other than Affiliate companies) prior to the execution of any  sub-distribution agreement;"
+  },
+  {
+   "contract": 10,
+   "category": "Expiration Date",
+   "gt_text": "obligations of the Remarketing Agents may be terminated by them by notice given to the Company prior to 12:00 noon, New York City time on the Remarketing Settlement Date if, prior to that time, any of the applicable conditions precedent to the obligations of the Remarketing Agents described in Secti"
+  },
+  {
+   "contract": 10,
+   "category": "Insurance",
+   "gt_text": "Each Significant Subsidiary that is required to be organized or licensed as an insurance company in its jurisdiction of incorporation (each, an \"Insurance Subsidiary\" and collectively, the \"Insurance Subsidiaries\") is licensed"
+  },
+  {
+   "contract": 11,
+   "category": "Audit Rights",
+   "gt_text": "As set forth in the Exhibit, EDGE shall have the opportunity to review and inspect all elements of the Work in a reasonable manner."
+  },
+  {
+   "contract": 12,
+   "category": "Expiration Date",
+   "gt_text": "This Agreement shall become effective as of the day and year first above written and shall govern the relations between the parties hereto thereafter, unless terminated as set forth in this Section 6."
+  },
+  {
+   "contract": 12,
+   "category": "Revenue/Profit Sharing",
+   "gt_text": "For the services to be rendered and facilities to be provided by the Sponsor hereunder, the Trust shall pay Domini a fee accrued daily and payable monthly at an annual rate equal to 0.50% of the Trust's average daily net assets for the Trust's then current fiscal year."
+  },
+  {
+   "contract": 13,
+   "category": "Agreement Date",
+   "gt_text": "this  _____ day of _________, 20___"
+  },
+  {
+   "contract": 14,
+   "category": "Effective Date",
+   "gt_text": "This Agreement may be executed in one or more counterparts, all of which counterparts shall be considered one and the same agreement, and shall become effective when one or more counterparts have been signed by each Party and delivered to the other Party."
+  },
+  {
+   "contract": 14,
+   "category": "Termination For Convenience",
+   "gt_text": "This Agreement may be terminated by Nuance at any time, in its sole discretion, prior to the Distribution; provided, however, that this Agreement shall automatically terminate upon the termination of the Separation Agreement in accordance with its terms."
+  },
+  {
+   "contract": 15,
+   "category": "Agreement Date",
+   "gt_text": "July 1, 2019"
+  },
+  {
+   "contract": 15,
+   "category": "Anti-Assignment",
+   "gt_text": "Society membership rights and privileges cannot be transferred or assigned."
+  },
+  {
+   "contract": 16,
+   "category": "Expiration Date",
+   "gt_text": "The \"Term\" of this Agreement will commence on the Effective Date and will end on the earlier of: (a) the first anniversary of the expiration date of the last Purchase Schedule (as defined in this next Section); (b) a termination date elected by a Party in a written notice delivered to the other Part"
+  },
+  {
+   "contract": 17,
+   "category": "Revenue/Profit Sharing",
+   "gt_text": "In consideration of the services rendered pursuant to this Agreement, Integrity shall receive the excess, if any, of the sales price, as set forth in the Fund's Registration Statement, over the net asset value of Shares sold by Integrity, as underwriter."
+  },
+  {
+   "contract": 17,
+   "category": "Audit Rights",
+   "gt_text": "The Fund shall also furnish Integrity upon request with: (a) annual audits of the Fund's books and accounts made by independent public accountants regularly retained by the Fund, (b) semi-annual unaudited financial statements pertaining to the Fund, (c) quarterly earnings statements prepared by the "
+  },
+  {
+   "contract": 19,
+   "category": "Minimum Commitment",
+   "gt_text": "For any Product or Solution sold to any perspective clients introduced by Bravatek registered with COMPANY via email to COMPANY's CEO and delivered through Bravatek or a COMPANY-designated distribution affiliate(s) or sales channel(s), Bravatek will receive a lead-finder fee, to be mutually discusse"
+  },
+  {
+   "contract": 20,
+   "category": "Post-Termination Services",
+   "gt_text": "(a)    such inspection, copying or audit must only be made after at least one Business Day's written notice;\n\n       (b)    such audit must not unreasonably interfere with the day to day operations of IntriCon; and\n\n       (c)    such audit must be at Dynamic Hearing's expense unless the auditor fin"
+  },
+  {
+   "contract": 21,
+   "category": "Termination For Convenience",
+   "gt_text": "Subject to the Wind-Down Budget and payment of Expenses, Agent shall use the E-Commerce Platform in connection with the GOB Sale to fulfill customer orders made during the GOB Sale Term and otherwise promote the GOB Sale (in Agent's capacity as Agent hereunder), provided that Agent shall have the op"
+  },
+  {
+   "contract": 21,
+   "category": "Post-Termination Services",
+   "gt_text": "To the extent that there is Merchandise remaining at the Sale Termination Date (the \"Remaining Merchandise\"), such Remaining Merchandise shall be deemed automatically transferred to Agent free and clear of all liens, claims, and encumbrances. Agent and its affiliates shall be authorized to sell or o"
+  },
+  {
+   "contract": 22,
+   "category": "Volume Restriction",
+   "gt_text": "The foregoing obligations of Wildform, following the initial 30 day period, shall be limited to a maximum of twenty (20) hours, or up to a maximum of one hundred twenty five (125) emails, whichever accumulates first."
+  },
+  {
+   "contract": 23,
+   "category": "Termination For Convenience",
+   "gt_text": "Company at its sole discretion may at any time alter or cease providing the Customer Service which it has agreed to provide to Client relating to Client Website pursuant to this Agreement without any liability to Company."
+  },
+  {
+   "contract": 24,
+   "category": "Audit Rights",
+   "gt_text": "Both Parties acknowledge and confirm that the Reserve Bank of India (hereafter \"RBI\") or persons authorized by it has right to access and inspect the PC Financial's documents, records of Service transactions and other necessary information related to the Services or Activity given to, stored or proc"
+  },
+  {
+   "contract": 24,
+   "category": "Uncapped Liability",
+   "gt_text": "Subject to the foregoing as wen as Mobimagic's obligations under this Agreement, Mobimagic shall not in any manner be held or be responsible or liable for any unforeseen contingency, claims, liabilities, demands. losses, damages or expenses arising due to absence of storage or retention of any PC Fi"
+  },
+  {
+   "contract": 26,
+   "category": "Exclusivity",
+   "gt_text": "If and to the extent that, as a matter of Law in any jurisdiction, ownership, title, or any rights or interest in or to any of the Assigned IP cannot be assigned as provided in Section 2.1(b)(i), (A) the Seller irrevocably agrees to (and shall cause the other Seller Parties to) assign and transfer, "
+  },
+  {
+   "contract": 26,
+   "category": "Change Of Control",
+   "gt_text": "Upon a merger or change of control of a party (including, for purposes of this Section 6.3, with respect to Purchaser any Purchaser Licensee and with respect to Seller any Seller Party) (a \"Change of Control Event\") with or to a Person (other than a Person that is a then-current Affiliate of such pa"
+  },
+  {
+   "contract": 26,
+   "category": "Cap On Liability",
+   "gt_text": "The sole and exclusive remedy for any breach of this IP Agreement, including the representations and warranties and covenants herein, shall be as set forth in Article 8 of the Acquisition Agreement."
+  },
+  {
+   "contract": 27,
+   "category": "Effective Date",
+   "gt_text": "\"Effective Date\" means the Closing Date as set forth in the Share Purchase Agreement."
+  },
+  {
+   "contract": 27,
+   "category": "Most Favored Nation",
+   "gt_text": "In the event E-House Research and Training Institute becomes entitled to charge, invoice, or otherwise receive from, Licensee any  royalties, fees or other remuneration for use of the E-House Licensed Data and Information pursuant to amendments to the Master Transaction  Agreement or through other m"
+  },
+  {
+   "contract": 27,
+   "category": "Post-Termination Services",
+   "gt_text": "Upon termination (but not expiration) of this Agreement for any reason, Licensee shall be entitled to use the Licensed Domain Names and  Licensed Content for a limited period of time, not to exceed ninety (90) days, during which it shall diligently work to transition to another solution."
+  },
+  {
+   "contract": 29,
+   "category": "No-Solicit Of Customers",
+   "gt_text": "he Company further agrees that neither it nor its employees, affiliates or assigns, shall enter into, or otherwise arrange (either for it/him/herself, or any other person or entity) any business relationship, contact any person regarding such Opportunity, either directly or indirectly, or any of its"
+  },
+  {
+   "contract": 29,
+   "category": "Anti-Assignment",
+   "gt_text": "Neither Party shall delegate the performance of its duties under this Agreement without the prior written consent of the other Party."
+  },
+  {
+   "contract": 30,
+   "category": "Termination For Convenience",
+   "gt_text": "We may terminate your right to provide products and services to a Major Account customer at any time by giving you at least 30 days' prior written notice, and you may terminate your right to provide products and services to a Major Account at any time by giving us at least 30 days' prior written not"
+  },
+  {
+   "contract": 30,
+   "category": "Minimum Commitment",
+   "gt_text": "You agree to conduct a Grand Opening Advertising Program for the Franchised Business throughout the first four weeks after the Opening Date, spending an amount not less than $12,000."
+  },
+  {
+   "contract": 30,
+   "category": "Post-Termination Services",
+   "gt_text": "We may exercise this option by delivering a notice of intent to purchase to you within 30 days after the expiration or termination of this Agreement."
+  },
+  {
+   "contract": 30,
+   "category": "Cap On Liability",
+   "gt_text": "Each of us waives any right to or claim of punitive, exemplary, multiple, or consequential damages against the other in litigation and agrees to be limited to the recovery of actual damages sustained."
+  },
+  {
+   "contract": 31,
+   "category": "Joint Ip Ownership",
+   "gt_text": "Ownership of intellectual         property rights to any enhancements, modifications or derivative works         to the Software itself which may be developed jointly by the parties or         solely by Corio shall be negotiated by the parties prior to the start of         any such development work."
+  },
+  {
+   "contract": 32,
+   "category": "Expiration Date",
+   "gt_text": "Party A and Party B agree and confirm that the term of cooperation under this Agreement shall commence from the execution date hereof and end on the expiration date of the operation term of Party B (\"Term of Cooperation\")."
+  },
+  {
+   "contract": 33,
+   "category": "Non-Compete",
+   "gt_text": "During the Term, CNET will not enter into more than      two other agreements under which CNET receives consideration from a      Competing Computer Products Retailer for displaying permanent links to or      other fixed promotions for such Competing Computer Products Retailer on any      CNET Site;"
+  },
+  {
+   "contract": 33,
+   "category": "Minimum Commitment",
+   "gt_text": "For each month during the Term, the Company will pay CNET a                  minimum of [XXXX] in cash, plus [XXX] of CNET Sales."
+  },
+  {
+   "contract": 38,
+   "category": "No-Solicit Of Customers",
+   "gt_text": "For clarity, ENERGOUS shall not intentionally supply Products, Product Die or comparable products or product die to customers directly or through distribution channels."
+  },
+  {
+   "contract": 38,
+   "category": "Rofr/Rofo/Rofn",
+   "gt_text": "Upon receipt of such notice, DIALOG will have [***] to notify ENERGOUS in writing that it desires to add such New Product as Product under this Agreement."
+  },
+  {
+   "contract": 38,
+   "category": "Revenue/Profit Sharing",
+   "gt_text": "Royalties and Service Fees payable by DIALOG and/or its Affiliates to ENERGOUS hereunder will be calculated on a Product by Product basis as defined herein."
+  },
+  {
+   "contract": 38,
+   "category": "Minimum Commitment",
+   "gt_text": "DIALOG may terminate this Agreement, immediately upon issuance of written notice to ENERGOUS in the event that: (A) DIALOG or its Affiliates fail to achieve a design-win pipeline with an annual projected sales value to DIALOG of at least [***] in the [***] after the availability of a Mass Production"
+  },
+  {
+   "contract": 38,
+   "category": "Ip Ownership Assignment",
+   "gt_text": "Upon the termination of DIALOG's right to manufacture the Licensed Products following any expiration or termination of the Agreement or any Wind Down Period or Continuing Obligation period, as applicable, then all right, title and interest in the Tooling will automatically transfer to ENERGOUS subje"
+  },
+  {
+   "contract": 39,
+   "category": "Minimum Commitment",
+   "gt_text": "(d) Upon [***] written notice, in the event Vyera fails to meet any of the Minimum Requirements and has not cured such failure, to the extent curable, within such notice period;"
+  },
+  {
+   "contract": 42,
+   "category": "Non-Compete",
+   "gt_text": "Beginning on the Launch Date and continuing during the Term, VerticalNet shall not place advertising relating to the commercial printing entities listed on Exhibit \"A,\" or other such entities subsequently identified by Impresse, on the VerticalNet Area of the Co-Branded Site."
+  },
+  {
+   "contract": 42,
+   "category": "Joint Ip Ownership",
+   "gt_text": "Upon termination of the Agreement, VerticalNet and Impresse shall jointly own all User Data."
+  },
+  {
+   "contract": 42,
+   "category": "Post-Termination Services",
+   "gt_text": "During the term of this Agreement and for one year thereafter, VerticalNet shall have the right to appoint a certified public accountant to audit Impresse's financial records relating to such payment to verify the accuracy of Impresse's financial records in order to verify the amount of the payments"
+  },
+  {
+   "contract": 43,
+   "category": "Non-Compete",
+   "gt_text": "WPT or its affiliates shall not authorize a Zynga Competitor to commercially exploit the Licensed Property in connection with social poker gaming via a license similar to the license granted herein for the Term."
+  },
+  {
+   "contract": 44,
+   "category": "Agreement Date",
+   "gt_text": ", 2013"
+  },
+  {
+   "contract": 45,
+   "category": "Effective Date",
+   "gt_text": "The term of this Agreement will commence on the date that the Affiliate Registration Form is approved by Chase and will end when terminated by either party."
+  },
+  {
+   "contract": 45,
+   "category": "Expiration Date",
+   "gt_text": "The term of this Agreement will commence on the date that the Affiliate Registration Form is approved by Chase and will end when terminated by either party."
+  },
+  {
+   "contract": 46,
+   "category": "License Grant",
+   "gt_text": "In the event Galacticomm, Inc. chooses to terminate this agreement, Horst Entertainment Inc. will have the right to purchase a license copy of the software in the amount of $15,000.00."
+  },
+  {
+   "contract": 47,
+   "category": "Competitive Restriction Exception",
+   "gt_text": "During the term hereof and for a period of five (5) years thereafter, each Party agrees not to, either directly or indirectly, for itself or on behalf of any other person, firm, partnership, corporation or other entity hire, solicit, contract for, attempt to solicit, or cause to be solicited, the em"
+  },
+  {
+   "contract": 47,
+   "category": "Revenue/Profit Sharing",
+   "gt_text": "For Manufacturer's Products that are non-rechargeable, Manufacturer shall pay Subcontractor a Royalty equal to the higher of (i) eighty percent (80.0%) of the Product Cost; and (ii) $80 per unit."
+  },
+  {
+   "contract": 47,
+   "category": "Post-Termination Services",
+   "gt_text": "If the Manufacturer terminates this Agreement or cancels any purchase order for cause pursuant to Section 8.2 Manufacturer shall not be liable for any termination or cancellation charges but Subcontractor may, at Subcontractor's sole discretion, purchase all or part of any remaining inventory."
+  },
+  {
+   "contract": 47,
+   "category": "Warranty Duration",
+   "gt_text": "Upon Manufacturer's request, Subcontractor will facilitate such Manufacturer's Products being repaired or replaced, Manufacturer must return the Manufacturer's Products to Subcontractor, transportation charges prepaid by Manufacturer, within fifteen (15) days of the end of such thirty (30) date noti"
+  },
+  {
+   "contract": 48,
+   "category": "Expiration Date",
+   "gt_text": "This Agreement shall continue in force until the earlier to occur of (i) the Owner no longer owns any Receivables or Participation Interests, and (ii) subject to Section 7(d), the delivery of written notice of termination by the Owner to the Servicer pursuant to Section 7(c), in each case upon which"
+  },
+  {
+   "contract": 48,
+   "category": "Covenant Not To Sue",
+   "gt_text": "Notwithstanding any prior termination of the Owner or this Agreement, the Servicer shall not at any time with respect to the Owner, acquiesce, petition or otherwise invoke or cause the Owner to invoke the process of any court or governmental authority for the purpose of commencing or sustaining a ca"
+  },
+  {
+   "contract": 49,
+   "category": "Effective Date",
+   "gt_text": "The term of this Agreement will begin upon acceptance of Affiliate's Program application and will end when terminated by either party of this Agreement."
+  },
+  {
+   "contract": 49,
+   "category": "Expiration Date",
+   "gt_text": "This Agreement is entered into for an unlimited period of time."
+  },
+  {
+   "contract": 50,
+   "category": "Expiration Date",
+   "gt_text": "The term of this Agreement shall begin as of the Effective Date and continue until Acceptance of all Deliverables   for Milestones #1 and #2 pursuant to Section 3.4 and completion of Milestone #3, unless earlier terminated under Section 8.2, as   provided for under the Other Agreements, or as mutual"
+  },
+  {
+   "contract": 50,
+   "category": "Rofr/Rofo/Rofn",
+   "gt_text": "Notwithstanding the foregoing, in the event that the applicable Party decides not to file at all or not to file a continuing or other   application to maintain the viability of the U.S part of a family of patents to which an application belongs, or decides to abandon or   discontinue the prosecution"
+  },
+  {
+   "contract": 50,
+   "category": "Change Of Control",
+   "gt_text": "obligations of the assigning Party in a written instrument, a copy of which is provided to the other Party; and (ii) any assignment of   this Agreement must be accompanied by a simultaneous assignment of the Other Agreements to the same assignee, and the   assigning Party's interest in the Purchased"
+  },
+  {
+   "contract": 50,
+   "category": "Affiliate License-Licensee",
+   "gt_text": "Except as specifically provided in the Distribution Agreement, Conformis shall be prohibited from   developing or assisting another in developing, or causing another to develop, Patient-Specific Instrumentation for Off-The-Shelf   Knee Implants for any Third Party in the field of orthopedics until J"
+  },
+  {
+   "contract": 50,
+   "category": "Uncapped Liability",
+   "gt_text": "EXCEPT FOR [**], IN NO EVENT WILL EITHER PARTY BE LIABLE TO THE   OTHER PARTY FOR [**], EVEN IF SUCH PARTY WAS ADVISED OR AWARE OF THE POSSIBILITY OF SUCH   DAMAGES."
+  },
+  {
+   "contract": 51,
+   "category": "Agreement Date",
+   "gt_text": "this ______ day of ________________, 2013,"
+  },
+  {
+   "contract": 51,
+   "category": "Effective Date",
+   "gt_text": "this ______ day of ________________, 2013"
+  },
+  {
+   "contract": 51,
+   "category": "Insurance",
+   "gt_text": "In those states where Broker Dealer has not obtained an insurance license, Broker Dealer represents and   warrants that: it has entered into an insurance networking agreement with the undersigned duly licensed   insurance affiliate(s) to act on its behalf in the capacity of a licensed insurance agen"
+  },
+  {
+   "contract": 52,
+   "category": "Minimum Commitment",
+   "gt_text": "To facilitate the effective launch of the Business, T&B shall assist LEA by providing the following: o Approved Images \u00a7 Minimum 5 Hero image/poses (studio or in the field) of Tarek \u00b7 Full length, 3/4 or straight, waist up and/or chest up o Hi-resolution: 8\"x10\" or 5\"x 7\" 300 dpi flattened file \u00a7 Fi"
+  },
+  {
+   "contract": 52,
+   "category": "Volume Restriction",
+   "gt_text": "LEA shall compensate T&B Personality the sum of [$\u25cf] plus first-class air and hotel accommodations for up to three (3) additional persons for each such appearance."
+  },
+  {
+   "contract": 52,
+   "category": "Post-Termination Services",
+   "gt_text": "LEA shall, for a period of six (6) months (\"Sell-Off Period\") following the effective date of termination of the license granted by T&B hereunder, have the right to fulfill commitments made to customers during the Term"
+  },
+  {
+   "contract": 52,
+   "category": "Uncapped Liability",
+   "gt_text": "EXCEPT FOR AMOUNTS PAYABLE TO THIRD PARTIES IN CONNECTION WITH CLAIMS SUBJECT TO THE INDEMNIFICATION PROVISIONS OF SECTION 9.1 OR A BREACH OF EITHER PARTY'S OBLIGATIONS UNDER SECTION 5 (CONFIDENTIALITY), NEITHER PARTY WILL, UNDER ANY CIRCUMSTANCES, BE LIABLE TO THE OTHER PARTY FOR ANY LOST PROFITS O"
+  },
+  {
+   "contract": 53,
+   "category": "Expiration Date",
+   "gt_text": "Cellco's appointment as custodian is effective as of the Initial Cutoff Date and will continue until the later of (i) the date on which all obligations of the Issuer have been paid in full and (ii) the date on which such appointment is terminated under this Section 3.10(f)."
+  },
+  {
+   "contract": 53,
+   "category": "Non-Transferable License",
+   "gt_text": "Except for the transfer and assignment under this Agreement, the Depositor will not transfer or assign any Depositor Transferred Property to another Person or Grant or allow a Lien, other than a Permitted Lien, on an interest in any Depositor Transferred Property."
+  },
+  {
+   "contract": 54,
+   "category": "Most Favored Nation",
+   "gt_text": "After a Second Source commences supply of Product, in the event of a shortage of Materials or Product, MediWound will allocate to Vericel its pro rata share of MediWound's supply of the same in a manner no less favorable than those of its equivalently situated customers or MediWound's own similarly "
+  },
+  {
+   "contract": 54,
+   "category": "Volume Restriction",
+   "gt_text": "The remaining shelf-life for each Product for the Territory shall be at least [***] of the FDA approved shelf-life of such Product, as measured from the time of delivery of such Product to Vericel (the \"Minimum Shelf Life\")."
+  },
+  {
+   "contract": 54,
+   "category": "Non-Transferable License",
+   "gt_text": "Subject to the terms herein, MediWound hereby grants to Vericel a non-exclusive, sublicensable (subject to Section 4.2 of the License Agreement) license under the MediWound Technology and MediWound's interest in the Joint Technology, to Manufacture and have Manufactured Licensed Products in the Terr"
+  },
+  {
+   "contract": 55,
+   "category": "Expiration Date",
+   "gt_text": "The Appointment may be terminated by either party giving the other at least 12 months' notice in writing."
+  },
+  {
+   "contract": 55,
+   "category": "Insurance",
+   "gt_text": "In partial spend of the fixed benefits allowance referred to in sub-clause 6.1, the Executive and his spouse or civil partner and any children under the age of 21 (or 24 if in full time education) are entitled to membership of a private medical insurance scheme."
+  },
+  {
+   "contract": 56,
+   "category": "Non-Compete",
+   "gt_text": "SHBV agrees not to engage in business dealings, discussions, or otherwise work directly with any third parties introduced to SHBV  through W2E, or to exploit any pre-existing relationship of W2E with any third party that has been represented to SHBV by W2E,  without the prior consent and/or direct p"
+  },
+  {
+   "contract": 57,
+   "category": "Minimum Commitment",
+   "gt_text": "Reseller acknowledges that meeting the Quotas is an           essential element of this Agreement and that this Agreement may be           terminated by TouchStar if, in TouchStar's reasonable opinion,           Reseller will not meet the Quotas during the Term or any extension           thereof."
+  },
+  {
+   "contract": 57,
+   "category": "Volume Restriction",
+   "gt_text": "TouchStar shall provide to Reseller, the Other           Resellers, and its and their employees assistance relating to the           TouchStar Software as reasonably requested by Reseller, but in any           event in an amount not to exceed twenty (20) hours of assistance per           month."
+  },
+  {
+   "contract": 57,
+   "category": "Irrevocable Or Perpetual License",
+   "gt_text": "To the extent that Reseller or any Other Reseller is deemed to                 be the owner of all or any portion of the TouchStar Software,                 any Intellectual Property Rights of TouchStar or any Ancillary                 Software, or any improvements or intellectual property rights   "
+  },
+  {
+   "contract": 59,
+   "category": "Expiration Date",
+   "gt_text": "This Amendment shall enter into force on the date of its signature by both Parties and, unless otherwise agreed upon in writing by the Parties through a subsequent amendment to the GMA, shall remain in force for the term of the referenced GMA."
+  },
+  {
+   "contract": 61,
+   "category": "Non-Compete",
+   "gt_text": "AVDU will not seek to acquire any technologies presented to AVDU by UTK directly from the technology developer for a period of 24 months following the termination of this Strategic Alliance agreement."
+  },
+  {
+   "contract": 61,
+   "category": "Rofr/Rofo/Rofn",
+   "gt_text": "Present technology acquisition opportunities for AVDU. AVDU will have 30-days to determine if they want to go forward with the technology license.\n\n  a. UTK after 30 days shall have the right to present the technology to other clients."
+  },
+  {
+   "contract": 61,
+   "category": "Revenue/Profit Sharing",
+   "gt_text": "In consideration for providing these Services, AVDU shall pay UTK $120,000 worth of unregistered shares of common stock (31,413 shares) upon the execution of this Strategic Alliance Agreement."
+  },
+  {
+   "contract": 61,
+   "category": "Third Party Beneficiary",
+   "gt_text": "Notwithstanding the foregoing, UTK may assign this Agreement or any portion of its Compensation as outlined herein to its subsidiaries in its sole discretion."
+  },
+  {
+   "contract": 62,
+   "category": "Agreement Date",
+   "gt_text": "19 Jan. 1998"
+  },
+  {
+   "contract": 62,
+   "category": "Effective Date",
+   "gt_text": "19 Jan. 1998"
+  },
+  {
+   "contract": 62,
+   "category": "Expiration Date",
+   "gt_text": "This Agreement shall be valid for an indefinite period."
+  },
+  {
+   "contract": 62,
+   "category": "Governing Law",
+   "gt_text": "Any lawsuit relating to any matter arising under this Agreement may be initiated in a State or Federal Court located in the Commonwealth of Massachusetts or in any court in the Netherlands having jurisdiction over the matter."
+  },
+  {
+   "contract": 63,
+   "category": "Expiration Date",
+   "gt_text": "To the extent not terminated previously        by AIG pursuant to the foregoing, this Agreement will terminate        automatically one year after the closing of any sale of the Company by        AIG, and all provisions hereof will be of no further force and effect."
+  },
+  {
+   "contract": 63,
+   "category": "Cap On Liability",
+   "gt_text": "This Agreement does not provide, and is not intended to be        construed or deemed to provide, any policyholder of the Company with        recourse to or against any of the assets of AIG."
+  },
+  {
+   "contract": 65,
+   "category": "Governing Law",
+   "gt_text": "Should either Party herein initiate a legal proceeding for revoking any arbitration result regarding the Contract, both Parties herein agree to take the Miaoli District Court of Taiwan as the competent court of first instance pursuant to the laws of the R.O.C.."
+  },
+  {
+   "contract": 67,
+   "category": "Renewal Term",
+   "gt_text": "This agreement begins on the Commencement Date and, subject to clause 11.2, shall continue for an initial term of one (1) years (Initial Term) and indefinitely after that until terminated by either party giving at least twelve (12) months' prior written notice to expire on or after the expiry date o"
+  },
+  {
+   "contract": 67,
+   "category": "Notice Period To Terminate Renewal",
+   "gt_text": "This agreement begins on the Commencement Date and, subject to clause 11.2, shall continue for an initial term of one (1) years (Initial Term) and indefinitely after that until terminated by either party giving at least twelve (12) months' prior written notice to expire on or after the expiry date o"
+  },
+  {
+   "contract": 67,
+   "category": "Post-Termination Services",
+   "gt_text": "At the Supplier's option, on termination of this agreement:\n\n(a) the Supplier may buy from the Distributor all or any stocks of Products for the current market value for those Products. The Distributor must deliver such Products to the Supplier within 14 days of receiving the Supplier's notice, and "
+  },
+  {
+   "contract": 67,
+   "category": "Covenant Not To Sue",
+   "gt_text": "The Distributor shall not do, or omit to do, anything in its use of the Trade Marks that could adversely affect their validity or the goodwill of the Supplier."
+  },
+  {
+   "contract": 68,
+   "category": "Agreement Date",
+   "gt_text": "this  day of , 2012"
+  },
+  {
+   "contract": 68,
+   "category": "Effective Date",
+   "gt_text": "This Agreement shall become effective as of the date first set forth above, and shall  continue in full force and effect until terminated as provided below."
+  },
+  {
+   "contract": 68,
+   "category": "Expiration Date",
+   "gt_text": "This Agreement shall become effective as of the date first set forth above, and shall  continue in full force and effect until terminated as provided below."
+  },
+  {
+   "contract": 68,
+   "category": "Minimum Commitment",
+   "gt_text": "In consideration of the agreement of the Contractor to provide its services as set forth in this  Agreement, the Company will pay the Contractor the following amounts:     (i) a monthly service fee of $7.50 per note based on the maximum number of notes outstanding during the  month, subject to a mon"
+  },
+  {
+   "contract": 68,
+   "category": "Post-Termination Services",
+   "gt_text": "In addition to  delivering such data and monies, the Contractor shall use its best efforts to effect the orderly and efficient transfer of the administration  of the Notes to the Company or other party designated by the Company to assume responsibility for such administration, including,  without li"
+  },
+  {
+   "contract": 68,
+   "category": "Insurance",
+   "gt_text": "The Contractor maintains insurance, which is in full force and effect, with insurers of recognized financial responsibility of  the types and in the amounts generally deemed adequate for its business and, to the best of the Contractor's knowledge, in line with  the insurance maintained by similar co"
+  },
+  {
+   "contract": 68,
+   "category": "Third Party Beneficiary",
+   "gt_text": "Any  successor of any party or of any such controlling person, or any legal representative of such controlling person, as the case may be, shall be  entitled to the benefit of the respective indemnity and contribution agreements."
+  },
+  {
+   "contract": 69,
+   "category": "Revenue/Profit Sharing",
+   "gt_text": "HSNS agrees to pay E.piphany an additional                   $0.005 per email for any email distributed by HSNS as a result                   of any deal it closes that either results from a lead                   generated by E.piphany or in which E.piphany assisted prior to                   closi"
+  },
+  {
+   "contract": 69,
+   "category": "Unlimited/All-You-Can-Eat-License",
+   "gt_text": "E.piphany allows for unlimited calls to its technical support desk by the HSNS personnel designated under Section 5.7 (\"HSNS Responsibilities.\")"
+  },
+  {
+   "contract": 69,
+   "category": "Post-Termination Services",
+   "gt_text": "HSNS shall maintain complete and accurate records of its activities under this Agreement for at least two (2) years following termination of this Agreement."
+  },
+  {
+   "contract": 70,
+   "category": "Effective Date",
+   "gt_text": "The date upon which MediWound shall have acknowledged in writing to CBC that the Conditions Precedent have all been met shall be the \"Effective Date\"."
+  },
+  {
+   "contract": 70,
+   "category": "Volume Restriction",
+   "gt_text": "Purchase orders issued by MediWound to CBC during a certain year for quantities exceeding [***]% of the applicable Annual Forecast shall be binding upon CBC, except that with respect to any amounts exceeding [***]% of the applicable Annual Forecast, CBC's obligation to provide such exceeding quantit"
+  },
+  {
+   "contract": 70,
+   "category": "Uncapped Liability",
+   "gt_text": "EXCEPT FOR BREACH OF CONFIDENTIALITY OBLIGATION HEREUNDER, AND TO THE EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR SPECIAL, PUNITIVE, INDIRECT, INCIDENTAL OR CONSEQUENTIAL DAMAGES, INCLUDING WITHOUT LIMITATION LOSS OF USE, DATA OR LOST PROFITS, EVEN IF IT HAS BEEN"
+  },
+  {
+   "contract": 70,
+   "category": "Warranty Duration",
+   "gt_text": "Within the said [***] days, MediWound shall notify CBC of either: (i) its approval and acceptance of such batch sample (\"Acceptance Sample Notice\"); or (ii) its rejection of the batch sample in which case MediWound shall detail the reason(s) for the rejection of any such Bromelain SP sample"
+  },
+  {
+   "contract": 71,
+   "category": "Agreement Date",
+   "gt_text": "[\u25cf]"
+  },
+  {
+   "contract": 71,
+   "category": "Effective Date",
+   "gt_text": "[\u25cf]"
+  },
+  {
+   "contract": 71,
+   "category": "No-Solicit Of Employees",
+   "gt_text": "Manufacturer may terminate its obligation to provide any Technical Support with respect to the applicable Product under this Agreement if Customer or any of its Affiliates hires any Manufacturer Personnel involved in providing Technical Support to Customer hereunder (without limiting any applicable "
+  },
+  {
+   "contract": 71,
+   "category": "Warranty Duration",
+   "gt_text": "Manufacturer may reject any Non-Complying Product by (i) providing Customer with no less than sixty (60) days' prior written notice of Manufacturer's intention to reject such Non-Complying Product along with the documentation set forth in Section 4.7, (ii) meeting with Customer at Customer's request"
+  },
+  {
+   "contract": 72,
+   "category": "Expiration Date",
+   "gt_text": "Subject to early termination of this Agreement pursuant to Sections 7.2, 7.3 or 7.4, this Agreement shall become effective as of the Effective Date and shall continue until the expiration or earlier termination of the Development and License Agreement (the \"Term\")."
+  },
+  {
+   "contract": 72,
+   "category": "Competitive Restriction Exception",
+   "gt_text": "For the avoidance of doubt, subject to, and without limiting or amending the exclusivity restrictions and confidentiality obligations set forth in Section 6.1 and ARTICLE 17 of the Development and License Agreement, respectively, Antares or its Subcontractor may manufacture the VIBEX\u00ae QS device or o"
+  },
+  {
+   "contract": 73,
+   "category": "Effective Date",
+   "gt_text": "\"Effective Date\" has the meaning of the \"Closing Date\" set forth in the Investment Agreement."
+  },
+  {
+   "contract": 73,
+   "category": "Rofr/Rofo/Rofn",
+   "gt_text": "Prior to the earlier of Investor exercising the Option and the expiration of the Option Period, Company will not grant to any Third Party any rights to the Patents or to the Technical Information that extend beyond the expiration of the Option Period."
+  },
+  {
+   "contract": 74,
+   "category": "Expiration Date",
+   "gt_text": "Unless earlier terminated in accordance with this paragraph 7, this Agreement shall continue indefinitely."
+  },
+  {
+   "contract": 74,
+   "category": "Notice Period To Terminate Renewal",
+   "gt_text": "AIG shall have the absolute right to terminate this Agreement upon thirty (30) days' prior written notice to the Company, which notice shall state the effective date of termination (the \"Termination Date\"); provided, however, that AIG agrees not to terminate this Agreement unless (a) AIG significant"
+  },
+  {
+   "contract": 74,
+   "category": "Minimum Commitment",
+   "gt_text": "The term \"Specified Minimum Percentage\" shall be equal to the percentage set forth on Schedule 1 attached hereto, which shall be agreed to by AIG and the Company at least once every year beginning upon the date of the filing of the Company's 2014 Annual Statement with the Domiciliary State's insuran"
+  },
+  {
+   "contract": 76,
+   "category": "Agreement Date",
+   "gt_text": "February ____, 2017"
+  },
+  {
+   "contract": 76,
+   "category": "Effective Date",
+   "gt_text": "February ____, 2017 ("
+  },
+  {
+   "contract": 76,
+   "category": "Irrevocable Or Perpetual License",
+   "gt_text": "Subject to the terms of this Agreement, subject to Manufacturer meeting EMV's requirements for quality, price and lead- time, EMV hereby grants Manufacturer an exclusive, non-transferable, license (without the right to sublicense) under EMV's Proprietary Rights in the Territory, during the term of t"
+  },
+  {
+   "contract": 76,
+   "category": "Post-Termination Services",
+   "gt_text": "Upon the termination of this Agreement by either party:"
+  },
+  {
+   "contract": 78,
+   "category": "Expiration Date",
+   "gt_text": "Your employment shall commence on 26  September 2019 and shall continue unless and until either party gives notice to the other in accordance with paragraph 11 below."
+  },
+  {
+   "contract": 78,
+   "category": "Rofr/Rofo/Rofn",
+   "gt_text": "In addition, and conditional on completion of a transaction on terms set out below, you will be granted a second option under the Option Plan, such option being one of:\n\n(a) an option to acquire 44,757 Shares (representing approximately 0.25% of the Company's issued share capital as at the Effective"
+  },
+  {
+   "contract": 78,
+   "category": "Covenant Not To Sue",
+   "gt_text": "To the extent permitted by law you hereby irrevocably and unconditionally waive in favour of the Company, its licensees and successors in title, all existing and future Moral Rights (or similar rights existing in any part of the world) you may have in respect of any Works under Chapter IV of the Cop"
+  },
+  {
+   "contract": 79,
+   "category": "Volume Restriction",
+   "gt_text": "The Association will also share/retweet up to three (3) social media posts on Facebook, Twitter and Instagram-one before National Get Fit Don't Sit Day, one on May 2 and one after the campaign."
+  },
+  {
+   "contract": 79,
+   "category": "Non-Transferable License",
+   "gt_text": "Company may not permit any third party to use the Association Marks without the express prior written approval of the Association, which may be withheld for any reason."
+  },
+  {
+   "contract": 81,
+   "category": "Uncapped Liability",
+   "gt_text": "EXCLUDING LIABILITY FOR INFRINGEMENT CLAIMS AS DISCUSSED IN SECTION 9 OF THIS AGREEMENT, IN NO EVENT SHALL eGAIN BE LIABLE TO CUSTOMER FOR CONSEQUENTIAL, EXEMPLARY, INDIRECT, SPECIAL OR INCIDENTAL DAMAGES (INCLUDING, WITHOUT LIMITATION, LOST PROFITS), OR BE LIABLE TO ANY THIRD PARTY FOR ANY DAMAGES "
+  },
+  {
+   "contract": 82,
+   "category": "Competitive Restriction Exception",
+   "gt_text": "The Franchisee will not attempt,  directly or  indirectly,  to entice or induce any employee of BKC or of an  Affiliate  of BKC or of  another  franchisee  of BKC to leave such employment,  nor to employ such employee  within six (6) months after his or her termination  of  employment  with such  em"
+  },
+  {
+   "contract": 82,
+   "category": "Non-Disparagement",
+   "gt_text": "The Franchisee  will not directly or indirectly,  at any time during the term of this Agreement or thereafter,  do or cause to be done any act or thing  disputing,  attacking or in any way impairing the validity of and BKC's right,  title or interest in the Burger King Marks and the Burger King Syst"
+  },
+  {
+   "contract": 82,
+   "category": "Minimum Commitment",
+   "gt_text": "At all times during the Term of this  Agreement, Franchisee shall employ at least one (1) individual (the  \"Restaurant  Manager\") who is  responsible  for the direct,  personal  supervision  of the  Franchise d Restaurant ."
+  },
+  {
+   "contract": 82,
+   "category": "Post-Termination Services",
+   "gt_text": "Upon termination or expiration of this  Agreement,  if the  parties  do not enter  into a  successor  Franchise Agreement  whereby the Franchisee  shall continue to be a franchisee and operate the  Franchised  Restaurant at the Location,  BKC or its designee shall have the option subject to obtainin"
+  },
+  {
+   "contract": 83,
+   "category": "Exclusivity",
+   "gt_text": "Biocept will have sole responsibility for performing the Technical Component of all Tests sold by the parties, until and unless Life Technologies obtains the right from Biocept to independently develop its own Tests in accordance with all applicable FDA regulatory requirements, as provided for in Se"
+  },
+  {
+   "contract": 83,
+   "category": "Competitive Restriction Exception",
+   "gt_text": "Life Technologies will be authorized to perform the Professional Component of all Tests sold by the parties, although Biocept may engage other groups in promotion, marketing and performance arrangements for the Tests, at the discretion of Biocept."
+  },
+  {
+   "contract": 83,
+   "category": "Rofr/Rofo/Rofn",
+   "gt_text": "Biocept grants to Life Technologies a non-exclusive option, exercisable during the two (2) year period beginning on the Effective Date, to develop plans, and negotiate with Biocept, for the co-development with Biocept of such systems for the Assay, employing or based on Biocept technologies."
+  },
+  {
+   "contract": 83,
+   "category": "Irrevocable Or Perpetual License",
+   "gt_text": "To the extent any Development owned by Life Technologies relates directly to the practice of, or constitutes an improvement to, the Assay, Life Technologies hereby grants to Biocept, during the Term of this Agreement, and, except in the case of termination of this Agreement by Life Technologies for "
+  },
+  {
+   "contract": 83,
+   "category": "Post-Termination Services",
+   "gt_text": "To the extent any Development owned by Life Technologies relates directly to the practice of, or constitutes an improvement to, the Assay, Life Technologies hereby grants to Biocept, during the Term of this Agreement, and, except in the case of termination of this Agreement by Life Technologies for "
+  },
+  {
+   "contract": 85,
+   "category": "Anti-Assignment",
+   "gt_text": "The rights and obligations of the parties under this Agreement shall not be assignable unless consent to the assignment is in writing and signed by the parties."
+  },
+  {
+   "contract": 85,
+   "category": "Minimum Commitment",
+   "gt_text": "NTC will provide training to ALFA AESAR's personnel on ALFA AESAR's premises as reasonably necessary, but no less than once annually, at mutually agreed upon times and dates to provide ALFA AESAR's sales and service personnel with adequate knowledge with respect to the Products."
+  },
+  {
+   "contract": 85,
+   "category": "Post-Termination Services",
+   "gt_text": "Upon termination of this Agreement for any reason, ALFA AESAR may i) return its current inventory of Products for reimbursement by NTC or ii) keep its current inventory of Products and continue to sell such Products pursuant to the terms hereof until depletion of inventory."
+  },
+  {
+   "contract": 85,
+   "category": "Uncapped Liability",
+   "gt_text": "Buyer, for itself and its insurers, expressly waives any and all limitations or liability caps, if any, on Buyer's contribution liability to Seller, and any and all statutory or common law lien rights or Claims against Seller arising from any applicable workers compensation or disability acts, which"
+  },
+  {
+   "contract": 85,
+   "category": "Warranty Duration",
+   "gt_text": "Any rejection or revocation of acceptance by Buyer (a) must be made within thirty (30) days of the products being made available for shipment to Buyer, (b) any attempted rejection or revocation of acceptance made thereafter shall be null and void, and (c) any rejection or revocation of acceptance sh"
+  },
+  {
+   "contract": 86,
+   "category": "Expiration Date",
+   "gt_text": "The Agreement shall end on the End Date without any further action, unless otherwise provided under this Agreement."
+  },
+  {
+   "contract": 86,
+   "category": "Renewal Term",
+   "gt_text": "Upon expiry of the Initial Term, this Agreement [*****] unless a Notice of non-renewal is given by either Party to the other Party [*****] prior to the expiry of the Initial Term or the end of a renewal period, if any."
+  },
+  {
+   "contract": 86,
+   "category": "Notice Period To Terminate Renewal",
+   "gt_text": "Upon expiry of the Initial Term, this Agreement [*****] unless a Notice of non-renewal is given by either Party to the other Party [*****] prior to the expiry of the Initial Term or the end of a renewal period, if any."
+  },
+  {
+   "contract": 86,
+   "category": "Cap On Liability",
+   "gt_text": "SUBJECT TO CLAUSE 15.2 BELOW, THE REPAIRER, SHALL NOT BE LIABLE TO THE COMPANY FOR ANY OF THE FOLLOWING TYPES OF LOSS OR DAMAGE ARISING UNDER OR IN RELATION TO THIS AGREEMENT (WHETHER ARISING FOR BREACH OF CONTRACT, TORT (INCLUDING NEGLIGENCE), BREACH OF STATUTORY DUTY, MISREPRESENTATION OR OTHERWIS"
+  },
+  {
+   "contract": 86,
+   "category": "Warranty Duration",
+   "gt_text": "For used LRUs and Main Elements repaired and overhauled by the Repairer, the warranty period shall start on the date of Delivery and shall end [*****] thereafter, whichever occurs the earliest, and such warranty shall be subject to the exclusions of warranty set forth in Exhibit 10 (\"LRUs Repair Ser"
+  },
+  {
+   "contract": 87,
+   "category": "Expiration Date",
+   "gt_text": "Unless otherwise provided herein, this Agreement will commence on the Effective Date and continue through the completion or termination of Developer's services and work product as mutually agreed upon between the Parties (the Project)."
+  },
+  {
+   "contract": 88,
+   "category": "Agreement Date",
+   "gt_text": "October 1,1996"
+  },
+  {
+   "contract": 89,
+   "category": "Governing Law",
+   "gt_text": "This Amendment shall be governed by and construed under the law governing the Distributor Agreement."
+  },
+  {
+   "contract": 89,
+   "category": "Anti-Assignment",
+   "gt_text": "Any sale,           transfer or other conveyance of all or any part of the stock in, or           assets of, Licensor in violation of this Section shall be null and           void."
+  },
+  {
+   "contract": 90,
+   "category": "Minimum Commitment",
+   "gt_text": "Fleet shall ensure that it has sufficient experienced production staff available to meet the requirements set out in each Production Schedule and at a minimum, to meet the expected non-binding forecast set out below:\n\n[***] [***] [***] [***] [***] [***]\n\nN u m b e r  o f batches"
+  },
+  {
+   "contract": 91,
+   "category": "Expiration Date",
+   "gt_text": "This Agreement and the license granted under this Agreement shall remain in effect perpetually as long as fees are paid by Sparkling in accordance with the Fee Schedule and the Agreement is not otherwise terminated in accordance with this Section."
+  },
+  {
+   "contract": 91,
+   "category": "Source Code Escrow",
+   "gt_text": "Sparkling shall not be entitled to make use of the Codes except as provided in Section (b), provided that Sparkling may itself or by retaining independent experts, examine and test the materials for compliance with the obligations of Garman hereunder."
+  },
+  {
+   "contract": 91,
+   "category": "Post-Termination Services",
+   "gt_text": "If this Agreement is terminated by Sparkling, due to Garman's default, the license herein granted shall continue, but shall be converted to a perpetual license pursuant to which Sparkling shall not be required to pay any further fees to Garman hereunder, and Garman shall immediately return all fees "
+  },
+  {
+   "contract": 92,
+   "category": "Minimum Commitment",
+   "gt_text": "During the first year of the sponsorship following the                   Commencement Date, Excite will deliver not less than                   [****] Impressions on the Excite Site."
+  },
+  {
+   "contract": 92,
+   "category": "Joint Ip Ownership",
+   "gt_text": "Data relating to the use of the Co-Branded Pages will                   be jointly owned and shared by both parties."
+  },
+  {
+   "contract": 93,
+   "category": "Agreement Date",
+   "gt_text": "[\u25cf]"
+  },
+  {
+   "contract": 93,
+   "category": "Expiration Date",
+   "gt_text": "This Agreement shall terminate as to the Remarketing Agent and its obligations hereunder with respect to VRRM-MFP Shares upon the earliest to occur of (a) the effective date of the resignation or removal of such Remarketing Agent pursuant to Section 5(a) and Section 5(b), respectively, (b) the compl"
+  },
+  {
+   "contract": 93,
+   "category": "Audit Rights",
+   "gt_text": "The Remarketing Agent shall keep such books and records with respect to the performance of its duties hereunder as shall be consistent with prudent industry practice and shall, to the extent permitted by law, make such books and records available for inspection by the Fund on reasonable notice durin"
+  },
+  {
+   "contract": 94,
+   "category": "Agreement Date",
+   "gt_text": "[ ] day of [ ], 2020 ("
+  },
+  {
+   "contract": 94,
+   "category": "Effective Date",
+   "gt_text": "[ ] day of [ ], 2020"
+  },
+  {
+   "contract": 94,
+   "category": "Expiration Date",
+   "gt_text": "The Term of this Agreement will commence on the Effective Date and shall continue for the time periods set forth in Schedules 1 and 2 unless sooner terminated in accordance with the terms of this Agreement."
+  },
+  {
+   "contract": 94,
+   "category": "Change Of Control",
+   "gt_text": "Notwithstanding the foregoing, no such consent of Licensor is required under this Agreement in the event of a Change of Control of Licensee so long as: (a) the resulting, surviving or transferee Person assumes all the obligations of the Licensee by operation of Law or pursuant to an agreement in for"
+  },
+  {
+   "contract": 98,
+   "category": "Volume Restriction",
+   "gt_text": "For each Day during the Term, (i) Transporter agrees to provide Firm Service on the Transportation System for Customer Gas delivered to the Transportation System in a quantity not to exceed Customer's Firm Service Gas for such Day, and Interruptible Service for all quantities in excess of Customer's"
+  },
+  {
+   "contract": 98,
+   "category": "Uncapped Liability",
+   "gt_text": "NO PARTY SHALL BE LIABLE FOR CONSEQUENTIAL, INCIDENTAL, PUNITIVE, EXEMPLARY OR INDIRECT DAMAGES, LOST PROFITS OR OTHER BUSINESS INTERRUPTION DAMAGES, BY STATUTE, IN TORT OR CONTRACT, OR OTHERWISE; PROVIDED, HOWEVER, THAT THIS LIMITATION SHALL NOT LIMIT A PARTY'S RIGHT TO RECOVERY HEREUNDER FOR ANY S"
+  },
+  {
+   "contract": 98,
+   "category": "Covenant Not To Sue",
+   "gt_text": "CUSTOMER SHALL RELEASE, DEFEND, INDEMNIFY AND HOLD HARMLESS TRANSPORTER AND TRANSPORTER'S MEMBERS, DIRECTORS, OFFICERS, AGENTS AND EMPLOYEES FROM AND AGAINST ANY AND ALL SUITS, ACTIONS, CAUSES OF ACTION, CLAIMS, DEMANDS, LOSSES, LIABILITIES AND EXPENSES (INCLUDING, WITHOUT LIMITATION, INTEREST, COUR"
+  }
+ ]
+}
