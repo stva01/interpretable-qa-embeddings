@@ -4,7 +4,7 @@
 
 `inventory.json` (in this same directory) is the source of truth for what each file in this repo does. If you are an AI agent working in this repo, read `inventory.json` before touching any file: it tells you, for every file, what it is, what it does, and whether it is a canonical source, a canonical result, or a reference document. This markdown file is the human-readable version of the same information; if the two ever disagree, the JSON wins.
 
-Coverage: **2879 files, 17,747,354 bytes**, in **38 groups** and **113 individually listed files**. Every file in the repo belongs to exactly one group (by directory). The individually listed files are a lookup index for the distinctive ones; each entry names its group, so nothing is double-counted. The bulk answer files (2,500+) and chunk logs are covered by their group entry only — they are not listed one by one.
+Coverage: **2900 files, 18,345,945 bytes**, in **41 groups** and **123 individually listed files**. Every file in the repo belongs to exactly one group (by directory). The individually listed files are a lookup index for the distinctive ones; each entry names its group, so nothing is double-counted. The bulk answer files (2,500+) and chunk logs are covered by their group entry only — they are not listed one by one.
 
 Status values:
 
@@ -39,8 +39,8 @@ No file in this repo has status `waste`. The waste list lives only in the waste 
 | `cuad` | 1 | 6,403 | CUAD dataset folder: its README is the dataset/method/results/run-history guide for all CUAD work; a second dataset folder will sit alongside this one. |
 | `cuad/code` | 35 | 288,296 | All runnable code: scorers, chunk splitters, question builders, merge/validate scripts, E5/BM25 baseline and export scripts, experiment prep/scoring. |
 | `cuad/data` | 2 | 2,666 | Dataset access: download script (fetches CUAD_v1.json from HuggingFace) + notes on both dataset options (download vs 3-part split). |
-| `cuad/docs` | 7 | 463,055 | Design and planning documents: framing plan, question-bank design, retrieval test design, v4 prep/census, evidence-limitation draft, draft pilot page. |
-| `cuad/paper` | 3 | 96,719 | Paper build source: the script that builds the 27-page PDF and the script that renders its 10 figures (the PDF and PNGs themselves are not in the repo). |
+| `cuad/docs` | 11 | 524,611 | Design and planning documents: framing plan, question-bank design, retrieval test design, v4 prep/census, evidence-limitation draft, draft pilot page, 2026-12-13 provenance/literature/paper audits and next plan. |
+| `cuad/paper` | 3 | 113,685 | Paper build source: the script that builds the 30-page PDF (2026-12-13 revision; binary-32 headline) and the script that renders its 10 figures (the PDF and PNGs themselves are not in the repo). |
 | `cuad/questions` | 13 | 202,657 | Every question-bank version used, pilot v1 through final v5.1, plus the paraphrase rewording and its original-to-paraphrase map. |
 | `cuad/results/answers/510` | 510 | 3,174,590 | 510 answer files, one per contract (contracts 0-509), from the full fresh 510 run on broad-A wording + 20k chunks (the pre-specified main result). |
 | `cuad/results/answers/alpha` | 100 | 633,139 | 100 answer files (contracts 0-99) from the alpha run (v2 questions); worst categories identified here. |
@@ -72,6 +72,9 @@ No file in this repo has status `waste`. The waste list lives only in the waste 
 | `cuad/results/manifests/chunk_logs/v5` | 17 | 88,552 | 17 chunk logs for the v5 dev/test passes. |
 | `cuad/results/scores` | 27 | 2,905,097 | 27 score files: every run's headline, per-category, kappa, retrieval and verbatim numbers (the numbers the paper and READMEs cite). |
 | `cuad/results/summaries` | 14 | 199,377 | 14 run summaries, fix logs, triage and design notes: the written record of what was tried, what worked, and what failed. |
+| `cuad/retrieval-v2` | 6 | 428,524 | Frozen Phase 1 retrieval pre-registration: protocol, 80 agent-drafted queries (20 dev / 60 test), graded qrels validation on the 410 corpus, validator scripts. |
+| `cuad/retrieval-v2/code` | 8 | 85,158 | Phase 2/3 experiment code for Satva's PC (CPU): query answering B/C, scoring, BM25/E5-max-sim/reranker baselines, supervised TF-IDF baseline, config + runbook. |
+| `cuad/retrieval-v2/code/smoke` | 3 | 6,387 | Smoke-test fixture (synthetic 3-query set, smoke config, runner); outputs excluded. |
 | `docs/qa-embeddings-literature-review` | 1 | 45,859 | Systematic review of the QA-embeddings field (20 papers): the background reading for this project. |
 
 ## Waste policy

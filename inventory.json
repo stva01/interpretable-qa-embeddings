@@ -2,8 +2,8 @@
  "repo": "stva01/interpretable-qa-embeddings",
  "generated": "2026-12-10",
  "generated_by": "gen_inventory.py (from staging-manifest.json + .gitignore; group counts/bytes computed from the manifest, never hand-typed)",
- "total_files": 2879,
- "total_bytes": 17747354,
+ "total_files": 2900,
+ "total_bytes": 18345945,
  "waste_policy": {
   "statement": "This repo contains NO waste or temp files. Every committed file is a canonical source, a canonical result, or a reference document, and every one is listed in this inventory (by group, and the distinctive ones individually). Anything matching an excluded pattern below is temp/waste (or a local-only artifact) and must NOT be committed.",
   "repo_contains_waste": false,
@@ -88,17 +88,17 @@
    "path": "cuad/docs",
    "kind": "docs",
    "status": "reference",
-   "purpose": "Design and planning documents: framing plan, question-bank design, retrieval test design, v4 prep/census, evidence-limitation draft, draft pilot page.",
-   "files": 7,
-   "bytes": 463055
+   "purpose": "Design and planning documents: framing plan, question-bank design, retrieval test design, v4 prep/census, evidence-limitation draft, draft pilot page, 2026-12-13 provenance/literature/paper audits and next plan.",
+   "files": 11,
+   "bytes": 524611
   },
   {
    "path": "cuad/paper",
    "kind": "code",
    "status": "keep",
-   "purpose": "Paper build source: the script that builds the 27-page PDF and the script that renders its 10 figures (the PDF and PNGs themselves are not in the repo).",
+   "purpose": "Paper build source: the script that builds the 30-page PDF (2026-12-13 revision; binary-32 headline) and the script that renders its 10 figures (the PDF and PNGs themselves are not in the repo).",
    "files": 3,
-   "bytes": 96719
+   "bytes": 113685
   },
   {
    "path": "cuad/questions",
@@ -347,6 +347,30 @@
    "purpose": "14 run summaries, fix logs, triage and design notes: the written record of what was tried, what worked, and what failed.",
    "files": 14,
    "bytes": 199377
+  },
+  {
+   "path": "cuad/retrieval-v2",
+   "kind": "docs",
+   "status": "keep",
+   "purpose": "Frozen Phase 1 retrieval pre-registration: protocol, 80 agent-drafted queries (20 dev / 60 test), graded qrels validation on the 410 corpus, validator scripts.",
+   "files": 6,
+   "bytes": 428524
+  },
+  {
+   "path": "cuad/retrieval-v2/code",
+   "kind": "code",
+   "status": "keep",
+   "purpose": "Phase 2/3 experiment code for Satva's PC (CPU): query answering B/C, scoring, BM25/E5-max-sim/reranker baselines, supervised TF-IDF baseline, config + runbook.",
+   "files": 8,
+   "bytes": 85158
+  },
+  {
+   "path": "cuad/retrieval-v2/code/smoke",
+   "kind": "code",
+   "status": "reference",
+   "purpose": "Smoke-test fixture (synthetic 3-query set, smoke config, runner); outputs excluded.",
+   "files": 3,
+   "bytes": 6387
   },
   {
    "path": "docs/qa-embeddings-literature-review",
@@ -687,6 +711,14 @@
    "bytes": 13455
   },
   {
+   "path": "cuad/docs/cuad-next-plan-2026-12-13.md",
+   "kind": "docs",
+   "status": "reference",
+   "purpose": "Phase 0-4 revision plan after external review (2026-12-13).",
+   "group": "cuad/docs",
+   "bytes": 6264
+  },
+  {
    "path": "cuad/docs/cuad-paper-evidence-limitation-draft-2026-12-05.md",
    "kind": "docs",
    "status": "reference",
@@ -735,6 +767,14 @@
    "bytes": 8619
   },
   {
+   "path": "cuad/docs/provenance-audit-2026-12-13.md",
+   "kind": "docs",
+   "status": "reference",
+   "purpose": "What is/is not recorded about answering model, checkpoint, decoding, prompts, chunking.",
+   "group": "cuad/docs",
+   "bytes": 12652
+  },
+  {
    "path": "cuad/paper/README.md",
    "kind": "docs",
    "status": "reference",
@@ -746,9 +786,9 @@
    "path": "cuad/paper/build_paper.py",
    "kind": "code",
    "status": "keep",
-   "purpose": "Builds the 27-page paper PDF from the score files (text, tables, all number assertions).",
+   "purpose": "Builds the 30-page paper PDF (2026-12-13 revision) from the score files (text, tables, all number assertions).",
    "group": "cuad/paper",
-   "bytes": 80481
+   "bytes": 97201
   },
   {
    "path": "cuad/paper/make_figures.py",
@@ -756,7 +796,7 @@
    "status": "keep",
    "purpose": "Renders the paper's 10 figures (matplotlib PNGs).",
    "group": "cuad/paper",
-   "bytes": 14137
+   "bytes": 14383
   },
   {
    "path": "cuad/questions/paraphrase_map.json",
@@ -1253,6 +1293,70 @@
    "purpose": "Worker brief/instructions used for the 510 run.",
    "group": "cuad/results/summaries",
    "bytes": 3831
+  },
+  {
+   "path": "cuad/retrieval-v2/code/README.md",
+   "kind": "docs",
+   "status": "reference",
+   "purpose": "PC runbook: setup, exact commands, runtime/RAM estimates, resume behaviour.",
+   "group": "cuad/retrieval-v2/code",
+   "bytes": 11333
+  },
+  {
+   "path": "cuad/retrieval-v2/code/answer_queries.py",
+   "kind": "code",
+   "status": "keep",
+   "purpose": "Condition B/C query answering (OpenAI-compatible API or Ollama, resumable, dry-run).",
+   "group": "cuad/retrieval-v2/code",
+   "bytes": 12931
+  },
+  {
+   "path": "cuad/retrieval-v2/code/baselines.py",
+   "kind": "code",
+   "status": "keep",
+   "purpose": "BM25, E5 chunk max-similarity, cross-encoder reranker; optional long-context/LLM scorer.",
+   "group": "cuad/retrieval-v2/code",
+   "bytes": 19487
+  },
+  {
+   "path": "cuad/retrieval-v2/code/score.py",
+   "kind": "code",
+   "status": "keep",
+   "purpose": "A/B/C scoring: rarity-weighted coverage, graded metrics, bootstrap CIs.",
+   "group": "cuad/retrieval-v2/code",
+   "bytes": 11446
+  },
+  {
+   "path": "cuad/retrieval-v2/code/supervised.py",
+   "kind": "code",
+   "status": "keep",
+   "purpose": "TF-IDF + logistic-regression supervised baseline, same-test and official-split modes.",
+   "group": "cuad/retrieval-v2/code",
+   "bytes": 9566
+  },
+  {
+   "path": "cuad/retrieval-v2/protocol.md",
+   "kind": "docs",
+   "status": "keep",
+   "purpose": "Frozen pre-registration: A/B/C conditions, B-vs-C asymmetry test, metrics, failure criteria.",
+   "group": "cuad/retrieval-v2",
+   "bytes": 19072
+  },
+  {
+   "path": "cuad/retrieval-v2/qrels-validation.json",
+   "kind": "results",
+   "status": "keep",
+   "purpose": "Graded qrels + strict counts per query on 410 corpus; frozen IDF weights.",
+   "group": "cuad/retrieval-v2",
+   "bytes": 293942
+  },
+  {
+   "path": "cuad/retrieval-v2/queries.json",
+   "kind": "data",
+   "status": "keep",
+   "purpose": "80 agent-drafted lawyer-style queries with intended categories/bits, 20 dev / 60 test.",
+   "group": "cuad/retrieval-v2",
+   "bytes": 69724
   },
   {
    "path": "docs/qa-embeddings-literature-review/report.md",

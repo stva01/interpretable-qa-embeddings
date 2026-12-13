@@ -1,0 +1,130 @@
+{
+ "_comment": "Paths are relative to the parent of this code/ directory (i.e. cuad-retrieval-v2/), unless absolute. No secrets here: API keys come from environment variables only.",
+ "answering": {
+  "_comment": "backend MUST be set explicitly here or via --backend. It is never auto-chosen. 'mock' is for smoke tests only and refuses to run unless --allow-mock is passed.",
+  "backend": "ollama",
+  "conditions": [
+   "B",
+   "C"
+  ],
+  "max_tokens": 1200,
+  "ollama": {
+   "host_default": "http://localhost:11434",
+   "host_env": "OLLAMA_HOST",
+   "model_default": null,
+   "model_env": "CUAD_OLLAMA_MODEL"
+  },
+  "openai_compat": {
+   "api_key_env": "CUAD_LLM_API_KEY",
+   "base_url_default": "https://api.openai.com/v1",
+   "base_url_env": "CUAD_LLM_BASE_URL",
+   "model_env": "CUAD_LLM_MODEL"
+  },
+  "retries": 3,
+  "temperature": 0.0,
+  "timeout_s": 300
+ },
+ "baselines": {
+  "bm25": {
+   "b": 0.75,
+   "k1": 1.5
+  },
+  "e5": {
+   "batch_size": 32,
+   "max_len": 512,
+   "model_name": "intfloat/e5-base-v2",
+   "onnx_fp32": "../cuad-v5/e5-base-v2.onnx",
+   "onnx_int8": "../cuad-v5/e5-base-v2-int8.onnx",
+   "stride_tokens": 128,
+   "threads": 0,
+   "use_int8": false
+  },
+  "llm_scorer": {
+   "candidate_top_k": 20,
+   "doc_chars": 4000,
+   "enabled": false,
+   "seed": 20261213,
+   "pool_sources": [
+    "B",
+    "C",
+    "bm25",
+    "e5_maxsim"
+   ]
+  },
+  "long_context": {
+   "batch_size": 2,
+   "enabled": false,
+   "max_len": 8192,
+   "model_name": "jinaai/jina-embeddings-v2-base-en"
+  },
+  "reranker": {
+   "batch_size": 16,
+   "candidate_source": "e5",
+   "doc_chars": 6000,
+   "max_len": 512,
+   "model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+   "onnx_path": "models/ms-marco-MiniLM-L-6-v2.onnx",
+   "tokenizer_dir": "models/ms-marco-MiniLM-L-6-v2",
+   "top_k": 50,
+   "top_chunks": 3
+  }
+ },
+ "corpus": {
+  "dev_n_expected": 140,
+  "first100_excluded": true,
+  "test_n_expected": 270
+ },
+ "paths": {
+  "answers_dev_pattern": "answers_v5.1_dev_{idx}.json",
+  "answers_dir": "../cuad-v5",
+  "answers_test_pattern": "answers_v5.1_test_{idx}.json",
+  "cuad_json": "../cuad-v5/CUAD_v1.json",
+  "official_download_urls": {
+   "test": null,
+   "train": null
+  },
+  "official_test_json": "official/CUAD_v1_test.json",
+  "official_train_json": "official/CUAD_v1_train.json",
+  "output_dir": "code/smoke/outputs",
+  "protocol_md": "protocol.md",
+  "qrels_json": null,
+  "queries_json": "queries.json",
+  "query_bank_json": null,
+  "question_bank": "../cuad-v5/questions_v5.1.json",
+  "split_json": "../cuad-v5/split_v5.json"
+ },
+ "scoring": {
+  "bootstrap_iters": 200,
+  "idf_source": "predicted_bit_prevalence_on_410",
+  "primary_ranking": "rarity_weighted_coverage",
+  "seed": 20261213
+ },
+ "seed": 20261213,
+ "supervised": {
+  "C": 1.0,
+  "char_max_features": 3000,
+  "char_ngrams": [
+   3,
+   5
+  ],
+  "cv_folds": 2,
+  "min_df": 2,
+  "seed": 20261213,
+  "word_max_features": 3000,
+  "word_ngrams": [
+   1,
+   2
+  ]
+ },
+ "value_categories_excluded_from_32": [
+  "Document Name",
+  "Parties",
+  "Agreement Date",
+  "Effective Date",
+  "Expiration Date",
+  "Governing Law",
+  "Notice Period To Terminate Renewal",
+  "Renewal Term",
+  "Warranty Duration"
+ ]
+}

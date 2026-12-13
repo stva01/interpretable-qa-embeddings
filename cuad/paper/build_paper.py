@@ -3,7 +3,10 @@
 Every number is loaded from the saved score artifacts or asserted against
 them. No invented metrics. Evidence-necessity experiment is omitted
 entirely per Satva's 5 Dec reporting decision; no general
-evidence-grounding claim is made anywhere in this file.
+claim that a quote makes an answer correct is made anywhere in this file.
+Phase 0 revision (2026-12-13): binary-32 headline, honest model provenance,
+verbatim-as-provenance wording, pilot-scale retrieval, figures renumbered
+in order of appearance.
 """
 import json, os
 from PIL import Image as PILImage
@@ -20,7 +23,7 @@ from reportlab.platypus import (SimpleDocTemplate, Paragraph, Spacer, Table,
 ROOT = "/home/hatch/workspace/goals/niche-q2-q3-paper-hunt/files"
 PAPER = os.path.dirname(os.path.abspath(__file__))
 FIGS = os.path.join(PAPER, "figs")
-OUT = os.path.join(ROOT, "cuad-paper-2026-12-05.pdf")
+OUT = os.path.join(ROOT, "cuad-paper-2026-12-13.pdf")
 
 # ---------- fonts: Liberation (full Unicode: Greek, arrows, set symbols) ----------
 FD = "/usr/share/fonts/truetype/liberation"
@@ -164,6 +167,48 @@ approx(v4["headline"]["f1"], 0.8851)
 approx(alpha["headline"]["f1"], 0.858)
 approx(v3["headline"]["v3"]["f1"], 0.881)
 approx(stab["headline"]["stab"]["f1"], 0.877)
+# ---------- pooled subset metrics (binary-32 headline / value-9 / all-41) ----------
+VAL_CATS = {"Document Name", "Parties", "Agreement Date", "Effective Date",
+            "Expiration Date", "Renewal Term", "Notice Period To Terminate Renewal",
+            "Governing Law", "Warranty Duration"}
+def pooled(pc, subset="binary", sub=None):
+    """Micro P/R/F1/accuracy/macro over a category subset of a per_category dict.
+    sub selects a nested run dict (v3/stability files). TN derived from pair
+    count when a run did not record it (v3)."""
+    cats = [c for c in pc if (c in VAL_CATS) == (subset == "value")] \
+        if subset in ("binary", "value") else list(pc)
+    def cell(c):
+        v = pc[c]
+        return v[sub] if sub else v
+    tp = sum(cell(c)["tp"] for c in cats); fp = sum(cell(c)["fp"] for c in cats)
+    fn = sum(cell(c)["fn"] for c in cats)
+    tn = sum(cell(c).get("tn", 0) for c in cats)
+    if tn == 0:  # v3 recorded no TN; pairs per category are constant
+        n_pairs = max(cell(c)["tp"] + cell(c)["fp"] + cell(c)["fn"] +
+                      cell(c).get("tn", 0) for c in pc)
+        tn = n_pairs * len(cats) - tp - fp - fn
+    def cat_f1(c):
+        v = cell(c)
+        if "f1" in v: return v["f1"]
+        return 2*v["tp"]/(2*v["tp"]+v["fp"]+v["fn"]) if v["tp"] else 0.0
+    return {"tp": tp, "fp": fp, "fn": fn, "tn": tn,
+            "precision": tp/(tp+fp), "recall": tp/(tp+fn),
+            "f1": 2*tp/(2*tp+fp+fn), "accuracy": (tp+tn)/(tp+fp+fn+tn),
+            "macro_f1": sum(cat_f1(c) for c in cats)/len(cats),
+            "all_no": (tn+fp)/(tp+fp+fn+tn), "yes": tp+fp}  # all_no = GT-negative share
+bin51 = pooled(v51["test"]["per_category"], "binary")
+val51 = pooled(v51["test"]["per_category"], "value")
+bin510 = pooled(s510["per_category"], "binary")
+val510 = pooled(s510["per_category"], "value")
+approx(bin51["f1"], 0.8316); approx(bin51["precision"], 0.822); approx(bin51["recall"], 0.841)
+assert (bin51["tp"], bin51["fp"], bin51["fn"]) == (1578, 341, 298)
+approx(val51["f1"], 0.9540); approx(bin510["f1"], 0.8241); approx(val510["f1"], 0.9538)
+approx(bin51["macro_f1"], 0.773); approx(bin510["macro_f1"], 0.773)
+approx(bin51["all_no"], 0.783); approx(bin510["all_no"], 0.779)
+assert bin51["yes"] == 1919 and bin510["yes"] == 3808
+approx(pooled(v51["410"]["per_category"], "all")["f1"], 0.8888)   # rounds to 0.889
+approx(pooled(v51["410"]["per_category"], "binary")["f1"], 0.8336)
+approx(pooled(para["per_category_f1_vs_gt"], "binary")["f1"], 0.8502)
 print("ALL NUMBER ASSERTIONS PASSED")
 
 # ---------- derived counts used in prose ----------
@@ -202,28 +247,38 @@ story.append(Paragraph(
     "representation. Similarity is defined by coverage, the fraction of a query's fired "
     "dimensions present in a document's embedding, a containment measure matched to the "
     "asymmetric construction, in place of cosine similarity over sparse binary vectors. "
-    "We instantiate AQA-Emb on CUAD, 510 commercial contracts carrying 13,101 expert "
-    "clause annotations across 41 categories, and evaluate answer quality against the "
-    "lawyers' labels. On the full corpus the answering model attains micro-F1 0.883 "
-    "(macro-F1 0.806), with every positive answer backed by a word-for-word quote from "
-    "the source contract (6,859 of 6,859 verified). A post-hoc wording revision, "
-    "evaluated on a clean held-out test set of 270 contracts the wording never saw, "
-    "holds micro-F1 0.888 while lifting Post-Termination Services F1 from 0.661 to 0.765 "
-    "and restoring retrieval to P@3 0.767 and MRR 0.850, against an oracle of 1.000 on "
-    "both — so that every retrieval miss is provably an answering error, not a ranking "
-    "error, and the retrieval problem is reduced to the answering problem. The bank is "
+    "AQA-Emb is instantiated on CUAD, 510 commercial contracts carrying 13,101 expert "
+    "clause annotations across 41 categories, and answer quality is evaluated against the "
+    "lawyers' labels. The headline metric is micro-F1 over the 32 binary (yes/no) "
+    "categories that form the embedding; the 9 value categories (names, parties, dates) "
+    "are reported separately, since pooling them in would flatter the headline. A "
+    "post-hoc wording revision (v5.1: 38 categories carried from the full-corpus "
+    "answering pass, including Volume Restriction swapped back to its original wording, "
+    "and 3 categories freshly re-answered), evaluated on a clean held-out test set of 270 "
+    "contracts the wording never saw, attains binary-32 micro-F1 0.832 (precision 0.822, "
+    "recall 0.841; all-41 micro-F1 0.888 and value-9 micro-F1 0.954 reported alongside), "
+    "while lifting Post-Termination Services F1 from 0.661 to 0.765. On the full 510-contract "
+    "corpus, as a diagnostic, binary-32 micro-F1 is 0.824. Every YES answer is accompanied "
+    "by a word-for-word quote from the source contract, confirmed present in the source "
+    "text programmatically (6,859 of 6,859 quotes at 510 contracts; 3,535 of 3,535 on the "
+    "held-out test) — quote provenance, not a guarantee that the answer is correct. The bank is "
     "wording-robust: rewording all 41 questions changes only 3.6% of answers (agreement "
-    "0.964, Cohen's κ 0.920). In a 10-query retrieval test, coverage-based ranking "
-    "beats both a dense baseline (E5, P@3 0.200) and a lexical baseline (BM25, P@3 0.400) "
-    "while remaining interpretable. We report the failure modes as findings: one "
+    "0.964, Cohen's κ 0.920). Retrieval is evaluated at pilot scale only: in a 10-query "
+    "pilot with query intent categories assigned by hand, coverage-based ranking scores "
+    "P@3 0.767 and MRR 0.850 on held-out test against an oracle of 1.000, and scores above "
+    "a dense baseline (E5, P@3 0.200) and a lexical baseline (BM25, P@3 0.400) on the same "
+    "10 queries. The benefit of the asymmetric construction itself is not yet measured; a "
+    "pre-registered 80-query test with a symmetric-bank control is planned. Failure modes "
+    "are reported as findings: one "
     "category (Competitive Restriction Exception) is partly unlearnable because "
     "near-identical clause forms carry opposite labels in CUAD itself; Price Restrictions "
     "is the worst category (F1 0.345 on the full corpus); and per-category F1 varies by "
-    "roughly ±0.1 across independent re-runs, which we quantify with a stability "
-    "replication rather than reporting a single run. AQA-Emb yields a 32-dimensional, "
-    "human-readable contract representation whose every claim is traceable to the text "
-    "that justifies it — a property dense embeddings cannot offer in a domain where a "
-    "wrong answer is a liability, not a curiosity.", S["abstract"]))
+    "roughly ±0.1 across independent re-runs, quantified with a stability replication "
+    "rather than reporting a single run. AQA-Emb yields a 32-dimensional, "
+    "human-readable contract representation whose every YES answer is accompanied by the "
+    "contract text it was quoted from, so each fired dimension can be checked against its "
+    "source — a property dense embeddings cannot offer in a domain where a wrong answer is "
+    "a liability, not a curiosity.", S["abstract"]))
 
 # ---------- 1 Introduction ----------
 story.append(H1("1 &nbsp; Introduction"))
@@ -246,7 +301,7 @@ story.append(P(
     "learning weights, and the resulting embedding is intrinsically interpretable — no "
     "post-hoc attribution step is required, and none is available to distrust. Benara "
     "et al. demonstrate the idea in language neuroscience, where 29 selected questions "
-    "outperform a 985-feature interpretable baseline at predicting fMRI responses. Our "
+    "outperform a 985-feature interpretable baseline at predicting fMRI responses. This "
     "work transposes the idea to a domain where interpretability is not a scientific "
     "virtue but a professional requirement: commercial contracts."))
 story.append(P(
@@ -269,34 +324,38 @@ story.append(P(
     "dimensions present in a document's embedding, a containment measure that asks "
     "whether the document satisfies everything the query asked for."))
 story.append(P(
-    "We ground the interpretability claim in one domain with gold labels, following "
+    "The interpretability claim is anchored in one domain with gold labels, following "
     "Benara et al.'s own move of anchoring evaluation in a single context rather than "
     "testing interpretability in general. The domain is CUAD [2], 510 real commercial "
     "contracts from SEC EDGAR filings with 13,101 expert clause annotations across 41 "
     "categories. Contracts are a deliberately hard test: they are long (median "
     "approximately 33,000 characters, longest approximately 338,000), 68% of "
     "(contract, category) pairs have no answer, values are redacted, and the labels "
-    "themselves are sometimes ambiguous. Every positive answer in our system is backed "
-    "by a word-for-word quote from the contract, verified programmatically — the "
-    "embedding is its own audit trail."))
+    "themselves are sometimes ambiguous. Every positive answer in the system is "
+    "accompanied by a word-for-word quote from the contract, confirmed present in the "
+    "source text programmatically. The quote records where the answer came from; it does "
+    "not by itself show that the answer is correct, and no such claim is made."))
 story.append(P(
-    "Our contributions are fourfold. (1) The asymmetric construction itself: paired "
+    "Contributions are fourfold. (1) The asymmetric construction itself: paired "
     "question banks for passages and queries, with the pair as the unit of "
-    "representation, and coverage as the similarity matched to it. (2) A verbatim-evidence "
+    "representation, and coverage as the similarity matched to it. (2) A verbatim-quote "
     "protocol under which every fired dimension is traceable to the exact contract text "
-    "that justifies it. (3) A full-scale validation on all 510 CUAD contracts, with a "
-    "quantified account of run-to-run variance and named failure modes, including a "
-    "post-hoc wording revision evaluated on a clean held-out test set. (4) A retrieval "
-    "evaluation that decomposes the problem with an oracle control, showing that ranking "
-    "is solved and answering is the bottleneck — and that the resulting interpretable "
-    "retrieval beats both a dense and a lexical baseline."))
+    "quoted for it — provenance for checking, not a correctness guarantee. (3) A validation "
+    "centred on the 32 binary dimensions, with the 9 value categories reported separately, "
+    "a full-corpus diagnostic on all 510 CUAD contracts, a quantified account of run-to-run "
+    "variance and named failure modes, and a post-hoc wording revision evaluated on a clean "
+    "held-out test set. (4) A pilot-scale retrieval evaluation (10 hand-specified queries) "
+    "that decomposes the problem with an oracle control and compares coverage ranking "
+    "against dense and lexical baselines on the same queries; the asymmetric construction's "
+    "own benefit is not yet measured and is left to a pre-registered test."))
 story.append(P(
     "We introduce no new model. The contribution is the asymmetric construction and the "
     "audit of what it can certify — a framing we borrow from Shah et al. [3], whose "
     "audit of a protein language-model pipeline states its contribution the same way. "
     "Negative results are reported as findings throughout: a category whose labels are "
     "partly fuzzy, a wording revision that backfired on held-out data, and a retrieval "
-    "shortfall that the oracle decomposition attributes rather than excuses."))
+    "shortfall that the oracle decomposition attributes, within the pilot's limits, "
+    "rather than excuses."))
 
 # ---------- 2 Method ----------
 story.append(H1("2 &nbsp; Method"))
@@ -329,7 +388,8 @@ story += fig("fig1_method.png",
     "per-contract OR-aggregation yields a 32-dimensional binary vector (the 9 value "
     "questions are retained as metadata, not dimensions). Bottom row: a query fires two "
     "intent categories from the query-side bank and contracts are ranked coverage-first. "
-    "Every YES answer carries a verbatim quote from the contract (§2.3).")
+    "Every YES answer is accompanied by a verbatim quote from the contract (§2.3); the "
+    "quote shows provenance, not correctness.")
 story.append(H2("2.2 &nbsp; Question-bank construction"))
 story.append(P(
     "The bank was built from the CUAD annotation guidelines: each category's definition "
@@ -348,12 +408,29 @@ story.append(P(
 story.append(H2("2.3 &nbsp; Answering protocol"))
 story.append(P(
     "Answering is deliberately boring, so that nothing about the result depends on a "
-    "clever prompt. A single large language model, held fixed across all runs, answers "
-    "the full 41-question bank against each contract. Contracts longer than approximately "
+    "clever prompt. Answering was performed in November–December 2026 by independent model "
+    "answering calls executing a fixed written brief: read each pre-split chunk in full, "
+    "answer all 41 bank questions per chunk, OR-aggregate per contract, and attach a "
+    "word-for-word quote to every YES. An <i>independent model answering call</i> — hereafter "
+    "an <i>answering pass</i> — is one isolated invocation of the answering model, given the "
+    "written brief, the question-bank file, and an assigned set of pre-split chunk files, "
+    "returning one answer file per contract; answering passes shared no context with each "
+    "other and were scored centrally. The <i>central verification pass</i> is the "
+    "programmatic check, run centrally over all answer files, that every YES quote occurs "
+    "word-for-word in the contract text (after the normalisation below) and that chunk logs "
+    "match the chunk manifest; it verifies quote provenance, not answer correctness. The "
+    "question-bank files, chunk manifests, answer files, and deviation/redo log are retained "
+    "in the reproducibility package. The exact model identity, checkpoint, and decoding "
+    "settings for these calls were not recorded at run time and cannot be reconstructed "
+    "from the artifacts, so no claim is made that a specific checkpoint was used "
+    "throughout, and exact replication requires re-running the protocol rather than "
+    "re-invoking a pinned model; run-to-run variance (stability replication, §5.1) is "
+    "therefore reported as the relevant uncertainty. Per-call cost and latency were not "
+    "logged. Contracts longer than approximately "
     "20,000 characters are split into approximately 20,000-character chunks at paragraph "
-    "boundaries (1,631 chunks for the 510 contracts); each chunk is answered independently "
-    "and the per-contract answer is the OR-aggregation across chunks — YES if any chunk "
-    "says YES, with the evidence taken from the chunk that said YES. The choice of 20,000 "
+    "boundaries (1,631 chunks for the 510 contracts); each chunk is answered in an "
+    "independent answering pass and the per-contract answer is the OR-aggregation across "
+    "chunks — YES if any chunk says YES, with the quote taken from the chunk that said YES. The choice of 20,000 "
     "characters is a measured optimum, not a guess: a chunk-size sweep over the 15 longest "
     "contracts (§4.4) finds 20k the peak of an inverted-U, with both 10k and 35k landing "
     "at the same lower accuracy. Every YES answer must be accompanied by a quote of the "
@@ -377,7 +454,7 @@ story.append(P(
 story.append(P(
     "Coverage is not an arbitrary choice. Cosine similarity and Jaccard both mislead on "
     "sparse binary vectors, and the failure is demonstrable on a toy example verified in "
-    "our pilot work: a query firing two categories and a contract satisfying both scores "
+    "pilot work: a query firing two categories and a contract satisfying both scores "
     "coverage 1.0 — the contract satisfies everything asked — while cosine gives 0.58 and "
     "Jaccard 0.33, because both measures penalise the contract for the dimensions the query "
     "never asked about. With 68% of (contract, category) pairs unanswered, most of a "
@@ -385,17 +462,30 @@ story.append(P(
     "dimensions will rank near-empty contracts above dense ones that match both fired "
     "categories. Coverage asks the only question retrieval needs: did the document satisfy "
     "everything the query asked for? Relevance is strict: a contract counts as relevant "
-    "only if <i>both</i> fired categories are present in the lawyers' labels."))
+    "only if <i>both</i> fired categories are present in the lawyers' labels. The retrieval "
+    "test is a pilot: 10 hand-specified queries. Query-side intent categories were assigned "
+    "by hand from the query bank, not produced by answering it, and no symmetric-bank "
+    "ablation was run — so the benefit of the asymmetric construction itself is not yet "
+    "measured. What is measured is passage-side answering quality and coverage ranking given "
+    "known intent. A pre-registered test with 80 queries and a symmetric-bank control is "
+    "planned and frozen as the design for that measurement; no results from it are claimed "
+    "here."))
 story.append(H2("2.5 &nbsp; Evaluation protocol"))
 story.append(P(
-    "Answering quality is reported as micro-F1 (the pooled F1 over all question–answer "
-    "pairs, which is the headline), macro-F1 (the mean of per-category F1 over categories "
-    "with at least one positive), accuracy, precision, and recall, with the all-NO baseline "
-    "reported alongside (0.680 at 510 contracts — doing nothing already scores 0.680 "
-    "accuracy, because 68% of pairs have no answer). Cohen's κ is reported as an agreement "
-    "check with a prevalence caveat: on near-constant categories κ collapses — Parties "
-    "scores F1 0.991 with κ 0.179, Document Name F1 0.999 with κ 0.000 — so κ is never "
-    "headlined and F1 remains the headline metric (§4.2, Figure 7). Retrieval is reported "
+    "The headline metric is binary-32 micro-F1: the pooled F1 over the 32 yes/no categories "
+    "that form the embedding. The 9 value categories are near-constant or value-bearing "
+    "(Document Name and Parties alone contribute 535 true positives, 0 false positives, and "
+    "5 false negatives on the held-out test), so pooling all 41 categories into the headline "
+    "would inflate it (all-41 test micro-F1 0.888 against binary-32 0.832); all-41 and "
+    "value-9 micro-F1 are therefore reported alongside as secondary figures, never as the "
+    "headline. Macro-F1 (mean per-category F1), accuracy, precision, and recall are reported "
+    "on the same subsets, with the all-NO baseline for the headline subset alongside "
+    "(binary-32 all-NO accuracy 0.783 on the held-out test and 0.779 at 510 contracts — "
+    "doing nothing already scores that high, because most binary pairs have no answer). "
+    "Cohen's κ [4], interpreted with the usual prevalence caveats [5], is reported as an "
+    "agreement check: on near-constant categories κ collapses — Parties scores F1 0.991 "
+    "with κ 0.179, Document Name F1 0.999 with κ 0.000 — so κ is never headlined and "
+    "binary-32 micro-F1 remains the headline metric (§4.2, Figure 2). Retrieval is reported "
     "as P@3, MRR, and nDCG@10 against two controls: the oracle, obtained by ranking the "
     "lawyers' own labels with the same rule (P@3 and MRR 1.000 by construction), and "
     "random expectation. We also report ONR, oracle-normalised retrieval, defined as "
@@ -404,8 +494,8 @@ story.append(P(
     "standard metric, so its definition is printed wherever the number appears. Every "
     "number in this paper traces to a named score file, listed in Appendix E; runs are "
     "reported separately and never pooled."))
-story += fig("fig7_f1_kappa.png",
-    "Figure 7 — Per-category F1 against Cohen's κ at 510 contracts. The two measures track "
+story += fig("fig2_f1_kappa.png",
+    "Figure 2 — Per-category F1 against Cohen's κ at 510 contracts. The two measures track "
     "each other except on near-constant categories: Document Name (F1 0.999, κ 0.000) and "
     "Parties (F1 0.991, κ 0.179) sit far below the diagonal, while Price Restrictions "
     "(F1 0.345, κ 0.310) is low on both. κ is therefore reported as an agreement check "
@@ -422,12 +512,38 @@ story.append(P(
     "recovers 88.5% yes/no agreement. Our construction differs in exactly one place, and "
     "it is the place that matters for retrieval: Benara et al. apply one bank to every "
     "text, while we apply paired banks, one per side of the retrieval problem. The "
-    "nearest existing work to the retrieval half of our idea is QAEncoder [6], which "
+    "nearest existing work to the retrieval half of our idea is QAEncoder [9], which "
     "represents a document by the expected embedding of potential queries about it; it "
     "belongs to the retrieval/QA-system lineage rather than the Benara line, and it does "
     "not make the document's representation itself human-readable. Concept-bottleneck "
     "models share our instinct that a representation should be readable, but they learn "
     "their concepts from data; our concepts are written, not learned."))
+story.append(P(
+    "<b>Generated banks, symmetric banks, and cost.</b> The question-answering embedding "
+    "programme has developed along a generate-and-distil axis. Sun et al. [6] (CQG-MBQA) "
+    "generate discriminative yes/no questions contrastively over a corpus and train a "
+    "multi-task model to answer them, replacing per-dimension LLM calls with a cheap "
+    "student; Oda et al. [7] organise such generated questions hierarchically to trade "
+    "granularity against the cognitive load of interpretation; and Patel et al. [8] (LISA) "
+    "show the same pattern outside semantics, prompting an LLM for interpretable style "
+    "attributes and distilling them into a fixed attribute embedding. In all three, one "
+    "bank serves every text: a query and a document are embedded by answering the <i>same</i> "
+    "questions. That symmetry is natural when both sides are the same kind of object, and "
+    "it is exactly what contract retrieval is not — a contract <i>states</i> clauses, a "
+    "query <i>seeks</i> them, and a question phrased for one side is malformed for the "
+    "other. The construction here therefore pairs two banks over shared dimensions — "
+    "passage-side questions asked of contracts, query-side questions asked of queries — and "
+    "ranks by coverage of the sought dimensions rather than by symmetric similarity; whether "
+    "that asymmetry itself helps is, as §2.4 states, not yet measured. The second difference "
+    "is provenance of the dimensions: generated banks optimise discriminativeness and must "
+    "then argue their questions are meaningful, whereas these 41 dimensions are the CUAD "
+    "expert categories, revised error-first against lawyer labels, so each dimension's "
+    "meaning is fixed by the annotation guideline before any model answers it. The cost "
+    "asymmetry runs the other way and is stated plainly: CQG-MBQA and LISA pay the LLM once, "
+    "at training time, and embed thereafter with a student; this work currently pays a "
+    "full-bank answering pass per contract, and distillation of the answering step — "
+    "straightforward in principle, since the bank is small and fixed — is future work, not "
+    "a result."))
 story.append(P(
     "<b>Contract understanding and CUAD.</b> CUAD [2] is 510 real commercial contracts "
     "from SEC EDGAR with 13,101 expert clause annotations across 41 categories. The "
@@ -437,72 +553,107 @@ story.append(P(
     "our F1 to their AUPR anywhere in this paper; the two numbers measure different tasks. "
     "Presence detection is the easier task, and it is the task a contract-review user "
     "actually needs first: <i>is this clause in the contract at all?</i> No prior "
-    "question-answering-embedding work exists on contracts."))
+    "question-answering-embedding work exists on contracts. On the legal side more broadly, "
+    "LEDGAR [10] is the scale reference: provision-level multi-label classification over "
+    "tens of thousands of SEC contracts with semi-automatically extracted labels, where the "
+    "challenge is label noise at extreme label counts. CUAD [2] inverts the trade-off — few "
+    "categories, expert labels, span annotations — and ContractEval [11] benchmarks current "
+    "LLMs directly on its test split, finding clause-level risk identification hard even for "
+    "frontier proprietary models. The measurement here sits between these points and should "
+    "not be read as competing with either number: clause <i>presence</i> is detected at "
+    "contract level over the full corpus with a verbatim-quote requirement, an easier output "
+    "contract than span extraction and a different denominator than the official test split. "
+    "What the neighbours jointly establish is the setting the claim needs — clause "
+    "categories are expert-meaningful, LLM answering over them is imperfect in measurable "
+    "ways, and an interpretable representation that exposes <i>which</i> categories fired, "
+    "with the quoted text attached, answers a question the classification benchmarks do "
+    "not ask."))
 story.append(P(
     "<b>Dense retrieval and its baselines.</b> The standard retrieval baselines are dense "
-    "embeddings — E5 [4], a weakly-supervised contrastive model — and the lexical BM25 "
-    "[5]. Benara et al. report their QA embeddings losing to BM25 on MS MARCO retrieval "
-    "(MRR 0.45 vs 0.77) and publish anyway, on the strength of the interpretability. We "
-    "run the same comparison on lawyer queries in §6.3, and unlike Benara et al. we do "
-    "not lose it."))
+    "embeddings — E5 [12], a weakly-supervised contrastive model — and the lexical BM25 "
+    "[13]. Benara et al. report their QA embeddings losing to BM25 on MS MARCO retrieval "
+    "(MRR 0.45 vs 0.77) and publish anyway, on the strength of the interpretability. The "
+    "same comparison is run at pilot scale on 10 lawyer queries in §6.3; on those queries "
+    "coverage ranking scores above both baselines, a pilot result rather than a general "
+    "retrieval claim."))
 
 # ---------- 4 Main results ----------
 story.append(H1("4 &nbsp; Main results: answering quality"))
 story.append(H2("4.1 &nbsp; Headline and trajectory"))
 story.append(P(
-    "The pre-specified measurement is the full 510-contract run on the settled method — "
-    "broad-A Post-Termination wording with 20k-character chunks, every contract answered "
-    "fresh. It scores micro-F1 <b>0.883</b> (accuracy 0.924, precision 0.873, recall "
-    "0.893, macro-F1 0.806) over 20,910 question–answer pairs, with every positive answer "
-    "backed by a verbatim quote (6,859 of 6,859). The headline holds against the "
-    "100-contract development runs: F1 0.883 at 510 against 0.885–0.886 at 100, inside "
-    "noise, while macro-F1 actually rises (0.806 against 0.783). Recall rises and "
-    "precision falls relative to the 100-contract runs — the story of this run is not the "
-    "headline but where the errors moved, which §4.2 and §4.3 take up."))
+    "The headline result is the v5.1 held-out test (§4.3): binary-32 micro-F1 <b>0.832</b> "
+    "(precision 0.822, recall 0.841, accuracy 0.926, macro-F1 0.773; TP 1,578, FP 341, "
+    "FN 298 over 8,640 pairs), with all-41 micro-F1 0.888 and value-9 micro-F1 0.954 "
+    "reported alongside as secondary figures. v5.1 is a composite: 38 categories come from "
+    "the full-corpus broad-A answering pass (including Volume Restriction, swapped back to "
+    "its broad-A answers with zero new calls) and 3 categories (Post-Termination Services, "
+    "Price Restrictions, Minimum Commitment) from the fresh v5 pass. The full 510-contract "
+    "run on the settled method — broad-A Post-Termination wording with 20k-character chunks, "
+    "every contract answered fresh — is retained as a full-corpus diagnostic rather than "
+    "the headline, since its wording was tuned on contracts inside it. It scores binary-32 "
+    "micro-F1 <b>0.824</b> (accuracy 0.920, precision 0.803, recall 0.847, macro-F1 0.773) "
+    "over 16,320 binary pairs, with all-41 micro-F1 0.883 and value-9 micro-F1 0.954 over "
+    "20,910 pairs in total; every YES answer is accompanied by a verbatim quote (6,859 of "
+    "6,859 quotes confirmed present in the source text, of which 3,808 are binary-category "
+    "YES answers). Against the 100-contract development runs the binary-32 diagnostic holds "
+    "up: 0.824 at 510 against 0.827–0.830 for v4 and broad-A at 100, inside noise. Recall "
+    "rises and precision falls relative to the 100-contract runs — the story of this run is "
+    "not the headline but where the errors moved, which §4.2 and §4.3 take up."))
 story.append(P(
-    "Figure 2 shows the trajectory across all seven runs. The point is the flatness: five "
-    "runs at 100 contracts, one at 510, and one held-out test at 270 all land within "
-    "0.858–0.888 micro-F1, and the three independent re-runs of the same method (v3, "
-    "stability, v4) read 0.881, 0.877, and 0.885. The method's headline is stable; its "
-    "per-category behaviour is not, and the stability replication in §5.1 quantifies "
-    "exactly how much a single run may be trusted. Table 1 gives the full trajectory."))
+    "Figure 3 shows the binary-32 trajectory across all seven runs, recomputed from each "
+    "run's per-category counts. The point is the flatness after the alpha pilot: four runs "
+    "at 100 contracts, one at 510, and one held-out test at 270 all land within 0.811–0.832 "
+    "binary-32 micro-F1 (alpha, the earliest wording, reads 0.798), and the three "
+    "independent re-runs of the same method (v3, stability, v4) read 0.827, 0.811, and "
+    "0.827. The method's headline is stable; its per-category behaviour is not, and the "
+    "stability replication in §5.1 quantifies exactly how much a single run may be trusted. "
+    "Table 1 gives the full trajectory with all-41 and value-9 figures alongside."))
 
 # Table 1: trajectory (computed from score files)
 def _h(d):
     return d
 runs = [
-    ("alpha", 100, alpha["headline"]),
-    ("v3", 100, v3["headline"]["v3"]),
-    ("stability", 100, stab["headline"]["stab"]),
-    ("v4", 100, v4["headline"]),
-    ("broad-A", 100, broadA["headline"]),
-    ("510 (pre-specified)", 510, s510["headline"]),
-    ("v5 test", 270, v5t["test"]["headline"]),
-    ("v5.1 test", 270, v51["test"]["headline"]),
-    ("v5.1 (410)", 410, v51["410"]["headline"]),
+    ("alpha", 100, alpha["per_category"], None, alpha["headline"]),
+    ("v3", 100, v3["per_category"], "v3", v3["headline"]["v3"]),
+    ("stability", 100, stab["per_category"], "stab", stab["headline"]["stab"]),
+    ("v4", 100, v4["per_category"], None, v4["headline"]),
+    ("broad-A", 100, broadA["per_category"], None, broadA["headline"]),
+    ("510 (diagnostic)", 510, s510["per_category"], None, s510["headline"]),
+    ("v5 test", 270, v5t["test"]["per_category"], None, v5t["test"]["headline"]),
+    ("v5.1 test (headline)", 270, v51["test"]["per_category"], None, v51["test"]["headline"]),
+    ("v5.1 (410)", 410, v51["410"]["per_category"], None, v51["410"]["headline"]),
 ]
-rows = [["Run", "n", "Accuracy", "Precision", "Recall", "Micro-F1", "Macro-F1", "Verbatim"]]
-for name, n, h in runs:
-    rows.append([name, str(n), f"{h['accuracy']:.3f}", f"{h['precision']:.3f}",
-                 f"{h['recall']:.3f}", f"{h['f1']:.3f}", f"{h['macro_f1']:.3f}",
-                 h["verbatim"]])
-story.append(table(rows, [1.15*inch, 0.4*inch, 0.8*inch, 0.8*inch, 0.65*inch, 0.7*inch, 0.75*inch, 1.2*inch]))
+rows = [["Run", "n", "Binary-32 micro-F1", "Binary-32 P / R", "Binary-32 macro-F1",
+         "All-41 micro-F1", "Value-9 micro-F1", "Verbatim (all-41 YES)"]]
+for name, n, pc, sub, h in runs:
+    b = pooled(pc, "binary", sub); v = pooled(pc, "value", sub)
+    rows.append([name, str(n), f"{b['f1']:.3f}",
+                 f"{b['precision']:.3f} / {b['recall']:.3f}", f"{b['macro_f1']:.3f}",
+                 f"{h['f1']:.3f}", f"{v['f1']:.3f}", h["verbatim"]])
+story.append(table(rows, [1.25*inch, 0.35*inch, 0.85*inch, 0.9*inch, 0.85*inch, 0.8*inch, 0.8*inch, 0.95*inch]))
 story.append(P(
-    "Table 1 — Main results across runs. Each row is a separate run with its own numbers, "
-    "never pooled. The 510 row is the pre-specified measurement (broad-A wording, full fresh "
-    "answer); v5 and v5.1 are post-hoc revisions evaluated on the held-out test set (§4.3). "
-    "Verbatim is the count of YES answers whose quote was verified word-for-word against the "
-    "contract text.", "caption"))
-story += fig("fig2_trajectory.png",
-    "Figure 2 — Headline trajectory across runs. Micro-F1, accuracy, and macro-F1 for each "
-    "run, with the number of contracts annotated. The headline is flat (0.858–0.888) while "
+    "Table 1 — Main results across runs. Binary-32 micro-F1 is the headline; all-41 and "
+    "value-9 micro-F1 are secondary. Binary-32 and value-9 figures are recomputed from each "
+    "run's per-category TP/FP/FN counts. Each row is a separate run with its own numbers, "
+    "never pooled. The 510 row is the full-corpus diagnostic (broad-A wording, full fresh "
+    "answer); v5 and v5.1 are post-hoc revisions evaluated on the held-out test set (§4.3), "
+    "and v5.1 is a composite of the broad-A and v5 answering passes. Verbatim is the count "
+    "of all-41 YES answers whose quote was confirmed present word-for-word in the contract "
+    "text.", "caption"))
+story += fig("fig3_trajectory.png",
+    "Figure 3 — Binary-32 headline trajectory across runs, recomputed from per-category "
+    "counts. Binary-32 micro-F1, accuracy, and macro-F1 for each run, with the number of "
+    "contracts annotated. After the alpha pilot the headline is flat (0.811–0.832) while "
     "the composition of errors moves substantially between runs; the per-category movement "
     "is the subject of §4.2–§4.3.")
 
 story.append(H2("4.2 &nbsp; Per-category results on the full corpus"))
 story.append(P(
-    "Figure 3 and Table 2 break the 510 result down by category. Fourteen of 41 categories "
-    "score F1 at or above 0.90, and three fall below 0.60. The top of the table is the "
+    "Figure 4 and Table 2 break the 510 diagnostic down by category. Fourteen of 41 categories "
+    "score F1 at or above 0.90, and three fall below 0.60; among the 32 binary categories "
+    "that form the embedding, 6 of 32 reach 0.90, so the 14-of-41 figure should not be read "
+    "as embedding quality — it is carried largely by the value categories. The top of the "
+    "table is the "
     "value and date categories — Document Name 0.999, Parties 0.991, Governing Law 0.990 — "
     "and the near-constant categories that κ cannot measure (§2.5). The bottom of the table "
     "is where the wording and the labels disagree about what counts: Price Restrictions "
@@ -521,8 +672,8 @@ story.append(P(
     "commitments. Both are wording-versus-labels disagreements, not failures of reading: "
     "the model finds the clauses; the lawyers and the wording disagree about whether they "
     "count."))
-story += fig("fig3_percat510.png",
-    "Figure 3 — Per-category F1 on all 510 contracts, sorted. Green: F1 ≥ 0.90 (14 "
+story += fig("fig4_percat510.png",
+    "Figure 4 — Per-category F1 on all 510 contracts, sorted. Green: F1 ≥ 0.90 (14 "
     "categories). Amber: 0.60–0.90. Red: below 0.60 (3 categories). The value and date "
     "categories sit at the top; the wording-versus-labels disagreements sit at the bottom.")
 
@@ -541,7 +692,7 @@ story.append(P(
     "Table 2 — Per-category results on the full 510-contract corpus (broad-A wording), with "
     "Cohen's κ and the v5.1 held-out-test F1 for comparison. κ is 0.000 on Document Name "
     "and 0.179 on Parties despite F1 of 0.999 and 0.991: the κ paradox on near-constant "
-    "categories (§2.5, Figure 7). The v5.1 test column is measured on 270 held-out contracts "
+    "categories (§2.5, Figure 2). The v5.1 test column is measured on 270 held-out contracts "
     "and is not directly comparable row-by-row to the 510 column, which covers all 510.", "caption"))
 
 story.append(H2("4.3 &nbsp; The v5 fix and the v5.1 revert"))
@@ -576,8 +727,9 @@ story.append(P(
     "the worst category (0.286 → 0.276 on 8 ground-truth positives in test). And the Volume "
     "rewrite backfired: F1 0.574 → 0.500, recall 0.711 → 0.474, reproduced on held-out test — "
     "the scope condition and NO list made the model over-cautious, and 10 of its 20 test "
-    "false negatives were true positives under broad-A. The headline barely moved (test F1 "
-    "0.882 → 0.888, inside noise); the composition changed, which is the point."))
+    "false negatives were true positives under broad-A. The binary-32 headline moved "
+    "modestly (held-out test 0.822 for the broad-A baseline re-scored on the same split → "
+    "0.832 for v5.1); the composition changed more, which is the point."))
 # Table 3: four rewritten categories on held-out test
 rows = [["Category", "v5 P / R / F1", "Broad-A baseline P / R / F1", "v5.1 P / R / F1"]]
 for c in ("Post-Termination Services", "Price Restrictions", "Minimum Commitment", "Volume Restriction"):
@@ -597,13 +749,16 @@ story.append(P(
 story.append(P(
     "The Volume revert is reported separately as v5.1, and it is a revert, not a new "
     "measurement: the Volume dimension was restored to its already-measured broad-A answers "
-    "from the 510 run, with zero new calls, and the combined result re-scored. That is the "
-    "same kind of mix v5 already is — 37 categories carried from the 510 answers, 4 "
-    "re-answered fresh — so the swap introduces no new shortcut. The combined v5.1 test "
-    "result is micro-F1 0.888 (accuracy 0.929, precision 0.887, recall 0.890, macro-F1 "
-    "0.806, verbatim 3,535 of 3,535), with Volume recovered to F1 0.574 and retrieval "
-    "improved further, to P@3 0.767 and MRR 0.850 (§6.1). v5.1 — the Post-Termination fix "
-    "plus the broad-A Volume wording — is the method this paper reports as its headline."))
+    "from the 510 run, with zero new calls, and the combined result re-scored. v5.1 is "
+    "therefore a composite of two answering passes — 38 categories from the 510 broad-A pass "
+    "(including Volume, swapped back) and 3 categories (Post-Termination Services, Price "
+    "Restrictions, Minimum Commitment) freshly answered in the v5 pass — and it is stated "
+    "as such wherever it is headlined. The combined v5.1 held-out test result, the paper's "
+    "headline, is binary-32 micro-F1 0.832 (precision 0.822, recall 0.841, accuracy 0.926, "
+    "macro-F1 0.773; all-41 micro-F1 0.888, value-9 micro-F1 0.954), with Volume recovered "
+    "to F1 0.574, verbatim quotes confirmed present for 3,535 of 3,535 all-41 YES answers "
+    "(1,919 of them binary-category YES answers), and pilot retrieval at P@3 0.767 and MRR "
+    "0.850 (§6.1)."))
 story += fig("fig5a_pt_frontier.png",
     "Figure 5a — Post-Termination precision–recall frontier across wordings. Each point is a "
     "separate run; the number of contracts is annotated because the points are not measured "
@@ -632,7 +787,7 @@ story.append(P(
 story.append(H2("4.4 &nbsp; Chunk-size ablation and contract length"))
 story.append(P(
     "The 20,000-character chunk size was chosen by measurement. On the 15 longest contracts "
-    "(615 pairs), three chunk sizes were compared with the wording held fixed: 10k chunks "
+    "(615 pairs), three chunk sizes were compared with the wording unchanged: 10k chunks "
     "score accuracy 0.889 and F1 0.870; 20k chunks score 0.902 and 0.886; 35k chunks score "
     "0.889 and 0.869. The curve is an inverted-U with 20k at the peak, but all gaps sit inside "
     "the ±0.02 noise band for 15 contracts, so the honest reading is that there is no evidence "
@@ -641,9 +796,9 @@ story.append(P(
     "chunks), and the fewer-false-alarms hypothesis for larger chunks did not materialise "
     "(false positives 28 → 30). Twenty thousand characters stays."))
 story += fig("fig6a_chunksweep.png",
-    "Figure 6a — Chunk-size sweep on the 15 longest contracts (615 pairs, wording held "
-    "fixed). 20k is the measured peak; the gaps are inside the noise band, so the claim is "
-    "that neither alternative beats 20k, not that 20k is provably optimal.")
+    "Figure 6a — Chunk-size sweep on the 15 longest contracts (615 pairs, wording "
+    "unchanged). 20k is the measured peak; the gaps are inside the noise band, so the claim is "
+    "that neither alternative beats 20k, not that 20k is demonstrably optimal.")
 story.append(P(
     "Accuracy falls with contract length at 510 while F1 stays nearly flat: accuracy 0.954 "
     "below 20k characters (n = 162), 0.919 at 20–50k (n = 175), 0.914 at 50–100k (n = 92), "
@@ -661,30 +816,34 @@ story.append(P(
     "appears in the contract, and the quotes are verified programmatically after whitespace "
     "and curly-quote normalisation. The verification rate is 100% at 510 contracts (6,859 of "
     "6,859), 100% on the v5.1 held-out test (3,535 of 3,535), and 100% on the paraphrase "
-    "re-answer (688 of 688). The pass is not vacuous: the central check at 510 caught 9 "
+    "re-answer (688 of 688). The check is not vacuous: the central verification pass (§2.3) "
+    "at 510 caught 9 "
     "non-verbatim quotes across 6 contracts — spaced-out OCR text, a “27t h” line-break "
     "artifact, zero-width spaces, a soft hyphen — and all were re-quoted exactly as printed, "
-    "artifacts included. The quote is the audit trail: a false positive can be dismissed in "
-    "one glance at the span it cites, which is what makes the recall-heavy Post-Termination "
-    "operating point defensible (§7). We state the verbatim rate as a property of the "
-    "output — every YES is backed by a word-for-word quote — and we do not extend it into "
-    "a broader claim about what the answers depend on."))
+    "artifacts included. The quote is a provenance record: a false positive can be dismissed "
+    "in one glance at the span it cites, which is what makes the recall-heavy "
+    "Post-Termination operating point defensible (§7). The verbatim rate is stated as a "
+    "property of the output — every YES is accompanied by a word-for-word quote confirmed "
+    "present in the source text — and is not extended into any claim that the quote makes "
+    "the answer correct or that the answer depended on the quoted text."))
 
 # ---------- 5 Evaluating the limitations ----------
 story.append(H1("5 &nbsp; Evaluating the limitations"))
 story.append(H2("5.1 &nbsp; Run-to-run variance"))
 story.append(P(
     "A single run's headline is stable; its per-category numbers are not. Three "
-    "independent runs of the same method at 100 contracts read micro-F1 0.881 (v3), 0.877 "
-    "(stability replication), and 0.885 (v4): the headline moves by ±0.005. Per-category "
+    "independent runs of the same method at 100 contracts read binary-32 micro-F1 0.827 "
+    "(v3), 0.811 (stability replication), and 0.827 (v4; all-41 micro-F1 0.881, 0.877, and "
+    "0.885 respectively): the headline moves within a 0.016 band. Per-category "
     "F1 moves by roughly ±0.1: in the stability replication, six unamended categories moved "
     "by 0.1 or more, including Affiliate License-Licensor (0.667 → 0.308) and Cap On "
     "Liability recall (0.86 → 0.72 on 50 ground-truth positives). The stability replication "
     "used the v3 wording unchanged with chunking genuinely enforced — 320 deterministically "
     "pre-split chunk files, manifest-verified — so the wobble is run-to-run variance, not a "
     "wording change. The paper states which claims this licenses and which it does not: the "
-    "headline, the retrieval means, and the Post-Termination fix (which reproduces on "
-    "held-out test) may be claimed; any claim leaning on a single noisy category, without a "
+    "binary-32 headline and the Post-Termination fix (which reproduces on held-out test) "
+    "may be claimed, and the retrieval means may be claimed as pilot results on 10 queries "
+    "only; any claim leaning on a single noisy category, without a "
     "second run or a majority-vote gate, may not. Price Restrictions, with 8 ground-truth "
     "positives in the v5.1 test set, is the sharpest case: its test F1 of 0.276 is one "
     "measurement on a small count, and the paper does not over-claim it."))
@@ -692,19 +851,21 @@ story.append(H2("5.2 &nbsp; Paraphrase stability"))
 story.append(P(
     "The paper's definitional claim is that the embedding <i>is</i> the question bank. If "
     "rewording the questions changed the answers, the representation would be prompt-fragile, "
-    "not question-defined, and the central claim would fail. We test this directly: all 41 "
+    "not question-defined, and the central claim would fail. This is tested directly: all 41 "
     "question details were reworded by hand — same meaning, same YES/NO boundary, same NO "
     "rules, different words — and a stratified sample of 50 contracts from the 410 was "
     "re-answered with the paraphrased bank under the same protocol. Overall agreement is "
     "0.964 (1,977 of 2,050 pairs), Cohen's κ 0.920, mean per-category κ 0.871, and the "
-    "paraphrase run scores micro-F1 0.892 against ground truth on the same 50 contracts, "
-    "against v5.1's 0.888 on the 410 — rewording costs no accuracy. Agreement is at or above "
+    "paraphrase run scores binary-32 micro-F1 0.850 against ground truth on the same 50 "
+    "contracts (all-41 micro-F1 0.892), against v5.1's binary-32 0.834 on the 410 (all-41 "
+    "0.889) — rewording costs no accuracy. Agreement is at or above "
     "0.90 in 39 of 41 categories. The bank is wording-robust, which is what the definitional "
     "claim requires. The paraphrase mapping is filed with the experiment artifacts; the "
     "per-category agreement table is in Appendix G."))
 story.append(H2("5.3 &nbsp; What the method cannot see"))
 story.append(P(
-    "Three limits are measured, not asserted. First, redactions: workers answered YES where "
+    "Three limits are measured, not asserted. First, redactions: answering passes answered "
+    "YES where "
     "a clause mechanism is stated even when its value is redacted, and NO where a date is "
     "blank — but the rule was applied inconsistently at the margins (one Governing Law answer "
     "changed to NO on redo because the jurisdiction itself was redacted), so a handful of "
@@ -713,16 +874,21 @@ story.append(P(
     "fragment, a Schedule 13G filing, and a SAMPLE template, and the same mixture persists "
     "through the corpus; excluding the 11 non-contract documents leaves the v3 headline "
     "unchanged (F1 0.857 → 0.881 on the remainder), so the paper keeps them and notes them. "
-    "Third, a single answering model, whose checkpoint was not version-pinned: exact "
-    "replication requires re-running the protocol, and the per-category variance in §5.1 is "
-    "partly a property of that model. The corpus is English commercial contracts only; "
+    "Third, model provenance: the answering model's identity, checkpoint, and decoding "
+    "settings were not recorded at run time (§2.3), and per-call cost and latency were not "
+    "logged, so exact replication requires re-running the protocol rather than re-invoking "
+    "a pinned model, no claim depends on a specific checkpoint, and the per-category "
+    "variance in §5.1 is partly a property of the model as run on those dates. The corpus is English commercial contracts only; "
     "nothing here is shown to transfer to other contract types or languages."))
 
 # ---------- 6 Secondary results: retrieval ----------
-story.append(H1("6 &nbsp; Secondary results: retrieval"))
+story.append(H1("6 &nbsp; Secondary results: a retrieval pilot"))
 story.append(H2("6.1 &nbsp; Coverage-based retrieval"))
 story.append(P(
     "Ten lawyer-worded queries (§2.4, Appendix D) were run against the contract embeddings. "
+    "This is a pilot: with 10 queries, one query flipping moves mean P@3 by 0.033, query "
+    "intent was assigned by hand, and the asymmetric construction itself is not measured "
+    "here (§2.4). "
     "At 510 contracts the predicted ranking scores P@3 0.567, MRR 0.745, and nDCG@10 0.637, "
     "against an oracle of 1.000 on P@3 and MRR and a random expectation of 0.140 and 0.314 — "
     "ONR 0.496 on P@3 and 0.628 on MRR, roughly half to two-thirds of the way from random to "
@@ -737,15 +903,17 @@ story.append(P(
     "The v5 fix reverses the degradation on held-out test. With the Post-Termination "
     "precision fix in place, test retrieval recovers to P@3 0.733 and MRR 0.817 (v5), and "
     "with the Volume revert as well to P@3 0.767 and MRR 0.850 with nDCG@10 0.728 (v5.1) — "
-    "ONR 0.782 on MRR and 0.728 on P@3. The oracle decomposition is the section's thesis: "
-    "ranking the lawyers' own labels with the same rule scores 1.000 on both metrics, so "
-    "every retrieval miss is provably an answering error, not a ranking error, and the "
-    "retrieval problem is reduced to the answering problem. Precision-weighted retrieval — "
+    "ONR 0.782 on MRR and 0.728 on P@3. Within this pilot, the oracle decomposition "
+    "attributes the shortfall: ranking the lawyers' own labels with the same rule scores "
+    "1.000 on both metrics, so — given hand-assigned query intent and these 10 queries — "
+    "the observed retrieval misses trace to answering errors rather than to the coverage "
+    "ranking rule. That is a statement about this pilot's decomposition, not a general "
+    "claim that ranking is a settled problem. Precision-weighted retrieval — "
     "weighting each category by its dev-measured precision — was tried and is a wash "
     "(test P@3 and MRR unchanged, nDCG@10 0.730 vs 0.721; slightly negative on the 410), "
     "which is expected: a weight cannot distinguish a true match from a false one on the "
     "same category, so it can only reorder partial matches, not un-crowd the top 3. The "
-    "answering fix did the real work. Table 4 gives the retrieval means; Figure 4 shows "
+    "answering fix did the real work. Table 4 gives the pilot retrieval means; Figure 7 shows "
     "them."))
 # Table 4: retrieval means
 rows = [["Corpus / method", "P@3", "MRR", "nDCG@10", "ONR (MRR)", "ONR (P@3)"]]
@@ -763,13 +931,13 @@ for name, p, m, n, om, op in [
                  f"{op:.3f}" if isinstance(op, float) else op])
 story.append(table(rows, [1.7*inch, 0.75*inch, 0.75*inch, 0.9*inch, 0.9*inch, 0.9*inch]))
 story.append(P(
-    "Table 4 — Retrieval means on the 10 lawyer queries (strict relevance: both fired "
+    "Table 4 — Pilot retrieval means on the 10 lawyer queries (strict relevance: both fired "
     "categories present in the lawyers' labels). ONR = (metric − random) / (oracle − random). "
     "The oracle row is the lawyers' own labels ranked by the same rule; the random row shows "
     "the v5.1 test expectation (P@3 0.141, MRR 0.313; the 510 expectation is P@3 0.140, "
     "MRR 0.314).", "caption"))
-story += fig("fig4_retrieval.png",
-    "Figure 4 — (a) Retrieval means: the 510 run (broad-A wording), the v5.1 held-out test, "
+story += fig("fig7_retrieval.png",
+    "Figure 7 — (a) Retrieval means: the 510 run (broad-A wording), the v5.1 held-out test, "
     "the oracle, and random expectation. (b) Per-query nDCG@10 on the v5.1 test set: Q9 is "
     "perfect (1.000) and Q6 is the worst (0.300).")
 story.append(H2("6.2 &nbsp; Per-query breakdown"))
@@ -789,7 +957,7 @@ story.append(P(
     "not a wording effect."))
 story.append(H2("6.3 &nbsp; Baselines: E5 and BM25"))
 story.append(P(
-    "A retrieval claim needs an anchor against the standard baselines, so we ran one: the "
+    "A retrieval claim needs an anchor against the standard baselines, so one was run: the "
     "same 10 queries, the same 410 contracts, the same strict relevance. E5 "
     "(intfloat/e5-base-v2, chunked mean-pooled in ≤512-token windows with passage: and "
     "query: prefixes, run locally on CPU) scores P@3 0.200 and MRR 0.410. BM25 (k<sub>1</sub> "
@@ -800,32 +968,34 @@ story.append(P(
     "unchanged and nDCG@10 falls (0.721 → 0.692). The comparison uses the v5 answers for "
     "the QA side (it was run before the v5.1 revert existed); v5.1's own retrieval "
     "(P@3 0.767, MRR 0.850) is reported in §6.1. Unlike Benara et al., whose QA embeddings "
-    "lose to BM25 on MS MARCO (MRR 0.45 vs 0.77), our interpretable retrieval beats both "
-    "baselines on lawyer queries — and the combination result shows the interpretability "
-    "costs nothing on this task: QA alone matches the combination on P@3 and beats it on "
-    "nDCG@10."))
+    "lose to BM25 on MS MARCO (MRR 0.45 vs 0.77), coverage ranking scores above both "
+    "baselines on these 10 pilot queries, and QA alone matches the combination on P@3 and "
+    "scores above it on nDCG@10. With 10 queries this is a pilot-scale indication, not "
+    "evidence that interpretability is free in general."))
 story += fig("fig8_baselines.png",
-    "Figure 8 — Retrieval baselines on the test set (10 queries, 410 contracts, strict "
-    "relevance). QA coverage is the v5 answers; E5 is intfloat/e5-base-v2 (chunked, "
+    "Figure 8 — Pilot retrieval baselines on the test set (10 queries, 410 contracts, "
+    "strict relevance). QA coverage is the v5 answers; E5 is intfloat/e5-base-v2 (chunked, "
     "mean-pooled); BM25 is k<sub>1</sub> = 1.5, b = 0.75; QA+BM25 is reciprocal rank fusion "
-    "(k = 60). QA beats both baselines; the combination helps MRR only.")
+    "(k = 60). On these 10 queries QA coverage scores above both baselines; the combination "
+    "helps MRR only.")
 
 # ---------- 7 Discussion ----------
 story.append(H1("7 &nbsp; Discussion"))
 story.append(P(
-    "Three things follow from the results. First, interpretability with an audit trail "
+    "Three things follow from the results. First, interpretability with a provenance record "
     "changes what a wrong answer costs. A false positive in this system is cheap: the "
     "answer arrives with the exact span it cites, and a reader dismisses it in one glance "
     "at that span. A false negative is silent — nothing is cited, nothing is shown — and "
-    "therefore expensive. That asymmetry justifies the recall-heavy Post-Termination "
+    "therefore expensive. That asymmetry supports the recall-heavy Post-Termination "
     "operating point the paper adopts (precision 0.721, recall 0.815 on held-out test, "
-    "rather than the precision-heavy v2 point at 1.000/0.667): with verbatim evidence, "
-    "over-firing is correctable and under-firing is not. The same reasoning explains why "
+    "rather than the precision-heavy v2 point at 1.000/0.667): with the quoted span "
+    "attached to every YES, over-firing is correctable and under-firing is not. The same reasoning explains why "
     "the Volume revert was the right call — the v5 wording's recall collapse (0.711 → "
     "0.474) created silent misses, which are the expensive kind."))
 story.append(P(
-    "Second, the asymmetric construction generalises to any setting where documents and "
-    "queries cannot share questions. Medicine (a discharge summary states what happened; a "
+    "Second, the asymmetric construction is designed for settings where documents and "
+    "queries cannot share questions, and should transfer to them — a design claim, since "
+    "the asymmetry's benefit is not yet measured (§2.4). Medicine (a discharge summary states what happened; a "
     "query asks what to watch for), compliance (a filing states what was disclosed; a query "
     "asks what is missing), and due diligence all have the same shape: one side states, the "
     "other side seeks, and a single question bank fits neither. The paired-bank move and the "
@@ -840,24 +1010,46 @@ story.append(P(
     "can report its failure modes precisely: each named weakness is attached to the run and "
     "the wording that produced it. Future work follows the same pattern: distil the 41 "
     "questions into a small answering model in the manner of Benara et al.'s RoBERTa student, "
-    "so the method runs without a large model in the loop; expand the retrieval test beyond "
-    "10 queries, which is the thinnest part of the evaluation; and log per-contract cost and "
-    "latency, which this work did not measure."))
+    "so the method runs without a large model in the loop; run the pre-registered retrieval "
+    "test (80 queries, symmetric-bank control) that would measure the asymmetric "
+    "construction itself, the thinnest part of the current evaluation; record model "
+    "identity, checkpoint, and decoding settings for every answering pass; and log "
+    "per-contract cost and latency, which this work did not measure."))
 story.append(H1("8 &nbsp; Limitations &amp; broader impacts"))
 story.append(P(
     "<b>Scope.</b> One dataset (CUAD), one language (English), one contract type "
     "(commercial), one answering model. The CRE label fuzziness, the Price Restrictions "
     "worst-category result, and the ±0.1 per-category run-to-run variance are stated as "
     "limitations in §4–§5 and repeated here so they are not missed: no claim in this paper "
-    "rests on a single noisy category, and the 510 headline is one measurement, not a "
-    "settled value. <b>Dual use.</b> A tool that reads contracts accurately can also be used "
+    "rests on a single noisy category; the binary-32 headline (0.832 held-out test, 0.824 "
+    "full-corpus diagnostic) is one measurement per corpus, not a settled value; retrieval "
+    "evidence is pilot-scale (10 hand-specified queries, hand-assigned intent, no "
+    "symmetric-bank control), so the asymmetric construction's benefit is not yet measured; "
+    "and the answering model's identity, checkpoint, and decoding settings were not recorded "
+    "(§2.3). <b>Dual use.</b> A tool that reads contracts accurately can also be used "
     "to draft around them — to find the gaps in a counterparty's protections rather than "
-    "one's own. The verbatim-evidence protocol mitigates this only slightly: it makes the "
+    "one's own. The verbatim-quote protocol mitigates this only slightly: it makes the "
     "tool's claims checkable, not its uses benign. <b>Sustainability.</b> Answering 510 "
     "contracts costs one full-bank answer per chunk; per-contract cost and latency were not "
     "logged in any run, so the paper presents no cost figures. A distilled answering model "
     "(§7) is the honest mitigation, "
     "not a smaller claim."))
+
+# ---------- Code/data availability + LLM-use disclosure ----------
+story.append(H1("Code and data availability"))
+story.append(P(
+    "Code, question-bank files, chunk manifests, answer files, and score files are in the "
+    "repository github.com/stva01/interpretable-qa-embeddings. The repository is currently "
+    "private; whether a public or anonymised version is released is a venue decision, to be "
+    "settled at submission. CUAD itself is available from its authors [2]."))
+story.append(H1("LLM-use disclosure"))
+story.append(P(
+    "Large language models are part of the method: every contract answer reported here was "
+    "produced by an independent model answering call (§2.3), and the answering model's "
+    "identity, checkpoint, and decoding settings were not recorded at run time. LLM "
+    "assistance was also used in preparing analysis code and manuscript text; every number "
+    "reported traces to a named score file (Appendix E) and is asserted against it in the "
+    "build, and the author is responsible for the final text and claims."))
 
 # ---------- References ----------
 story.append(H1("References"))
@@ -872,17 +1064,32 @@ refs = [
     "The Confessions of a Protein Language Model: Steering, Activations, and What Predicted "
     "Confidence Cannot Certify. <i>NeurIPS 2026 Workshop on AI for Drug Discovery</i>, 2026. "
     "bioRxiv 10.64898/2026.11.10.765136.",
-    "[4] &nbsp; Wang, L., Yang, N., Huang, X., Jiao, B., Yang, L., Jiang, D., Majumder, R., "
+    "[4] &nbsp; Cohen, J. A Coefficient of Agreement for Nominal Scales. <i>Educational and "
+    "Psychological Measurement</i> 20(1), 1960.",
+    "[5] &nbsp; Landis, J. R. and Koch, G. G. The Measurement of Observer Agreement for "
+    "Categorical Data. <i>Biometrics</i> 33(1), 1977.",
+    "[6] &nbsp; Sun, Y., Huang, Q., Tang, Y., Tung, A. K. H., and Yu, J. A General Framework "
+    "for Producing Interpretable Semantic Text Embeddings. <i>International Conference on "
+    "Learning Representations (ICLR)</i>, 2025.",
+    "[7] &nbsp; Oda, K., Chuang, P.-M., Shirai, K., and Kertkeidkachorn, N. Interpretable "
+    "Text Embeddings Based on Hierarchical Questions. 2026. arXiv:2611.06402.",
+    "[8] &nbsp; Patel, A., Rao, D., Kothary, A., McKeown, K., and Callison-Burch, C. Learning "
+    "Interpretable Style Embeddings via Prompting LLMs. <i>Findings of the Association for "
+    "Computational Linguistics: EMNLP 2023</i>, 2023. arXiv:2305.12696.",
+    "[9] &nbsp; Wang, H., et al. QAEncoder: Towards Aligned Query Representation for "
+    "Retrieval-Augmented Generation. 2024. arXiv:2409.20434.",
+    "[10] &nbsp; Tuggener, D., von Däniken, P., Peetz, T., and Cieliebak, M. LEDGAR: A "
+    "Large-Scale Multi-label Corpus for Text Classification of Legal Provisions in "
+    "Contracts. <i>Proceedings of the Twelfth Language Resources and Evaluation Conference "
+    "(LREC)</i>, 2020.",
+    "[11] &nbsp; Liu, S., Li, Z., Ma, R., Zhao, H., and Du, M. ContractEval: Benchmarking "
+    "LLMs for Clause-Level Legal Risk Identification in Commercial Contracts. <i>Proceedings "
+    "of the Natural Legal Language Processing Workshop (NLLP)</i>, 2025. arXiv:2508.03080.",
+    "[12] &nbsp; Wang, L., Yang, N., Huang, X., Jiao, B., Yang, L., Jiang, D., Majumder, R., "
     "and Wei, F. Text Embeddings by Weakly-Supervised Contrastive Pre-training. 2022. "
     "arXiv:2212.03533.",
-    "[5] &nbsp; Robertson, S. and Zaragoza, H. The Probabilistic Relevance Framework: BM25 "
+    "[13] &nbsp; Robertson, S. and Zaragoza, H. The Probabilistic Relevance Framework: BM25 "
     "and Beyond. <i>Foundations and Trends in Information Retrieval</i> 3(4), 2009.",
-    "[6] &nbsp; Wang, H., et al. QAEncoder: Towards Aligned Query Representation for "
-    "Retrieval-Augmented Generation. 2024. arXiv:2409.20434.",
-    "[7] &nbsp; Cohen, J. A Coefficient of Agreement for Nominal Scales. <i>Educational and "
-    "Psychological Measurement</i> 20(1), 1960.",
-    "[8] &nbsp; Landis, J. R. and Koch, G. G. The Measurement of Observer Agreement for "
-    "Categorical Data. <i>Biometrics</i> 33(1), 1977.",
 ]
 for r in refs:
     story.append(Paragraph(r, S["ref"]))
@@ -941,9 +1148,6 @@ QUERY_SIDE = {
     "Most Favored Nation": "Am I asking about best-terms protection?",
     "Audit Rights": "Am I asking about audit rights?",
 }
-VAL_CATS = {"Document Name", "Parties", "Agreement Date", "Effective Date",
-            "Expiration Date", "Renewal Term", "Notice Period To Terminate Renewal",
-            "Governing Law", "Warranty Duration"}
 assert set(QUERY_SIDE) == {q["category"] for q in q51["questions"]}, "bank mismatch"
 assert len(QUERY_SIDE) == 41
 
@@ -1050,7 +1254,7 @@ story.append(P(
     "approximately 20,000-character chunks at paragraph boundaries before any answering "
     "began: 1,631 chunk files for the 510 contracts, with a manifest "
     "(<i>chunks_510_manifest.json</i>) recording the exact character ranges. Every chunk log "
-    "was checked against the manifest by the central verifier: 510 of 510 contracts pass, "
+    "was checked against the manifest by the central verification pass (§2.3): 510 of 510 "    "contracts pass, "
     "and every chunk log matches the manifest exactly. The v5 dev/test passes reused the "
     "same pre-split chunks (dev 450 chunks, test 861 chunks)."))
 story.append(P(
@@ -1069,7 +1273,8 @@ story.append(P(
     "contract 408's Minimum Commitment now rests on the $18M annual Contribution Payment "
     "rather than a “meet at least once a year” clause, and contract 177 went from 16 to 21 "
     "YES answers, including a License Grant evidence correction. The v5 dev pass had one "
-    "equivalent deviation (a worker keyword-scanning 20 contracts), redone the same way; the "
+    "equivalent deviation (one answering pass keyword-scanning 20 contracts), redone the "
+    "same way; the "
     "redo changed 6 of 80 answers. All scan-version files are preserved with READMEs in the "
     "run directories."))
 story.append(P(
@@ -1080,7 +1285,9 @@ story.append(P(
     "per-run score files for alpha, v3, stability, v4, and broad-A. Answer files "
     "(<i>answers_510_&lt;i&gt;.json</i>, <i>answers_v5_test_&lt;i&gt;.json</i>), chunk "
     "manifests, and the question-bank files (<i>questions_510.json</i>, "
-    "<i>questions_v5.json</i>, <i>questions_v5.1.json</i>) are retained alongside them."))
+    "<i>questions_v5.json</i>, <i>questions_v5.1.json</i>) are retained alongside them in "
+    "github.com/stva01/interpretable-qa-embeddings (currently private; see Code and data "
+    "availability). Internal artifact filenames from the runs are retained as-is."))
 
 story.append(H1("Appendix F &nbsp; Stability replication and factorial ablations"))
 story.append(P(
@@ -1112,7 +1319,7 @@ for name, h in [("10k", s10k["headline"]), ("20k (v4, same 15)", None), ("35k", 
                      f"{h['recall']:.3f}", f"{h['f1']:.3f}", f"{h['macro_f1']:.3f}"])
 story.append(table(rows, [1.3*inch, 0.9*inch, 0.9*inch, 0.9*inch, 0.9*inch, 0.9*inch]))
 story.append(P(
-    "Table F1 — Chunk-size sweep on the 15 longest contracts (615 pairs, wording held fixed). "
+    "Table F1 — Chunk-size sweep on the 15 longest contracts (615 pairs, wording unchanged). "
     "The 20k row is the v4 run restricted to the same 15 contracts; precision and recall were "
     "not recorded separately for that subset in the sweep files, so they are shown as —.", "caption"))
 
@@ -1126,8 +1333,9 @@ story.append(P(
     "was re-answered with the paraphrased bank under the same protocol (deterministic ~20k "
     "pre-split chunks, full reads only, OR-aggregation, verbatim verification). Overall "
     "agreement 0.964 (1,977 of 2,050 pairs), Cohen's κ 0.920, mean per-category κ 0.871 over "
-    "the 36 categories where κ is defined; the paraphrase run scores micro-F1 0.892 against "
-    "ground truth on the same 50 contracts (accuracy 0.927, precision 0.900, recall 0.884), "
+    "the 36 categories where κ is defined; the paraphrase run scores binary-32 micro-F1 "
+    "0.850 and all-41 micro-F1 0.892 against ground truth on the same 50 contracts "
+    "(all-41 accuracy 0.927, precision 0.900, recall 0.884), "
     "with verbatim quotes on 688 of 688 YES answers. The original↔paraphrase mapping is "
     "filed as <i>paraphrase_map.json</i> with the experiment artifacts. Per-category agreement "
     "is at or above 0.90 in 39 of 41 categories; the full per-category table is in "

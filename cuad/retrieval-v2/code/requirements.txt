@@ -1,0 +1,20 @@
+# Core (CPU-realistic; install these)
+numpy>=1.26,<3
+# Supervised baseline (Phase 3). Pulls scipy. ~15 MB wheel.
+scikit-learn>=1.4,<1.8  # liblinear solver deprecated in newer sklearn
+# E5 max-sim + cross-encoder reranker via ONNX (no torch needed).
+# onnxruntime CPU wheel is ~15-20 MB; tokenizers is a small Rust wheel and
+# avoids transformers for tokenization.
+onnxruntime>=1.17,<2
+tokenizers>=0.15,<1
+huggingface-hub>=0.23,<1
+# Answering (answer_queries.py) and BM25/scoring use only the stdlib + numpy.
+#
+# OPTIONAL / HEAVY (not installed by default; see README):
+#   transformers + torch (CPU)  -- only for: exporting ONNX models,
+#                                  --long-context embedder. Torch CPU wheel
+#                                  is ~200 MB+ and slow; avoid unless needed.
+#                                  Lighter alternative: pre-exported ONNX
+#                                  files (already have E5 fp32+int8) +
+#                                  tokenizers, as above.
+#   sentence-transformers       -- not needed; do not install.

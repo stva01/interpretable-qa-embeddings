@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Render all paper figures from the saved score artifacts (no hand-typed numbers).
-Outputs PNGs into figs/ next to this script. Figure numbers match the paper."""
+Outputs PNGs into figs/ next to this script. Figures are numbered in order of
+appearance in the paper (1, 2=f1/kappa, 3=trajectory, 4=per-category, 5a, 5b,
+6a, 6b, 7=retrieval, 8=baselines); PNGs carry no baked-in figure titles — the
+caption paragraph in build_paper.py is the sole numbered label."""
 import json, os
 import matplotlib
 matplotlib.use("Agg")
@@ -32,32 +35,51 @@ def save(fig, name):
     plt.close(fig)
     print("wrote", name)
 
-# ---------- trajectory ----------
+# ---------- trajectory (binary-32, recomputed from per-category counts) ----------
+VAL_CATS = {"Document Name", "Parties", "Agreement Date", "Effective Date",
+            "Expiration Date", "Renewal Term", "Notice Period To Terminate Renewal",
+            "Governing Law", "Warranty Duration"}
+def binary_metrics(pc, sub=None):
+    cats = [c for c in pc if c not in VAL_CATS]
+    def cell(c):
+        v = pc[c]
+        return v[sub] if sub else v
+    tp = sum(cell(c)["tp"] for c in cats); fp = sum(cell(c)["fp"] for c in cats)
+    fn = sum(cell(c)["fn"] for c in cats); tn = sum(cell(c).get("tn", 0) for c in cats)
+    if tn == 0:  # v3 recorded no TN
+        n_pairs = max(cell(c)["tp"] + cell(c)["fp"] + cell(c)["fn"] +
+                      cell(c).get("tn", 0) for c in pc)
+        tn = n_pairs * len(cats) - tp - fp - fn
+    def cat_f1(c):
+        v = cell(c)
+        return v["f1"] if "f1" in v else (2*v["tp"]/(2*v["tp"]+v["fp"]+v["fn"]) if v["tp"] else 0.0)
+    return {"f1": 2*tp/(2*tp+fp+fn), "accuracy": (tp+tn)/(tp+fp+fn+tn),
+            "macro_f1": sum(cat_f1(c) for c in cats)/len(cats)}
 traj = []
-def add(label, n, h):
+def add(label, n, pc, sub=None):
+    h = binary_metrics(pc, sub)
     traj.append((label, n, h["f1"], h["accuracy"], h["macro_f1"]))
-add("alpha", 100, load("cuad-alpha/score_alpha.json")["headline"])
-add("v3", 100, load("cuad-v3/score_v3.json")["headline"]["v3"])
-add("stability", 100, load("cuad-stability/score_stab.json")["headline"]["stab"])
-add("v4", 100, load("cuad-v4/score_v4.json")["headline"])
-add("broadA", 100, load("cuad-factorial/score_broadA_20k.json")["headline"])
-add("510", 510, load("cuad-510/score_510.json")["headline"])
-add("v5.1\ntest", 270, load("cuad-v5/score_v5.1.json")["test"]["headline"])
+add("alpha", 100, load("cuad-alpha/score_alpha.json")["per_category"])
+add("v3", 100, load("cuad-v3/score_v3.json")["per_category"], "v3")
+add("stability", 100, load("cuad-stability/score_stab.json")["per_category"], "stab")
+add("v4", 100, load("cuad-v4/score_v4.json")["per_category"])
+add("broadA", 100, load("cuad-factorial/score_broadA_20k.json")["per_category"])
+add("510", 510, load("cuad-510/score_510.json")["per_category"])
+add("v5.1\ntest", 270, load("cuad-v5/score_v5.1.json")["test"]["per_category"])
 labels = [t[0] for t in traj]
 f1 = [t[2] for t in traj]; acc = [t[3] for t in traj]; mac = [t[4] for t in traj]
 fig, ax = plt.subplots(figsize=(6.6, 3.1))
 x = np.arange(len(traj))
-ax.plot(x, f1, "o-", color=ACCENT, lw=1.8, label="micro-F1")
-ax.plot(x, acc, "s--", color=MID, lw=1.4, label="accuracy")
-ax.plot(x, mac, "^:", color=GREY, lw=1.2, label="macro-F1")
+ax.plot(x, f1, "o-", color=ACCENT, lw=1.8, label="binary-32 micro-F1")
+ax.plot(x, acc, "s--", color=MID, lw=1.4, label="binary-32 accuracy")
+ax.plot(x, mac, "^:", color=GREY, lw=1.2, label="binary-32 macro-F1")
 for xi, v in zip(x, f1):
     ax.annotate(f"{v:.3f}", (xi, v), textcoords="offset points", xytext=(0, 7), ha="center", fontsize=7.5)
 ax.set_xticks(x); ax.set_xticklabels([f"{l}\n(n={n})" for l, n, *_ in traj])
-ax.set_ylim(0.70, 0.96); ax.set_ylabel("Score")
-ax.set_title("Figure 2 — Headline trajectory across runs (separate runs, never pooled)")
+ax.set_ylim(0.65, 0.96); ax.set_ylabel("Score (binary-32)")
 ax.legend(loc="lower right", frameon=False, ncol=3)
 ax.grid(axis="y", alpha=0.25)
-save(fig, "fig2_trajectory.png")
+save(fig, "fig3_trajectory.png")
 
 # ---------- per-category F1 at 510 ----------
 s510 = load("cuad-510/score_510.json")
@@ -73,9 +95,8 @@ ax.set_xlabel("F1 at 510 contracts (broad-A wording, full fresh answer)")
 ax.set_xlim(0, 1.05)
 for yi, v in zip(y, vals):
     ax.text(v + 0.015, yi, f"{v:.3f}", va="center", fontsize=7)
-ax.set_title("Figure 3 — Per-category F1 on all 510 contracts (41 categories)")
 ax.grid(axis="x", alpha=0.25)
-save(fig, "fig3_percat510.png")
+save(fig, "fig4_percat510.png")
 
 # ---------- retrieval: grouped bars + per-query nDCG at v5.1 test ----------
 v51 = load("cuad-v5/score_v5.1.json")
@@ -103,8 +124,7 @@ ax.bar(qs, nd, color=ACCENT)
 ax.set_ylim(0, 1.1); ax.set_ylabel("nDCG@10"); ax.set_xlabel("Query (v5.1 test)")
 ax.set_title("(b) Per-query nDCG@10, v5.1 test")
 ax.grid(axis="y", alpha=0.25)
-fig.suptitle("Figure 4 — Coverage-based retrieval (10 lawyer queries, strict relevance)")
-save(fig, "fig4_retrieval.png")
+save(fig, "fig7_retrieval.png")
 
 # ---------- PT frontier ----------
 def pt(d, key=None):
@@ -142,7 +162,6 @@ for f, px in ((0.6, 0.46), (0.7, 0.72), (0.8, 0.92)):
 ax.set_xlim(0.15, 1.05); ax.set_ylim(0.55, 1.05)
 ax.set_xlabel("Precision (Post-Termination Services)")
 ax.set_ylabel("Recall (Post-Termination Services)")
-ax.set_title("Figure 5a — Post-Termination precision–recall frontier across wordings")
 ax.grid(alpha=0.25)
 save(fig, "fig5a_pt_frontier.png")
 
@@ -177,7 +196,6 @@ for xi, f, fp in zip(x, f1s, fps):
     ax.text(xi, f + 0.03, f"F1 {f:.2f}\n{fp} FPs", ha="center", fontsize=7.5)
 ax.set_xticks(x); ax.set_xticklabels([c[0] for c in cre_pts])
 ax.set_ylim(0, 0.85); ax.set_ylabel("CRE F1")
-ax.set_title("Figure 5b — Competitive Restriction Exception across runs (false alarms annotated)")
 ax.grid(axis="y", alpha=0.25)
 save(fig, "fig5b_cre.png")
 
@@ -198,7 +216,6 @@ for xi, a, f in zip(x, accs, f1s):
     ax.text(xi + w/2, f + 0.01, f"{f:.3f}", ha="center", fontsize=8)
 ax.set_xticks(x); ax.set_xticklabels([f"{s}\nchars/chunk" for s in sizes])
 ax.set_ylim(0.8, 0.96); ax.set_ylabel("Score (15 longest contracts, 615 pairs)")
-ax.set_title("Figure 6a — Chunk-size sweep: 20k is the measured peak (inverted-U)")
 ax.legend(frameon=False); ax.grid(axis="y", alpha=0.25)
 save(fig, "fig6a_chunksweep.png")
 
@@ -217,7 +234,6 @@ for xi, a, f, n in zip(x, accs, f1s, ns):
     ax.text(xi + w/2, f + 0.01, f"{f:.3f}", ha="center", fontsize=8)
 ax.set_xticks(x); ax.set_xticklabels([f"{k}\n(n={n})" for k, n in zip(order, ns)])
 ax.set_ylim(0.8, 1.0); ax.set_ylabel("Score (510 contracts)")
-ax.set_title("Figure 6b — Accuracy by contract length at 510 (F1 nearly flat; accuracy falls with length)")
 ax.legend(frameon=False); ax.grid(axis="y", alpha=0.25)
 save(fig, "fig6b_length.png")
 
@@ -244,9 +260,8 @@ for lab, x, y in zip(labs, xs, ys):
 ax.set_xlabel("F1 (510 contracts)")
 ax.set_ylabel("Cohen's κ (510 contracts)")
 ax.set_xlim(0.25, 1.02); ax.set_ylim(-0.05, 1.02)
-ax.set_title("Figure 7 — F1 vs Cohen's κ per category at 510 (κ deflates on near-constant categories)")
 ax.grid(alpha=0.25)
-save(fig, "fig7_f1_kappa.png")
+save(fig, "fig2_f1_kappa.png")
 
 # ---------- E5 / BM25 baselines ----------
 e5 = load("cuad-v5/e5_bm25_baseline.json")["test"]
@@ -266,7 +281,6 @@ for xi, p, m, n in zip(x, P, M, N):
     ax.text(xi + w, n + 0.02, f"{n:.2f}", ha="center", fontsize=7.5)
 ax.set_xticks(x); ax.set_xticklabels(names)
 ax.set_ylim(0, 1.05); ax.set_ylabel("Score (test, 10 queries, 410 contracts)")
-ax.set_title("Figure 8 — Retrieval baselines: QA coverage beats dense (E5) and lexical (BM25) baselines")
 ax.legend(frameon=False, ncol=3); ax.grid(axis="y", alpha=0.25)
 save(fig, "fig8_baselines.png")
 
@@ -290,9 +304,5 @@ box(3.0, 1.6, 2.2, 1.0, "Intent categories\n(2 fired per query)", fs=8)
 box(5.8, 1.6, 2.0, 1.0, "Coverage ranking\n(primary) + cosine", fs=8)
 box(8.3, 1.6, 1.5, 1.0, "Ranked\ncontracts", fs=8)
 arrow(2.4, 2.1, 3.0, 2.1); arrow(5.2, 2.1, 5.8, 2.1); arrow(7.8, 2.1, 8.3, 2.1)
-ax.annotate("every YES carries a verbatim quote from the contract",
-            xy=(6.8, 3.58), xytext=(6.8, 2.82), ha="center", fontsize=8, color=RED,
-            arrowprops=dict(arrowstyle="-|>", color=RED, lw=1.1))
-ax.set_title("Figure 1 — Asymmetric QA embeddings: method schematic")
 save(fig, "fig1_method.png")
 print("ALL FIGURES DONE")
