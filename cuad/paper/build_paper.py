@@ -213,6 +213,7 @@ print("ALL NUMBER ASSERTIONS PASSED")
 
 # ---------- derived counts used in prose ----------
 pc510 = s510["per_category"]
+k510 = s510["kappa"]["per_category"]
 # three-decimal rounding: Volume Restriction is 0.5999999 in float, 0.600 rounded
 n_ge90 = sum(1 for c in pc510 if round(pc510[c]["f1"], 3) >= 0.90)
 n_lt60 = sum(1 for c in pc510 if round(pc510[c]["f1"], 3) < 0.60)
@@ -247,8 +248,7 @@ story.append(Paragraph(
     "representation. Similarity is defined by coverage, the fraction of a query's fired "
     "dimensions present in a document's embedding, a containment measure matched to the "
     "asymmetric construction, in place of cosine similarity over sparse binary vectors. "
-    "AQA-Emb is instantiated on CUAD, 510 commercial contracts carrying 13,101 expert "
-    "clause annotations across 41 categories, and answer quality is evaluated against the "
+    "AQA-Emb is instantiated on CUAD, 510 commercial contracts carrying 13,823 expert-annotated spans across 41 categories, and answer quality is evaluated against the "
     "lawyers' labels. The headline metric is micro-F1 over the 32 binary (yes/no) "
     "categories that form the embedding; the 9 value categories (names, parties, dates) "
     "are reported separately, since pooling them in would flatter the headline. A "
@@ -327,7 +327,7 @@ story.append(P(
     "The interpretability claim is anchored in one domain with gold labels, following "
     "Benara et al.'s own move of anchoring evaluation in a single context rather than "
     "testing interpretability in general. The domain is CUAD [2], 510 real commercial "
-    "contracts from SEC EDGAR filings with 13,101 expert clause annotations across 41 "
+    "contracts from SEC EDGAR filings with 13,823 expert-annotated spans across 41 "
     "categories. Contracts are a deliberately hard test: they are long (median "
     "approximately 33,000 characters, longest approximately 338,000), 68% of "
     "(contract, category) pairs have no answer, values are redacted, and the labels "
@@ -498,7 +498,7 @@ story += fig("fig2_f1_kappa.png",
     "Figure 2 — Per-category F1 against Cohen's κ at 510 contracts. The two measures track "
     "each other except on near-constant categories: Document Name (F1 0.999, κ 0.000) and "
     "Parties (F1 0.991, κ 0.179) sit far below the diagonal, while Price Restrictions "
-    "(F1 0.345, κ 0.310) is low on both. κ is therefore reported as an agreement check "
+    "(F1 0.345, κ 0.315) is low on both. κ is therefore reported as an agreement check "
     "only and never headlined.")
 
 
@@ -546,7 +546,7 @@ story.append(P(
     "a result."))
 story.append(P(
     "<b>Contract understanding and CUAD.</b> CUAD [2] is 510 real commercial contracts "
-    "from SEC EDGAR with 13,101 expert clause annotations across 41 categories. The "
+    "from SEC EDGAR with 13,823 expert-annotated spans across 41 categories. The "
     "published baselines are span-extraction models — DeBERTa-xlarge at 47.8% AUPR and "
     "44% precision at 80% recall — on a strictly harder task than ours: extracting the "
     "exact span is harder than deciding presence. We state this once and do not compare "
@@ -682,7 +682,7 @@ rows = [["Category", "TP", "FP", "FN", "Precision", "Recall", "F1 (510)", "κ (5
 v51pc = v51["test"]["per_category"]
 for c in sorted(pc510, key=lambda c: -pc510[c]["f1"]):
     v = pc510[c]
-    k = v.get("kappa")
+    k = k510[c]["kappa"]
     kstr = f"{k:.3f}" if k is not None else "—"
     rows.append([c, str(v["tp"]), str(v["fp"]), str(v["fn"]),
                  f"{v['precision']:.3f}", f"{v['recall']:.3f}", f"{v['f1']:.3f}",
@@ -958,7 +958,7 @@ story.append(P(
 story.append(H2("6.3 &nbsp; Baselines: E5 and BM25"))
 story.append(P(
     "A retrieval claim needs an anchor against the standard baselines, so one was run: the "
-    "same 10 queries, the same 410 contracts, the same strict relevance. E5 "
+    "same 10 queries, the same 270 held-out test contracts, the same strict relevance. E5 "
     "(intfloat/e5-base-v2, chunked mean-pooled in ≤512-token windows with passage: and "
     "query: prefixes, run locally on CPU) scores P@3 0.200 and MRR 0.410. BM25 (k<sub>1</sub> "
     "= 1.5, b = 0.75, pure NumPy over contract text) scores P@3 0.400 and MRR 0.525. "
@@ -973,7 +973,7 @@ story.append(P(
     "scores above it on nDCG@10. With 10 queries this is a pilot-scale indication, not "
     "evidence that interpretability is free in general."))
 story += fig("fig8_baselines.png",
-    "Figure 8 — Pilot retrieval baselines on the test set (10 queries, 410 contracts, "
+    "Figure 8 — Pilot retrieval baselines on the test set (10 queries, 270 contracts, "
     "strict relevance). QA coverage is the v5 answers; E5 is intfloat/e5-base-v2 (chunked, "
     "mean-pooled); BM25 is k<sub>1</sub> = 1.5, b = 0.75; QA+BM25 is reciprocal rank fusion "
     "(k = 60). On these 10 queries QA coverage scores above both baselines; the combination "
@@ -1202,7 +1202,7 @@ story.append(P("C.1 — Full corpus (510 contracts, broad-A wording).", "small")
 rows = [["Category", "TP", "FP", "FN", "Precision", "Recall", "F1", "κ"]]
 for c in sorted(pc510, key=lambda c: -pc510[c]["f1"]):
     v = pc510[c]
-    k = v.get("kappa")
+    k = k510[c]["kappa"]
     rows.append([c, str(v["tp"]), str(v["fp"]), str(v["fn"]),
                  f"{v['precision']:.3f}", f"{v['recall']:.3f}", f"{v['f1']:.3f}",
                  f"{k:.3f}" if k is not None else "—"])
@@ -1341,7 +1341,7 @@ story.append(P(
     "is at or above 0.90 in 39 of 41 categories; the full per-category table is in "
     "<i>score_paraphrase.json</i>."))
 story.append(P(
-    "<b>E5/BM25 retrieval probe.</b> Same 10 queries, same 410 contracts, same strict "
+    "<b>E5/BM25 retrieval probe.</b> Same 10 queries, same 270 held-out test contracts, same strict "
     "relevance as §6. E5 is intfloat/e5-base-v2, exported to ONNX (opset 14) and run locally "
     "on CPU; contracts are embedded in ≤512-token windows with passage: prefixes and "
     "mean-pooled, queries with query: prefixes; ranking is by cosine. BM25 is k<sub>1</sub> = "
