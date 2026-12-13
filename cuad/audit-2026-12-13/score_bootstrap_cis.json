@@ -1,0 +1,706 @@
+{
+ "meta": {
+  "date": "2026-12-13",
+  "zero_model_calls": true,
+  "nothing_tuned_on_test": true,
+  "queries": {
+   "Q1": {
+    "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+    "fires": [
+     "Termination For Convenience",
+     "Cap On Liability"
+    ]
+   },
+   "Q2": {
+    "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+    "fires": [
+     "Non-Compete",
+     "Exclusivity"
+    ]
+   },
+   "Q3": {
+    "text": "Find contracts where we get a licence that can't be taken away.",
+    "fires": [
+     "License Grant",
+     "Irrevocable Or Perpetual License"
+    ]
+   },
+   "Q4": {
+    "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+    "fires": [
+     "Change Of Control",
+     "Audit Rights"
+    ]
+   },
+   "Q5": {
+    "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+    "fires": [
+     "Post-Termination Services",
+     "Termination For Convenience"
+    ]
+   },
+   "Q6": {
+    "text": "Find contracts where we share revenue and own the IP created.",
+    "fires": [
+     "Revenue/Profit Sharing",
+     "Ip Ownership Assignment"
+    ]
+   },
+   "Q7": {
+    "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+    "fires": [
+     "Irrevocable Or Perpetual License",
+     "Affiliate License-Licensee"
+    ]
+   },
+   "Q8": {
+    "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+    "fires": [
+     "Non-Compete",
+     "Audit Rights"
+    ]
+   },
+   "Q9": {
+    "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+    "fires": [
+     "Change Of Control",
+     "Cap On Liability"
+    ]
+   },
+   "Q10": {
+    "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+    "fires": [
+     "Revenue/Profit Sharing",
+     "Joint Ip Ownership"
+    ]
+   }
+  },
+  "strict_relevance": "both fired categories present in CUAD GT",
+  "gt_rule": "present iff not is_impossible and >=1 non-empty answer",
+  "binary_dims": [
+   "Most Favored Nation",
+   "Non-Compete",
+   "Exclusivity",
+   "No-Solicit Of Customers",
+   "Competitive Restriction Exception",
+   "No-Solicit Of Employees",
+   "Non-Disparagement",
+   "Termination For Convenience",
+   "Rofr/Rofo/Rofn",
+   "Change Of Control",
+   "Anti-Assignment",
+   "Revenue/Profit Sharing",
+   "Price Restrictions",
+   "Minimum Commitment",
+   "Volume Restriction",
+   "Ip Ownership Assignment",
+   "Joint Ip Ownership",
+   "License Grant",
+   "Non-Transferable License",
+   "Affiliate License-Licensor",
+   "Affiliate License-Licensee",
+   "Unlimited/All-You-Can-Eat-License",
+   "Irrevocable Or Perpetual License",
+   "Source Code Escrow",
+   "Post-Termination Services",
+   "Audit Rights",
+   "Uncapped Liability",
+   "Cap On Liability",
+   "Liquidated Damages",
+   "Insurance",
+   "Covenant Not To Sue",
+   "Third Party Beneficiary"
+  ],
+  "value_cats_excluded": [
+   "Document Name",
+   "Parties",
+   "Agreement Date",
+   "Effective Date",
+   "Expiration Date",
+   "Governing Law",
+   "Notice Period To Terminate Renewal",
+   "Renewal Term",
+   "Warranty Duration"
+  ],
+  "split": "split_v5.json dev140/test270 (contracts 100-509; 0-99 excluded)",
+  "ranking_rules": {
+   "coverage": "(-coverage, -cosine, contract_index asc) [original]",
+   "cosine": "(-cosine, -coverage, contract_index asc)",
+   "jaccard": "(-jaccard, -coverage, -cosine, contract_index asc)"
+  },
+  "verification": {
+   "v5.1_270": {
+    "got": {
+     "P@3": 0.7666666666666667,
+     "MRR": 0.85,
+     "nDCG@10": 0.7282747024472208
+    },
+    "want": {
+     "P@3": 0.7666666666666666,
+     "MRR": 0.85,
+     "nDCG@10": 0.7282747024472208
+    },
+    "match": true
+   },
+   "v5.1_410": {
+    "got": {
+     "P@3": 0.7,
+     "MRR": 0.8166666666666667,
+     "nDCG@10": 0.6919379532642372
+    },
+    "want": {
+     "P@3": 0.7,
+     "MRR": 0.8166666666666667,
+     "nDCG@10": 0.6919379532642371
+    },
+    "match": true
+   },
+   "v5_270": {
+    "got": {
+     "P@3": 0.7333333333333333,
+     "MRR": 0.8166666666666667,
+     "nDCG@10": 0.7214212531436973
+    },
+    "want": {
+     "P@3": 0.7333333333333333,
+     "MRR": 0.8166666666666667,
+     "nDCG@10": 0.7214212531436973
+    },
+    "match": true
+   },
+   "v5_410": {
+    "got": {
+     "P@3": 0.6666666666666667,
+     "MRR": 0.7916666666666666,
+     "nDCG@10": 0.685049436924621
+    },
+    "want": {
+     "P@3": 0.6666666666666666,
+     "MRR": 0.7916666666666667,
+     "nDCG@10": 0.685049436924621
+    },
+    "match": true
+   },
+   "broadA_270": {
+    "got": {
+     "P@3": 0.7,
+     "MRR": 0.7333333333333333,
+     "nDCG@10": 0.6716120757207208
+    },
+    "want": {
+     "P@3": 0.7,
+     "MRR": 0.7333333333333333,
+     "nDCG@10": 0.6716120757207208
+    },
+    "match": true
+   },
+   "broadA_410": {
+    "got": {
+     "P@3": 0.6333333333333333,
+     "MRR": 0.7416666666666666,
+     "nDCG@10": 0.6427200989852351
+    },
+    "want": {
+     "P@3": 0.6333333333333333,
+     "MRR": 0.7416666666666667,
+     "nDCG@10": 0.642720098985235
+    },
+    "match": true
+   }
+  },
+  "verification_note": "Task brief cited 'v5.1 410 P@3 0.767/MRR 0.850'; in the files those numbers are v5.1 on the 270 test split (410: 0.700/0.817). Both reproduced exactly.",
+  "bootstrap": {
+   "n_resamples": 10000,
+   "seed": 20261213,
+   "rng": "numpy default_rng(PCG64)",
+   "ci": "percentile 2.5/97.5",
+   "contract_resampling": "contracts resampled with replacement, same n; micro-F1 recomputed from summed TP/FP/FN"
+  }
+ },
+ "binary32_microF1_v5.1_test270": {
+  "version": "v5.1",
+  "n_contracts": 270,
+  "dims": 32,
+  "point": 0.8316205533596838,
+  "tp_fp_fn": [
+   1578,
+   341,
+   298
+  ],
+  "ci95_percentile": [
+   0.8171304381742258,
+   0.8456215678858278
+  ],
+  "boot_mean": 0.8315910703932606,
+  "boot_sd": 0.0072231500353050855
+ },
+ "binary32_microF1_broadA_all510": {
+  "version": "broadA",
+  "n_contracts": 510,
+  "dims": 32,
+  "point": 0.8241002830570158,
+  "tp_fp_fn": [
+   3057,
+   751,
+   554
+  ],
+  "ci95_percentile": [
+   0.8134066389260037,
+   0.8342711719171351
+  ],
+  "boot_mean": 0.8240618451319622,
+  "boot_sd": 0.005327789621166672
+ },
+ "binary32_microF1_v5.1_context410_extra": {
+  "version": "v5.1",
+  "n_contracts": 410,
+  "dims": 32,
+  "point": 0.8335857311122329,
+  "tp_fp_fn": [
+   2477,
+   514,
+   475
+  ],
+  "ci95_percentile": [
+   0.8223175562774993,
+   0.8442328694471735
+  ],
+  "boot_mean": 0.83354279049313,
+  "boot_sd": 0.005584620826100392
+ },
+ "binary32_microF1_broadA_test270_extra": {
+  "version": "broadA",
+  "n_contracts": 270,
+  "dims": 32,
+  "point": 0.8221935483870968,
+  "tp_fp_fn": [
+   1593,
+   406,
+   283
+  ],
+  "ci95_percentile": [
+   0.8072125314137714,
+   0.8358518617738144
+  ],
+  "boot_mean": 0.8220168654543067,
+  "boot_sd": 0.007324750444053137
+ },
+ "binary32_microF1_v5_test270_extra": {
+  "version": "v5",
+  "n_contracts": 270,
+  "dims": 32,
+  "point": 0.8316989133315664,
+  "tp_fp_fn": [
+   1569,
+   328,
+   307
+  ],
+  "ci95_percentile": [
+   0.8172795294145027,
+   0.8454474456576186
+  ],
+  "boot_mean": 0.8316223985943625,
+  "boot_sd": 0.007236518547452659
+ },
+ "paired_PT_F1_delta_broadA_to_v5.1_test270": {
+  "category": "Post-Termination Services",
+  "n_contracts": 270,
+  "broadA": {
+   "point": 0.6613545816733067,
+   "tp_fp_fn": [
+    83,
+    76,
+    9
+   ],
+   "ci95_percentile": [
+    0.5882352941176471,
+    0.7265625
+   ],
+   "boot_mean": 0.6602554371433437,
+   "boot_sd": 0.03472332872896752
+  },
+  "v5.1": {
+   "point": 0.7653061224489796,
+   "tp_fp_fn": [
+    75,
+    29,
+    17
+   ],
+   "ci95_percentile": [
+    0.6956521739130435,
+    0.8275942261427425
+   ],
+   "boot_mean": 0.7646433780774895,
+   "boot_sd": 0.03383425435419381
+  },
+  "delta_point": 0.10395154077567281,
+  "ci95_percentile": [
+   0.0420848426879061,
+   0.16878251988721132
+  ],
+  "boot_mean": 0.10438794093414581,
+  "boot_sd": 0.032283799652957516,
+  "p_delta_le_0": 0.0005,
+  "p_delta_lt_0": 0.0005
+ },
+ "retrieval_query_bootstrap_v5.1_test270": {
+  "version": "v5.1",
+  "n_contracts": 270,
+  "n_queries": 10,
+  "warning": "only 10 queries: CIs are wide and discrete; treat as a lower bound on uncertainty, not precision",
+  "per_query": {
+   "Q1": {
+    "P@3": 0.6666666666666666,
+    "MRR": 0.5,
+    "nDCG@10": 0.6947651160602988
+   },
+   "Q2": {
+    "P@3": 0.6666666666666666,
+    "MRR": 1.0,
+    "nDCG@10": 0.5606114592078373
+   },
+   "Q3": {
+    "P@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@10": 0.8579809428223729
+   },
+   "Q4": {
+    "P@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@10": 0.9363792118010481
+   },
+   "Q5": {
+    "P@3": 0.6666666666666666,
+    "MRR": 1.0,
+    "nDCG@10": 0.6505132600483446
+   },
+   "Q6": {
+    "P@3": 0.3333333333333333,
+    "MRR": 0.5,
+    "nDCG@10": 0.2999050316974944
+   },
+   "Q7": {
+    "P@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@10": 0.8268133666517739
+   },
+   "Q8": {
+    "P@3": 0.6666666666666666,
+    "MRR": 1.0,
+    "nDCG@10": 0.6758704024811182
+   },
+   "Q9": {
+    "P@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@10": 1.0
+   },
+   "Q10": {
+    "P@3": 0.6666666666666666,
+    "MRR": 0.5,
+    "nDCG@10": 0.7799082337019198
+   }
+  },
+  "means": {
+   "P@3": 0.7666666666666667,
+   "MRR": 0.85,
+   "nDCG@10": 0.7282747024472208
+  },
+  "P@3": {
+   "ci95_percentile": [
+    0.6333333333333333,
+    0.9
+   ],
+   "boot_mean": 0.7671933333333334,
+   "boot_sd": 0.0676228258323049,
+   "ci_width": 0.2666666666666667
+  },
+  "MRR": {
+   "ci95_percentile": [
+    0.7,
+    1.0
+   ],
+   "boot_mean": 0.850995,
+   "boot_sd": 0.07288546634357505,
+   "ci_width": 0.30000000000000004
+  },
+  "nDCG@10": {
+   "ci95_percentile": [
+    0.604135867060653,
+    0.8406299408539054
+   ],
+   "boot_mean": 0.7285072643571046,
+   "boot_sd": 0.06052836028550444,
+   "ci_width": 0.23649407379325238
+  }
+ },
+ "retrieval_query_bootstrap_broadA_test270_extra": {
+  "version": "broadA",
+  "n_contracts": 270,
+  "n_queries": 10,
+  "warning": "only 10 queries: CIs are wide and discrete; treat as a lower bound on uncertainty, not precision",
+  "per_query": {
+   "Q1": {
+    "P@3": 0.6666666666666666,
+    "MRR": 0.5,
+    "nDCG@10": 0.7104770117651426
+   },
+   "Q2": {
+    "P@3": 0.6666666666666666,
+    "MRR": 0.5,
+    "nDCG@10": 0.47938213678331176
+   },
+   "Q3": {
+    "P@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@10": 0.8630152897016882
+   },
+   "Q4": {
+    "P@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@10": 0.9363792118010481
+   },
+   "Q5": {
+    "P@3": 0.3333333333333333,
+    "MRR": 0.5,
+    "nDCG@10": 0.22400556151517553
+   },
+   "Q6": {
+    "P@3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "nDCG@10": 0.3347092591719316
+   },
+   "Q7": {
+    "P@3": 0.6666666666666666,
+    "MRR": 1.0,
+    "nDCG@10": 0.8115558478722845
+   },
+   "Q8": {
+    "P@3": 0.6666666666666666,
+    "MRR": 1.0,
+    "nDCG@10": 0.6403089930936581
+   },
+   "Q9": {
+    "P@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@10": 0.9363792118010481
+   },
+   "Q10": {
+    "P@3": 0.6666666666666666,
+    "MRR": 0.5,
+    "nDCG@10": 0.7799082337019198
+   }
+  },
+  "means": {
+   "P@3": 0.7,
+   "MRR": 0.7333333333333333,
+   "nDCG@10": 0.6716120757207208
+  },
+  "P@3": {
+   "ci95_percentile": [
+    0.5666666666666667,
+    0.8333333333333333
+   ],
+   "boot_mean": 0.6991799999999999,
+   "boot_sd": 0.07305914824094206,
+   "ci_width": 0.2666666666666666
+  },
+  "MRR": {
+   "ci95_percentile": [
+    0.5666666666666667,
+    0.9
+   ],
+   "boot_mean": 0.7326550000000001,
+   "boot_sd": 0.08486432998488655,
+   "ci_width": 0.33333333333333337
+  },
+  "nDCG@10": {
+   "ci95_percentile": [
+    0.5170953755889376,
+    0.8066284288776155
+   ],
+   "boot_mean": 0.6705977354965688,
+   "boot_sd": 0.07479825931005686,
+   "ci_width": 0.28953305328867796
+  }
+ },
+ "retrieval_query_bootstrap_v5_test270_extra": {
+  "version": "v5",
+  "n_contracts": 270,
+  "n_queries": 10,
+  "warning": "only 10 queries: CIs are wide and discrete; treat as a lower bound on uncertainty, not precision",
+  "per_query": {
+   "Q1": {
+    "P@3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "nDCG@10": 0.6410457898283652
+   },
+   "Q2": {
+    "P@3": 0.6666666666666666,
+    "MRR": 1.0,
+    "nDCG@10": 0.5606114592078373
+   },
+   "Q3": {
+    "P@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@10": 0.9266360779006398
+   },
+   "Q4": {
+    "P@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@10": 0.9363792118010481
+   },
+   "Q5": {
+    "P@3": 0.6666666666666666,
+    "MRR": 1.0,
+    "nDCG@10": 0.5958595188912911
+   },
+   "Q6": {
+    "P@3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "nDCG@10": 0.27108847097297983
+   },
+   "Q7": {
+    "P@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@10": 0.8268133666517739
+   },
+   "Q8": {
+    "P@3": 0.6666666666666666,
+    "MRR": 1.0,
+    "nDCG@10": 0.6758704024811182
+   },
+   "Q9": {
+    "P@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@10": 1.0
+   },
+   "Q10": {
+    "P@3": 0.6666666666666666,
+    "MRR": 0.5,
+    "nDCG@10": 0.7799082337019198
+   }
+  },
+  "means": {
+   "P@3": 0.7333333333333333,
+   "MRR": 0.8166666666666667,
+   "nDCG@10": 0.7214212531436973
+  },
+  "P@3": {
+   "ci95_percentile": [
+    0.5666666666666667,
+    0.8666666666666668
+   ],
+   "boot_mean": 0.7345199999999998,
+   "boot_sd": 0.07942921691701363,
+   "ci_width": 0.30000000000000016
+  },
+  "MRR": {
+   "ci95_percentile": [
+    0.6333333333333333,
+    1.0
+   ],
+   "boot_mean": 0.8175116666666666,
+   "boot_sd": 0.08996580105537856,
+   "ci_width": 0.3666666666666667
+  },
+  "nDCG@10": {
+   "ci95_percentile": [
+    0.5873969467481022,
+    0.8466738604817918
+   ],
+   "boot_mean": 0.7229036881491119,
+   "boot_sd": 0.06621257992556906,
+   "ci_width": 0.25927691373368966
+  }
+ },
+ "retrieval_query_bootstrap_v5.1_context410_extra": {
+  "version": "v5.1",
+  "n_contracts": 410,
+  "n_queries": 10,
+  "warning": "only 10 queries: CIs are wide and discrete; treat as a lower bound on uncertainty, not precision",
+  "per_query": {
+   "Q1": {
+    "P@3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "nDCG@10": 0.5626475208496899
+   },
+   "Q2": {
+    "P@3": 0.3333333333333333,
+    "MRR": 0.3333333333333333,
+    "nDCG@10": 0.3379841448267984
+   },
+   "Q3": {
+    "P@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@10": 0.8553475075669356
+   },
+   "Q4": {
+    "P@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@10": 1.0
+   },
+   "Q5": {
+    "P@3": 0.6666666666666666,
+    "MRR": 1.0,
+    "nDCG@10": 0.5621931439243354
+   },
+   "Q6": {
+    "P@3": 0.3333333333333333,
+    "MRR": 0.5,
+    "nDCG@10": 0.3882251478215036
+   },
+   "Q7": {
+    "P@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@10": 0.8414929602590189
+   },
+   "Q8": {
+    "P@3": 0.6666666666666666,
+    "MRR": 1.0,
+    "nDCG@10": 0.6835381846158708
+   },
+   "Q9": {
+    "P@3": 0.6666666666666666,
+    "MRR": 1.0,
+    "nDCG@10": 0.7663491917568945
+   },
+   "Q10": {
+    "P@3": 1.0,
+    "MRR": 1.0,
+    "nDCG@10": 0.9216017310213246
+   }
+  },
+  "means": {
+   "P@3": 0.7,
+   "MRR": 0.8166666666666667,
+   "nDCG@10": 0.6919379532642372
+  },
+  "P@3": {
+   "ci95_percentile": [
+    0.5333333333333332,
+    0.8666666666666666
+   ],
+   "boot_mean": 0.6995766666666665,
+   "boot_sd": 0.08703013776872676,
+   "ci_width": 0.33333333333333337
+  },
+  "MRR": {
+   "ci95_percentile": [
+    0.6333333333333333,
+    1.0
+   ],
+   "boot_mean": 0.8162149999999999,
+   "boot_sd": 0.0893044678079642,
+   "ci_width": 0.3666666666666667
+  },
+  "nDCG@10": {
+   "ci95_percentile": [
+    0.5573674195821188,
+    0.8195446778007377
+   ],
+   "boot_mean": 0.6912471140950988,
+   "boot_sd": 0.06670101751412999,
+   "ci_width": 0.2621772582186189
+  }
+ }
+}

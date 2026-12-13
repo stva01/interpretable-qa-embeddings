@@ -1,0 +1,7581 @@
+{
+ "meta": {
+  "date": "2026-12-13",
+  "zero_model_calls": true,
+  "nothing_tuned_on_test": true,
+  "queries": {
+   "Q1": {
+    "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+    "fires": [
+     "Termination For Convenience",
+     "Cap On Liability"
+    ]
+   },
+   "Q2": {
+    "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+    "fires": [
+     "Non-Compete",
+     "Exclusivity"
+    ]
+   },
+   "Q3": {
+    "text": "Find contracts where we get a licence that can't be taken away.",
+    "fires": [
+     "License Grant",
+     "Irrevocable Or Perpetual License"
+    ]
+   },
+   "Q4": {
+    "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+    "fires": [
+     "Change Of Control",
+     "Audit Rights"
+    ]
+   },
+   "Q5": {
+    "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+    "fires": [
+     "Post-Termination Services",
+     "Termination For Convenience"
+    ]
+   },
+   "Q6": {
+    "text": "Find contracts where we share revenue and own the IP created.",
+    "fires": [
+     "Revenue/Profit Sharing",
+     "Ip Ownership Assignment"
+    ]
+   },
+   "Q7": {
+    "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+    "fires": [
+     "Irrevocable Or Perpetual License",
+     "Affiliate License-Licensee"
+    ]
+   },
+   "Q8": {
+    "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+    "fires": [
+     "Non-Compete",
+     "Audit Rights"
+    ]
+   },
+   "Q9": {
+    "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+    "fires": [
+     "Change Of Control",
+     "Cap On Liability"
+    ]
+   },
+   "Q10": {
+    "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+    "fires": [
+     "Revenue/Profit Sharing",
+     "Joint Ip Ownership"
+    ]
+   }
+  },
+  "strict_relevance": "both fired categories present in CUAD GT",
+  "gt_rule": "present iff not is_impossible and >=1 non-empty answer",
+  "binary_dims": [
+   "Most Favored Nation",
+   "Non-Compete",
+   "Exclusivity",
+   "No-Solicit Of Customers",
+   "Competitive Restriction Exception",
+   "No-Solicit Of Employees",
+   "Non-Disparagement",
+   "Termination For Convenience",
+   "Rofr/Rofo/Rofn",
+   "Change Of Control",
+   "Anti-Assignment",
+   "Revenue/Profit Sharing",
+   "Price Restrictions",
+   "Minimum Commitment",
+   "Volume Restriction",
+   "Ip Ownership Assignment",
+   "Joint Ip Ownership",
+   "License Grant",
+   "Non-Transferable License",
+   "Affiliate License-Licensor",
+   "Affiliate License-Licensee",
+   "Unlimited/All-You-Can-Eat-License",
+   "Irrevocable Or Perpetual License",
+   "Source Code Escrow",
+   "Post-Termination Services",
+   "Audit Rights",
+   "Uncapped Liability",
+   "Cap On Liability",
+   "Liquidated Damages",
+   "Insurance",
+   "Covenant Not To Sue",
+   "Third Party Beneficiary"
+  ],
+  "value_cats_excluded": [
+   "Document Name",
+   "Parties",
+   "Agreement Date",
+   "Effective Date",
+   "Expiration Date",
+   "Governing Law",
+   "Notice Period To Terminate Renewal",
+   "Renewal Term",
+   "Warranty Duration"
+  ],
+  "split": "split_v5.json dev140/test270 (contracts 100-509; 0-99 excluded)",
+  "ranking_rules": {
+   "coverage": "(-coverage, -cosine, contract_index asc) [original]",
+   "cosine": "(-cosine, -coverage, contract_index asc)",
+   "jaccard": "(-jaccard, -coverage, -cosine, contract_index asc)"
+  },
+  "verification": {
+   "v5.1_270": {
+    "got": {
+     "P@3": 0.7666666666666667,
+     "MRR": 0.85,
+     "nDCG@10": 0.7282747024472208
+    },
+    "want": {
+     "P@3": 0.7666666666666666,
+     "MRR": 0.85,
+     "nDCG@10": 0.7282747024472208
+    },
+    "match": true
+   },
+   "v5.1_410": {
+    "got": {
+     "P@3": 0.7,
+     "MRR": 0.8166666666666667,
+     "nDCG@10": 0.6919379532642372
+    },
+    "want": {
+     "P@3": 0.7,
+     "MRR": 0.8166666666666667,
+     "nDCG@10": 0.6919379532642371
+    },
+    "match": true
+   },
+   "v5_270": {
+    "got": {
+     "P@3": 0.7333333333333333,
+     "MRR": 0.8166666666666667,
+     "nDCG@10": 0.7214212531436973
+    },
+    "want": {
+     "P@3": 0.7333333333333333,
+     "MRR": 0.8166666666666667,
+     "nDCG@10": 0.7214212531436973
+    },
+    "match": true
+   },
+   "v5_410": {
+    "got": {
+     "P@3": 0.6666666666666667,
+     "MRR": 0.7916666666666666,
+     "nDCG@10": 0.685049436924621
+    },
+    "want": {
+     "P@3": 0.6666666666666666,
+     "MRR": 0.7916666666666667,
+     "nDCG@10": 0.685049436924621
+    },
+    "match": true
+   },
+   "broadA_270": {
+    "got": {
+     "P@3": 0.7,
+     "MRR": 0.7333333333333333,
+     "nDCG@10": 0.6716120757207208
+    },
+    "want": {
+     "P@3": 0.7,
+     "MRR": 0.7333333333333333,
+     "nDCG@10": 0.6716120757207208
+    },
+    "match": true
+   },
+   "broadA_410": {
+    "got": {
+     "P@3": 0.6333333333333333,
+     "MRR": 0.7416666666666666,
+     "nDCG@10": 0.6427200989852351
+    },
+    "want": {
+     "P@3": 0.6333333333333333,
+     "MRR": 0.7416666666666667,
+     "nDCG@10": 0.642720098985235
+    },
+    "match": true
+   }
+  },
+  "verification_note": "Task brief cited 'v5.1 410 P@3 0.767/MRR 0.850'; in the files those numbers are v5.1 on the 270 test split (410: 0.700/0.817). Both reproduced exactly."
+ },
+ "corpora": {
+  "test270": {
+   "v5.1": {
+    "coverage": {
+     "per_query": {
+      "Q1": {
+       "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+       "fires": [
+        "Termination For Convenience",
+        "Cap On Liability"
+       ],
+       "n_strict": 74,
+       "top3": [
+        160,
+        457,
+        503
+       ],
+       "top10": [
+        160,
+        457,
+        503,
+        326,
+        328,
+        143,
+        151,
+        186,
+        331,
+        336
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.6947651160602988
+      },
+      "Q2": {
+       "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+       "fires": [
+        "Non-Compete",
+        "Exclusivity"
+       ],
+       "n_strict": 33,
+       "top3": [
+        150,
+        230,
+        164
+       ],
+       "top10": [
+        150,
+        230,
+        164,
+        233,
+        442,
+        262,
+        496,
+        105,
+        165,
+        438
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 1.0,
+       "nDCG@10": 0.5606114592078373
+      },
+      "Q3": {
+       "text": "Find contracts where we get a licence that can't be taken away.",
+       "fires": [
+        "License Grant",
+        "Irrevocable Or Perpetual License"
+       ],
+       "n_strict": 39,
+       "top3": [
+        339,
+        261,
+        456
+       ],
+       "top10": [
+        339,
+        261,
+        456,
+        506,
+        250,
+        280,
+        332,
+        498,
+        130,
+        174
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.8579809428223729
+      },
+      "Q4": {
+       "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+       "fires": [
+        "Change Of Control",
+        "Audit Rights"
+       ],
+       "n_strict": 47,
+       "top3": [
+        190,
+        354,
+        425
+       ],
+       "top10": [
+        190,
+        354,
+        425,
+        449,
+        376,
+        135,
+        241,
+        323,
+        496,
+        481
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.9363792118010481
+      },
+      "Q5": {
+       "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+       "fires": [
+        "Post-Termination Services",
+        "Termination For Convenience"
+       ],
+       "n_strict": 43,
+       "top3": [
+        103,
+        101,
+        455
+       ],
+       "top10": [
+        103,
+        101,
+        455,
+        151,
+        225,
+        336,
+        121,
+        163,
+        244,
+        260
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 1.0,
+       "nDCG@10": 0.6505132600483446
+      },
+      "Q6": {
+       "text": "Find contracts where we share revenue and own the IP created.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Ip Ownership Assignment"
+       ],
+       "n_strict": 20,
+       "top3": [
+        360,
+        139,
+        398
+       ],
+       "top10": [
+        360,
+        139,
+        398,
+        135,
+        308,
+        283,
+        161,
+        370,
+        394,
+        167
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.5,
+       "nDCG@10": 0.2999050316974944
+      },
+      "Q7": {
+       "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+       "fires": [
+        "Irrevocable Or Perpetual License",
+        "Affiliate License-Licensee"
+       ],
+       "n_strict": 19,
+       "top3": [
+        261,
+        250,
+        332
+       ],
+       "top10": [
+        261,
+        250,
+        332,
+        174,
+        243,
+        441,
+        189,
+        402,
+        154,
+        342
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.8268133666517739
+      },
+      "Q8": {
+       "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+       "fires": [
+        "Non-Compete",
+        "Audit Rights"
+       ],
+       "n_strict": 38,
+       "top3": [
+        225,
+        484,
+        230
+       ],
+       "top10": [
+        225,
+        484,
+        230,
+        238,
+        260,
+        496,
+        140,
+        438,
+        509,
+        198
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 1.0,
+       "nDCG@10": 0.6758704024811182
+      },
+      "Q9": {
+       "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+       "fires": [
+        "Change Of Control",
+        "Cap On Liability"
+       ],
+       "n_strict": 53,
+       "top3": [
+        186,
+        263,
+        449
+       ],
+       "top10": [
+        186,
+        263,
+        449,
+        164,
+        314,
+        376,
+        241,
+        249,
+        323,
+        324
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q10": {
+       "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Joint Ip Ownership"
+       ],
+       "n_strict": 14,
+       "top3": [
+        476,
+        217,
+        444
+       ],
+       "top10": [
+        476,
+        217,
+        444,
+        172,
+        254,
+        428,
+        371,
+        258,
+        267,
+        277
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.7799082337019198
+      }
+     },
+     "means": {
+      "P@3": 0.7666666666666667,
+      "MRR": 0.85,
+      "nDCG@10": 0.7282747024472208
+     },
+     "tie_stats_per_query": {
+      "Q1": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 119,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 64,
+       "bucket_sizes_desc": [
+        119,
+        87,
+        64
+       ],
+       "full_key_ties": 0
+      },
+      "Q2": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 152,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 44,
+       "bucket_sizes_desc": [
+        152,
+        74,
+        44
+       ],
+       "full_key_ties": 0
+      },
+      "Q3": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 129,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 43,
+       "bucket_sizes_desc": [
+        129,
+        98,
+        43
+       ],
+       "full_key_ties": 0
+      },
+      "Q4": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 139,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 42,
+       "bucket_sizes_desc": [
+        139,
+        89,
+        42
+       ],
+       "full_key_ties": 0
+      },
+      "Q5": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 113,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 51,
+       "bucket_sizes_desc": [
+        113,
+        106,
+        51
+       ],
+       "full_key_ties": 0
+      },
+      "Q6": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 151,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 24,
+       "bucket_sizes_desc": [
+        151,
+        95,
+        24
+       ],
+       "full_key_ties": 0
+      },
+      "Q7": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 210,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 23,
+       "bucket_sizes_desc": [
+        210,
+        37,
+        23
+       ],
+       "full_key_ties": 0
+      },
+      "Q8": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 139,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 41,
+       "bucket_sizes_desc": [
+        139,
+        90,
+        41
+       ],
+       "full_key_ties": 0
+      },
+      "Q9": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 115,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 41,
+       "bucket_sizes_desc": [
+        115,
+        114,
+        41
+       ],
+       "full_key_ties": 0
+      },
+      "Q10": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 192,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 12,
+       "bucket_sizes_desc": [
+        192,
+        66,
+        12
+       ],
+       "full_key_ties": 0
+      }
+     },
+     "tie_stats_mean_over_queries": {
+      "n_primary_buckets": 3.0,
+      "n_tied_buckets_size_gt1": 3.0,
+      "n_docs_in_tied_buckets": 270.0,
+      "max_bucket_size": 145.9,
+      "top_bucket_size": 38.5
+     }
+    },
+    "cosine": {
+     "per_query": {
+      "Q1": {
+       "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+       "fires": [
+        "Termination For Convenience",
+        "Cap On Liability"
+       ],
+       "n_strict": 74,
+       "top3": [
+        160,
+        457,
+        503
+       ],
+       "top10": [
+        160,
+        457,
+        503,
+        326,
+        328,
+        202,
+        220,
+        297,
+        309,
+        423
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.3436966913921454
+      },
+      "Q2": {
+       "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+       "fires": [
+        "Non-Compete",
+        "Exclusivity"
+       ],
+       "n_strict": 33,
+       "top3": [
+        150,
+        230,
+        164
+       ],
+       "top10": [
+        150,
+        230,
+        164,
+        233,
+        442,
+        262,
+        496,
+        181,
+        240,
+        293
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 1.0,
+       "nDCG@10": 0.424926013816671
+      },
+      "Q3": {
+       "text": "Find contracts where we get a licence that can't be taken away.",
+       "fires": [
+        "License Grant",
+        "Irrevocable Or Perpetual License"
+       ],
+       "n_strict": 39,
+       "top3": [
+        469,
+        339,
+        261
+       ],
+       "top10": [
+        469,
+        339,
+        261,
+        456,
+        506,
+        388,
+        250,
+        280,
+        332,
+        498
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.6320787427864671
+      },
+      "Q4": {
+       "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+       "fires": [
+        "Change Of Control",
+        "Audit Rights"
+       ],
+       "n_strict": 47,
+       "top3": [
+        447,
+        190,
+        354
+       ],
+       "top10": [
+        447,
+        190,
+        354,
+        425,
+        449,
+        376,
+        135,
+        241,
+        323,
+        496
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.7799082337019198
+      },
+      "Q5": {
+       "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+       "fires": [
+        "Post-Termination Services",
+        "Termination For Convenience"
+       ],
+       "n_strict": 43,
+       "top3": [
+        103,
+        101,
+        455
+       ],
+       "top10": [
+        103,
+        101,
+        455,
+        202,
+        220,
+        297,
+        309,
+        151,
+        225,
+        336
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 1.0,
+       "nDCG@10": 0.42520843362602373
+      },
+      "Q6": {
+       "text": "Find contracts where we share revenue and own the IP created.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Ip Ownership Assignment"
+       ],
+       "n_strict": 20,
+       "top3": [
+        300,
+        360,
+        139
+       ],
+       "top10": [
+        300,
+        360,
+        139,
+        398,
+        135,
+        269,
+        320,
+        388,
+        397,
+        415
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.3333333333333333,
+       "nDCG@10": 0.19518900079066107
+      },
+      "Q7": {
+       "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+       "fires": [
+        "Irrevocable Or Perpetual License",
+        "Affiliate License-Licensee"
+       ],
+       "n_strict": 19,
+       "top3": [
+        261,
+        250,
+        332
+       ],
+       "top10": [
+        261,
+        250,
+        332,
+        174,
+        243,
+        441,
+        189,
+        402,
+        154,
+        342
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.8268133666517739
+      },
+      "Q8": {
+       "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+       "fires": [
+        "Non-Compete",
+        "Audit Rights"
+       ],
+       "n_strict": 38,
+       "top3": [
+        447,
+        225,
+        484
+       ],
+       "top10": [
+        447,
+        225,
+        484,
+        230,
+        238,
+        260,
+        496,
+        181,
+        293,
+        397
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.4124497136428909
+      },
+      "Q9": {
+       "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+       "fires": [
+        "Change Of Control",
+        "Cap On Liability"
+       ],
+       "n_strict": 53,
+       "top3": [
+        423,
+        426,
+        186
+       ],
+       "top10": [
+        423,
+        426,
+        186,
+        263,
+        449,
+        164,
+        314,
+        376,
+        241,
+        249
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.3333333333333333,
+       "nDCG@10": 0.6410457898283652
+      },
+      "Q10": {
+       "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Joint Ip Ownership"
+       ],
+       "n_strict": 14,
+       "top3": [
+        320,
+        388,
+        397
+       ],
+       "top10": [
+        320,
+        388,
+        397,
+        415,
+        476,
+        184,
+        217,
+        444,
+        172,
+        254
+       ],
+       "P@3": 0.0,
+       "MRR": 0.14285714285714285,
+       "nDCG@10": 0.2726701556894781
+      }
+     },
+     "means": {
+      "P@3": 0.5666666666666667,
+      "MRR": 0.5809523809523809,
+      "nDCG@10": 0.49539861419263964
+     },
+     "tie_stats_per_query": {
+      "Q1": {
+       "n_docs": 270,
+       "n_primary_buckets": 33,
+       "n_tied_buckets_size_gt1": 30,
+       "n_docs_in_tied_buckets": 267,
+       "max_bucket_size": 87,
+       "top_primary_value": 0.9999999999999998,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        87,
+        21,
+        14,
+        13,
+        11,
+        10,
+        10,
+        9,
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q2": {
+       "n_docs": 270,
+       "n_primary_buckets": 26,
+       "n_tied_buckets_size_gt1": 22,
+       "n_docs_in_tied_buckets": 266,
+       "max_bucket_size": 152,
+       "top_primary_value": 0.5773502691896258,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        152,
+        13,
+        12,
+        10,
+        9,
+        7,
+        7,
+        7,
+        6,
+        6,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q3": {
+       "n_docs": 270,
+       "n_primary_buckets": 29,
+       "n_tied_buckets_size_gt1": 27,
+       "n_docs_in_tied_buckets": 268,
+       "max_bucket_size": 129,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        129,
+        14,
+        13,
+        10,
+        10,
+        9,
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q4": {
+       "n_docs": 270,
+       "n_primary_buckets": 28,
+       "n_tied_buckets_size_gt1": 22,
+       "n_docs_in_tied_buckets": 264,
+       "max_bucket_size": 139,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        139,
+        15,
+        11,
+        10,
+        8,
+        8,
+        8,
+        7,
+        7,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q5": {
+       "n_docs": 270,
+       "n_primary_buckets": 32,
+       "n_tied_buckets_size_gt1": 28,
+       "n_docs_in_tied_buckets": 266,
+       "max_bucket_size": 106,
+       "top_primary_value": 0.8164965809277259,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        106,
+        14,
+        12,
+        12,
+        11,
+        10,
+        9,
+        8,
+        8,
+        8,
+        7,
+        6,
+        6,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q6": {
+       "n_docs": 270,
+       "n_primary_buckets": 27,
+       "n_tied_buckets_size_gt1": 21,
+       "n_docs_in_tied_buckets": 264,
+       "max_bucket_size": 151,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        151,
+        15,
+        9,
+        9,
+        9,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q7": {
+       "n_docs": 270,
+       "n_primary_buckets": 26,
+       "n_tied_buckets_size_gt1": 18,
+       "n_docs_in_tied_buckets": 262,
+       "max_bucket_size": 210,
+       "top_primary_value": 0.5345224838248487,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        210,
+        6,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q8": {
+       "n_docs": 270,
+       "n_primary_buckets": 28,
+       "n_tied_buckets_size_gt1": 22,
+       "n_docs_in_tied_buckets": 264,
+       "max_bucket_size": 139,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        139,
+        13,
+        13,
+        12,
+        10,
+        8,
+        8,
+        7,
+        7,
+        7,
+        5,
+        5,
+        5,
+        5,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q9": {
+       "n_docs": 270,
+       "n_primary_buckets": 29,
+       "n_tied_buckets_size_gt1": 23,
+       "n_docs_in_tied_buckets": 264,
+       "max_bucket_size": 114,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        114,
+        15,
+        14,
+        11,
+        11,
+        10,
+        10,
+        10,
+        9,
+        8,
+        7,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q10": {
+       "n_docs": 270,
+       "n_primary_buckets": 25,
+       "n_tied_buckets_size_gt1": 19,
+       "n_docs_in_tied_buckets": 264,
+       "max_bucket_size": 192,
+       "top_primary_value": 0.4999999999999999,
+       "top_bucket_size": 4,
+       "bucket_sizes_desc": [
+        192,
+        10,
+        8,
+        7,
+        6,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      }
+     },
+     "tie_stats_mean_over_queries": {
+      "n_primary_buckets": 28.3,
+      "n_tied_buckets_size_gt1": 23.2,
+      "n_docs_in_tied_buckets": 264.9,
+      "max_bucket_size": 141.9,
+      "top_bucket_size": 1.5
+     }
+    },
+    "jaccard": {
+     "per_query": {
+      "Q1": {
+       "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+       "fires": [
+        "Termination For Convenience",
+        "Cap On Liability"
+       ],
+       "n_strict": 74,
+       "top3": [
+        160,
+        457,
+        503
+       ],
+       "top10": [
+        160,
+        457,
+        503,
+        326,
+        328,
+        202,
+        220,
+        297,
+        309,
+        423
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.3436966913921454
+      },
+      "Q2": {
+       "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+       "fires": [
+        "Non-Compete",
+        "Exclusivity"
+       ],
+       "n_strict": 33,
+       "top3": [
+        150,
+        230,
+        181
+       ],
+       "top10": [
+        150,
+        230,
+        181,
+        240,
+        293,
+        312,
+        164,
+        233,
+        442,
+        262
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 1.0,
+       "nDCG@10": 0.3628869103342175
+      },
+      "Q3": {
+       "text": "Find contracts where we get a licence that can't be taken away.",
+       "fires": [
+        "License Grant",
+        "Irrevocable Or Perpetual License"
+       ],
+       "n_strict": 39,
+       "top3": [
+        469,
+        339,
+        388
+       ],
+       "top10": [
+        469,
+        339,
+        388,
+        261,
+        456,
+        506,
+        117,
+        166,
+        184,
+        250
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.5,
+       "nDCG@10": 0.46081298306235335
+      },
+      "Q4": {
+       "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+       "fires": [
+        "Change Of Control",
+        "Audit Rights"
+       ],
+       "n_strict": 47,
+       "top3": [
+        447,
+        190,
+        354
+       ],
+       "top10": [
+        447,
+        190,
+        354,
+        425,
+        449,
+        293,
+        397,
+        415,
+        376,
+        135
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.5587148206871071
+      },
+      "Q5": {
+       "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+       "fires": [
+        "Post-Termination Services",
+        "Termination For Convenience"
+       ],
+       "n_strict": 43,
+       "top3": [
+        103,
+        101,
+        455
+       ],
+       "top10": [
+        103,
+        101,
+        455,
+        202,
+        220,
+        297,
+        309,
+        151,
+        225,
+        336
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 1.0,
+       "nDCG@10": 0.42520843362602373
+      },
+      "Q6": {
+       "text": "Find contracts where we share revenue and own the IP created.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Ip Ownership Assignment"
+       ],
+       "n_strict": 20,
+       "top3": [
+        300,
+        360,
+        269
+       ],
+       "top10": [
+        300,
+        360,
+        269,
+        320,
+        388,
+        397,
+        415,
+        139,
+        398,
+        135
+       ],
+       "P@3": 0.0,
+       "MRR": 0.125,
+       "nDCG@10": 0.13305201013572898
+      },
+      "Q7": {
+       "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+       "fires": [
+        "Irrevocable Or Perpetual License",
+        "Affiliate License-Licensee"
+       ],
+       "n_strict": 19,
+       "top3": [
+        261,
+        250,
+        332
+       ],
+       "top10": [
+        261,
+        250,
+        332,
+        174,
+        243,
+        441,
+        495,
+        505,
+        189,
+        402
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.6840182226156365
+      },
+      "Q8": {
+       "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+       "fires": [
+        "Non-Compete",
+        "Audit Rights"
+       ],
+       "n_strict": 38,
+       "top3": [
+        447,
+        225,
+        484
+       ],
+       "top10": [
+        447,
+        225,
+        484,
+        230,
+        181,
+        293,
+        397,
+        415,
+        238,
+        260
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.3787833386759354
+      },
+      "Q9": {
+       "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+       "fires": [
+        "Change Of Control",
+        "Cap On Liability"
+       ],
+       "n_strict": 53,
+       "top3": [
+        423,
+        426,
+        186
+       ],
+       "top10": [
+        423,
+        426,
+        186,
+        263,
+        449,
+        131,
+        160,
+        195,
+        312,
+        482
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.3333333333333333,
+       "nDCG@10": 0.28997736516021183
+      },
+      "Q10": {
+       "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Joint Ip Ownership"
+       ],
+       "n_strict": 14,
+       "top3": [
+        320,
+        388,
+        397
+       ],
+       "top10": [
+        320,
+        388,
+        397,
+        415,
+        184,
+        476,
+        110,
+        178,
+        225,
+        247
+       ],
+       "P@3": 0.0,
+       "MRR": 0.07692307692307693,
+       "nDCG@10": 0.0
+      }
+     },
+     "means": {
+      "P@3": 0.4666666666666666,
+      "MRR": 0.553525641025641,
+      "nDCG@10": 0.36371507756893595
+     },
+     "tie_stats_per_query": {
+      "Q1": {
+       "n_docs": 270,
+       "n_primary_buckets": 29,
+       "n_tied_buckets_size_gt1": 27,
+       "n_docs_in_tied_buckets": 268,
+       "max_bucket_size": 87,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        87,
+        22,
+        17,
+        13,
+        13,
+        13,
+        11,
+        11,
+        8,
+        8,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q2": {
+       "n_docs": 270,
+       "n_primary_buckets": 22,
+       "n_tied_buckets_size_gt1": 18,
+       "n_docs_in_tied_buckets": 266,
+       "max_bucket_size": 152,
+       "top_primary_value": 0.3333333333333333,
+       "top_bucket_size": 6,
+       "bucket_sizes_desc": [
+        152,
+        16,
+        12,
+        11,
+        10,
+        10,
+        9,
+        7,
+        7,
+        6,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q3": {
+       "n_docs": 270,
+       "n_primary_buckets": 25,
+       "n_tied_buckets_size_gt1": 24,
+       "n_docs_in_tied_buckets": 269,
+       "max_bucket_size": 129,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        129,
+        16,
+        13,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        6,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q4": {
+       "n_docs": 270,
+       "n_primary_buckets": 25,
+       "n_tied_buckets_size_gt1": 19,
+       "n_docs_in_tied_buckets": 264,
+       "max_bucket_size": 139,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        139,
+        15,
+        14,
+        14,
+        12,
+        8,
+        8,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        4,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q5": {
+       "n_docs": 270,
+       "n_primary_buckets": 28,
+       "n_tied_buckets_size_gt1": 25,
+       "n_docs_in_tied_buckets": 267,
+       "max_bucket_size": 106,
+       "top_primary_value": 0.6666666666666666,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        106,
+        15,
+        14,
+        13,
+        12,
+        11,
+        11,
+        11,
+        10,
+        10,
+        6,
+        6,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q6": {
+       "n_docs": 270,
+       "n_primary_buckets": 24,
+       "n_tied_buckets_size_gt1": 20,
+       "n_docs_in_tied_buckets": 266,
+       "max_bucket_size": 151,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        151,
+        15,
+        12,
+        11,
+        10,
+        7,
+        7,
+        7,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q7": {
+       "n_docs": 270,
+       "n_primary_buckets": 22,
+       "n_tied_buckets_size_gt1": 19,
+       "n_docs_in_tied_buckets": 267,
+       "max_bucket_size": 210,
+       "top_primary_value": 0.2857142857142857,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        210,
+        6,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q8": {
+       "n_docs": 270,
+       "n_primary_buckets": 24,
+       "n_tied_buckets_size_gt1": 19,
+       "n_docs_in_tied_buckets": 265,
+       "max_bucket_size": 139,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        139,
+        17,
+        15,
+        13,
+        11,
+        10,
+        9,
+        8,
+        7,
+        7,
+        6,
+        5,
+        5,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q9": {
+       "n_docs": 270,
+       "n_primary_buckets": 25,
+       "n_tied_buckets_size_gt1": 21,
+       "n_docs_in_tied_buckets": 266,
+       "max_bucket_size": 114,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        114,
+        19,
+        15,
+        14,
+        14,
+        12,
+        12,
+        10,
+        7,
+        7,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q10": {
+       "n_docs": 270,
+       "n_primary_buckets": 23,
+       "n_tied_buckets_size_gt1": 18,
+       "n_docs_in_tied_buckets": 265,
+       "max_bucket_size": 192,
+       "top_primary_value": 0.3333333333333333,
+       "top_bucket_size": 4,
+       "bucket_sizes_desc": [
+        192,
+        10,
+        8,
+        8,
+        7,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      }
+     },
+     "tie_stats_mean_over_queries": {
+      "n_primary_buckets": 24.7,
+      "n_tied_buckets_size_gt1": 21.0,
+      "n_docs_in_tied_buckets": 266.3,
+      "max_bucket_size": 141.9,
+      "top_bucket_size": 1.9
+     }
+    }
+   },
+   "oracle": {
+    "coverage": {
+     "per_query": {
+      "Q1": {
+       "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+       "fires": [
+        "Termination For Convenience",
+        "Cap On Liability"
+       ],
+       "n_strict": 74,
+       "top3": [
+        272,
+        336,
+        503
+       ],
+       "top10": [
+        272,
+        336,
+        503,
+        186,
+        331,
+        455,
+        457,
+        120,
+        121,
+        151
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q2": {
+       "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+       "fires": [
+        "Non-Compete",
+        "Exclusivity"
+       ],
+       "n_strict": 33,
+       "top3": [
+        233,
+        360,
+        105
+       ],
+       "top10": [
+        233,
+        360,
+        105,
+        164,
+        364,
+        165,
+        150,
+        219,
+        136,
+        198
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q3": {
+       "text": "Find contracts where we get a licence that can't be taken away.",
+       "fires": [
+        "License Grant",
+        "Irrevocable Or Perpetual License"
+       ],
+       "n_strict": 39,
+       "top3": [
+        498,
+        261,
+        413
+       ],
+       "top10": [
+        498,
+        261,
+        413,
+        441,
+        130,
+        168,
+        243,
+        332,
+        339,
+        399
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q4": {
+       "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+       "fires": [
+        "Change Of Control",
+        "Audit Rights"
+       ],
+       "n_strict": 47,
+       "top3": [
+        190,
+        425,
+        188
+       ],
+       "top10": [
+        190,
+        425,
+        188,
+        376,
+        496,
+        323,
+        326,
+        135,
+        194,
+        241
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q5": {
+       "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+       "fires": [
+        "Post-Termination Services",
+        "Termination For Convenience"
+       ],
+       "n_strict": 43,
+       "top3": [
+        103,
+        101,
+        121
+       ],
+       "top10": [
+        103,
+        101,
+        121,
+        163,
+        356,
+        434,
+        139,
+        225,
+        260,
+        307
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q6": {
+       "text": "Find contracts where we share revenue and own the IP created.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Ip Ownership Assignment"
+       ],
+       "n_strict": 20,
+       "top3": [
+        139,
+        135,
+        394
+       ],
+       "top10": [
+        139,
+        135,
+        394,
+        229,
+        371,
+        172,
+        444,
+        267,
+        329,
+        410
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q7": {
+       "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+       "fires": [
+        "Irrevocable Or Perpetual License",
+        "Affiliate License-Licensee"
+       ],
+       "n_strict": 19,
+       "top3": [
+        261,
+        243,
+        332
+       ],
+       "top10": [
+        261,
+        243,
+        332,
+        250,
+        456,
+        342,
+        402,
+        189,
+        253,
+        138
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q8": {
+       "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+       "fires": [
+        "Non-Compete",
+        "Audit Rights"
+       ],
+       "n_strict": 38,
+       "top3": [
+        484,
+        225,
+        238
+       ],
+       "top10": [
+        484,
+        225,
+        238,
+        260,
+        466,
+        140,
+        165,
+        150,
+        136,
+        198
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q9": {
+       "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+       "fires": [
+        "Change Of Control",
+        "Cap On Liability"
+       ],
+       "n_strict": 53,
+       "top3": [
+        186,
+        263,
+        188
+       ],
+       "top10": [
+        186,
+        263,
+        188,
+        376,
+        164,
+        249,
+        323,
+        326,
+        135,
+        194
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q10": {
+       "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Joint Ip Ownership"
+       ],
+       "n_strict": 14,
+       "top3": [
+        449,
+        217,
+        371
+       ],
+       "top10": [
+        449,
+        217,
+        371,
+        403,
+        341,
+        172,
+        444,
+        267,
+        223,
+        254
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      }
+     },
+     "means": {
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 1.0
+     },
+     "tie_stats_per_query": {
+      "Q1": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 103,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 74,
+       "bucket_sizes_desc": [
+        103,
+        93,
+        74
+       ],
+       "full_key_ties": 0
+      },
+      "Q2": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 160,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 33,
+       "bucket_sizes_desc": [
+        160,
+        77,
+        33
+       ],
+       "full_key_ties": 0
+      },
+      "Q3": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 141,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 39,
+       "bucket_sizes_desc": [
+        141,
+        90,
+        39
+       ],
+       "full_key_ties": 0
+      },
+      "Q4": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 137,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 47,
+       "bucket_sizes_desc": [
+        137,
+        86,
+        47
+       ],
+       "full_key_ties": 0
+      },
+      "Q5": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 121,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 43,
+       "bucket_sizes_desc": [
+        121,
+        106,
+        43
+       ],
+       "full_key_ties": 0
+      },
+      "Q6": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 146,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 20,
+       "bucket_sizes_desc": [
+        146,
+        104,
+        20
+       ],
+       "full_key_ties": 0
+      },
+      "Q7": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 216,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 19,
+       "bucket_sizes_desc": [
+        216,
+        35,
+        19
+       ],
+       "full_key_ties": 0
+      },
+      "Q8": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 139,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 38,
+       "bucket_sizes_desc": [
+        139,
+        93,
+        38
+       ],
+       "full_key_ties": 0
+      },
+      "Q9": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 113,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 53,
+       "bucket_sizes_desc": [
+        113,
+        104,
+        53
+       ],
+       "full_key_ties": 0
+      },
+      "Q10": {
+       "n_docs": 270,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 270,
+       "max_bucket_size": 184,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 14,
+       "bucket_sizes_desc": [
+        184,
+        72,
+        14
+       ],
+       "full_key_ties": 0
+      }
+     },
+     "tie_stats_mean_over_queries": {
+      "n_primary_buckets": 3.0,
+      "n_tied_buckets_size_gt1": 3.0,
+      "n_docs_in_tied_buckets": 270.0,
+      "max_bucket_size": 146.0,
+      "top_bucket_size": 38.0
+     }
+    },
+    "cosine": {
+     "per_query": {
+      "Q1": {
+       "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+       "fires": [
+        "Termination For Convenience",
+        "Cap On Liability"
+       ],
+       "n_strict": 74,
+       "top3": [
+        272,
+        336,
+        503
+       ],
+       "top10": [
+        272,
+        336,
+        503,
+        186,
+        331,
+        455,
+        457,
+        184,
+        201,
+        120
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.8643145546088337
+      },
+      "Q2": {
+       "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+       "fires": [
+        "Non-Compete",
+        "Exclusivity"
+       ],
+       "n_strict": 33,
+       "top3": [
+        233,
+        360,
+        105
+       ],
+       "top10": [
+        233,
+        360,
+        105,
+        164,
+        364,
+        181,
+        445,
+        165,
+        150,
+        219
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.8482378089219645
+      },
+      "Q3": {
+       "text": "Find contracts where we get a licence that can't be taken away.",
+       "fires": [
+        "License Grant",
+        "Irrevocable Or Perpetual License"
+       ],
+       "n_strict": 39,
+       "top3": [
+        498,
+        261,
+        413
+       ],
+       "top10": [
+        498,
+        261,
+        413,
+        441,
+        166,
+        388,
+        130,
+        168,
+        243,
+        332
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.8364586133797036
+      },
+      "Q4": {
+       "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+       "fires": [
+        "Change Of Control",
+        "Audit Rights"
+       ],
+       "n_strict": 47,
+       "top3": [
+        293,
+        190,
+        425
+       ],
+       "top10": [
+        293,
+        190,
+        425,
+        188,
+        376,
+        496,
+        323,
+        326,
+        135,
+        194
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.7799082337019198
+      },
+      "Q5": {
+       "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+       "fires": [
+        "Post-Termination Services",
+        "Termination For Convenience"
+       ],
+       "n_strict": 43,
+       "top3": [
+        103,
+        184,
+        201
+       ],
+       "top10": [
+        103,
+        184,
+        201,
+        101,
+        121,
+        163,
+        356,
+        434,
+        139,
+        225
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 1.0,
+       "nDCG@10": 0.7510916729774053
+      },
+      "Q6": {
+       "text": "Find contracts where we share revenue and own the IP created.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Ip Ownership Assignment"
+       ],
+       "n_strict": 20,
+       "top3": [
+        300,
+        480,
+        139
+       ],
+       "top10": [
+        300,
+        480,
+        139,
+        135,
+        220,
+        269,
+        388,
+        397,
+        394,
+        229
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.3333333333333333,
+       "nDCG@10": 0.3347092591719316
+      },
+      "Q7": {
+       "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+       "fires": [
+        "Irrevocable Or Perpetual License",
+        "Affiliate License-Licensee"
+       ],
+       "n_strict": 19,
+       "top3": [
+        261,
+        243,
+        332
+       ],
+       "top10": [
+        261,
+        243,
+        332,
+        250,
+        456,
+        342,
+        402,
+        189,
+        253,
+        138
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q8": {
+       "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+       "fires": [
+        "Non-Compete",
+        "Audit Rights"
+       ],
+       "n_strict": 38,
+       "top3": [
+        293,
+        484,
+        225
+       ],
+       "top10": [
+        293,
+        484,
+        225,
+        238,
+        260,
+        466,
+        181,
+        397,
+        445,
+        140
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.5708588662113934
+      },
+      "Q9": {
+       "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+       "fires": [
+        "Change Of Control",
+        "Cap On Liability"
+       ],
+       "n_strict": 53,
+       "top3": [
+        186,
+        263,
+        188
+       ],
+       "top10": [
+        186,
+        263,
+        188,
+        376,
+        164,
+        249,
+        323,
+        326,
+        135,
+        194
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q10": {
+       "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Joint Ip Ownership"
+       ],
+       "n_strict": 14,
+       "top3": [
+        480,
+        220,
+        388
+       ],
+       "top10": [
+        480,
+        220,
+        388,
+        397,
+        449,
+        217,
+        371,
+        403,
+        296,
+        320
+       ],
+       "P@3": 0.0,
+       "MRR": 0.2,
+       "nDCG@10": 0.3063365306564336
+      }
+     },
+     "means": {
+      "P@3": 0.7,
+      "MRR": 0.7533333333333333,
+      "nDCG@10": 0.7291915539629585
+     },
+     "tie_stats_per_query": {
+      "Q1": {
+       "n_docs": 270,
+       "n_primary_buckets": 31,
+       "n_tied_buckets_size_gt1": 25,
+       "n_docs_in_tied_buckets": 264,
+       "max_bucket_size": 93,
+       "top_primary_value": 0.8164965809277259,
+       "top_bucket_size": 3,
+       "bucket_sizes_desc": [
+        93,
+        14,
+        14,
+        13,
+        13,
+        12,
+        10,
+        9,
+        9,
+        9,
+        7,
+        7,
+        7,
+        6,
+        6,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q2": {
+       "n_docs": 270,
+       "n_primary_buckets": 28,
+       "n_tied_buckets_size_gt1": 21,
+       "n_docs_in_tied_buckets": 263,
+       "max_bucket_size": 160,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        160,
+        11,
+        10,
+        8,
+        8,
+        7,
+        7,
+        7,
+        6,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q3": {
+       "n_docs": 270,
+       "n_primary_buckets": 28,
+       "n_tied_buckets_size_gt1": 22,
+       "n_docs_in_tied_buckets": 264,
+       "max_bucket_size": 141,
+       "top_primary_value": 0.5345224838248487,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        141,
+        14,
+        10,
+        9,
+        9,
+        9,
+        8,
+        8,
+        8,
+        7,
+        7,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q4": {
+       "n_docs": 270,
+       "n_primary_buckets": 29,
+       "n_tied_buckets_size_gt1": 26,
+       "n_docs_in_tied_buckets": 267,
+       "max_bucket_size": 137,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        137,
+        12,
+        12,
+        10,
+        9,
+        8,
+        7,
+        7,
+        7,
+        7,
+        7,
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q5": {
+       "n_docs": 270,
+       "n_primary_buckets": 32,
+       "n_tied_buckets_size_gt1": 24,
+       "n_docs_in_tied_buckets": 262,
+       "max_bucket_size": 121,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 3,
+       "bucket_sizes_desc": [
+        121,
+        13,
+        13,
+        13,
+        11,
+        11,
+        9,
+        8,
+        7,
+        7,
+        6,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q6": {
+       "n_docs": 270,
+       "n_primary_buckets": 26,
+       "n_tied_buckets_size_gt1": 18,
+       "n_docs_in_tied_buckets": 262,
+       "max_bucket_size": 146,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        146,
+        13,
+        10,
+        10,
+        10,
+        9,
+        9,
+        9,
+        8,
+        7,
+        7,
+        7,
+        5,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q7": {
+       "n_docs": 270,
+       "n_primary_buckets": 24,
+       "n_tied_buckets_size_gt1": 18,
+       "n_docs_in_tied_buckets": 264,
+       "max_bucket_size": 216,
+       "top_primary_value": 0.4999999999999999,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        216,
+        6,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q8": {
+       "n_docs": 270,
+       "n_primary_buckets": 29,
+       "n_tied_buckets_size_gt1": 22,
+       "n_docs_in_tied_buckets": 263,
+       "max_bucket_size": 139,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        139,
+        11,
+        11,
+        10,
+        9,
+        9,
+        9,
+        8,
+        8,
+        7,
+        6,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q9": {
+       "n_docs": 270,
+       "n_primary_buckets": 30,
+       "n_tied_buckets_size_gt1": 27,
+       "n_docs_in_tied_buckets": 267,
+       "max_bucket_size": 104,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        104,
+        17,
+        17,
+        14,
+        13,
+        12,
+        11,
+        10,
+        8,
+        6,
+        6,
+        6,
+        6,
+        5,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q10": {
+       "n_docs": 270,
+       "n_primary_buckets": 27,
+       "n_tied_buckets_size_gt1": 17,
+       "n_docs_in_tied_buckets": 260,
+       "max_bucket_size": 184,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        184,
+        8,
+        8,
+        7,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      }
+     },
+     "tie_stats_mean_over_queries": {
+      "n_primary_buckets": 28.4,
+      "n_tied_buckets_size_gt1": 22.0,
+      "n_docs_in_tied_buckets": 263.6,
+      "max_bucket_size": 144.1,
+      "top_bucket_size": 1.6
+     }
+    },
+    "jaccard": {
+     "per_query": {
+      "Q1": {
+       "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+       "fires": [
+        "Termination For Convenience",
+        "Cap On Liability"
+       ],
+       "n_strict": 74,
+       "top3": [
+        272,
+        336,
+        503
+       ],
+       "top10": [
+        272,
+        336,
+        503,
+        186,
+        331,
+        455,
+        457,
+        184,
+        201,
+        120
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.8643145546088337
+      },
+      "Q2": {
+       "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+       "fires": [
+        "Non-Compete",
+        "Exclusivity"
+       ],
+       "n_strict": 33,
+       "top3": [
+        233,
+        360,
+        181
+       ],
+       "top10": [
+        233,
+        360,
+        181,
+        445,
+        105,
+        164,
+        364,
+        132,
+        424,
+        165
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 1.0,
+       "nDCG@10": 0.6594803070902427
+      },
+      "Q3": {
+       "text": "Find contracts where we get a licence that can't be taken away.",
+       "fires": [
+        "License Grant",
+        "Irrevocable Or Perpetual License"
+       ],
+       "n_strict": 39,
+       "top3": [
+        166,
+        388,
+        498
+       ],
+       "top10": [
+        166,
+        388,
+        498,
+        261,
+        413,
+        441,
+        130,
+        168,
+        243,
+        332
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.3333333333333333,
+       "nDCG@10": 0.6410457898283652
+      },
+      "Q4": {
+       "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+       "fires": [
+        "Change Of Control",
+        "Audit Rights"
+       ],
+       "n_strict": 47,
+       "top3": [
+        293,
+        190,
+        425
+       ],
+       "top10": [
+        293,
+        190,
+        425,
+        188,
+        376,
+        496,
+        397,
+        323,
+        326,
+        135
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.7065443116025597
+      },
+      "Q5": {
+       "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+       "fires": [
+        "Post-Termination Services",
+        "Termination For Convenience"
+       ],
+       "n_strict": 43,
+       "top3": [
+        103,
+        184,
+        201
+       ],
+       "top10": [
+        103,
+        184,
+        201,
+        101,
+        121,
+        163,
+        356,
+        434,
+        122,
+        169
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 1.0,
+       "nDCG@10": 0.6212166613240645
+      },
+      "Q6": {
+       "text": "Find contracts where we share revenue and own the IP created.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Ip Ownership Assignment"
+       ],
+       "n_strict": 20,
+       "top3": [
+        300,
+        480,
+        220
+       ],
+       "top10": [
+        300,
+        480,
+        220,
+        269,
+        388,
+        397,
+        139,
+        135,
+        296,
+        320
+       ],
+       "P@3": 0.0,
+       "MRR": 0.14285714285714285,
+       "nDCG@10": 0.14279514403613733
+      },
+      "Q7": {
+       "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+       "fires": [
+        "Irrevocable Or Perpetual License",
+        "Affiliate License-Licensee"
+       ],
+       "n_strict": 19,
+       "top3": [
+        261,
+        243,
+        332
+       ],
+       "top10": [
+        261,
+        243,
+        332,
+        250,
+        456,
+        330,
+        342,
+        402,
+        189,
+        253
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.9216017310213246
+      },
+      "Q8": {
+       "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+       "fires": [
+        "Non-Compete",
+        "Audit Rights"
+       ],
+       "n_strict": 38,
+       "top3": [
+        293,
+        484,
+        181
+       ],
+       "top10": [
+        293,
+        484,
+        181,
+        397,
+        445,
+        225,
+        238,
+        260,
+        466,
+        132
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.5,
+       "nDCG@10": 0.42631008034275625
+      },
+      "Q9": {
+       "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+       "fires": [
+        "Change Of Control",
+        "Cap On Liability"
+       ],
+       "n_strict": 53,
+       "top3": [
+        186,
+        263,
+        188
+       ],
+       "top10": [
+        186,
+        263,
+        188,
+        376,
+        195,
+        486,
+        164,
+        249,
+        323,
+        326
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.8364586133797036
+      },
+      "Q10": {
+       "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Joint Ip Ownership"
+       ],
+       "n_strict": 14,
+       "top3": [
+        480,
+        220,
+        388
+       ],
+       "top10": [
+        480,
+        220,
+        388,
+        397,
+        296,
+        320,
+        325,
+        415,
+        110,
+        148
+       ],
+       "P@3": 0.0,
+       "MRR": 0.07692307692307693,
+       "nDCG@10": 0.0
+      }
+     },
+     "means": {
+      "P@3": 0.5333333333333333,
+      "MRR": 0.6553113553113553,
+      "nDCG@10": 0.5819767193233989
+     },
+     "tie_stats_per_query": {
+      "Q1": {
+       "n_docs": 270,
+       "n_primary_buckets": 27,
+       "n_tied_buckets_size_gt1": 23,
+       "n_docs_in_tied_buckets": 266,
+       "max_bucket_size": 93,
+       "top_primary_value": 0.6666666666666666,
+       "top_bucket_size": 3,
+       "bucket_sizes_desc": [
+        93,
+        20,
+        15,
+        14,
+        13,
+        13,
+        12,
+        9,
+        9,
+        9,
+        8,
+        8,
+        6,
+        6,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q2": {
+       "n_docs": 270,
+       "n_primary_buckets": 24,
+       "n_tied_buckets_size_gt1": 18,
+       "n_docs_in_tied_buckets": 264,
+       "max_bucket_size": 160,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        160,
+        14,
+        11,
+        11,
+        10,
+        7,
+        7,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q3": {
+       "n_docs": 270,
+       "n_primary_buckets": 25,
+       "n_tied_buckets_size_gt1": 19,
+       "n_docs_in_tied_buckets": 264,
+       "max_bucket_size": 141,
+       "top_primary_value": 0.3333333333333333,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        141,
+        18,
+        12,
+        10,
+        10,
+        9,
+        9,
+        8,
+        7,
+        7,
+        7,
+        6,
+        5,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q4": {
+       "n_docs": 270,
+       "n_primary_buckets": 26,
+       "n_tied_buckets_size_gt1": 23,
+       "n_docs_in_tied_buckets": 267,
+       "max_bucket_size": 137,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        137,
+        13,
+        12,
+        11,
+        9,
+        9,
+        9,
+        8,
+        7,
+        7,
+        7,
+        7,
+        5,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q5": {
+       "n_docs": 270,
+       "n_primary_buckets": 28,
+       "n_tied_buckets_size_gt1": 22,
+       "n_docs_in_tied_buckets": 264,
+       "max_bucket_size": 121,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 3,
+       "bucket_sizes_desc": [
+        121,
+        15,
+        14,
+        14,
+        12,
+        11,
+        11,
+        8,
+        7,
+        7,
+        7,
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q6": {
+       "n_docs": 270,
+       "n_primary_buckets": 25,
+       "n_tied_buckets_size_gt1": 17,
+       "n_docs_in_tied_buckets": 262,
+       "max_bucket_size": 146,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        146,
+        14,
+        13,
+        12,
+        10,
+        10,
+        9,
+        8,
+        7,
+        7,
+        6,
+        6,
+        4,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q7": {
+       "n_docs": 270,
+       "n_primary_buckets": 22,
+       "n_tied_buckets_size_gt1": 17,
+       "n_docs_in_tied_buckets": 265,
+       "max_bucket_size": 216,
+       "top_primary_value": 0.25,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        216,
+        7,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q8": {
+       "n_docs": 270,
+       "n_primary_buckets": 26,
+       "n_tied_buckets_size_gt1": 20,
+       "n_docs_in_tied_buckets": 264,
+       "max_bucket_size": 139,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        139,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        9,
+        7,
+        6,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q9": {
+       "n_docs": 270,
+       "n_primary_buckets": 26,
+       "n_tied_buckets_size_gt1": 23,
+       "n_docs_in_tied_buckets": 267,
+       "max_bucket_size": 104,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        104,
+        19,
+        18,
+        17,
+        14,
+        13,
+        12,
+        11,
+        8,
+        6,
+        6,
+        6,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q10": {
+       "n_docs": 270,
+       "n_primary_buckets": 26,
+       "n_tied_buckets_size_gt1": 16,
+       "n_docs_in_tied_buckets": 260,
+       "max_bucket_size": 184,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        184,
+        10,
+        10,
+        8,
+        6,
+        6,
+        6,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      }
+     },
+     "tie_stats_mean_over_queries": {
+      "n_primary_buckets": 25.5,
+      "n_tied_buckets_size_gt1": 19.8,
+      "n_docs_in_tied_buckets": 264.3,
+      "max_bucket_size": 144.1,
+      "top_bucket_size": 1.7
+     }
+    }
+   }
+  },
+  "context410": {
+   "v5.1": {
+    "coverage": {
+     "per_query": {
+      "Q1": {
+       "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+       "fires": [
+        "Termination For Convenience",
+        "Cap On Liability"
+       ],
+       "n_strict": 101,
+       "top3": [
+        160,
+        278,
+        457
+       ],
+       "top10": [
+        160,
+        278,
+        457,
+        503,
+        326,
+        328,
+        143,
+        151,
+        186,
+        331
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.3333333333333333,
+       "nDCG@10": 0.5626475208496899
+      },
+      "Q2": {
+       "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+       "fires": [
+        "Non-Compete",
+        "Exclusivity"
+       ],
+       "n_strict": 60,
+       "top3": [
+        197,
+        431,
+        150
+       ],
+       "top10": [
+        197,
+        431,
+        150,
+        230,
+        463,
+        156,
+        164,
+        233,
+        383,
+        442
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.3333333333333333,
+       "nDCG@10": 0.3379841448267984
+      },
+      "Q3": {
+       "text": "Find contracts where we get a licence that can't be taken away.",
+       "fires": [
+        "License Grant",
+        "Irrevocable Or Perpetual License"
+       ],
+       "n_strict": 53,
+       "top3": [
+        339,
+        261,
+        456
+       ],
+       "top10": [
+        339,
+        261,
+        456,
+        474,
+        499,
+        472,
+        506,
+        250,
+        280,
+        332
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.8553475075669356
+      },
+      "Q4": {
+       "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+       "fires": [
+        "Change Of Control",
+        "Audit Rights"
+       ],
+       "n_strict": 70,
+       "top3": [
+        190,
+        354,
+        425
+       ],
+       "top10": [
+        190,
+        354,
+        425,
+        449,
+        376,
+        430,
+        135,
+        175,
+        241,
+        323
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q5": {
+       "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+       "fires": [
+        "Post-Termination Services",
+        "Termination For Convenience"
+       ],
+       "n_strict": 62,
+       "top3": [
+        103,
+        101,
+        123
+       ],
+       "top10": [
+        103,
+        101,
+        123,
+        455,
+        494,
+        151,
+        225,
+        336,
+        121,
+        163
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 1.0,
+       "nDCG@10": 0.5621931439243354
+      },
+      "Q6": {
+       "text": "Find contracts where we share revenue and own the IP created.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Ip Ownership Assignment"
+       ],
+       "n_strict": 45,
+       "top3": [
+        360,
+        139,
+        398
+       ],
+       "top10": [
+        360,
+        139,
+        398,
+        135,
+        292,
+        308,
+        283,
+        350,
+        473,
+        161
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.5,
+       "nDCG@10": 0.3882251478215036
+      },
+      "Q7": {
+       "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+       "fires": [
+        "Irrevocable Or Perpetual License",
+        "Affiliate License-Licensee"
+       ],
+       "n_strict": 26,
+       "top3": [
+        261,
+        499,
+        250
+       ],
+       "top10": [
+        261,
+        499,
+        250,
+        332,
+        174,
+        243,
+        441,
+        189,
+        390,
+        402
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.8414929602590189
+      },
+      "Q8": {
+       "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+       "fires": [
+        "Non-Compete",
+        "Audit Rights"
+       ],
+       "n_strict": 66,
+       "top3": [
+        225,
+        484,
+        230
+       ],
+       "top10": [
+        225,
+        484,
+        230,
+        463,
+        238,
+        260,
+        383,
+        496,
+        157,
+        206
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 1.0,
+       "nDCG@10": 0.6835381846158708
+      },
+      "Q9": {
+       "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+       "fires": [
+        "Change Of Control",
+        "Cap On Liability"
+       ],
+       "n_strict": 76,
+       "top3": [
+        186,
+        255,
+        263
+       ],
+       "top10": [
+        186,
+        255,
+        263,
+        385,
+        449,
+        164,
+        314,
+        376,
+        430,
+        493
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 1.0,
+       "nDCG@10": 0.7663491917568945
+      },
+      "Q10": {
+       "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Joint Ip Ownership"
+       ],
+       "n_strict": 30,
+       "top3": [
+        487,
+        187,
+        206
+       ],
+       "top10": [
+        487,
+        187,
+        206,
+        338,
+        436,
+        476,
+        452,
+        473,
+        185,
+        217
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.9216017310213246
+      }
+     },
+     "means": {
+      "P@3": 0.7,
+      "MRR": 0.8166666666666667,
+      "nDCG@10": 0.6919379532642372
+     },
+     "tie_stats_per_query": {
+      "Q1": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 195,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 85,
+       "bucket_sizes_desc": [
+        195,
+        130,
+        85
+       ],
+       "full_key_ties": 0
+      },
+      "Q2": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 213,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 77,
+       "bucket_sizes_desc": [
+        213,
+        120,
+        77
+       ],
+       "full_key_ties": 0
+      },
+      "Q3": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 183,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 60,
+       "bucket_sizes_desc": [
+        183,
+        167,
+        60
+       ],
+       "full_key_ties": 0
+      },
+      "Q4": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 211,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 65,
+       "bucket_sizes_desc": [
+        211,
+        134,
+        65
+       ],
+       "full_key_ties": 0
+      },
+      "Q5": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 171,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 79,
+       "bucket_sizes_desc": [
+        171,
+        160,
+        79
+       ],
+       "full_key_ties": 0
+      },
+      "Q6": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 227,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 40,
+       "bucket_sizes_desc": [
+        227,
+        143,
+        40
+       ],
+       "full_key_ties": 0
+      },
+      "Q7": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 324,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 30,
+       "bucket_sizes_desc": [
+        324,
+        56,
+        30
+       ],
+       "full_key_ties": 0
+      },
+      "Q8": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 202,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 66,
+       "bucket_sizes_desc": [
+        202,
+        142,
+        66
+       ],
+       "full_key_ties": 0
+      },
+      "Q9": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 176,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 65,
+       "bucket_sizes_desc": [
+        176,
+        169,
+        65
+       ],
+       "full_key_ties": 0
+      },
+      "Q10": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 280,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 27,
+       "bucket_sizes_desc": [
+        280,
+        103,
+        27
+       ],
+       "full_key_ties": 0
+      }
+     },
+     "tie_stats_mean_over_queries": {
+      "n_primary_buckets": 3.0,
+      "n_tied_buckets_size_gt1": 3.0,
+      "n_docs_in_tied_buckets": 410.0,
+      "max_bucket_size": 218.2,
+      "top_bucket_size": 59.4
+     }
+    },
+    "cosine": {
+     "per_query": {
+      "Q1": {
+       "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+       "fires": [
+        "Termination For Convenience",
+        "Cap On Liability"
+       ],
+       "n_strict": 101,
+       "top3": [
+        160,
+        278,
+        457
+       ],
+       "top10": [
+        160,
+        278,
+        457,
+        503,
+        326,
+        328,
+        202,
+        220,
+        222,
+        297
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.3333333333333333,
+       "nDCG@10": 0.28997736516021183
+      },
+      "Q2": {
+       "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+       "fires": [
+        "Non-Compete",
+        "Exclusivity"
+       ],
+       "n_strict": 60,
+       "top3": [
+        197,
+        431,
+        150
+       ],
+       "top10": [
+        197,
+        431,
+        150,
+        230,
+        463,
+        156,
+        164,
+        233,
+        383,
+        442
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.3333333333333333,
+       "nDCG@10": 0.3379841448267984
+      },
+      "Q3": {
+       "text": "Find contracts where we get a licence that can't be taken away.",
+       "fires": [
+        "License Grant",
+        "Irrevocable Or Perpetual License"
+       ],
+       "n_strict": 53,
+       "top3": [
+        137,
+        469,
+        339
+       ],
+       "top10": [
+        137,
+        469,
+        339,
+        261,
+        456,
+        474,
+        499,
+        472,
+        506,
+        388
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.3333333333333333,
+       "nDCG@10": 0.5079937796926363
+      },
+      "Q4": {
+       "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+       "fires": [
+        "Change Of Control",
+        "Audit Rights"
+       ],
+       "n_strict": 70,
+       "top3": [
+        447,
+        190,
+        354
+       ],
+       "top10": [
+        447,
+        190,
+        354,
+        425,
+        449,
+        376,
+        430,
+        135,
+        175,
+        241
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.7799082337019198
+      },
+      "Q5": {
+       "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+       "fires": [
+        "Post-Termination Services",
+        "Termination For Convenience"
+       ],
+       "n_strict": 62,
+       "top3": [
+        103,
+        101,
+        123
+       ],
+       "top10": [
+        103,
+        101,
+        123,
+        455,
+        494,
+        202,
+        220,
+        297,
+        309,
+        421
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 1.0,
+       "nDCG@10": 0.3589542101716347
+      },
+      "Q6": {
+       "text": "Find contracts where we share revenue and own the IP created.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Ip Ownership Assignment"
+       ],
+       "n_strict": 45,
+       "top3": [
+        300,
+        420,
+        360
+       ],
+       "top10": [
+        300,
+        420,
+        360,
+        139,
+        398,
+        135,
+        269,
+        320,
+        388,
+        397
+       ],
+       "P@3": 0.0,
+       "MRR": 0.25,
+       "nDCG@10": 0.1731866333482261
+      },
+      "Q7": {
+       "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+       "fires": [
+        "Irrevocable Or Perpetual License",
+        "Affiliate License-Licensee"
+       ],
+       "n_strict": 26,
+       "top3": [
+        261,
+        499,
+        250
+       ],
+       "top10": [
+        261,
+        499,
+        250,
+        332,
+        174,
+        243,
+        441,
+        189,
+        390,
+        402
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.8414929602590189
+      },
+      "Q8": {
+       "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+       "fires": [
+        "Non-Compete",
+        "Audit Rights"
+       ],
+       "n_strict": 66,
+       "top3": [
+        447,
+        225,
+        484
+       ],
+       "top10": [
+        447,
+        225,
+        484,
+        230,
+        463,
+        238,
+        260,
+        383,
+        496,
+        181
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.485813635742251
+      },
+      "Q9": {
+       "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+       "fires": [
+        "Change Of Control",
+        "Cap On Liability"
+       ],
+       "n_strict": 76,
+       "top3": [
+        222,
+        423,
+        426
+       ],
+       "top10": [
+        222,
+        423,
+        426,
+        186,
+        255,
+        263,
+        385,
+        449,
+        164,
+        314
+       ],
+       "P@3": 0.0,
+       "MRR": 0.25,
+       "nDCG@10": 0.3724928669383441
+      },
+      "Q10": {
+       "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Joint Ip Ownership"
+       ],
+       "n_strict": 30,
+       "top3": [
+        487,
+        320,
+        388
+       ],
+       "top10": [
+        487,
+        320,
+        388,
+        397,
+        415,
+        187,
+        206,
+        338,
+        436,
+        476
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 1.0,
+       "nDCG@10": 0.5075394027672818
+      }
+     },
+     "means": {
+      "P@3": 0.4333333333333333,
+      "MRR": 0.55,
+      "nDCG@10": 0.46553432326083233
+     },
+     "tie_stats_per_query": {
+      "Q1": {
+       "n_docs": 410,
+       "n_primary_buckets": 34,
+       "n_tied_buckets_size_gt1": 31,
+       "n_docs_in_tied_buckets": 407,
+       "max_bucket_size": 130,
+       "top_primary_value": 0.9999999999999998,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        130,
+        25,
+        24,
+        21,
+        18,
+        16,
+        15,
+        13,
+        10,
+        10,
+        10,
+        10,
+        9,
+        8,
+        8,
+        8,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q2": {
+       "n_docs": 410,
+       "n_primary_buckets": 30,
+       "n_tied_buckets_size_gt1": 28,
+       "n_docs_in_tied_buckets": 408,
+       "max_bucket_size": 213,
+       "top_primary_value": 0.6324555320336759,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        213,
+        20,
+        16,
+        13,
+        13,
+        12,
+        10,
+        9,
+        8,
+        8,
+        8,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q3": {
+       "n_docs": 410,
+       "n_primary_buckets": 30,
+       "n_tied_buckets_size_gt1": 28,
+       "n_docs_in_tied_buckets": 408,
+       "max_bucket_size": 183,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        183,
+        19,
+        17,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        8,
+        8,
+        7,
+        7,
+        7,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q4": {
+       "n_docs": 410,
+       "n_primary_buckets": 30,
+       "n_tied_buckets_size_gt1": 25,
+       "n_docs_in_tied_buckets": 405,
+       "max_bucket_size": 211,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        211,
+        18,
+        17,
+        13,
+        13,
+        12,
+        11,
+        10,
+        10,
+        9,
+        9,
+        9,
+        8,
+        8,
+        7,
+        7,
+        7,
+        5,
+        5,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q5": {
+       "n_docs": 410,
+       "n_primary_buckets": 33,
+       "n_tied_buckets_size_gt1": 29,
+       "n_docs_in_tied_buckets": 406,
+       "max_bucket_size": 160,
+       "top_primary_value": 0.8164965809277259,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        160,
+        18,
+        18,
+        16,
+        16,
+        16,
+        15,
+        13,
+        10,
+        10,
+        9,
+        9,
+        9,
+        8,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        2,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q6": {
+       "n_docs": 410,
+       "n_primary_buckets": 29,
+       "n_tied_buckets_size_gt1": 25,
+       "n_docs_in_tied_buckets": 406,
+       "max_bucket_size": 227,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        227,
+        20,
+        15,
+        15,
+        10,
+        10,
+        10,
+        9,
+        8,
+        8,
+        8,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        4,
+        4,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q7": {
+       "n_docs": 410,
+       "n_primary_buckets": 27,
+       "n_tied_buckets_size_gt1": 23,
+       "n_docs_in_tied_buckets": 406,
+       "max_bucket_size": 324,
+       "top_primary_value": 0.5345224838248487,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        324,
+        7,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q8": {
+       "n_docs": 410,
+       "n_primary_buckets": 31,
+       "n_tied_buckets_size_gt1": 28,
+       "n_docs_in_tied_buckets": 407,
+       "max_bucket_size": 202,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        202,
+        19,
+        17,
+        16,
+        14,
+        13,
+        12,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8,
+        8,
+        7,
+        6,
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q9": {
+       "n_docs": 410,
+       "n_primary_buckets": 31,
+       "n_tied_buckets_size_gt1": 27,
+       "n_docs_in_tied_buckets": 406,
+       "max_bucket_size": 176,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 3,
+       "bucket_sizes_desc": [
+        176,
+        19,
+        18,
+        17,
+        16,
+        16,
+        15,
+        12,
+        12,
+        11,
+        11,
+        11,
+        9,
+        9,
+        7,
+        6,
+        6,
+        6,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q10": {
+       "n_docs": 410,
+       "n_primary_buckets": 29,
+       "n_tied_buckets_size_gt1": 23,
+       "n_docs_in_tied_buckets": 404,
+       "max_bucket_size": 280,
+       "top_primary_value": 0.5345224838248487,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        280,
+        12,
+        12,
+        10,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      }
+     },
+     "tie_stats_mean_over_queries": {
+      "n_primary_buckets": 30.4,
+      "n_tied_buckets_size_gt1": 26.7,
+      "n_docs_in_tied_buckets": 406.3,
+      "max_bucket_size": 210.6,
+      "top_bucket_size": 1.7
+     }
+    },
+    "jaccard": {
+     "per_query": {
+      "Q1": {
+       "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+       "fires": [
+        "Termination For Convenience",
+        "Cap On Liability"
+       ],
+       "n_strict": 101,
+       "top3": [
+        160,
+        278,
+        457
+       ],
+       "top10": [
+        160,
+        278,
+        457,
+        503,
+        326,
+        328,
+        202,
+        220,
+        222,
+        297
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.3333333333333333,
+       "nDCG@10": 0.28997736516021183
+      },
+      "Q2": {
+       "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+       "fires": [
+        "Non-Compete",
+        "Exclusivity"
+       ],
+       "n_strict": 60,
+       "top3": [
+        197,
+        431,
+        150
+       ],
+       "top10": [
+        197,
+        431,
+        150,
+        230,
+        463,
+        181,
+        240,
+        293,
+        312,
+        357
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.3333333333333333,
+       "nDCG@10": 0.19518900079066107
+      },
+      "Q3": {
+       "text": "Find contracts where we get a licence that can't be taken away.",
+       "fires": [
+        "License Grant",
+        "Irrevocable Or Perpetual License"
+       ],
+       "n_strict": 53,
+       "top3": [
+        137,
+        469,
+        339
+       ],
+       "top10": [
+        137,
+        469,
+        339,
+        388,
+        261,
+        456,
+        474,
+        499,
+        472,
+        506
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.3333333333333333,
+       "nDCG@10": 0.4800032020044255
+      },
+      "Q4": {
+       "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+       "fires": [
+        "Change Of Control",
+        "Audit Rights"
+       ],
+       "n_strict": 70,
+       "top3": [
+        447,
+        190,
+        354
+       ],
+       "top10": [
+        447,
+        190,
+        354,
+        425,
+        449,
+        293,
+        397,
+        415,
+        419,
+        376
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.49246059723271807
+      },
+      "Q5": {
+       "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+       "fires": [
+        "Post-Termination Services",
+        "Termination For Convenience"
+       ],
+       "n_strict": 62,
+       "top3": [
+        103,
+        101,
+        123
+       ],
+       "top10": [
+        103,
+        101,
+        123,
+        455,
+        494,
+        202,
+        220,
+        297,
+        309,
+        421
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 1.0,
+       "nDCG@10": 0.3589542101716347
+      },
+      "Q6": {
+       "text": "Find contracts where we share revenue and own the IP created.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Ip Ownership Assignment"
+       ],
+       "n_strict": 45,
+       "top3": [
+        300,
+        420,
+        360
+       ],
+       "top10": [
+        300,
+        420,
+        360,
+        269,
+        320,
+        388,
+        397,
+        415,
+        139,
+        398
+       ],
+       "P@3": 0.0,
+       "MRR": 0.1111111111111111,
+       "nDCG@10": 0.06625422345438903
+      },
+      "Q7": {
+       "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+       "fires": [
+        "Irrevocable Or Perpetual License",
+        "Affiliate License-Licensee"
+       ],
+       "n_strict": 26,
+       "top3": [
+        261,
+        499,
+        250
+       ],
+       "top10": [
+        261,
+        499,
+        250,
+        332,
+        174,
+        243,
+        441,
+        291,
+        495,
+        505
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.6421867266689009
+      },
+      "Q8": {
+       "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+       "fires": [
+        "Non-Compete",
+        "Audit Rights"
+       ],
+       "n_strict": 66,
+       "top3": [
+        447,
+        225,
+        484
+       ],
+       "top10": [
+        447,
+        225,
+        484,
+        230,
+        463,
+        181,
+        293,
+        357,
+        397,
+        415
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.3340514446642156
+      },
+      "Q9": {
+       "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+       "fires": [
+        "Change Of Control",
+        "Cap On Liability"
+       ],
+       "n_strict": 76,
+       "top3": [
+        222,
+        423,
+        426
+       ],
+       "top10": [
+        222,
+        423,
+        426,
+        186,
+        255,
+        263,
+        385,
+        449,
+        131,
+        160
+       ],
+       "P@3": 0.0,
+       "MRR": 0.25,
+       "nDCG@10": 0.2426178552850034
+      },
+      "Q10": {
+       "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Joint Ip Ownership"
+       ],
+       "n_strict": 30,
+       "top3": [
+        320,
+        388,
+        397
+       ],
+       "top10": [
+        320,
+        388,
+        397,
+        415,
+        487,
+        184,
+        501,
+        187,
+        206,
+        338
+       ],
+       "P@3": 0.0,
+       "MRR": 0.2,
+       "nDCG@10": 0.284449351231739
+      }
+     },
+     "means": {
+      "P@3": 0.39999999999999997,
+      "MRR": 0.4561111111111111,
+      "nDCG@10": 0.3386143976663899
+     },
+     "tie_stats_per_query": {
+      "Q1": {
+       "n_docs": 410,
+       "n_primary_buckets": 30,
+       "n_tied_buckets_size_gt1": 28,
+       "n_docs_in_tied_buckets": 408,
+       "max_bucket_size": 130,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        130,
+        31,
+        22,
+        21,
+        19,
+        17,
+        16,
+        16,
+        15,
+        10,
+        10,
+        10,
+        10,
+        8,
+        8,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        5,
+        5,
+        4,
+        4,
+        3,
+        2,
+        2,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q2": {
+       "n_docs": 410,
+       "n_primary_buckets": 25,
+       "n_tied_buckets_size_gt1": 24,
+       "n_docs_in_tied_buckets": 409,
+       "max_bucket_size": 213,
+       "top_primary_value": 0.4,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        213,
+        22,
+        19,
+        18,
+        14,
+        14,
+        12,
+        10,
+        10,
+        8,
+        8,
+        8,
+        7,
+        7,
+        7,
+        6,
+        6,
+        5,
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q3": {
+       "n_docs": 410,
+       "n_primary_buckets": 25,
+       "n_tied_buckets_size_gt1": 25,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 183,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        183,
+        20,
+        19,
+        19,
+        18,
+        18,
+        17,
+        16,
+        14,
+        13,
+        8,
+        7,
+        7,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        2,
+        2
+       ],
+       "full_key_ties": 0
+      },
+      "Q4": {
+       "n_docs": 410,
+       "n_primary_buckets": 25,
+       "n_tied_buckets_size_gt1": 22,
+       "n_docs_in_tied_buckets": 407,
+       "max_bucket_size": 211,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        211,
+        22,
+        19,
+        17,
+        17,
+        14,
+        12,
+        12,
+        11,
+        9,
+        8,
+        8,
+        7,
+        7,
+        7,
+        7,
+        5,
+        5,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q5": {
+       "n_docs": 410,
+       "n_primary_buckets": 29,
+       "n_tied_buckets_size_gt1": 26,
+       "n_docs_in_tied_buckets": 407,
+       "max_bucket_size": 160,
+       "top_primary_value": 0.6666666666666666,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        160,
+        21,
+        19,
+        19,
+        18,
+        16,
+        16,
+        16,
+        14,
+        10,
+        10,
+        10,
+        8,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        3,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q6": {
+       "n_docs": 410,
+       "n_primary_buckets": 25,
+       "n_tied_buckets_size_gt1": 23,
+       "n_docs_in_tied_buckets": 408,
+       "max_bucket_size": 227,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        227,
+        21,
+        17,
+        16,
+        16,
+        11,
+        10,
+        10,
+        9,
+        8,
+        8,
+        7,
+        7,
+        6,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        2,
+        2,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q7": {
+       "n_docs": 410,
+       "n_primary_buckets": 22,
+       "n_tied_buckets_size_gt1": 22,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 324,
+       "top_primary_value": 0.2857142857142857,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        324,
+        8,
+        7,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2
+       ],
+       "full_key_ties": 0
+      },
+      "Q8": {
+       "n_docs": 410,
+       "n_primary_buckets": 26,
+       "n_tied_buckets_size_gt1": 24,
+       "n_docs_in_tied_buckets": 408,
+       "max_bucket_size": 202,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        202,
+        23,
+        20,
+        19,
+        16,
+        16,
+        15,
+        14,
+        12,
+        10,
+        9,
+        8,
+        8,
+        8,
+        5,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q9": {
+       "n_docs": 410,
+       "n_primary_buckets": 26,
+       "n_tied_buckets_size_gt1": 24,
+       "n_docs_in_tied_buckets": 408,
+       "max_bucket_size": 176,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 3,
+       "bucket_sizes_desc": [
+        176,
+        23,
+        20,
+        20,
+        20,
+        19,
+        17,
+        13,
+        12,
+        11,
+        10,
+        9,
+        9,
+        9,
+        7,
+        6,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q10": {
+       "n_docs": 410,
+       "n_primary_buckets": 26,
+       "n_tied_buckets_size_gt1": 22,
+       "n_docs_in_tied_buckets": 406,
+       "max_bucket_size": 280,
+       "top_primary_value": 0.3333333333333333,
+       "top_bucket_size": 4,
+       "bucket_sizes_desc": [
+        280,
+        12,
+        12,
+        12,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      }
+     },
+     "tie_stats_mean_over_queries": {
+      "n_primary_buckets": 25.9,
+      "n_tied_buckets_size_gt1": 24.0,
+      "n_docs_in_tied_buckets": 408.1,
+      "max_bucket_size": 210.6,
+      "top_bucket_size": 2.0
+     }
+    }
+   },
+   "oracle": {
+    "coverage": {
+     "per_query": {
+      "Q1": {
+       "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+       "fires": [
+        "Termination For Convenience",
+        "Cap On Liability"
+       ],
+       "n_strict": 101,
+       "top3": [
+        212,
+        272,
+        336
+       ],
+       "top10": [
+        212,
+        272,
+        336,
+        503,
+        186,
+        331,
+        455,
+        457,
+        504,
+        120
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q2": {
+       "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+       "fires": [
+        "Non-Compete",
+        "Exclusivity"
+       ],
+       "n_strict": 60,
+       "top3": [
+        233,
+        384,
+        360
+       ],
+       "top10": [
+        233,
+        384,
+        360,
+        463,
+        105,
+        164,
+        364,
+        493,
+        157,
+        165
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q3": {
+       "text": "Find contracts where we get a licence that can't be taken away.",
+       "fires": [
+        "License Grant",
+        "Irrevocable Or Perpetual License"
+       ],
+       "n_strict": 53,
+       "top3": [
+        377,
+        474,
+        498
+       ],
+       "top10": [
+        377,
+        474,
+        498,
+        261,
+        413,
+        441,
+        130,
+        168,
+        243,
+        332
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q4": {
+       "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+       "fires": [
+        "Change Of Control",
+        "Audit Rights"
+       ],
+       "n_strict": 70,
+       "top3": [
+        190,
+        425,
+        188
+       ],
+       "top10": [
+        190,
+        425,
+        188,
+        376,
+        496,
+        175,
+        323,
+        326,
+        430,
+        135
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q5": {
+       "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+       "fires": [
+        "Post-Termination Services",
+        "Termination For Convenience"
+       ],
+       "n_strict": 62,
+       "top3": [
+        103,
+        101,
+        291
+       ],
+       "top10": [
+        103,
+        101,
+        291,
+        121,
+        163,
+        273,
+        356,
+        434,
+        139,
+        225
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q6": {
+       "text": "Find contracts where we share revenue and own the IP created.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Ip Ownership Assignment"
+       ],
+       "n_strict": 45,
+       "top3": [
+        112,
+        139,
+        377
+       ],
+       "top10": [
+        112,
+        139,
+        377,
+        135,
+        487,
+        292,
+        394,
+        427,
+        187,
+        229
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q7": {
+       "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+       "fires": [
+        "Irrevocable Or Perpetual License",
+        "Affiliate License-Licensee"
+       ],
+       "n_strict": 26,
+       "top3": [
+        261,
+        243,
+        332
+       ],
+       "top10": [
+        261,
+        243,
+        332,
+        250,
+        456,
+        499,
+        342,
+        390,
+        402,
+        437
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q8": {
+       "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+       "fires": [
+        "Non-Compete",
+        "Audit Rights"
+       ],
+       "n_strict": 66,
+       "top3": [
+        484,
+        463,
+        173
+       ],
+       "top10": [
+        484,
+        463,
+        173,
+        225,
+        238,
+        260,
+        466,
+        265,
+        276,
+        140
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q9": {
+       "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+       "fires": [
+        "Change Of Control",
+        "Cap On Liability"
+       ],
+       "n_strict": 76,
+       "top3": [
+        186,
+        263,
+        188
+       ],
+       "top10": [
+        186,
+        263,
+        188,
+        376,
+        164,
+        249,
+        323,
+        326,
+        430,
+        493
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q10": {
+       "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Joint Ip Ownership"
+       ],
+       "n_strict": 30,
+       "top3": [
+        206,
+        487,
+        338
+       ],
+       "top10": [
+        206,
+        487,
+        338,
+        452,
+        449,
+        473,
+        187,
+        217,
+        286,
+        371
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      }
+     },
+     "means": {
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 1.0
+     },
+     "tie_stats_per_query": {
+      "Q1": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 166,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 101,
+       "bucket_sizes_desc": [
+        166,
+        143,
+        101
+       ],
+       "full_key_ties": 0
+      },
+      "Q2": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 225,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 60,
+       "bucket_sizes_desc": [
+        225,
+        125,
+        60
+       ],
+       "full_key_ties": 0
+      },
+      "Q3": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 202,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 53,
+       "bucket_sizes_desc": [
+        202,
+        155,
+        53
+       ],
+       "full_key_ties": 0
+      },
+      "Q4": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 207,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 70,
+       "bucket_sizes_desc": [
+        207,
+        133,
+        70
+       ],
+       "full_key_ties": 0
+      },
+      "Q5": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 182,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 62,
+       "bucket_sizes_desc": [
+        182,
+        166,
+        62
+       ],
+       "full_key_ties": 0
+      },
+      "Q6": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 214,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 45,
+       "bucket_sizes_desc": [
+        214,
+        151,
+        45
+       ],
+       "full_key_ties": 0
+      },
+      "Q7": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 333,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 26,
+       "bucket_sizes_desc": [
+        333,
+        51,
+        26
+       ],
+       "full_key_ties": 0
+      },
+      "Q8": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 205,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 66,
+       "bucket_sizes_desc": [
+        205,
+        139,
+        66
+       ],
+       "full_key_ties": 0
+      },
+      "Q9": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 172,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 76,
+       "bucket_sizes_desc": [
+        172,
+        162,
+        76
+       ],
+       "full_key_ties": 0
+      },
+      "Q10": {
+       "n_docs": 410,
+       "n_primary_buckets": 3,
+       "n_tied_buckets_size_gt1": 3,
+       "n_docs_in_tied_buckets": 410,
+       "max_bucket_size": 260,
+       "top_primary_value": 1.0,
+       "top_bucket_size": 30,
+       "bucket_sizes_desc": [
+        260,
+        120,
+        30
+       ],
+       "full_key_ties": 0
+      }
+     },
+     "tie_stats_mean_over_queries": {
+      "n_primary_buckets": 3.0,
+      "n_tied_buckets_size_gt1": 3.0,
+      "n_docs_in_tied_buckets": 410.0,
+      "max_bucket_size": 216.6,
+      "top_bucket_size": 58.9
+     }
+    },
+    "cosine": {
+     "per_query": {
+      "Q1": {
+       "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+       "fires": [
+        "Termination For Convenience",
+        "Cap On Liability"
+       ],
+       "n_strict": 101,
+       "top3": [
+        212,
+        272,
+        336
+       ],
+       "top10": [
+        212,
+        272,
+        336,
+        503,
+        186,
+        331,
+        455,
+        457,
+        504,
+        184
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.9363792118010481
+      },
+      "Q2": {
+       "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+       "fires": [
+        "Non-Compete",
+        "Exclusivity"
+       ],
+       "n_strict": 60,
+       "top3": [
+        233,
+        384,
+        360
+       ],
+       "top10": [
+        233,
+        384,
+        360,
+        463,
+        105,
+        164,
+        364,
+        493,
+        181,
+        197
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.8701249883466592
+      },
+      "Q3": {
+       "text": "Find contracts where we get a licence that can't be taken away.",
+       "fires": [
+        "License Grant",
+        "Irrevocable Or Perpetual License"
+       ],
+       "n_strict": 53,
+       "top3": [
+        137,
+        377,
+        474
+       ],
+       "top10": [
+        137,
+        377,
+        474,
+        498,
+        261,
+        413,
+        441,
+        166,
+        197,
+        388
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.5806020001118017
+      },
+      "Q4": {
+       "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+       "fires": [
+        "Change Of Control",
+        "Audit Rights"
+       ],
+       "n_strict": 70,
+       "top3": [
+        293,
+        190,
+        425
+       ],
+       "top10": [
+        293,
+        190,
+        425,
+        188,
+        376,
+        496,
+        175,
+        323,
+        326,
+        430
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.7799082337019198
+      },
+      "Q5": {
+       "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+       "fires": [
+        "Post-Termination Services",
+        "Termination For Convenience"
+       ],
+       "n_strict": 62,
+       "top3": [
+        103,
+        184,
+        201
+       ],
+       "top10": [
+        103,
+        184,
+        201,
+        358,
+        421,
+        101,
+        291,
+        121,
+        163,
+        273
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 1.0,
+       "nDCG@10": 0.5711601909662335
+      },
+      "Q6": {
+       "text": "Find contracts where we share revenue and own the IP created.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Ip Ownership Assignment"
+       ],
+       "n_strict": 45,
+       "top3": [
+        114,
+        300,
+        420
+       ],
+       "top10": [
+        114,
+        300,
+        420,
+        480,
+        112,
+        139,
+        377,
+        135,
+        220,
+        269
+       ],
+       "P@3": 0.0,
+       "MRR": 0.2,
+       "nDCG@10": 0.3063365306564336
+      },
+      "Q7": {
+       "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+       "fires": [
+        "Irrevocable Or Perpetual License",
+        "Affiliate License-Licensee"
+       ],
+       "n_strict": 26,
+       "top3": [
+        261,
+        243,
+        332
+       ],
+       "top10": [
+        261,
+        243,
+        332,
+        250,
+        456,
+        499,
+        342,
+        390,
+        402,
+        437
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 1.0
+      },
+      "Q8": {
+       "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+       "fires": [
+        "Non-Compete",
+        "Audit Rights"
+       ],
+       "n_strict": 66,
+       "top3": [
+        293,
+        484,
+        463
+       ],
+       "top10": [
+        293,
+        484,
+        463,
+        173,
+        225,
+        238,
+        260,
+        466,
+        265,
+        276
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.7799082337019198
+      },
+      "Q9": {
+       "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+       "fires": [
+        "Change Of Control",
+        "Cap On Liability"
+       ],
+       "n_strict": 76,
+       "top3": [
+        186,
+        263,
+        222
+       ],
+       "top10": [
+        186,
+        263,
+        222,
+        188,
+        376,
+        164,
+        249,
+        323,
+        326,
+        430
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 1.0,
+       "nDCG@10": 0.8899541168509599
+      },
+      "Q10": {
+       "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Joint Ip Ownership"
+       ],
+       "n_strict": 30,
+       "top3": [
+        114,
+        480,
+        206
+       ],
+       "top10": [
+        114,
+        480,
+        206,
+        220,
+        388,
+        397,
+        435,
+        487,
+        338,
+        452
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 0.3333333333333333,
+       "nDCG@10": 0.3093521167391581
+      }
+     },
+     "means": {
+      "P@3": 0.6333333333333333,
+      "MRR": 0.7033333333333334,
+      "nDCG@10": 0.7023725622876135
+     },
+     "tie_stats_per_query": {
+      "Q1": {
+       "n_docs": 410,
+       "n_primary_buckets": 33,
+       "n_tied_buckets_size_gt1": 29,
+       "n_docs_in_tied_buckets": 406,
+       "max_bucket_size": 143,
+       "top_primary_value": 0.8164965809277259,
+       "top_bucket_size": 4,
+       "bucket_sizes_desc": [
+        143,
+        21,
+        21,
+        17,
+        17,
+        17,
+        16,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        9,
+        8,
+        8,
+        8,
+        7,
+        7,
+        6,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q2": {
+       "n_docs": 410,
+       "n_primary_buckets": 31,
+       "n_tied_buckets_size_gt1": 28,
+       "n_docs_in_tied_buckets": 407,
+       "max_bucket_size": 225,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        225,
+        14,
+        14,
+        13,
+        12,
+        12,
+        11,
+        10,
+        9,
+        9,
+        8,
+        7,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q3": {
+       "n_docs": 410,
+       "n_primary_buckets": 32,
+       "n_tied_buckets_size_gt1": 26,
+       "n_docs_in_tied_buckets": 404,
+       "max_bucket_size": 202,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        202,
+        18,
+        17,
+        15,
+        15,
+        15,
+        12,
+        12,
+        10,
+        9,
+        8,
+        8,
+        7,
+        7,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q4": {
+       "n_docs": 410,
+       "n_primary_buckets": 32,
+       "n_tied_buckets_size_gt1": 29,
+       "n_docs_in_tied_buckets": 407,
+       "max_bucket_size": 207,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        207,
+        17,
+        16,
+        16,
+        14,
+        14,
+        11,
+        10,
+        9,
+        9,
+        9,
+        8,
+        7,
+        6,
+        6,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q5": {
+       "n_docs": 410,
+       "n_primary_buckets": 33,
+       "n_tied_buckets_size_gt1": 29,
+       "n_docs_in_tied_buckets": 406,
+       "max_bucket_size": 182,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 5,
+       "bucket_sizes_desc": [
+        182,
+        18,
+        18,
+        17,
+        15,
+        14,
+        13,
+        13,
+        12,
+        12,
+        8,
+        8,
+        8,
+        8,
+        7,
+        7,
+        5,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q6": {
+       "n_docs": 410,
+       "n_primary_buckets": 31,
+       "n_tied_buckets_size_gt1": 25,
+       "n_docs_in_tied_buckets": 404,
+       "max_bucket_size": 214,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 4,
+       "bucket_sizes_desc": [
+        214,
+        20,
+        18,
+        17,
+        14,
+        13,
+        12,
+        12,
+        12,
+        9,
+        9,
+        9,
+        6,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q7": {
+       "n_docs": 410,
+       "n_primary_buckets": 28,
+       "n_tied_buckets_size_gt1": 20,
+       "n_docs_in_tied_buckets": 402,
+       "max_bucket_size": 333,
+       "top_primary_value": 0.4999999999999999,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        333,
+        7,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q8": {
+       "n_docs": 410,
+       "n_primary_buckets": 31,
+       "n_tied_buckets_size_gt1": 26,
+       "n_docs_in_tied_buckets": 405,
+       "max_bucket_size": 205,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        205,
+        17,
+        14,
+        14,
+        14,
+        13,
+        12,
+        12,
+        12,
+        11,
+        10,
+        9,
+        7,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q9": {
+       "n_docs": 410,
+       "n_primary_buckets": 31,
+       "n_tied_buckets_size_gt1": 29,
+       "n_docs_in_tied_buckets": 408,
+       "max_bucket_size": 162,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 3,
+       "bucket_sizes_desc": [
+        162,
+        24,
+        21,
+        20,
+        19,
+        18,
+        14,
+        13,
+        13,
+        10,
+        10,
+        9,
+        8,
+        7,
+        7,
+        6,
+        6,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q10": {
+       "n_docs": 410,
+       "n_primary_buckets": 32,
+       "n_tied_buckets_size_gt1": 25,
+       "n_docs_in_tied_buckets": 403,
+       "max_bucket_size": 260,
+       "top_primary_value": 0.7071067811865475,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        260,
+        13,
+        13,
+        12,
+        12,
+        9,
+        8,
+        8,
+        7,
+        7,
+        7,
+        7,
+        6,
+        5,
+        5,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      }
+     },
+     "tie_stats_mean_over_queries": {
+      "n_primary_buckets": 31.4,
+      "n_tied_buckets_size_gt1": 26.6,
+      "n_docs_in_tied_buckets": 405.2,
+      "max_bucket_size": 213.3,
+      "top_bucket_size": 2.4
+     }
+    },
+    "jaccard": {
+     "per_query": {
+      "Q1": {
+       "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+       "fires": [
+        "Termination For Convenience",
+        "Cap On Liability"
+       ],
+       "n_strict": 101,
+       "top3": [
+        212,
+        272,
+        336
+       ],
+       "top10": [
+        212,
+        272,
+        336,
+        503,
+        186,
+        331,
+        455,
+        457,
+        504,
+        184
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.9363792118010481
+      },
+      "Q2": {
+       "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+       "fires": [
+        "Non-Compete",
+        "Exclusivity"
+       ],
+       "n_strict": 60,
+       "top3": [
+        233,
+        384,
+        360
+       ],
+       "top10": [
+        233,
+        384,
+        360,
+        463,
+        181,
+        197,
+        343,
+        445,
+        105,
+        164
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.6936634693435663
+      },
+      "Q3": {
+       "text": "Find contracts where we get a licence that can't be taken away.",
+       "fires": [
+        "License Grant",
+        "Irrevocable Or Perpetual License"
+       ],
+       "n_strict": 53,
+       "top3": [
+        137,
+        166,
+        197
+       ],
+       "top10": [
+        137,
+        166,
+        197,
+        388,
+        377,
+        474,
+        498,
+        261,
+        413,
+        441
+       ],
+       "P@3": 0.0,
+       "MRR": 0.2,
+       "nDCG@10": 0.4362115423097744
+      },
+      "Q4": {
+       "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+       "fires": [
+        "Change Of Control",
+        "Audit Rights"
+       ],
+       "n_strict": 70,
+       "top3": [
+        293,
+        190,
+        425
+       ],
+       "top10": [
+        293,
+        190,
+        425,
+        188,
+        376,
+        496,
+        397,
+        419,
+        175,
+        323
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.6371130896657825
+      },
+      "Q5": {
+       "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+       "fires": [
+        "Post-Termination Services",
+        "Termination For Convenience"
+       ],
+       "n_strict": 62,
+       "top3": [
+        103,
+        184,
+        201
+       ],
+       "top10": [
+        103,
+        184,
+        201,
+        358,
+        421,
+        101,
+        291,
+        121,
+        163,
+        273
+       ],
+       "P@3": 0.3333333333333333,
+       "MRR": 1.0,
+       "nDCG@10": 0.5711601909662335
+      },
+      "Q6": {
+       "text": "Find contracts where we share revenue and own the IP created.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Ip Ownership Assignment"
+       ],
+       "n_strict": 45,
+       "top3": [
+        114,
+        300,
+        420
+       ],
+       "top10": [
+        114,
+        300,
+        420,
+        480,
+        112,
+        220,
+        269,
+        388,
+        397,
+        435
+       ],
+       "P@3": 0.0,
+       "MRR": 0.2,
+       "nDCG@10": 0.08514311764162098
+      },
+      "Q7": {
+       "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+       "fires": [
+        "Irrevocable Or Perpetual License",
+        "Affiliate License-Licensee"
+       ],
+       "n_strict": 26,
+       "top3": [
+        261,
+        243,
+        332
+       ],
+       "top10": [
+        261,
+        243,
+        332,
+        250,
+        456,
+        499,
+        330,
+        494,
+        342,
+        390
+       ],
+       "P@3": 1.0,
+       "MRR": 1.0,
+       "nDCG@10": 0.8572048559638626
+      },
+      "Q8": {
+       "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+       "fires": [
+        "Non-Compete",
+        "Audit Rights"
+       ],
+       "n_strict": 66,
+       "top3": [
+        293,
+        484,
+        463
+       ],
+       "top10": [
+        293,
+        484,
+        463,
+        181,
+        397,
+        419,
+        445,
+        173,
+        225,
+        238
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 0.5,
+       "nDCG@10": 0.44821456061271264
+      },
+      "Q9": {
+       "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+       "fires": [
+        "Change Of Control",
+        "Cap On Liability"
+       ],
+       "n_strict": 76,
+       "top3": [
+        186,
+        263,
+        222
+       ],
+       "top10": [
+        186,
+        263,
+        222,
+        188,
+        376,
+        125,
+        195,
+        255,
+        486,
+        164
+       ],
+       "P@3": 0.6666666666666666,
+       "MRR": 1.0,
+       "nDCG@10": 0.6025064803817581
+      },
+      "Q10": {
+       "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+       "fires": [
+        "Revenue/Profit Sharing",
+        "Joint Ip Ownership"
+       ],
+       "n_strict": 30,
+       "top3": [
+        114,
+        480,
+        220
+       ],
+       "top10": [
+        114,
+        480,
+        220,
+        388,
+        397,
+        435,
+        206,
+        209,
+        296,
+        320
+       ],
+       "P@3": 0.0,
+       "MRR": 0.14285714285714285,
+       "nDCG@10": 0.07336392209936005
+      }
+     },
+     "means": {
+      "P@3": 0.5333333333333333,
+      "MRR": 0.6542857142857144,
+      "nDCG@10": 0.534096044078572
+     },
+     "tie_stats_per_query": {
+      "Q1": {
+       "n_docs": 410,
+       "n_primary_buckets": 28,
+       "n_tied_buckets_size_gt1": 25,
+       "n_docs_in_tied_buckets": 407,
+       "max_bucket_size": 143,
+       "top_primary_value": 0.6666666666666666,
+       "top_bucket_size": 4,
+       "bucket_sizes_desc": [
+        143,
+        28,
+        21,
+        20,
+        20,
+        19,
+        18,
+        13,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8,
+        8,
+        7,
+        7,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q2": {
+       "n_docs": 410,
+       "n_primary_buckets": 27,
+       "n_tied_buckets_size_gt1": 24,
+       "n_docs_in_tied_buckets": 407,
+       "max_bucket_size": 225,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        225,
+        21,
+        19,
+        13,
+        13,
+        12,
+        11,
+        11,
+        10,
+        9,
+        9,
+        7,
+        6,
+        6,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q3": {
+       "n_docs": 410,
+       "n_primary_buckets": 28,
+       "n_tied_buckets_size_gt1": 23,
+       "n_docs_in_tied_buckets": 405,
+       "max_bucket_size": 202,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        202,
+        21,
+        19,
+        18,
+        16,
+        15,
+        13,
+        12,
+        12,
+        9,
+        9,
+        8,
+        8,
+        7,
+        6,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q4": {
+       "n_docs": 410,
+       "n_primary_buckets": 28,
+       "n_tied_buckets_size_gt1": 25,
+       "n_docs_in_tied_buckets": 407,
+       "max_bucket_size": 207,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        207,
+        21,
+        18,
+        16,
+        14,
+        14,
+        12,
+        11,
+        11,
+        10,
+        9,
+        9,
+        8,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q5": {
+       "n_docs": 410,
+       "n_primary_buckets": 28,
+       "n_tied_buckets_size_gt1": 25,
+       "n_docs_in_tied_buckets": 407,
+       "max_bucket_size": 182,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 5,
+       "bucket_sizes_desc": [
+        182,
+        22,
+        21,
+        19,
+        17,
+        14,
+        14,
+        13,
+        12,
+        12,
+        11,
+        8,
+        8,
+        8,
+        7,
+        7,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q6": {
+       "n_docs": 410,
+       "n_primary_buckets": 27,
+       "n_tied_buckets_size_gt1": 24,
+       "n_docs_in_tied_buckets": 407,
+       "max_bucket_size": 214,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 4,
+       "bucket_sizes_desc": [
+        214,
+        22,
+        19,
+        18,
+        18,
+        16,
+        12,
+        11,
+        10,
+        9,
+        9,
+        8,
+        6,
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q7": {
+       "n_docs": 410,
+       "n_primary_buckets": 24,
+       "n_tied_buckets_size_gt1": 18,
+       "n_docs_in_tied_buckets": 404,
+       "max_bucket_size": 333,
+       "top_primary_value": 0.25,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        333,
+        8,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q8": {
+       "n_docs": 410,
+       "n_primary_buckets": 26,
+       "n_tied_buckets_size_gt1": 23,
+       "n_docs_in_tied_buckets": 407,
+       "max_bucket_size": 205,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 1,
+       "bucket_sizes_desc": [
+        205,
+        22,
+        18,
+        16,
+        15,
+        15,
+        14,
+        12,
+        12,
+        12,
+        11,
+        7,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q9": {
+       "n_docs": 410,
+       "n_primary_buckets": 27,
+       "n_tied_buckets_size_gt1": 25,
+       "n_docs_in_tied_buckets": 408,
+       "max_bucket_size": 162,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 3,
+       "bucket_sizes_desc": [
+        162,
+        27,
+        24,
+        23,
+        19,
+        17,
+        17,
+        16,
+        14,
+        10,
+        10,
+        9,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      },
+      "Q10": {
+       "n_docs": 410,
+       "n_primary_buckets": 29,
+       "n_tied_buckets_size_gt1": 23,
+       "n_docs_in_tied_buckets": 404,
+       "max_bucket_size": 260,
+       "top_primary_value": 0.5,
+       "top_bucket_size": 2,
+       "bucket_sizes_desc": [
+        260,
+        17,
+        15,
+        13,
+        10,
+        9,
+        8,
+        8,
+        7,
+        7,
+        7,
+        7,
+        7,
+        5,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "full_key_ties": 0
+      }
+     },
+     "tie_stats_mean_over_queries": {
+      "n_primary_buckets": 27.2,
+      "n_tied_buckets_size_gt1": 23.5,
+      "n_docs_in_tied_buckets": 406.3,
+      "max_bucket_size": 213.3,
+      "top_bucket_size": 2.4
+     }
+    }
+   }
+  }
+ }
+}

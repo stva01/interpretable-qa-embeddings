@@ -1,0 +1,302 @@
+{
+ "paper_6.3_printed_label": "same 10 queries, same 410 contracts (build_paper.py:960); Fig8 caption 'test set (10 queries, 410 contracts)' (build_paper.py:976); Fig8 y-axis 'Score (test, 10 queries, 410 contracts)' (make_figures.py fig8)",
+ "paper_6.3_values": {
+  "E5 P@3": 0.2,
+  "E5 MRR": 0.41,
+  "BM25 P@3": 0.4,
+  "BM25 MRR": 0.525,
+  "QA P@3": 0.733,
+  "QA MRR": 0.817,
+  "QA ONR(MRR)": 0.733,
+  "E5 ONR(MRR)": 0.142,
+  "BM25 ONR(MRR)": 0.309,
+  "QA+BM25 P@3": 0.733,
+  "QA+BM25 MRR": 0.85,
+  "QA nDCG@10": 0.721,
+  "QA+BM25 nDCG@10": 0.692,
+  "v5.1 P@3 (cross-ref)": 0.767,
+  "v5.1 MRR (cross-ref)": 0.85
+ },
+ "file_blocks": [
+  {
+   "method": "E5",
+   "file_block": "test",
+   "corpus_contracts": 270,
+   "source_file": "cuad-v5/e5_bm25_baseline.json",
+   "answer_version": "v5 (QA side); E5/BM25 have no answer version",
+   "query_set": "10 hand-set lawyer queries, strict relevance (both fired cats in GT)",
+   "P@3": 0.2,
+   "MRR": 0.4101,
+   "nDCG@10": 0.2173,
+   "ONR_MRR": 0.1419,
+   "ONR_P@3": 0.069,
+   "random_P@3": 0.1407,
+   "random_MRR": 0.3125
+  },
+  {
+   "method": "E5",
+   "file_block": "410",
+   "corpus_contracts": 410,
+   "source_file": "cuad-v5/e5_bm25_baseline.json",
+   "answer_version": "v5 (QA side); E5/BM25 have no answer version",
+   "query_set": "10 hand-set lawyer queries, strict relevance (both fired cats in GT)",
+   "P@3": 0.1333,
+   "MRR": 0.39,
+   "nDCG@10": 0.2106,
+   "ONR_MRR": 0.1032,
+   "ONR_P@3": -0.0121,
+   "random_P@3": 0.1437,
+   "random_MRR": 0.3198
+  },
+  {
+   "method": "BM25",
+   "file_block": "test",
+   "corpus_contracts": 270,
+   "source_file": "cuad-v5/e5_bm25_baseline.json",
+   "answer_version": "v5 (QA side); E5/BM25 have no answer version",
+   "query_set": "10 hand-set lawyer queries, strict relevance (both fired cats in GT)",
+   "P@3": 0.4,
+   "MRR": 0.5252,
+   "nDCG@10": 0.3607,
+   "ONR_MRR": 0.3093,
+   "ONR_P@3": 0.3017,
+   "random_P@3": 0.1407,
+   "random_MRR": 0.3125
+  },
+  {
+   "method": "BM25",
+   "file_block": "410",
+   "corpus_contracts": 410,
+   "source_file": "cuad-v5/e5_bm25_baseline.json",
+   "answer_version": "v5 (QA side); E5/BM25 have no answer version",
+   "query_set": "10 hand-set lawyer queries, strict relevance (both fired cats in GT)",
+   "P@3": 0.4333,
+   "MRR": 0.6373,
+   "nDCG@10": 0.4242,
+   "ONR_MRR": 0.4668,
+   "ONR_P@3": 0.3383,
+   "random_P@3": 0.1437,
+   "random_MRR": 0.3198
+  },
+  {
+   "method": "QA coverage",
+   "file_block": "test",
+   "corpus_contracts": 270,
+   "source_file": "cuad-v5/e5_bm25_baseline.json",
+   "answer_version": "v5 (QA side); E5/BM25 have no answer version",
+   "query_set": "10 hand-set lawyer queries, strict relevance (both fired cats in GT)",
+   "P@3": 0.7333,
+   "MRR": 0.8167,
+   "nDCG@10": 0.7214,
+   "ONR_MRR": 0.7333,
+   "ONR_P@3": 0.6897,
+   "random_P@3": 0.1407,
+   "random_MRR": 0.3125
+  },
+  {
+   "method": "QA coverage",
+   "file_block": "410",
+   "corpus_contracts": 410,
+   "source_file": "cuad-v5/e5_bm25_baseline.json",
+   "answer_version": "v5 (QA side); E5/BM25 have no answer version",
+   "query_set": "10 hand-set lawyer queries, strict relevance (both fired cats in GT)",
+   "P@3": 0.6667,
+   "MRR": 0.7917,
+   "nDCG@10": 0.685,
+   "ONR_MRR": 0.6937,
+   "ONR_P@3": 0.6107,
+   "random_P@3": 0.1437,
+   "random_MRR": 0.3198
+  },
+  {
+   "method": "QA+BM25 RRF",
+   "file_block": "test",
+   "corpus_contracts": 270,
+   "source_file": "cuad-v5/e5_bm25_baseline.json",
+   "answer_version": "v5 (QA side); E5/BM25 have no answer version",
+   "query_set": "10 hand-set lawyer queries, strict relevance (both fired cats in GT)",
+   "P@3": 0.7333,
+   "MRR": 0.85,
+   "nDCG@10": 0.6916,
+   "ONR_MRR": 0.7818,
+   "ONR_P@3": 0.6897,
+   "random_P@3": 0.1407,
+   "random_MRR": 0.3125
+  },
+  {
+   "method": "QA+BM25 RRF",
+   "file_block": "410",
+   "corpus_contracts": 410,
+   "source_file": "cuad-v5/e5_bm25_baseline.json",
+   "answer_version": "v5 (QA side); E5/BM25 have no answer version",
+   "query_set": "10 hand-set lawyer queries, strict relevance (both fired cats in GT)",
+   "P@3": 0.6333,
+   "MRR": 0.8083,
+   "nDCG@10": 0.7026,
+   "ONR_MRR": 0.7182,
+   "ONR_P@3": 0.5718,
+   "random_P@3": 0.1437,
+   "random_MRR": 0.3198
+  }
+ ],
+ "provenance_checks": {
+  "QA_coverage_test_equals_score_v5_test_test": true,
+  "QA_coverage_410_equals_score_v5_test_410": true,
+  "e5_bm25_rrf_test_top3_all_in_test_split": true,
+  "e5_bm25_rrf_410_top3_all_in_410": true,
+  "n_strict_test_matches_score_v5.1_test": true,
+  "n_strict_410_matches_score_v5.1_410": true,
+  "paper_63_values_match_test_block": {
+   "E5 P@3": true,
+   "E5 MRR": true,
+   "BM25 P@3": true,
+   "BM25 MRR": true,
+   "QA P@3/MRR/nDCG": true,
+   "RRF P@3/MRR/nDCG": true,
+   "ONRs": true
+  },
+  "paper_63_values_match_410_block": {
+   "E5 P@3": false,
+   "QA P@3": false
+  }
+ },
+ "table4": [
+  {
+   "row": "510 (broad-A)",
+   "source_file": "cuad-510/score_510.json retrieval.means",
+   "corpus": 510,
+   "answer_version": "broad-A",
+   "query_set": "10 hand-set, strict",
+   "paper": [
+    0.567,
+    0.745,
+    0.637,
+    0.628,
+    0.496
+   ],
+   "file_rounded": [
+    "0.567",
+    "0.745",
+    "0.637",
+    "0.628",
+    "0.496"
+   ],
+   "match": true
+  },
+  {
+   "row": "v5 test (n=270)",
+   "source_file": "cuad-v5/score_v5_test.json test.retrieval.means",
+   "corpus": 270,
+   "answer_version": "v5",
+   "query_set": "10 hand-set, strict",
+   "paper": [
+    0.733,
+    0.817,
+    0.721,
+    0.733,
+    0.69
+   ],
+   "file_rounded": [
+    "0.733",
+    "0.817",
+    "0.721",
+    "0.733",
+    "0.690"
+   ],
+   "match": true
+  },
+  {
+   "row": "v5.1 test (n=270)",
+   "source_file": "cuad-v5/score_v5.1.json test.retrieval.means",
+   "corpus": 270,
+   "answer_version": "v5.1",
+   "query_set": "10 hand-set, strict",
+   "paper": [
+    0.767,
+    0.85,
+    0.728,
+    0.782,
+    0.728
+   ],
+   "file_rounded": [
+    "0.767",
+    "0.850",
+    "0.728",
+    "0.782",
+    "0.728"
+   ],
+   "match": true
+  },
+  {
+   "row": "v5.1 (410)",
+   "source_file": "cuad-v5/score_v5.1.json 410.retrieval.means",
+   "corpus": 410,
+   "answer_version": "v5.1",
+   "query_set": "10 hand-set, strict",
+   "paper": [
+    0.7,
+    0.817,
+    0.692,
+    0.73,
+    0.65
+   ],
+   "file_rounded": [
+    "0.700",
+    "0.817",
+    "0.692",
+    "0.730",
+    "0.650"
+   ],
+   "match": true
+  },
+  {
+   "row": "Oracle",
+   "source_file": "all retrieval means oracle fields",
+   "corpus": "270/410/510",
+   "answer_version": "GT labels",
+   "paper": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "match": true,
+   "note": "P@3/MRR oracle=1.0 stored; nDCG oracle not stored, 1.000 by construction (strict sets >=14/query)"
+  },
+  {
+   "row": "Random",
+   "source_file": "cuad-v5/score_v5.1.json test.retrieval.means.random",
+   "corpus": 270,
+   "answer_version": "n/a",
+   "paper": [
+    0.141,
+    0.313
+   ],
+   "file_rounded": [
+    "0.141",
+    "0.313"
+   ],
+   "match": true,
+   "note": "caption correctly attributes to v5.1 test; 510 random 0.140/0.314 also in caption, verified"
+  }
+ ],
+ "abstract_retrieval": {
+  "QA": "v5.1 test P@3 0.767 MRR 0.850 (score_v5.1.json test, 270)",
+  "E5": "P@3 0.200 = e5_bm25_baseline.json test block (270), NOT 410 block (0.133)",
+  "BM25": "P@3 0.400 = e5_bm25_baseline.json test block (270), NOT 410 block (0.433)",
+  "oracle": "1.000 stored in all blocks"
+ },
+ "weighted_adjacent_6.1": {
+  "source": "cuad-v5/score_v5_weighted.json",
+  "test_unweighted": {
+   "P@3": 0.7333333333333333,
+   "MRR": 0.8166666666666667,
+   "nDCG@10": 0.7214212531436973
+  },
+  "test_weighted": {
+   "P@3": 0.7333333333333333,
+   "MRR": 0.8166666666666667,
+   "nDCG@10": 0.7304151081564083
+  },
+  "note": "unweighted test = v5 (0.733/0.817/0.721), so \u00a76.1 weighted sentence is v5-based, inside a v5.1 paragraph; 410 weighted nDCG 0.672 < unweighted 0.685 (slightly negative, as printed)"
+ }
+}

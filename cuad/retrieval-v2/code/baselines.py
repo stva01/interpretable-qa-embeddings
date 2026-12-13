@@ -9,6 +9,13 @@ methods can be run one at a time and score.py picks them all up.
                         Chunk vectors checkpointed per contract to
                         outputs/e5_chunks/<idx>.npz (resumable). --int8
                         selects the int8 ONNX file from config.
+  --methods e5large     OPTIONAL larger dense baseline (config
+                        baselines.e5_large, default intfloat/e5-large-v2),
+                        same chunking/prefixes/max-sim as e5. Off by
+                        default: also requires --e5-large (or
+                        baselines.e5_large.enabled=true) and a locally
+                        exported ONNX file (README section 3a). Rankings
+                        saved as e5_large_maxsim (separate chunk cache).
   --methods rerank      cross-encoder rerank of top-50 candidates
                         (config baselines.reranker.candidate_source:
                         bm25|e5|union), ONNX, batched, resumable per query.
@@ -142,22 +149,26 @@ def embed_windows(sess, tok, windows, batch):
         emb = (hidden * mask).sum(1) / mask.sum(1).clip(min=1e-9)
         emb /= np.linalg.norm(emb, axis=1, keepdims=True) + 1e-12
         vecs.append(emb.astype(np.float32))
-    return np.vstack(vecs) if vecs else np.zeros((0, 768), dtype=np.float32)
+    return np.vstack(vecs) if vecs else np.zeros((0, 0), dtype=np.float32)
 
 
-def e5_rankings(cfg, data, corpus, queries, use_int8, limit_contracts=None):
-    ec = cfg["baselines"]["e5"]
+def e5_rankings(cfg, data, corpus, queries, use_int8, limit_contracts=None,
+                config_key="e5"):
+    ec = cfg["baselines"][config_key]
     model_path = cm.resolve(ec["onnx_int8"] if use_int8 else ec["onnx_fp32"])
     if not os.path.exists(model_path):
         raise SystemExit(f"E5 ONNX not found: {model_path}. Copy/export it "
-                         "(see README) or fix config baselines.e5 paths.")
+                         f"(see README) or fix config baselines.{config_key} paths.")
     tok = load_tokenizer(ec["model_name"])
     sess = onnx_session(model_path, ec.get("threads", 0))
     cls, sep, _ = special_ids(tok)
     prefix = encode_ids(tok, "passage: ")
     content = ec["max_len"] - len(prefix) - 2
     stride = content - ec.get("stride_tokens", 0)
-    cache = cm.out_dir(cfg, "e5_chunks_int8" if use_int8 else "e5_chunks")
+    cache_name = ec.get("cache_dir") or "e5_chunks"
+    if use_int8:
+        cache_name += "_int8"
+    cache = cm.out_dir(cfg, cache_name)
     todo = corpus[:limit_contracts] if limit_contracts else corpus
     chunk_vecs = {}
     t0 = time.time()
@@ -384,9 +395,12 @@ def main():
     ap.add_argument("--config")
     ap.add_argument("--queries")
     ap.add_argument("--methods", default="bm25",
-                    help="comma list: bm25,e5,rerank,longctx,llm")
+                    help="comma list: bm25,e5,e5large,rerank,longctx,llm")
     ap.add_argument("--int8", action="store_true",
                     help="E5: use int8 ONNX (config baselines.e5.onnx_int8)")
+    ap.add_argument("--e5-large", action="store_true",
+                    help="enable optional larger dense baseline "
+                         "(config baselines.e5_large; RAM/time heavy)")
     ap.add_argument("--long-context", action="store_true",
                     help="enable optional long-context embedder (RAM-heavy)")
     ap.add_argument("--llm-scorer", action="store_true",
@@ -415,6 +429,20 @@ def main():
                         args.limit_contracts)
         if r is not None:
             save_rankings(cfg, "e5_maxsim_int8" if use_int8 else "e5_maxsim", r)
+    if "e5large" in methods:
+        lc = cfg["baselines"].get("e5_large")
+        if not lc:
+            raise SystemExit("baselines.e5_large missing from config "
+                             "(see README section 3a)")
+        if not (args.e5_large or lc.get("enabled")):
+            raise SystemExit("e5large is off by default: pass --e5-large "
+                             "(RAM/time warning in README section 3a)")
+        use_int8 = args.int8 or lc.get("use_int8", False)
+        r = e5_rankings(cfg, data, corpus, queries, use_int8,
+                        args.limit_contracts, config_key="e5_large")
+        if r is not None:
+            save_rankings(cfg, "e5_large_maxsim_int8" if use_int8
+                          else "e5_large_maxsim", r)
     if "rerank" in methods:
         save_rankings(cfg, "rerank_top50", rerank_rankings(cfg, data, corpus, queries))
     if "longctx" in methods:

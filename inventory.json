@@ -2,8 +2,8 @@
  "repo": "stva01/interpretable-qa-embeddings",
  "generated": "2026-12-10",
  "generated_by": "gen_inventory.py (from staging-manifest.json + .gitignore; group counts/bytes computed from the manifest, never hand-typed)",
- "total_files": 2900,
- "total_bytes": 18345945,
+ "total_files": 2926,
+ "total_bytes": 19039660,
  "waste_policy": {
   "statement": "This repo contains NO waste or temp files. Every committed file is a canonical source, a canonical result, or a reference document, and every one is listed in this inventory (by group, and the distinctive ones individually). Anything matching an excluded pattern below is temp/waste (or a local-only artifact) and must NOT be committed.",
   "repo_contains_waste": false,
@@ -67,6 +67,14 @@
    "purpose": "CUAD dataset folder: its README is the dataset/method/results/run-history guide for all CUAD work; a second dataset folder will sit alongside this one.",
    "files": 1,
    "bytes": 6403
+  },
+  {
+   "path": "cuad/audit-2026-12-13",
+   "kind": "results",
+   "status": "keep",
+   "purpose": "2026-12-13 audit run: baseline-corpus reconciliation, timeline/provenance audits, number consistency, broad-A/ranking/bootstrap/baseline/classifier scores, model-call prep (old-10 control, pinned rerun, quote-support sample) and scripts.",
+   "files": 26,
+   "bytes": 688944
   },
   {
    "path": "cuad/code",
@@ -362,7 +370,7 @@
    "status": "keep",
    "purpose": "Phase 2/3 experiment code for Satva's PC (CPU): query answering B/C, scoring, BM25/E5-max-sim/reranker baselines, supervised TF-IDF baseline, config + runbook.",
    "files": 8,
-   "bytes": 85158
+   "bytes": 89929
   },
   {
    "path": "cuad/retrieval-v2/code/smoke",
@@ -405,6 +413,14 @@
    "purpose": "CUAD dataset, method, results table, full run history, reproduce steps, known limitations.",
    "group": "cuad",
    "bytes": 6403
+  },
+  {
+   "path": "cuad/audit-2026-12-13/audit-report-2026-12-13.md",
+   "kind": "docs",
+   "status": "reference",
+   "purpose": "Audit report ordered items 4,5,6 then 1,2,3,7,8,9,10,11,12 + written questions.",
+   "group": "cuad/audit-2026-12-13",
+   "bytes": 9726
   },
   {
    "path": "cuad/code/assemble_score_v5.py",
@@ -1300,7 +1316,7 @@
    "status": "reference",
    "purpose": "PC runbook: setup, exact commands, runtime/RAM estimates, resume behaviour.",
    "group": "cuad/retrieval-v2/code",
-   "bytes": 11333
+   "bytes": 13750
   },
   {
    "path": "cuad/retrieval-v2/code/answer_queries.py",
@@ -1316,7 +1332,7 @@
    "status": "keep",
    "purpose": "BM25, E5 chunk max-similarity, cross-encoder reranker; optional long-context/LLM scorer.",
    "group": "cuad/retrieval-v2/code",
-   "bytes": 19487
+   "bytes": 21041
   },
   {
    "path": "cuad/retrieval-v2/code/score.py",

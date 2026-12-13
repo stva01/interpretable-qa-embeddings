@@ -1,0 +1,509 @@
+{
+ "table1_recomputed": [
+  {
+   "run": "alpha",
+   "n": 100,
+   "source_file": "cuad-alpha/score_alpha.json",
+   "binary32_f1": "0.798",
+   "binary32_P": "0.782",
+   "binary32_R": "0.813",
+   "binary32_macro": "0.698",
+   "all41_f1_headline": "0.858",
+   "all41_f1_recomputed": "0.858",
+   "value9_f1": "0.928",
+   "verbatim": "1228/1248",
+   "headline_TP_FP_FN": [
+    1076,
+    172,
+    184
+   ],
+   "percat_sums": [
+    1076,
+    172,
+    184
+   ]
+  },
+  {
+   "run": "v3",
+   "n": 100,
+   "source_file": "cuad-v3/score_v3.json",
+   "binary32_f1": "0.827",
+   "binary32_P": "0.824",
+   "binary32_R": "0.830",
+   "binary32_macro": "0.742",
+   "all41_f1_headline": "0.881",
+   "all41_f1_recomputed": "0.881",
+   "value9_f1": "0.942",
+   "verbatim": "1212/1241",
+   "headline_TP_FP_FN": [
+    1102,
+    139,
+    158
+   ],
+   "percat_sums": [
+    1102,
+    139,
+    158
+   ]
+  },
+  {
+   "run": "stability",
+   "n": 100,
+   "source_file": "cuad-stability/score_stab.json",
+   "binary32_f1": "0.811",
+   "binary32_P": "0.801",
+   "binary32_R": "0.822",
+   "binary32_macro": "0.731",
+   "all41_f1_headline": "0.877",
+   "all41_f1_recomputed": "0.877",
+   "value9_f1": "0.950",
+   "verbatim": "1221/1270",
+   "headline_TP_FP_FN": [
+    1109,
+    161,
+    151
+   ],
+   "percat_sums": [
+    1109,
+    161,
+    151
+   ]
+  },
+  {
+   "run": "v4",
+   "n": 100,
+   "source_file": "cuad-v4/score_v4.json",
+   "binary32_f1": "0.827",
+   "binary32_P": "0.829",
+   "binary32_R": "0.825",
+   "binary32_macro": "0.746",
+   "all41_f1_headline": "0.885",
+   "all41_f1_recomputed": "0.885",
+   "value9_f1": "0.949",
+   "verbatim": "1246/1246",
+   "headline_TP_FP_FN": [
+    1109,
+    137,
+    151
+   ],
+   "percat_sums": [
+    1109,
+    137,
+    151
+   ]
+  },
+  {
+   "run": "broad-A",
+   "n": 100,
+   "source_file": "cuad-factorial/score_broadA_20k.json",
+   "binary32_f1": "0.830",
+   "binary32_P": "0.825",
+   "binary32_R": "0.835",
+   "binary32_macro": "0.747",
+   "all41_f1_headline": "0.886",
+   "all41_f1_recomputed": "0.886",
+   "value9_f1": "0.949",
+   "verbatim": "1257/1257",
+   "headline_TP_FP_FN": [
+    1115,
+    142,
+    145
+   ],
+   "percat_sums": [
+    1115,
+    142,
+    145
+   ]
+  },
+  {
+   "run": "510 (diagnostic)",
+   "n": 510,
+   "source_file": "cuad-510/score_510.json",
+   "binary32_f1": "0.824",
+   "binary32_P": "0.803",
+   "binary32_R": "0.847",
+   "binary32_macro": "0.773",
+   "all41_f1_headline": "0.883",
+   "all41_f1_recomputed": "0.883",
+   "value9_f1": "0.954",
+   "verbatim": "6859/6859",
+   "headline_TP_FP_FN": [
+    5986,
+    873,
+    716
+   ],
+   "percat_sums": [
+    5986,
+    873,
+    716
+   ]
+  },
+  {
+   "run": "v5 test",
+   "n": 270,
+   "source_file": "cuad-v5/score_v5_test.json test",
+   "binary32_f1": "0.832",
+   "binary32_P": "0.827",
+   "binary32_R": "0.836",
+   "binary32_macro": "0.771",
+   "all41_f1_headline": "0.888",
+   "all41_f1_recomputed": "0.888",
+   "value9_f1": "0.954",
+   "verbatim": "3513/3513",
+   "headline_TP_FP_FN": [
+    3125,
+    388,
+    397
+   ],
+   "percat_sums": [
+    3125,
+    388,
+    397
+   ]
+  },
+  {
+   "run": "v5.1 test (headline)",
+   "n": 270,
+   "source_file": "cuad-v5/score_v5.1.json test",
+   "binary32_f1": "0.832",
+   "binary32_P": "0.822",
+   "binary32_R": "0.841",
+   "binary32_macro": "0.773",
+   "all41_f1_headline": "0.888",
+   "all41_f1_recomputed": "0.888",
+   "value9_f1": "0.954",
+   "verbatim": "3535/3535",
+   "headline_TP_FP_FN": [
+    3134,
+    401,
+    388
+   ],
+   "percat_sums": [
+    3134,
+    401,
+    388
+   ]
+  },
+  {
+   "run": "v5.1 (410)",
+   "n": 410,
+   "source_file": "cuad-v5/score_v5.1.json 410",
+   "binary32_f1": "0.834",
+   "binary32_P": "0.828",
+   "binary32_R": "0.839",
+   "binary32_macro": "0.780",
+   "all41_f1_headline": "0.889",
+   "all41_f1_recomputed": "0.889",
+   "value9_f1": "0.955",
+   "verbatim": "5456/5456",
+   "headline_TP_FP_FN": [
+    4843,
+    613,
+    599
+   ],
+   "percat_sums": [
+    4843,
+    613,
+    599
+   ]
+  }
+ ],
+ "table2_arithmetic_bad_categories": [],
+ "table2_kappa_in_per_category": [],
+ "table3_recomputed": [
+  {
+   "category": "Post-Termination Services",
+   "v5": [
+    "0.721",
+    "0.815",
+    "0.765"
+   ],
+   "broadA_baseline": [
+    "0.522",
+    "0.902",
+    "0.661"
+   ],
+   "v5.1": [
+    "0.721",
+    "0.815",
+    "0.765"
+   ],
+   "sources": "score_v5_test.json test / baseline_410_dev_test.json test / score_v5.1.json test (all n=270)"
+  },
+  {
+   "category": "Price Restrictions",
+   "v5": [
+    "0.190",
+    "0.500",
+    "0.276"
+   ],
+   "broadA_baseline": [
+    "0.185",
+    "0.625",
+    "0.286"
+   ],
+   "v5.1": [
+    "0.190",
+    "0.500",
+    "0.276"
+   ],
+   "sources": "score_v5_test.json test / baseline_410_dev_test.json test / score_v5.1.json test (all n=270)"
+  },
+  {
+   "category": "Minimum Commitment",
+   "v5": [
+    "0.681",
+    "0.727",
+    "0.703"
+   ],
+   "broadA_baseline": [
+    "0.619",
+    "0.795",
+    "0.697"
+   ],
+   "v5.1": [
+    "0.681",
+    "0.727",
+    "0.703"
+   ],
+   "sources": "score_v5_test.json test / baseline_410_dev_test.json test / score_v5.1.json test (all n=270)"
+  },
+  {
+   "category": "Volume Restriction",
+   "v5": [
+    "0.529",
+    "0.474",
+    "0.500"
+   ],
+   "broadA_baseline": [
+    "0.482",
+    "0.711",
+    "0.574"
+   ],
+   "v5.1": [
+    "0.482",
+    "0.711",
+    "0.574"
+   ],
+   "sources": "score_v5_test.json test / baseline_410_dev_test.json test / score_v5.1.json test (all n=270)"
+  }
+ ],
+ "table4": "see baseline-corpus-reconciliation.json table4 (all rows match files)",
+ "verbatim_recount": {
+  "3535/1919 v5.1 test": {
+   "files": 270,
+   "yes_all41": 3535,
+   "yes_binary32": 1919,
+   "yes_with_evidence": 3535
+  },
+  "6859/3808 510 broad-A": {
+   "files": 510,
+   "yes_all41": 6859,
+   "yes_binary32": 3808,
+   "yes_with_evidence": 6859
+  },
+  "v5.1 410 (Table 1 5456)": {
+   "files": 410,
+   "yes_all41": 5456,
+   "yes_binary32": 2991,
+   "yes_with_evidence": 5456
+  },
+  "v5 test (Table 1 3513)": {
+   "files": 270,
+   "yes_all41": 3513,
+   "yes_binary32": 1897
+  },
+  "verbatim_recheck_v5.1_test": {
+   "quotes_found_in_contract": 3535,
+   "not_found": 0
+  },
+  "verbatim_recheck_510": {
+   "quotes_found_in_contract": 6859,
+   "not_found": 0
+  },
+  "score_file_crosscheck": {
+   "v5.1 test headline verbatim": "3535/3535",
+   "TP+FP": 3535,
+   "binary YES pooled": 1919,
+   "510 headline verbatim": "6859/6859",
+   "510 TP+FP": 6859,
+   "510 binary YES pooled": 3808
+  }
+ },
+ "abstract": [
+  {
+   "claim": "510 contracts",
+   "file_value": "510",
+   "source": "CUAD_v1.json data len / score_510",
+   "status": "verified"
+  },
+  {
+   "claim": "13,101 expert annotations",
+   "file_value": "13,101",
+   "source": "no score file; local CUAD_v1.json has 13,823 answer spans, 6,702 positive pairs, 20,910 QA pairs",
+   "status": "UNVERIFIABLE from local files (external Atticus table sum per cuad-asymmetric-question-banks-2026-11-15.md:132)"
+  },
+  {
+   "claim": "41 categories / 32 binary / 9 value",
+   "file_value": "41/32/9",
+   "source": "per_category keys; VAL set in build_paper.py",
+   "status": "verified"
+  },
+  {
+   "claim": "38 carried + 3 re-answered (v5.1)",
+   "file_value": "38/3",
+   "source": "score_v5.1.json meta: PT/Price/MinCommit v5 + Volume broad-A; other 37 carried in v5",
+   "status": "verified"
+  },
+  {
+   "claim": "270 held-out test",
+   "file_value": "270",
+   "source": "split_v5.json test_n; score_v5.1 test n_contracts",
+   "status": "verified"
+  },
+  {
+   "claim": "binary-32 F1 0.832 P 0.822 R 0.841",
+   "file_value": "0.832 0.822 0.841",
+   "source": "pooled score_v5.1.json test per_category",
+   "status": "verified"
+  },
+  {
+   "claim": "all-41 F1 0.888",
+   "file_value": "0.888",
+   "source": "score_v5.1.json test headline",
+   "status": "verified"
+  },
+  {
+   "claim": "value-9 F1 0.954",
+   "file_value": "0.954",
+   "source": "pooled value cats, score_v5.1.json test",
+   "status": "verified"
+  },
+  {
+   "claim": "PT F1 0.661 -> 0.765",
+   "file_value": "0.661 -> 0.765",
+   "source": "baseline_410_dev_test.json test (broad-A) -> score_v5.1.json test, both n=270",
+   "status": "verified, corpus-matched"
+  },
+  {
+   "claim": "510 binary-32 F1 0.824",
+   "file_value": "0.824",
+   "source": "pooled score_510.json per_category",
+   "status": "verified"
+  },
+  {
+   "claim": "6,859/6,859 verbatim at 510",
+   "file_value": "see verbatim recount",
+   "source": "answers_510_*.json + score_510 headline",
+   "status": "verified"
+  },
+  {
+   "claim": "3,535/3,535 verbatim test",
+   "file_value": "see verbatim recount",
+   "source": "answers_v5.1_test_*.json + score_v5.1 test headline",
+   "status": "verified"
+  },
+  {
+   "claim": "3.6% answers change; agreement 0.964; kappa 0.920",
+   "file_value": "0.036; 0.964; 0.920",
+   "source": "score_paraphrase.json overall (50 contracts, 2050 pairs)",
+   "status": "verified"
+  },
+  {
+   "claim": "10-query pilot P@3 0.767 MRR 0.850 oracle 1.000",
+   "file_value": "0.767 0.850",
+   "source": "score_v5.1.json test retrieval (270)",
+   "status": "verified"
+  },
+  {
+   "claim": "E5 P@3 0.200 / BM25 P@3 0.400",
+   "file_value": "0.200 / 0.400 = test block; 410 block = 0.133 / 0.433",
+   "source": "e5_bm25_baseline.json",
+   "status": "values verified as 270-test; abstract does not state corpus for baselines (see item 4)"
+  },
+  {
+   "claim": "80-query pre-registered test",
+   "file_value": "80",
+   "source": "plan, no score file",
+   "status": "not a result; unverifiable as number, correctly framed as planned"
+  },
+  {
+   "claim": "Price Restrictions F1 0.345 full corpus",
+   "file_value": "0.345",
+   "source": "score_510.json per_category",
+   "status": "verified"
+  },
+  {
+   "claim": "per-category F1 varies ~\u00b10.1 across re-runs",
+   "file_value": "qualitative",
+   "source": "stability replication (\u00a75.1, outside item-6 scope)",
+   "status": "not re-verified here"
+  },
+  {
+   "claim": "32-dimensional representation",
+   "file_value": "32",
+   "source": "binary categories",
+   "status": "verified"
+  }
+ ],
+ "mismatches": [
+  {
+   "where": "Table 2 \u03ba (510) column (all 41 rows)",
+   "paper_value": "\u2014 (dash) in PDF for every category",
+   "file_value": {
+    "Document Name": 0.0,
+    "Parties": 0.179,
+    "Agreement Date": 0.413,
+    "Effective Date": 0.597,
+    "Expiration Date": 0.691,
+    "Renewal Term": 0.88,
+    "Notice Period To Terminate Renewal": 0.904,
+    "Governing Law": 0.93,
+    "Most Favored Nation": 0.541,
+    "Non-Compete": 0.705,
+    "Exclusivity": 0.779,
+    "No-Solicit Of Customers": 0.749,
+    "Competitive Restriction Exception": 0.531,
+    "No-Solicit Of Employees": 0.944,
+    "Non-Disparagement": 0.65,
+    "Termination For Convenience": 0.772,
+    "Rofr/Rofo/Rofn": 0.791,
+    "Change Of Control": 0.734,
+    "Anti-Assignment": 0.878,
+    "Revenue/Profit Sharing": 0.738,
+    "Price Restrictions": 0.315,
+    "Minimum Commitment": 0.587,
+    "Volume Restriction": 0.511,
+    "Ip Ownership Assignment": 0.742,
+    "Joint Ip Ownership": 0.859,
+    "License Grant": 0.859,
+    "Non-Transferable License": 0.731,
+    "Affiliate License-Licensor": 0.67,
+    "Affiliate License-Licensee": 0.743,
+    "Unlimited/All-You-Can-Eat-License": 0.685,
+    "Irrevocable Or Perpetual License": 0.927,
+    "Source Code Escrow": 0.814,
+    "Post-Termination Services": 0.427,
+    "Audit Rights": 0.87,
+    "Uncapped Liability": 0.607,
+    "Cap On Liability": 0.773,
+    "Liquidated Damages": 0.75,
+    "Warranty Duration": 0.669,
+    "Insurance": 0.904,
+    "Covenant Not To Sue": 0.732,
+    "Third Party Beneficiary": 0.571
+   },
+   "source_file": "cuad-510/score_510.json kappa.per_category",
+   "severity": "high",
+   "note": "build_paper.py reads per_category[c].get('kappa'); kappa lives under kappa.per_category, so column renders all dashes while caption claims \u03ba 0.000 (Document Name) / 0.179 (Parties). Same bug in Appendix Table C1. Figure 2 reads the correct path and is unaffected."
+  },
+  {
+   "where": "Abstract: 13,101 expert annotations",
+   "paper_value": "13,101 expert annotations",
+   "file_value": "13,101",
+   "source_file": "no score file; local CUAD_v1.json has 13,823 answer spans, 6,702 positive pairs, 20,910 QA pairs",
+   "severity": "low",
+   "note": "UNVERIFIABLE from local files (external Atticus table sum per cuad-asymmetric-question-banks-2026-11-15.md:132)"
+  }
+ ]
+}

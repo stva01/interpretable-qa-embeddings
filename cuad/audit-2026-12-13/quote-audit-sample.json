@@ -1,0 +1,1788 @@
+{
+ "item": "12 quote-support audit sample (prep only; not judged)",
+ "date": "2026-12-13",
+ "seed": 20261213,
+ "scope": "v5.1 YES answers on test-270, binary-32 categories only (9 value categories excluded: quote support for a value is a different question)",
+ "population": {
+  "n_yes_binary32": 1919,
+  "n_tp": 1578,
+  "n_fp": 341,
+  "fp_share_natural": 0.17769671704012507
+ },
+ "sample": {
+  "n": 100,
+  "n_tp": 70,
+  "n_fp": 30,
+  "fp_oversampled_deliberately": true,
+  "categories_represented": 32,
+  "hand_check_50_n": 50
+ },
+ "stratification": "TP/FP x category; 70 TP + 30 FP; within each stratum per-category allocation proportional to sqrt(category YES count), largest-remainder, capped at availability; seeded random draw within category; presentation order shuffled (seed+2). Hand-check 50 = seeded draw (seed+1) of 35 TP + 15 FP from the sample.",
+ "allocation_by_stratum_category": {
+  "TP": {
+   "Most Favored Nation": 1,
+   "Non-Compete": 2,
+   "Exclusivity": 3,
+   "No-Solicit Of Customers": 1,
+   "Competitive Restriction Exception": 1,
+   "No-Solicit Of Employees": 2,
+   "Non-Disparagement": 1,
+   "Termination For Convenience": 3,
+   "Rofr/Rofo/Rofn": 2,
+   "Change Of Control": 2,
+   "Anti-Assignment": 5,
+   "Revenue/Profit Sharing": 3,
+   "Price Restrictions": 1,
+   "Minimum Commitment": 3,
+   "Volume Restriction": 2,
+   "Ip Ownership Assignment": 3,
+   "Joint Ip Ownership": 1,
+   "License Grant": 4,
+   "Non-Transferable License": 3,
+   "Affiliate License-Licensor": 1,
+   "Affiliate License-Licensee": 2,
+   "Unlimited/All-You-Can-Eat-License": 1,
+   "Irrevocable Or Perpetual License": 2,
+   "Source Code Escrow": 1,
+   "Post-Termination Services": 3,
+   "Audit Rights": 3,
+   "Uncapped Liability": 2,
+   "Cap On Liability": 4,
+   "Liquidated Damages": 2,
+   "Insurance": 3,
+   "Covenant Not To Sue": 2,
+   "Third Party Beneficiary": 1
+  },
+  "FP": {
+   "Most Favored Nation": 1,
+   "Non-Compete": 1,
+   "Exclusivity": 2,
+   "No-Solicit Of Customers": 1,
+   "Competitive Restriction Exception": 1,
+   "No-Solicit Of Employees": 1,
+   "Non-Disparagement": 1,
+   "Termination For Convenience": 1,
+   "Change Of Control": 1,
+   "Anti-Assignment": 1,
+   "Revenue/Profit Sharing": 1,
+   "Price Restrictions": 1,
+   "Minimum Commitment": 2,
+   "Volume Restriction": 2,
+   "Ip Ownership Assignment": 1,
+   "License Grant": 1,
+   "Non-Transferable License": 1,
+   "Affiliate License-Licensor": 1,
+   "Affiliate License-Licensee": 1,
+   "Irrevocable Or Perpetual License": 1,
+   "Post-Termination Services": 2,
+   "Audit Rights": 1,
+   "Uncapped Liability": 1,
+   "Cap On Liability": 1,
+   "Liquidated Damages": 1,
+   "Covenant Not To Sue": 1
+  }
+ },
+ "blinding": "Judge sees judge_visible only. hidden_from_judge (GT label, TP/FP, contract, verbatim flag) must not be shown to the judge or used in the prompt.",
+ "items": [
+  {
+   "sample_id": "QA001",
+   "judge_visible": {
+    "category": "Competitive Restriction Exception",
+    "category_definition": "Answer YES only if the clause names a specific activity, party, product or market that is expressly PERMITTED although this contract's Non-Compete, Exclusivity or No-Solicit restriction would otherwise ban it \u2014 e.g. \"X may continue to sell Y\", \"notwithstanding the restriction, Z may\u2026\". The evidence you quote must be the permission itself, not the restriction. Answer NO if: (a) the clause only defines where the restriction applies (e.g. \"free to sell in any market which does not have another exclusive distributor\" \u2014 that is the scope of exclusivity, not an exception to it); (b) the clause only lifts the whole restriction when a condition happens (\"unless a generic is launched\", \"during a suspension period\"); (c) the clause only offers a waiver or consent mechanism (\"waivers shall not be unreasonably withheld\") without naming a permitted activity; (d) the contract has no Non-Compete, Exclusivity or No-Solicit restriction at all.",
+    "quote": "Telnet shall be entitled to continue to sell the Services to any Subscriber resident within the Territory who became a Subscriber prior to the Exclusion Date."
+   },
+   "hidden_from_judge": {
+    "contract_index": 442,
+    "title": "ASIANDRAGONGROUPINC_08_11_2005-EX-10.5-Reseller Agreement",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA002",
+   "judge_visible": {
+    "category": "Termination For Convenience",
+    "category_definition": "Can a party terminate this\u00a0 contract without cause (solely by giving a notice and allowing a waiting\u00a0 period to expire)?",
+    "quote": "Following expiry of the initial period described in Clause 15 above, DCL or SEV giving not less than six months notice in writing may terminate this Agreement."
+   },
+   "hidden_from_judge": {
+    "contract_index": 208,
+    "title": "SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA003",
+   "judge_visible": {
+    "category": "Unlimited/All-You-Can-Eat-License",
+    "category_definition": "Is there a clause granting one party an \u201centerprise,\u201d \u201call you can eat\u201d or unlimited usage license?",
+    "quote": "for unlimited runs for the License Term through ConvergTV channels and/or other distribution outlets"
+   },
+   "hidden_from_judge": {
+    "contract_index": 230,
+    "title": "FulucaiProductionsLtd_20131223_10-Q_EX-10.9_8368347_EX-10.9_Content License Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA004",
+   "judge_visible": {
+    "category": "Anti-Assignment",
+    "category_definition": "Is consent or notice required of a party if the contract is assigned to a third party? This is about assigning the WHOLE CONTRACT. If the clause only restricts transferring a licence, answer NO here - that is Non-Transferable License.",
+    "quote": "The Customer shall not assign or transfer its rights or obligations under this Agreement except with MMMW's prior written consent; any prohibited assignment or transfer shall be void."
+   },
+   "hidden_from_judge": {
+    "contract_index": 328,
+    "title": "TRIZETTOGROUPINC_08_18_1999-EX-10.17-TECHNICAL INFRASTRUCTURE MAINTENANCE AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA005",
+   "judge_visible": {
+    "category": "Non-Compete",
+    "category_definition": "Is there a restriction on the ability of a party to compete with the counterparty or operate in a certain geography or business or technology sector?\u00a0",
+    "quote": "Marketing Affiliate shall not market similar products from competing companies on any Web Site Landing Page containing the Equidata or Marketing Affiliate Web link as long as this Agreement is in effect."
+   },
+   "hidden_from_judge": {
+    "contract_index": 484,
+    "title": "SteelVaultCorp_20081224_10-K_EX-10.16_3074935_EX-10.16_Affiliate Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA006",
+   "judge_visible": {
+    "category": "No-Solicit Of Customers",
+    "category_definition": "Is a party restricted from contracting or soliciting customers or partners of the counterparty, whether during the contract or after the contract ends (or both)?",
+    "quote": "Joint Venture Company shall not, and shall cause each SPV and each of their Affiliates not to, directly or indirectly, market or sell any Loop-branded Products or any Products produced using Licensed Subject Matter to any person or entity except to Authorized Customers pursuant to a Transferred Contract (the \"Marketing and Sale Restriction\")"
+   },
+   "hidden_from_judge": {
+    "contract_index": 288,
+    "title": "Loop Industries, Inc. - Marketing Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA007",
+   "judge_visible": {
+    "category": "Liquidated Damages",
+    "category_definition": "Does the contract contain a clause that would award either party liquidated damages for breach or a fee upon the termination of a contract (termination fee)?",
+    "quote": "Monsanto and the Agent stipulate and agree that the injury which will be caused to the Agent by the termination of this Agreement under the circumstances which shall give rise to the payment of the Termination Fee are difficult or impossible of accurate estimation; that by establishing the Termination Fee they intend to provide for the payment of damages and not a penalty; and that the sum stipulated for the Termination Fee is a reasonable pre-estimate of the probable loss which will be suffered by the Agent in the event of such termination."
+   },
+   "hidden_from_judge": {
+    "contract_index": 408,
+    "title": "Monsanto Company - SECOND A_R EXCLUSIVE AGENCY AND MARKETING AGREEMENT ",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA008",
+   "judge_visible": {
+    "category": "Most Favored Nation",
+    "category_definition": "Is there a clause that if a third party gets better terms on the licensing or sale of technology/goods/services described in the contract, the buyer of such technology/goods/services under the contract shall be entitled to those better terms?",
+    "quote": "Airspan warrants that during the term of this Agreement, the prices at which Airspan sells to Distributor products supplied under this Agreement shall be no less favorable to the Distributor than those prices at which Airspan sells, at substantially the same time in the United States, similar products and pursuant to similar terms and conditions as those by which Airspan sells Products to the Distributor under this Agreement."
+   },
+   "hidden_from_judge": {
+    "contract_index": 136,
+    "title": "AIRSPANNETWORKSINC_04_11_2000-EX-10.5-Distributor Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA009",
+   "judge_visible": {
+    "category": "Non-Transferable License",
+    "category_definition": "Does the contract limit the ability of a party to transfer the license being granted to a third party? This is about transferring the LICENCE itself (the right to use the IP). It is DIFFERENT from Anti-Assignment, which is about assigning the whole contract. If the clause only restricts assigning the contract, answer NO here.",
+    "quote": "The Licensee shall not sublicense, assign, pledge or grant as security or otherwise encumber or transfer to any third party all or any part of its rights or duties under this Agreement"
+   },
+   "hidden_from_judge": {
+    "contract_index": 280,
+    "title": "NmfSlfIInc_20200115_10-12GA_EX-10.5_11946987_EX-10.5_Trademark License Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA010",
+   "judge_visible": {
+    "category": "License Grant",
+    "category_definition": "Does the contract contain a license granted by one party to its counterparty?",
+    "quote": "Each Party shall use the other Party's trade-mark, distinctive colours and designs only with the prior written consent of the other Party and only in connection with the services provided hereunder."
+   },
+   "hidden_from_judge": {
+    "contract_index": 237,
+    "title": "DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA011",
+   "judge_visible": {
+    "category": "Uncapped Liability",
+    "category_definition": "Is a party\u2019s liability uncapped upon the breach of its obligation in the contract? This also includes uncap liability for a particular type of breach such as IP infringement or breach of confidentiality obligation.",
+    "quote": "EXCEPT (I) WITH RESPECT TO ANY BREACH OF ARTICLE 8 (CONFIDENTIALITY), (II) FOR THIRD PARTY PENALTIES, COSTS AND EXPENSES AS SET FORTH IN SECTION 2.9, OR (III) FOR [***], TO THE MAXIMUM EXTENT PERMITTED BY LAW, (A) NEITHER PARTY SHALL BE LIABLE TO THE OTHER PARTY FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL OR PUNITIVE DAMAGES"
+   },
+   "hidden_from_judge": {
+    "contract_index": 242,
+    "title": "VAXCYTE,INC_05_22_2020-EX-10.19-SUPPLY AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA012",
+   "judge_visible": {
+    "category": "Irrevocable Or Perpetual License",
+    "category_definition": "Does the contract contain a\u00a0 license grant that is irrevocable or perpetual?",
+    "quote": "Franchisee agrees and grants to Pretzel Time and its Affiliates a perpetual and worldwide right to use and authorize other Pretzel Time Units or other food service businesses operated by Pretzel Time or its Affiliates, franchisees and designees to use such ideas, recipes, formulas, concepts, methods, and techniques relating to the development and/or operation of a dessert or snack food business."
+   },
+   "hidden_from_judge": {
+    "contract_index": 162,
+    "title": "MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA013",
+   "judge_visible": {
+    "category": "Post-Termination Services",
+    "category_definition": "Is a party subject to obligations after the termination or expiration of the contract \u2014 including continuing to supply, provide services or support after termination; transition or wind-down work performed after termination, including transferring the servicing, administration or manufacture of the thing itself; selling off remaining stock or fulfilling commitments made during the term; a licence or right of use that survives termination or is converted on termination; a last-buy, buy-back or purchase option on remaining stock; payment for services, support or transition work performed after termination; or record-keeping or audit rights that survive termination? Say NO if the only post-termination obligation is returning or destroying materials or copies (including handing back IP materials); warranty services alone; merely agreeing to cooperate or not obstruct, without doing transition work; finishing a quota or shortfall that arose during the term; or merely paying amounts owed for the period before termination, including accrued amounts, tail-period payments, termination fees, repayments or refunds, or survival of a payment duty without any post-termination work.",
+    "quote": "All books and records relative to COMPANY'S obligations to a particular Licensor hereunder shall be maintained and made accessible to that Licensor for inspection at a location in Los Angeles, California for at least twelve (12) months after termination of this Agreement."
+   },
+   "hidden_from_judge": {
+    "contract_index": 500,
+    "title": "MidwestEnergyEmissionsCorp_20080604_8-K_EX-10.2_3093976_EX-10.2_Content License Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA014",
+   "judge_visible": {
+    "category": "Anti-Assignment",
+    "category_definition": "Is consent or notice required of a party if the contract is assigned to a third party? This is about assigning the WHOLE CONTRACT. If the clause only restricts transferring a licence, answer NO here - that is Non-Transferable License.",
+    "quote": "Neither Party shall have the right to assign or otherwise transfer its rights or obligations under this Agreement except with the prior written consent of the other Party, not to be unreasonably withheld or delayed."
+   },
+   "hidden_from_judge": {
+    "contract_index": 140,
+    "title": "InmodeLtd_20190729_F-1A_EX-10.9_11743243_EX-10.9_Manufacturing Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA015",
+   "judge_visible": {
+    "category": "License Grant",
+    "category_definition": "Does the contract contain a license granted by one party to its counterparty?",
+    "quote": "Emdeon is hereby authorized and licensed to use the Content by making such Content available to third parties verbatim or as source material via the Software."
+   },
+   "hidden_from_judge": {
+    "contract_index": 429,
+    "title": "WebmdHealthCorp_20050908_S-1A_EX-10.7_1027007_EX-10.7_Content License Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA016",
+   "judge_visible": {
+    "category": "Non-Compete",
+    "category_definition": "Is there a restriction on the ability of a party to compete with the counterparty or operate in a certain geography or business or technology sector?\u00a0",
+    "quote": "During the term of this Agreement, FG shall not Commercialize by itself or through its Sublicensee any Lead Compound or other compound, whether or not designated as a Lead Compound, within the Field in the Astellas Territory, or any Lead Compound outside the Field in the Astellas Territory"
+   },
+   "hidden_from_judge": {
+    "contract_index": 329,
+    "title": "FIBROGENINC_10_01_2014-EX-10.11-COLLABORATION AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA017",
+   "judge_visible": {
+    "category": "Insurance",
+    "category_definition": "Is there a requirement for insurance that must be maintained by one party for the benefit of the counterparty?",
+    "quote": "At the Company's expense, the Company will maintain policies of insurance with insurance companies having a financial strength rating no lower than \"A\" and a size category not lower than \"XII\" as rated by the A.M. Best Company, and in amounts which are reasonable and prudent in light of the Company's business, potential liabilities to Allscripts hereunder, and other relevant factors, including the following: (i) Commercial General Liability insurance [***] (ii) Errors and Omissions insurance [***] and (iii) Workers' Compensation insurance with applicable statutory limits."
+   },
+   "hidden_from_judge": {
+    "contract_index": 253,
+    "title": "PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA018",
+   "judge_visible": {
+    "category": "Minimum Commitment",
+    "category_definition": "Is there a minimum amount that one party must buy, do, or provide under the contract? Count any minimum \u2014 a minimum purchase quantity or amount, a minimum number of events, details, quotas, impressions or deliverables, a minimum spend, a minimum staffing level, or a minimum percentage. Look for the words 'minimum', 'at least', or 'not less than' followed by a measurable amount. Say NO if the only minimum is a financial ratio, an ownership or availability percentage, a minimum insurance coverage floor, a minimum period for retaining data or records, a minimum retention or employment period, a minimum number of operating hours, or a minimum cash or liquidity covenant. Otherwise say NO only if no minimum of any kind is stated.",
+    "quote": "In the event that FSL/AFSL or TPH/TPH-A, as applicable, has failed to purchase its applicable number of wafers in accordance with the Business Plan, then such Party shall compensate the Company for the shortfalls in the actual revenue of the Company attributable to its failure to purchase such wafers"
+   },
+   "hidden_from_judge": {
+    "contract_index": 190,
+    "title": "TRANSPHORM,INC_02_14_2020-EX-10.12(1)-JOINT VENTURE AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA019",
+   "judge_visible": {
+    "category": "Non-Disparagement",
+    "category_definition": "Is there a requirement on a party not to disparage the counterparty?",
+    "quote": "Franchisee shall not do anything or suffer anything to be done which may adversely affect any rights of Franchisor in and to any Franchisor Property, or any registrations thereof or which, directly or indirectly, may reduce or dilute the value or distinctiveness of such Franchisor Property, in particular the Trademarks, or disparage or detract from Franchisor's reputation."
+   },
+   "hidden_from_judge": {
+    "contract_index": 394,
+    "title": "SimplicityEsportsGamingCompany_20181130_8-K_EX-10.1_11444071_EX-10.1_Franchise Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA020",
+   "judge_visible": {
+    "category": "Volume Restriction",
+    "category_definition": "Is there a limit on how much of a product or service one party may use, order, or provide? Count a hard cap on use, quantity or activity - a maximum number of hours, emails, appearances, orders, units, or similar. A fee increase or consent requirement if use exceeds a threshold also counts. Say NO if there is no stated maximum at all.",
+    "quote": "Vapotherm may order for delivery in any given Quarter an aggregate quantity of Cartridge not exceeding [* * *]% of the Final Forecast Quantity."
+   },
+   "hidden_from_judge": {
+    "contract_index": 194,
+    "title": "VAPOTHERM, INC. - Manufacturing and Supply Agreement",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA021",
+   "judge_visible": {
+    "category": "Covenant Not To Sue",
+    "category_definition": "Is a party restricted from contesting the validity of the counterparty\u2019s ownership of intellectual property or otherwise bringing a claim against the counterparty for matters unrelated to the contract?",
+    "quote": "Supplier will never make, cause others to make or assist others in making, any claim whatsoever to any or all of the Playboy Properties or any trademark, copyright, designation, name, phrase, design or symbol similar thereto in connection with the manufacture, advertising, promotion, sale or distribution of merchandise"
+   },
+   "hidden_from_judge": {
+    "contract_index": 445,
+    "title": "PlayboyEnterprisesInc_20090220_10-QA_EX-10.2_4091580_EX-10.2_Content License Agreement_ Marketing Agreement_ Sales-Purchase Agreement2",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA022",
+   "judge_visible": {
+    "category": "Exclusivity",
+    "category_definition": "Is there an exclusive dealing\u00a0 commitment with the counterparty? This includes a commitment to procure all \u201crequirements\u201d from one party of certain technology, goods, or services or a prohibition on licensing or selling technology, goods or services to third parties, or a prohibition on\u00a0 collaborating or working with other parties), whether during the contract or\u00a0 after the contract ends (or both).",
+    "quote": "In exchange for FCE working exclusively with ExxonMobil during the Term of the Agreement, pursuant to Paragraph 2.03 (Work Exclusivity/Independent Work)"
+   },
+   "hidden_from_judge": {
+    "contract_index": 234,
+    "title": "FuelcellEnergyInc_20191106_8-K_EX-10.1_11868007_EX-10.1_Development Agreement",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA023",
+   "judge_visible": {
+    "category": "Revenue/Profit Sharing",
+    "category_definition": "Is one party required to share revenue or profit with the counterparty for any technology, goods, or\u00a0services?",
+    "quote": "Net revenue from business operations created by Holding Company for the alliance will be distributed by Holding Company equally - 50/50 - to TKCI and SIC"
+   },
+   "hidden_from_judge": {
+    "contract_index": 320,
+    "title": "TURNKEYCAPITAL,INC_07_20_2017-EX-1.1-Strategic Alliance Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA024",
+   "judge_visible": {
+    "category": "No-Solicit Of Employees",
+    "category_definition": "Is there a restriction on a party\u2019s soliciting or hiring employees and/or contractors from the\u00a0 counterparty, whether during the contract or after the contract ends (or both)?",
+    "quote": "For a period of one year from the termination of this Agreement, neither Party hereto (or any of its affiliates) will directly or indirectly solicit to employ or employ any of the employees of the other Party hereto if such employees were employed by either of the Stations at any time during the six month period immediately preceding the termination of this Agreement."
+   },
+   "hidden_from_judge": {
+    "contract_index": 481,
+    "title": "NEXSTARFINANCEHOLDINGSINC_03_27_2002-EX-10.26-OUTSOURCING AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA025",
+   "judge_visible": {
+    "category": "License Grant",
+    "category_definition": "Does the contract contain a license granted by one party to its counterparty?",
+    "quote": "Forty Niners SC grants to Sponsor a limited license during the Term to (a) advertise and promote the fact that Sponsor is an \"official sponsor of the San Francisco 49ers,\""
+   },
+   "hidden_from_judge": {
+    "contract_index": 213,
+    "title": "VIOLINMEMORYINC_12_12_2012-EX-10.14-SPONSORSHIP AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA026",
+   "judge_visible": {
+    "category": "Termination For Convenience",
+    "category_definition": "Can a party terminate this\u00a0 contract without cause (solely by giving a notice and allowing a waiting\u00a0 period to expire)?",
+    "quote": "either HOVIONE or INTERSECT may terminate this Agreement for business reasons on not less than ninety (90) days prior written notice, without any further obligation to the other party"
+   },
+   "hidden_from_judge": {
+    "contract_index": 188,
+    "title": "INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA027",
+   "judge_visible": {
+    "category": "Cap On Liability",
+    "category_definition": "Does the contract include a cap on liability upon the breach of a party\u2019s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery.",
+    "quote": "No party shall be entitled to recover lost profits or benefit of the bargain damages."
+   },
+   "hidden_from_judge": {
+    "contract_index": 448,
+    "title": "LOOKSMARTLTD_07_20_2012-EX-99.(D)(I)-SPONSORSHIP AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA028",
+   "judge_visible": {
+    "category": "Non-Compete",
+    "category_definition": "Is there a restriction on the ability of a party to compete with the counterparty or operate in a certain geography or business or technology sector?\u00a0",
+    "quote": "King shall not promote, market or distribute any product containing metformin hydrochloride as the sole active ingredient in the Territory during the Term of this Agreement, other than the Product."
+   },
+   "hidden_from_judge": {
+    "contract_index": 508,
+    "title": "KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA029",
+   "judge_visible": {
+    "category": "Source Code Escrow",
+    "category_definition": "Is one party required to deposit its source code into escrow with a third party, which can be released to the counterparty upon the occurrence of certain events (bankruptcy,\u00a0 insolvency, etc.)?",
+    "quote": "Within sixty (60) days of the Effective Date, Changepoint agrees to execute an escrow agreement by and among Corio, Changepoint and a mutually acceptable escrow agent (the \"ESCROW AGENT\"). The Escrow Agent shall require Changepoint to place in an escrow account in Toronto a copy of the source code of the Software including all Updates and Upgrades thereto, documentation and similar materials (the \"SOURCE CODE\")."
+   },
+   "hidden_from_judge": {
+    "contract_index": 223,
+    "title": "CHANGEPOINTCORP_03_08_2000-EX-10.6-LICENSE AND HOSTING AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA030",
+   "judge_visible": {
+    "category": "License Grant",
+    "category_definition": "Does the contract contain a license granted by one party to its counterparty?",
+    "quote": "2TheMart hereby grants to i-Escrow a worldwide, non-exclusive right to use, reproduce, distribute, publicly perform, publicly display and digitally perform the 2TheMart Content soley with respect to and in conjunction with the Co-Branded Site"
+   },
+   "hidden_from_judge": {
+    "contract_index": 449,
+    "title": "2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA031",
+   "judge_visible": {
+    "category": "Audit Rights",
+    "category_definition": "Does a party have the right to\u00a0 audit the books, records, or physical locations of the counterparty to ensure compliance with the contract?",
+    "quote": "Client may, upon no less than thirty (30) days prior written notice to Intuit, cause an independent Certified Public Accountant to inspect all relevant records of Intuit upon which the calculation of Impressions under the Usage Reports are based during Client's normal business hours."
+   },
+   "hidden_from_judge": {
+    "contract_index": 362,
+    "title": "STAMPSCOMINC_06_24_1999-EX-10.18-SPONSORSHIP AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA032",
+   "judge_visible": {
+    "category": "Irrevocable Or Perpetual License",
+    "category_definition": "Does the contract contain a\u00a0 license grant that is irrevocable or perpetual?",
+    "quote": "ExxonMobil grants FCE a worldwide, non-exclusive, royalty-free, perpetual, irrevocable (except as stated in Paragraphs 12.03 (Failure to Perform), 12.04 (Other Termination), and 12.05 (Bankruptcy)), sub-licensable, non-transferable (except pursuant to Article 14 (Assignment)), right and license to practice Program Results solely for Power Applications and Hydrogen Applications."
+   },
+   "hidden_from_judge": {
+    "contract_index": 234,
+    "title": "FuelcellEnergyInc_20191106_8-K_EX-10.1_11868007_EX-10.1_Development Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA033",
+   "judge_visible": {
+    "category": "Affiliate License-Licensee",
+    "category_definition": "Does the contract contain a license grant to a licensee (incl. sublicensor) and the affiliates of such licensee/sublicensor? Direction matters: the licence must go TO the licensee's affiliates (they receive rights). If the licence comes FROM the licensor's affiliates, answer NO here; that is Affiliate License-Licensor.",
+    "quote": "Vendor hereby grants and promises to grant and have granted to AT&T and its Affiliates a royalty-free, nonexclusive, sublicensable, assignable, transferable, irrevocable, perpetual, world- wide license in and to any applicable Intellectual Property Rights of Vendor to use, copy, modify, distribute, display, perform, import, make, sell, offer to sell, and exploit (and have others do any of the foregoing on or for AT&T's or any of its customers' behalf or benefit) any Intellectual Property Rights of Vendor or any third party that are not included in Material or Paid-For Development but necessary to operate the Cell Sites or receive the full benefit of the Work."
+   },
+   "hidden_from_judge": {
+    "contract_index": 138,
+    "title": "AtnInternationalInc_20191108_10-Q_EX-10.1_11878541_EX-10.1_Maintenance Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA034",
+   "judge_visible": {
+    "category": "Change Of Control",
+    "category_definition": "Does one party have the right to terminate or is consent or notice required of the counterparty if such party undergoes a change of control, such as a merger, stock sale, transfer of all or substantially all of its assets or business, or assignment by operation of law?",
+    "quote": "If a majority of the equity securities of either 2TheMart or i-Escrow, Inc. (except that i-Escrow may sell all or a majority of its equity securities or voting interests to i-Escrow.com, and i-Escrow.com may sell all or a majority of its equity securities or voting interests to i-Escrow's existing shareholders, without triggering the foregoing) are acquired by another company during the term of this Agreement either company may terminate this Agreement, without liability, by giving a thirty (30) days written notice to the other party."
+   },
+   "hidden_from_judge": {
+    "contract_index": 449,
+    "title": "2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA035",
+   "judge_visible": {
+    "category": "Exclusivity",
+    "category_definition": "Is there an exclusive dealing\u00a0 commitment with the counterparty? This includes a commitment to procure all \u201crequirements\u201d from one party of certain technology, goods, or services or a prohibition on licensing or selling technology, goods or services to third parties, or a prohibition on\u00a0 collaborating or working with other parties), whether during the contract or\u00a0 after the contract ends (or both).",
+    "quote": "Microgenics shall use Commercially Reasonable Efforts to exclusively commercialize and market the Assay, under the Thermo Scientific tradename and packaging and utilizing Microgenics' and its Affiliate's commercial infrastructure, in each country within the Territory in which Achaogen is commercializing Plazomicin"
+   },
+   "hidden_from_judge": {
+    "contract_index": 267,
+    "title": "Microgenics Corporation - Collaborative Development and Commercialization Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA036",
+   "judge_visible": {
+    "category": "Non-Transferable License",
+    "category_definition": "Does the contract limit the ability of a party to transfer the license being granted to a third party? This is about transferring the LICENCE itself (the right to use the IP). It is DIFFERENT from Anti-Assignment, which is about assigning the whole contract. If the clause only restricts assigning the contract, answer NO here.",
+    "quote": "MSL will not sublicense, rent, lease, distribute, assign or otherwise transfer (including distributing back-up copies of) all or any part of the IBM Software Packages, except as expressly authorized by IBM in writing"
+   },
+   "hidden_from_judge": {
+    "contract_index": 443,
+    "title": "MANUFACTURERSSERVICESLTD_06_05_2000-EX-10.14-OUTSOURCING AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA037",
+   "judge_visible": {
+    "category": "Anti-Assignment",
+    "category_definition": "Is consent or notice required of a party if the contract is assigned to a third party? This is about assigning the WHOLE CONTRACT. If the clause only restricts transferring a licence, answer NO here - that is Non-Transferable License.",
+    "quote": "Neither this Agreement, nor any of the rights, interests, or obligations under this Agreement may be assigned or delegated, in whole or in part, by operation of law or otherwise, by any party without the prior written consent of the other party, and any such assignment without such prior written consent shall be null and void"
+   },
+   "hidden_from_judge": {
+    "contract_index": 134,
+    "title": "ACCURAYINC_09_01_2010-EX-10.31-DISTRIBUTOR AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA038",
+   "judge_visible": {
+    "category": "Cap On Liability",
+    "category_definition": "Does the contract include a cap on liability upon the breach of a party\u2019s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery.",
+    "quote": "Galaxy's liability in any matter related to Product shall be limited to the purchase price paid by Telnet for the Product with respect to which such liability relates"
+   },
+   "hidden_from_judge": {
+    "contract_index": 442,
+    "title": "ASIANDRAGONGROUPINC_08_11_2005-EX-10.5-Reseller Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA039",
+   "judge_visible": {
+    "category": "Exclusivity",
+    "category_definition": "Is there an exclusive dealing\u00a0 commitment with the counterparty? This includes a commitment to procure all \u201crequirements\u201d from one party of certain technology, goods, or services or a prohibition on licensing or selling technology, goods or services to third parties, or a prohibition on\u00a0 collaborating or working with other parties), whether during the contract or\u00a0 after the contract ends (or both).",
+    "quote": "Franchisor hereby grants to Franchisee the exclusive right, (a) to establish and operate Smaaash Centres in the Territory"
+   },
+   "hidden_from_judge": {
+    "contract_index": 394,
+    "title": "SimplicityEsportsGamingCompany_20181130_8-K_EX-10.1_11444071_EX-10.1_Franchise Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA040",
+   "judge_visible": {
+    "category": "Volume Restriction",
+    "category_definition": "Is there a limit on how much of a product or service one party may use, order, or provide? Count a hard cap on use, quantity or activity - a maximum number of hours, emails, appearances, orders, units, or similar. A fee increase or consent requirement if use exceeds a threshold also counts. Say NO if there is no stated maximum at all.",
+    "quote": "such orders shall not exceed the forecasted demand of such materials for the next following twelve (12) months."
+   },
+   "hidden_from_judge": {
+    "contract_index": 381,
+    "title": "KitovPharmaLtd_20190326_20-F_EX-4.15_11584449_EX-4.15_Manufacturing Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA041",
+   "judge_visible": {
+    "category": "Insurance",
+    "category_definition": "Is there a requirement for insurance that must be maintained by one party for the benefit of the counterparty?",
+    "quote": "employer's liability insurance for the minimum amount of \u00a35 million to cover injury (including death) relating to the provision of the Maintenance Services to DCL"
+   },
+   "hidden_from_judge": {
+    "contract_index": 208,
+    "title": "SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA042",
+   "judge_visible": {
+    "category": "Change Of Control",
+    "category_definition": "Does one party have the right to terminate or is consent or notice required of the counterparty if such party undergoes a change of control, such as a merger, stock sale, transfer of all or substantially all of its assets or business, or assignment by operation of law?",
+    "quote": "This Agreement may be terminated by Nexstar by written notice to WYZZ (i) any time upon six (6) months prior notice, (ii) on six (6) months prior notice following the sale of WYZZ-TV by WYZZ"
+   },
+   "hidden_from_judge": {
+    "contract_index": 481,
+    "title": "NEXSTARFINANCEHOLDINGSINC_03_27_2002-EX-10.26-OUTSOURCING AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA043",
+   "judge_visible": {
+    "category": "Anti-Assignment",
+    "category_definition": "Is consent or notice required of a party if the contract is assigned to a third party? This is about assigning the WHOLE CONTRACT. If the clause only restricts transferring a licence, answer NO here - that is Non-Transferable License.",
+    "quote": "A Seller Trust may transfer or assign, in whole or from time to time in part, to one or more liquidating trusts its rights hereunder in connection with the transfer or resale of Stock held by such Seller Trust, provided that such Seller Trust complies with all laws applicable thereto and provides written notice of assignment to GWG promptly after such assignment is effected"
+   },
+   "hidden_from_judge": {
+    "contract_index": 201,
+    "title": "GWG HOLDINGS, INC. - ORDERLY MARKETING AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA044",
+   "judge_visible": {
+    "category": "Minimum Commitment",
+    "category_definition": "Is there a minimum amount that one party must buy, do, or provide under the contract? Count any minimum \u2014 a minimum purchase quantity or amount, a minimum number of events, details, quotas, impressions or deliverables, a minimum spend, a minimum staffing level, or a minimum percentage. Look for the words 'minimum', 'at least', or 'not less than' followed by a measurable amount. Say NO if the only minimum is a financial ratio, an ownership or availability percentage, a minimum insurance coverage floor, a minimum period for retaining data or records, a minimum retention or employment period, a minimum number of operating hours, or a minimum cash or liquidity covenant. Otherwise say NO only if no minimum of any kind is stated.",
+    "quote": "You will, on an annual basis, participate in a minimum of fifty percent (50%) of the promotional programs introduced by us from time to time."
+   },
+   "hidden_from_judge": {
+    "contract_index": 199,
+    "title": "BUFFALOWILDWINGSINC_06_05_1998-EX-10.3-FRANCHISE AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA045",
+   "judge_visible": {
+    "category": "Audit Rights",
+    "category_definition": "Does a party have the right to\u00a0 audit the books, records, or physical locations of the counterparty to ensure compliance with the contract?",
+    "quote": "Sonos or its representatives will have the right to inspect and audit, at Sonos' expense, IAC's factory, purchasing processes, manufacturing processes, quality program, physical inventory count and supporting documentation, including reports, quality test data and training documents and"
+   },
+   "hidden_from_judge": {
+    "contract_index": 192,
+    "title": "Sonos, Inc. - Manufacturing Agreement ",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA046",
+   "judge_visible": {
+    "category": "Anti-Assignment",
+    "category_definition": "Is consent or notice required of a party if the contract is assigned to a third party? This is about assigning the WHOLE CONTRACT. If the clause only restricts transferring a licence, answer NO here - that is Non-Transferable License.",
+    "quote": "Neither Party may assign this Agreement or any of the rights hereunder or delegate any of its obligations hereunder, without the prior written consent of the other Party, and any such attempted assignment shall be void"
+   },
+   "hidden_from_judge": {
+    "contract_index": 154,
+    "title": "CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement1",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA047",
+   "judge_visible": {
+    "category": "Minimum Commitment",
+    "category_definition": "Is there a minimum amount that one party must buy, do, or provide under the contract? Count any minimum \u2014 a minimum purchase quantity or amount, a minimum number of events, details, quotas, impressions or deliverables, a minimum spend, a minimum staffing level, or a minimum percentage. Look for the words 'minimum', 'at least', or 'not less than' followed by a measurable amount. Say NO if the only minimum is a financial ratio, an ownership or availability percentage, a minimum insurance coverage floor, a minimum period for retaining data or records, a minimum retention or employment period, a minimum number of operating hours, or a minimum cash or liquidity covenant. Otherwise say NO only if no minimum of any kind is stated.",
+    "quote": "Contractor shall meet with the Company on at least a monthly basis, or more often to the extent reasonably requested by the Company, to review historical sales results by Product SKU, forward-looking sales forecasts by Product SKU, current inventories of the Products on hand, production scheduled and to be scheduled of the Products, and any other matters as the parties shall determine."
+   },
+   "hidden_from_judge": {
+    "contract_index": 266,
+    "title": "CCAINDUSTRIESINC_04_14_2014-EX-10.1-OUTSOURCING AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA048",
+   "judge_visible": {
+    "category": "Audit Rights",
+    "category_definition": "Does a party have the right to\u00a0 audit the books, records, or physical locations of the counterparty to ensure compliance with the contract?",
+    "quote": "On request of Buyer, Buyer is allowed to carry out on-site manufacturing and quality audits in manufacturing units where Products are produced."
+   },
+   "hidden_from_judge": {
+    "contract_index": 376,
+    "title": "WestPharmaceuticalServicesInc_20200116_8-K_EX-10.1_11947529_EX-10.1_Supply Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA049",
+   "judge_visible": {
+    "category": "Non-Transferable License",
+    "category_definition": "Does the contract limit the ability of a party to transfer the license being granted to a third party? This is about transferring the LICENCE itself (the right to use the IP). It is DIFFERENT from Anti-Assignment, which is about assigning the whole contract. If the clause only restricts assigning the contract, answer NO here.",
+    "quote": "an exclusive, non-transferable (except as set forth in Section 10.7) and non-sublicensable (except as provided in Section 2.1(c)) license to use the Licensed Domain Names"
+   },
+   "hidden_from_judge": {
+    "contract_index": 368,
+    "title": "LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement1",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA050",
+   "judge_visible": {
+    "category": "Rofr/Rofo/Rofn",
+    "category_definition": "Is there a clause granting one party a right of first refusal, right of first offer or right of first negotiation to purchase, license, market, or distribute equity interest, technology, assets, products or services?",
+    "quote": "In case OntoChem finds a novel and unexpected antiviral use of those Rejected Hit Compounds during this 2-years period, it will notify Anixa about these findings and Anixa has the right of first negotiation during a period of 6 months after this notification."
+   },
+   "hidden_from_judge": {
+    "contract_index": 126,
+    "title": "ANIXABIOSCIENCESINC_06_09_2020-EX-10.1-COLLABORATION AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA051",
+   "judge_visible": {
+    "category": "Uncapped Liability",
+    "category_definition": "Is a party\u2019s liability uncapped upon the breach of its obligation in the contract? This also includes uncap liability for a particular type of breach such as IP infringement or breach of confidentiality obligation.",
+    "quote": "EXCEPT WITH RESPECT TO EACH PARTY'S INDEMNIFICATION OBLIGATIONS UNDER THIS AGREEMENT, (A) UNDER NO CIRCUMSTANCE AND UNDER NO LEGAL THEORY (TORT, CONTRACT, OR OTHERWISE), SHALL EITHER PARTY BE LIABLE TO THE OTHER PARTY FOR ANY LOST PROFITS, LOSS OF OPPORTUNITY OR OTHER SPECIAL, PUNITIVE, INDIRECT, OR CONSEQUENTIAL DAMAGES SUFFERED BY THE OTHER PARTY ARISING IN CONNECTION WITH THIS AGREEMENT; AND (B) THE MAXIMUM LIABILITY OF EACH PARTY IN ANY WAY RELATED TO THIS AGREEMENT SHALL NOT EXCEED $2,000,000.00 (EXCLUDING ANY AMOUNTS DUE AND PAYABLE PURSUANT TO SECTION \u200b8 HEREUNDER)."
+   },
+   "hidden_from_judge": {
+    "contract_index": 410,
+    "title": "XpresspaGroupInc_20190401_10-K_EX-10.28_11599457_EX-10.28_Marketing Agreement",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA052",
+   "judge_visible": {
+    "category": "Liquidated Damages",
+    "category_definition": "Does the contract contain a clause that would award either party liquidated damages for breach or a fee upon the termination of a contract (termination fee)?",
+    "quote": "Customer shall be liable to pay Contractor 100% of the Contract Price of such cancelled or delayed Products"
+   },
+   "hidden_from_judge": {
+    "contract_index": 140,
+    "title": "InmodeLtd_20190729_F-1A_EX-10.9_11743243_EX-10.9_Manufacturing Agreement",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA053",
+   "judge_visible": {
+    "category": "Joint Ip Ownership",
+    "category_definition": "Is there any clause providing for joint or shared ownership of intellectual property between the parties to the contract?",
+    "quote": "Except as specifically set forth herein, FMI shall own all FMI Inventions, Roche shall own all Roche Inventions, and FMI and Roche shall jointly own all Joint Inventions."
+   },
+   "hidden_from_judge": {
+    "contract_index": 257,
+    "title": "FOUNDATIONMEDICINE,INC_02_02_2015-EX-10.2-Collaboration Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA054",
+   "judge_visible": {
+    "category": "Price Restrictions",
+    "category_definition": "Is there a restriction on the ability of a party to raise or reduce prices of technology, goods, or services provided? Say YES only if the clause directly forbids changing a price ('may not change the price', 'shall not increase') or caps how much a price can change. Say NO if it only states a price, caps fees relative to third parties, gives a discretionary right to set or impose prices ('may establish maximum prices') \u2014 a discretionary right to set a price is not a restriction on changing it, even when a maximum or minimum price is named \u2014 requires the parties' mutual agreement to change a price, or describes how prices are calculated or indexed (cost or CPI formulas).",
+    "quote": "subject to adjustments proposed by Netzee not to exceed 5% at least sixty (60) days in advance of the applicable renewal date."
+   },
+   "hidden_from_judge": {
+    "contract_index": 497,
+    "title": "NETZEEINC_11_14_2002-EX-10.3-MAINTENANCE AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA055",
+   "judge_visible": {
+    "category": "Post-Termination Services",
+    "category_definition": "Is a party subject to obligations after the termination or expiration of the contract \u2014 including continuing to supply, provide services or support after termination; transition or wind-down work performed after termination, including transferring the servicing, administration or manufacture of the thing itself; selling off remaining stock or fulfilling commitments made during the term; a licence or right of use that survives termination or is converted on termination; a last-buy, buy-back or purchase option on remaining stock; payment for services, support or transition work performed after termination; or record-keeping or audit rights that survive termination? Say NO if the only post-termination obligation is returning or destroying materials or copies (including handing back IP materials); warranty services alone; merely agreeing to cooperate or not obstruct, without doing transition work; finishing a quota or shortfall that arose during the term; or merely paying amounts owed for the period before termination, including accrued amounts, tail-period payments, termination fees, repayments or refunds, or survival of a payment duty without any post-termination work.",
+    "quote": "SEV shall with effect from the Termination Date, and until such time as the plan for the handover of the Services pursuant to Clause 16.7 has been fully implemented, SEV agrees to continue the provision of the Maintenance Services to DCL in accordance with the terms and conditions of this Agreement."
+   },
+   "hidden_from_judge": {
+    "contract_index": 208,
+    "title": "SMITHELECTRICVEHICLESCORP_04_04_2012-EX-10.26-FLEET MAINTENANCE AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA056",
+   "judge_visible": {
+    "category": "Affiliate License-Licensor",
+    "category_definition": "Does the contract contain a license grant by affiliates of the licensor or that includes intellectual property of affiliates of the licensor? Direction matters: the licence must come FROM the licensor's affiliates (they grant rights to the licensee). If the licence runs the other way - TO the licensee's affiliates - answer NO here; that is Affiliate License-Licensee.",
+    "quote": "Philips and its Affiliates hereby grant to Customer under any such Intellectual Property Rights, which are applicable or used for the manufacturing of the Product, a non- exclusive, non-transferable (except in accordance with clause 18.4 (Assignment)), irrevocable, world-wide, fully paid-up license, without the right to grant sub-licenses, to make, have made, sell or commercialize in any other way the Product."
+   },
+   "hidden_from_judge": {
+    "contract_index": 399,
+    "title": "PROFOUNDMEDICALCORP_08_29_2019-EX-4.5-SUPPLY AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA057",
+   "judge_visible": {
+    "category": "Revenue/Profit Sharing",
+    "category_definition": "Is one party required to share revenue or profit with the counterparty for any technology, goods, or\u00a0services?",
+    "quote": "You will pay us without offset, credit or deduction of any nature, so long as this Agreement is in effect, a monthly Continuing Fee equal to five percent (5%) of the Gross Sales derived from the Franchised Restaurant."
+   },
+   "hidden_from_judge": {
+    "contract_index": 199,
+    "title": "BUFFALOWILDWINGSINC_06_05_1998-EX-10.3-FRANCHISE AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA058",
+   "judge_visible": {
+    "category": "Minimum Commitment",
+    "category_definition": "Is there a minimum amount that one party must buy, do, or provide under the contract? Count any minimum \u2014 a minimum purchase quantity or amount, a minimum number of events, details, quotas, impressions or deliverables, a minimum spend, a minimum staffing level, or a minimum percentage. Look for the words 'minimum', 'at least', or 'not less than' followed by a measurable amount. Say NO if the only minimum is a financial ratio, an ownership or availability percentage, a minimum insurance coverage floor, a minimum period for retaining data or records, a minimum retention or employment period, a minimum number of operating hours, or a minimum cash or liquidity covenant. Otherwise say NO only if no minimum of any kind is stated.",
+    "quote": "but in no event less than [***] liters of Extract per month and the minimum allocation volume set out in Schedule 1 of each Custom Reagent per month"
+   },
+   "hidden_from_judge": {
+    "contract_index": 242,
+    "title": "VAXCYTE,INC_05_22_2020-EX-10.19-SUPPLY AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA059",
+   "judge_visible": {
+    "category": "Cap On Liability",
+    "category_definition": "Does the contract include a cap on liability upon the breach of a party\u2019s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery.",
+    "quote": "NEITHER KING NOR DEPOMED (WHICH FOR THE PURPOSES OF THIS SECTION 11.2 SHALL INCLUDE THEIR RESPECTIVE AFFILIATES, DIRECTORS, OFFICERS, EMPLOYEES AND AGENTS) SHALL HAVE ANY LIABILITY TO THE OTHER FOR ANY PUNITIVE DAMAGES, SPECIAL, INCIDENTAL, CONSEQUENTIAL OR INDIRECT DAMAGES, RELATING TO OR ARISING FROM THIS AGREEMENT, EVEN IF SUCH DAMAGES MAY HAVE BEEN FORESEEABLE"
+   },
+   "hidden_from_judge": {
+    "contract_index": 508,
+    "title": "KINGPHARMACEUTICALSINC_08_09_2006-EX-10.1-PROMOTION AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA060",
+   "judge_visible": {
+    "category": "Third Party Beneficiary",
+    "category_definition": "Is there a non-contracting party who is a beneficiary to some or all of the clauses in the contract and therefore can enforce its rights against a contracting party? The non-party must be named as an intended or third-party beneficiary AND be able to enforce the contract itself. Say NO if: the clause denies third-party rights (even if it has a carve-out for indemnified persons or affiliates); the benefit is only indemnity coverage for officers, affiliates or shareholders; the clause only says the agreement 'inures to the benefit of' successors or assigns; or the beneficiary is an affiliate, group company, successor, assign, or indemnified person of a party.",
+    "quote": "The parties agree that Investment Advisor shall be a third party beneficiary of this Agreement, and shall have the rights and protections provided to Licensee under this Agreement."
+   },
+   "hidden_from_judge": {
+    "contract_index": 163,
+    "title": "PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA061",
+   "judge_visible": {
+    "category": "No-Solicit Of Employees",
+    "category_definition": "Is there a restriction on a party\u2019s soliciting or hiring employees and/or contractors from the\u00a0 counterparty, whether during the contract or after the contract ends (or both)?",
+    "quote": "During the term and for a period of [***] thereafter, neither party shall solicit, induce, encourage or attempt to induce or encourage any employee of the other party with whom such party has had direct contact to terminate his or her employment with such other party or to breach any other obligation to such other party."
+   },
+   "hidden_from_judge": {
+    "contract_index": 143,
+    "title": "FUSIONPHARMACEUTICALSINC_06_05_2020-EX-10.17-Supply Agreement - FUSION",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA062",
+   "judge_visible": {
+    "category": "Affiliate License-Licensor",
+    "category_definition": "Does the contract contain a license grant by affiliates of the licensor or that includes intellectual property of affiliates of the licensor? Direction matters: the licence must come FROM the licensor's affiliates (they grant rights to the licensee). If the licence runs the other way - TO the licensee's affiliates - answer NO here; that is Affiliate License-Licensee.",
+    "quote": "the Company hereby grants Contractor a royalty-free, non-exclusive sublicense, without the right to grant further sublicenses, under any and all applicable trademarks and other Intellectual Property owned or controlled by or licensed to the Company or any of its Affiliates"
+   },
+   "hidden_from_judge": {
+    "contract_index": 266,
+    "title": "CCAINDUSTRIESINC_04_14_2014-EX-10.1-OUTSOURCING AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA063",
+   "judge_visible": {
+    "category": "Audit Rights",
+    "category_definition": "Does a party have the right to\u00a0 audit the books, records, or physical locations of the counterparty to ensure compliance with the contract?",
+    "quote": "Cisco's audit rights, as set forth herein"
+   },
+   "hidden_from_judge": {
+    "contract_index": 447,
+    "title": "ScansourceInc_20190822_10-K_EX-10.39_11793959_EX-10.39_Distributor Agreement",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA064",
+   "judge_visible": {
+    "category": "Cap On Liability",
+    "category_definition": "Does the contract include a cap on liability upon the breach of a party\u2019s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery.",
+    "quote": "in no event shall either Party be liable to the other Party in any manner for any special, non- compensatory, consequential, indirect, incidental, statutory or punitive damages of any kind, including lost profits and lost revenue, regardless of the form of action, whether in contract, tort, product liability or otherwise, even if informed of or aware of the possibility of any such damages in advance"
+   },
+   "hidden_from_judge": {
+    "contract_index": 277,
+    "title": "CoherusBiosciencesInc_20200227_10-K_EX-10.29_12021376_EX-10.29_Development Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA065",
+   "judge_visible": {
+    "category": "Ip Ownership Assignment",
+    "category_definition": "Does intellectual property created\u00a0 by one party become the property of the counterparty, either per the terms of the contract or upon the occurrence of certain events?",
+    "quote": "FMI shall assign to Roche its rights to any intellectual property in or arising from the Sample Results (except for FMI Improvements)."
+   },
+   "hidden_from_judge": {
+    "contract_index": 257,
+    "title": "FOUNDATIONMEDICINE,INC_02_02_2015-EX-10.2-Collaboration Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA066",
+   "judge_visible": {
+    "category": "Revenue/Profit Sharing",
+    "category_definition": "Is one party required to share revenue or profit with the counterparty for any technology, goods, or\u00a0services?",
+    "quote": "25% royalty of net TDA net sales price."
+   },
+   "hidden_from_judge": {
+    "contract_index": 370,
+    "title": "HALITRON,INC_03_01_2005-EX-10.15-SPONSORSHIP AND DEVELOPMENT AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA067",
+   "judge_visible": {
+    "category": "Competitive Restriction Exception",
+    "category_definition": "Answer YES only if the clause names a specific activity, party, product or market that is expressly PERMITTED although this contract's Non-Compete, Exclusivity or No-Solicit restriction would otherwise ban it \u2014 e.g. \"X may continue to sell Y\", \"notwithstanding the restriction, Z may\u2026\". The evidence you quote must be the permission itself, not the restriction. Answer NO if: (a) the clause only defines where the restriction applies (e.g. \"free to sell in any market which does not have another exclusive distributor\" \u2014 that is the scope of exclusivity, not an exception to it); (b) the clause only lifts the whole restriction when a condition happens (\"unless a generic is launched\", \"during a suspension period\"); (c) the clause only offers a waiver or consent mechanism (\"waivers shall not be unreasonably withheld\") without naming a permitted activity; (d) the contract has no Non-Compete, Exclusivity or No-Solicit restriction at all.",
+    "quote": "Notwithstanding the foregoing, Women.com shall be entitled to (aa) provide mini and micro web sites and Women.com promotions and sponsorships to Jenny Craig"
+   },
+   "hidden_from_judge": {
+    "contract_index": 180,
+    "title": "EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA068",
+   "judge_visible": {
+    "category": "Non-Disparagement",
+    "category_definition": "Is there a requirement on a party not to disparage the counterparty?",
+    "quote": "both parties shall have the right to remove any references to the other party from any of its materials and/or websites as well as be authorized to notify their customers of said termination without penalty and/or recourse by the other party if only if said notification contains no disparaging or disrespectful comments concerning the other party."
+   },
+   "hidden_from_judge": {
+    "contract_index": 434,
+    "title": "ICORECONNECTINC_10_13_2010-EX-7.1-Strategic Alliance Agreement",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA069",
+   "judge_visible": {
+    "category": "Ip Ownership Assignment",
+    "category_definition": "Does intellectual property created\u00a0 by one party become the property of the counterparty, either per the terms of the contract or upon the occurrence of certain events?",
+    "quote": "All the intellectual property rights created or derived from the provision of the Services, including but without limitation, copyrights, patents, patent applications, trademarks, trademark applications, software, know-how, technology data and commercial secrets, regardless of whether being developed or created by Service Provider or Service Recipient, shall be exclusively and solely owned by Service Provider."
+   },
+   "hidden_from_judge": {
+    "contract_index": 325,
+    "title": "RISEEDUCATIONCAYMANLTD_04_17_2020-EX-4.23-SERVICE AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA070",
+   "judge_visible": {
+    "category": "Price Restrictions",
+    "category_definition": "Is there a restriction on the ability of a party to raise or reduce prices of technology, goods, or services provided? Say YES only if the clause directly forbids changing a price ('may not change the price', 'shall not increase') or caps how much a price can change. Say NO if it only states a price, caps fees relative to third parties, gives a discretionary right to set or impose prices ('may establish maximum prices') \u2014 a discretionary right to set a price is not a restriction on changing it, even when a maximum or minimum price is named \u2014 requires the parties' mutual agreement to change a price, or describes how prices are calculated or indexed (cost or CPI formulas).",
+    "quote": "All the aforementioned price changes will not exceed, on a percentage term basis, any increase in the US retail selling price."
+   },
+   "hidden_from_judge": {
+    "contract_index": 167,
+    "title": "ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA071",
+   "judge_visible": {
+    "category": "Irrevocable Or Perpetual License",
+    "category_definition": "Does the contract contain a\u00a0 license grant that is irrevocable or perpetual?",
+    "quote": "The term of this Agreement commences on the Effective Date and continues in perpetuity, unless termination occurs pursuant to Sections 4.2 through 4.4."
+   },
+   "hidden_from_judge": {
+    "contract_index": 174,
+    "title": "MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA072",
+   "judge_visible": {
+    "category": "Uncapped Liability",
+    "category_definition": "Is a party\u2019s liability uncapped upon the breach of its obligation in the contract? This also includes uncap liability for a particular type of breach such as IP infringement or breach of confidentiality obligation.",
+    "quote": "The foregoing limitations will not apply (i) to claims by either party for personal injury or damage to personal property, or (ii) claims by McDATA for negligent or misuse or unauthorized use by Reseller of any of McDATA's proprietary rights, including Trademarks and Software."
+   },
+   "hidden_from_judge": {
+    "contract_index": 459,
+    "title": "MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA073",
+   "judge_visible": {
+    "category": "Anti-Assignment",
+    "category_definition": "Is consent or notice required of a party if the contract is assigned to a third party? This is about assigning the WHOLE CONTRACT. If the clause only restricts transferring a licence, answer NO here - that is Non-Transferable License.",
+    "quote": "neither party shall have the power to assign this Agreement without the prior written consent of the other party."
+   },
+   "hidden_from_judge": {
+    "contract_index": 498,
+    "title": "REGANHOLDINGCORP_03_31_2008-EX-10-LICENSE AND HOSTING AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA074",
+   "judge_visible": {
+    "category": "Exclusivity",
+    "category_definition": "Is there an exclusive dealing\u00a0 commitment with the counterparty? This includes a commitment to procure all \u201crequirements\u201d from one party of certain technology, goods, or services or a prohibition on licensing or selling technology, goods or services to third parties, or a prohibition on\u00a0 collaborating or working with other parties), whether during the contract or\u00a0 after the contract ends (or both).",
+    "quote": "NeuroBo shall purchase from Dong-A the entire requirement of the Licensed Products and/or their matching placebo for research and development of the Licensed Products under the License Agreement."
+   },
+   "hidden_from_judge": {
+    "contract_index": 293,
+    "title": "NeuroboPharmaceuticalsInc_20190903_S-4_EX-10.36_11802165_EX-10.36_Manufacturing Agreement_ Supply Agreement",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA075",
+   "judge_visible": {
+    "category": "Cap On Liability",
+    "category_definition": "Does the contract include a cap on liability upon the breach of a party\u2019s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery.",
+    "quote": "IN NO EVENT SHALL EITHER PARTY'S LIABILITY ARISING OUT OF OR RELATED TO THIS AGREEMENT OR THE USE OR PERFORMANCE OF THE SOFTWARE EXCEED THE TOTAL AMOUNT ACTUALLY PAID BY CORIO HEREUNDER FOR THE TRANSACTION WHICH THE LIABILITY RELATES TO DURING THE TWELVE (12) MONTHS IMMEDIATELY PRIOR TO THE CAUSE OF"
+   },
+   "hidden_from_judge": {
+    "contract_index": 223,
+    "title": "CHANGEPOINTCORP_03_08_2000-EX-10.6-LICENSE AND HOSTING AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA076",
+   "judge_visible": {
+    "category": "Post-Termination Services",
+    "category_definition": "Is a party subject to obligations after the termination or expiration of the contract \u2014 including continuing to supply, provide services or support after termination; transition or wind-down work performed after termination, including transferring the servicing, administration or manufacture of the thing itself; selling off remaining stock or fulfilling commitments made during the term; a licence or right of use that survives termination or is converted on termination; a last-buy, buy-back or purchase option on remaining stock; payment for services, support or transition work performed after termination; or record-keeping or audit rights that survive termination? Say NO if the only post-termination obligation is returning or destroying materials or copies (including handing back IP materials); warranty services alone; merely agreeing to cooperate or not obstruct, without doing transition work; finishing a quota or shortfall that arose during the term; or merely paying amounts owed for the period before termination, including accrued amounts, tail-period payments, termination fees, repayments or refunds, or survival of a payment duty without any post-termination work.",
+    "quote": "Distributor shall have within one (1) month of termination of this Agreement the right to return the Products purchased by Distributor to Vendor provided that the Products are unopened upon receipt by Vendor."
+   },
+   "hidden_from_judge": {
+    "contract_index": 167,
+    "title": "ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA077",
+   "judge_visible": {
+    "category": "No-Solicit Of Customers",
+    "category_definition": "Is a party restricted from contracting or soliciting customers or partners of the counterparty, whether during the contract or after the contract ends (or both)?",
+    "quote": "Company acknowledges Distributors value for identifying and contracting Customers and will not circumvent Distributor in any manner relative to its relationships with existing customers or leads."
+   },
+   "hidden_from_judge": {
+    "contract_index": 311,
+    "title": "SmartRxSystemsInc_20180914_1-A_EX1A-6 MAT CTRCT_11351705_EX1A-6 MAT CTRCT_Distributor Agreement",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA078",
+   "judge_visible": {
+    "category": "Post-Termination Services",
+    "category_definition": "Is a party subject to obligations after the termination or expiration of the contract \u2014 including continuing to supply, provide services or support after termination; transition or wind-down work performed after termination, including transferring the servicing, administration or manufacture of the thing itself; selling off remaining stock or fulfilling commitments made during the term; a licence or right of use that survives termination or is converted on termination; a last-buy, buy-back or purchase option on remaining stock; payment for services, support or transition work performed after termination; or record-keeping or audit rights that survive termination? Say NO if the only post-termination obligation is returning or destroying materials or copies (including handing back IP materials); warranty services alone; merely agreeing to cooperate or not obstruct, without doing transition work; finishing a quota or shortfall that arose during the term; or merely paying amounts owed for the period before termination, including accrued amounts, tail-period payments, termination fees, repayments or refunds, or survival of a payment duty without any post-termination work.",
+    "quote": "The Escrow Agreement provides that the Escrow Agent shall, under certain circumstances, release the Source Code and related DOCUMENTATION to TELKOM."
+   },
+   "hidden_from_judge": {
+    "contract_index": 341,
+    "title": "TELKOMSALTD_01_30_2003-EX-10-LICENCE AND MAINTENANCE AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA079",
+   "judge_visible": {
+    "category": "Termination For Convenience",
+    "category_definition": "Can a party terminate this\u00a0 contract without cause (solely by giving a notice and allowing a waiting\u00a0 period to expire)?",
+    "quote": "Either party may terminate this Agreement prior to expiration of the Term: (i) upon thirty (30) days prior written notice, or (ii) immediately upon written notice to the other party if:"
+   },
+   "hidden_from_judge": {
+    "contract_index": 433,
+    "title": "HfEnterprisesInc_20191223_S-1_EX-10.22_11931299_EX-10.22_Development Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA080",
+   "judge_visible": {
+    "category": "Volume Restriction",
+    "category_definition": "Is there a limit on how much of a product or service one party may use, order, or provide? Count a hard cap on use, quantity or activity - a maximum number of hours, emails, appearances, orders, units, or similar. A fee increase or consent requirement if use exceeds a threshold also counts. Say NO if there is no stated maximum at all.",
+    "quote": "Licensor can only grant Licensee distribution rights to up to six (6) MSOs plus two (2) of China's Internet TV license holders or their OTT Internet-based video partners by VOD (including SVOD, TVOD, AVOD and free VOD)"
+   },
+   "hidden_from_judge": {
+    "contract_index": 413,
+    "title": "IdeanomicsInc_20160330_10-K_EX-10.26_9512211_EX-10.26_Content License Agreement",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA081",
+   "judge_visible": {
+    "category": "Volume Restriction",
+    "category_definition": "Is there a limit on how much of a product or service one party may use, order, or provide? Count a hard cap on use, quantity or activity - a maximum number of hours, emails, appearances, orders, units, or similar. A fee increase or consent requirement if use exceeds a threshold also counts. Say NO if there is no stated maximum at all.",
+    "quote": "FCC shall be obligated to accept all such purchase orders unless the amount ordered for a Year exceeds the Maximum Quantity"
+   },
+   "hidden_from_judge": {
+    "contract_index": 378,
+    "title": "FLOTEKINDUSTRIESINCCN_05_09_2019-EX-10.1-SUPPLY AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA082",
+   "judge_visible": {
+    "category": "Exclusivity",
+    "category_definition": "Is there an exclusive dealing\u00a0 commitment with the counterparty? This includes a commitment to procure all \u201crequirements\u201d from one party of certain technology, goods, or services or a prohibition on licensing or selling technology, goods or services to third parties, or a prohibition on\u00a0 collaborating or working with other parties), whether during the contract or\u00a0 after the contract ends (or both).",
+    "quote": "Customer agrees that, during the Term, Metavante shall be Customer's sole and exclusive provider of all Services included in Metavante's Integrated Banking Solution (deposit and loan processing services provided by Metavante as of the Commencement Date)."
+   },
+   "hidden_from_judge": {
+    "contract_index": 348,
+    "title": "OFGBANCORP_03_28_2007-EX-10.23-OUTSOURCING AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA083",
+   "judge_visible": {
+    "category": "License Grant",
+    "category_definition": "Does the contract contain a license granted by one party to its counterparty?",
+    "quote": "FMM grants to iVillage, during the Initial Term of this Agreement, a royalty-free, non-exclusive, worldwide license to use, reproduce and display Ford's tradenames, trademarks, service marks and logos (collectively, the \"Marks\") in connection with this Agreement."
+   },
+   "hidden_from_judge": {
+    "contract_index": 321,
+    "title": "IVILLAGEINC_03_17_1999-EX-10.16-SPONSORSHIP AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA084",
+   "judge_visible": {
+    "category": "Affiliate License-Licensee",
+    "category_definition": "Does the contract contain a license grant to a licensee (incl. sublicensor) and the affiliates of such licensee/sublicensor? Direction matters: the licence must go TO the licensee's affiliates (they receive rights). If the licence comes FROM the licensor's affiliates, answer NO here; that is Affiliate License-Licensor.",
+    "quote": "Licensor hereby grants Licensed Users a nonexclusive, nontransferable, nonsublicensable, royalty-free license, during the term of this Agreement, to use and display the Licensed Trade Name and the Licensed Mark in the United States solely in connection with the Licensee's corporate name and identifying mark."
+   },
+   "hidden_from_judge": {
+    "contract_index": 249,
+    "title": "HertzGroupRealtyTrustInc_20190920_S-11A_EX-10.8_11816941_EX-10.8_Trademark License Agreement",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA085",
+   "judge_visible": {
+    "category": "Termination For Convenience",
+    "category_definition": "Can a party terminate this\u00a0 contract without cause (solely by giving a notice and allowing a waiting\u00a0 period to expire)?",
+    "quote": "The Parties may terminate its performance of related obligations under this Agreement within thirty (30) days of receipt by the Party of written termination notice."
+   },
+   "hidden_from_judge": {
+    "contract_index": 272,
+    "title": "HPILHOLDING_01_07_2015-EX-99.1-COOPERATION AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA086",
+   "judge_visible": {
+    "category": "Ip Ownership Assignment",
+    "category_definition": "Does intellectual property created\u00a0 by one party become the property of the counterparty, either per the terms of the contract or upon the occurrence of certain events?",
+    "quote": "Aduro shall be the sole and exclusive owner of, and Consultant hereby assigns to Aduro, any and all writings, documents, work product, inventions, developments, improvements, discoveries, know-how, processes, chemical entities, compounds, plans, memoranda, tests, research, designs, specifications, models and data that Consultant makes, conceives, discovers or develops"
+   },
+   "hidden_from_judge": {
+    "contract_index": 373,
+    "title": "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA087",
+   "judge_visible": {
+    "category": "Most Favored Nation",
+    "category_definition": "Is there a clause that if a third party gets better terms on the licensing or sale of technology/goods/services described in the contract, the buyer of such technology/goods/services under the contract shall be entitled to those better terms?",
+    "quote": "further provided that the Merchant Agreement's terms and conditions shall not be less favorable than those that the Company typically offers to customers similar to the proposed Sublicensed Customers."
+   },
+   "hidden_from_judge": {
+    "contract_index": 253,
+    "title": "PHREESIA,INC_05_28_2019-EX-10.18-STRATEGIC ALLIANCE AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA088",
+   "judge_visible": {
+    "category": "No-Solicit Of Employees",
+    "category_definition": "Is there a restriction on a party\u2019s soliciting or hiring employees and/or contractors from the\u00a0 counterparty, whether during the contract or after the contract ends (or both)?",
+    "quote": "Consultant shall not, without Aduro's prior written consent, directly or indirectly, solicit or encourage any employee or contractor of Aduro or its affiliates to terminate employment with, or cease providing Services to, Aduro or its affiliates."
+   },
+   "hidden_from_judge": {
+    "contract_index": 373,
+    "title": "ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA089",
+   "judge_visible": {
+    "category": "Minimum Commitment",
+    "category_definition": "Is there a minimum amount that one party must buy, do, or provide under the contract? Count any minimum \u2014 a minimum purchase quantity or amount, a minimum number of events, details, quotas, impressions or deliverables, a minimum spend, a minimum staffing level, or a minimum percentage. Look for the words 'minimum', 'at least', or 'not less than' followed by a measurable amount. Say NO if the only minimum is a financial ratio, an ownership or availability percentage, a minimum insurance coverage floor, a minimum period for retaining data or records, a minimum retention or employment period, a minimum number of operating hours, or a minimum cash or liquidity covenant. Otherwise say NO only if no minimum of any kind is stated.",
+    "quote": "MA commits to purchase a minimum of 100 Units in aggregate within the Territory within the first six months of term of this Agreement."
+   },
+   "hidden_from_judge": {
+    "contract_index": 374,
+    "title": "CybergyHoldingsInc_20140520_10-Q_EX-10.27_8605784_EX-10.27_Affiliate Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA090",
+   "judge_visible": {
+    "category": "Change Of Control",
+    "category_definition": "Does one party have the right to terminate or is consent or notice required of the counterparty if such party undergoes a change of control, such as a merger, stock sale, transfer of all or substantially all of its assets or business, or assignment by operation of law?",
+    "quote": "Medica shall neither enter into an agreement to nor shall consummate (a) any Change of Control or (b) any sale of all or substantially all of its assets relating to the manufacture of the Cartridges unless (a) it provides Vapotherm written notice of any such proposed transaction, which notice shall include the specific terms and conditions of the proposed transaction, including the identify of the proposed acquirer, (b) Medica offers to enter into such transaction with Vapotherm on substantially the same terms and conditions, and (c) with [* * *] days of such notice, Vapotherm declines to accept such offer."
+   },
+   "hidden_from_judge": {
+    "contract_index": 194,
+    "title": "VAPOTHERM, INC. - Manufacturing and Supply Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA091",
+   "judge_visible": {
+    "category": "Post-Termination Services",
+    "category_definition": "Is a party subject to obligations after the termination or expiration of the contract \u2014 including continuing to supply, provide services or support after termination; transition or wind-down work performed after termination, including transferring the servicing, administration or manufacture of the thing itself; selling off remaining stock or fulfilling commitments made during the term; a licence or right of use that survives termination or is converted on termination; a last-buy, buy-back or purchase option on remaining stock; payment for services, support or transition work performed after termination; or record-keeping or audit rights that survive termination? Say NO if the only post-termination obligation is returning or destroying materials or copies (including handing back IP materials); warranty services alone; merely agreeing to cooperate or not obstruct, without doing transition work; finishing a quota or shortfall that arose during the term; or merely paying amounts owed for the period before termination, including accrued amounts, tail-period payments, termination fees, repayments or refunds, or survival of a payment duty without any post-termination work.",
+    "quote": "Consultant's obligation to assist the Company shall continue beyond the termination of Consultant's relationship with the Company, but the Company shall compensate Consultant at a reasonable rate after the termination of such relationship for time actually spent at the Company's request providing such assistance."
+   },
+   "hidden_from_judge": {
+    "contract_index": 244,
+    "title": "GIGGLESN_HUGS,INC_06_23_2016-EX-10.2-STRATEGIC ALLIANCE AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA092",
+   "judge_visible": {
+    "category": "Covenant Not To Sue",
+    "category_definition": "Is a party restricted from contesting the validity of the counterparty\u2019s ownership of intellectual property or otherwise bringing a claim against the counterparty for matters unrelated to the contract?",
+    "quote": "Harpoon shall not, and shall not permit its Affiliates to, attack, dispute, or contest the validity of or ownership of such Product Trademark anywhere in the Territory or any registrations issued or issuing with respect thereto"
+   },
+   "hidden_from_judge": {
+    "contract_index": 128,
+    "title": "HarpoonTherapeuticsInc_20200312_10-K_EX-10.18_12051356_EX-10.18_Development Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA093",
+   "judge_visible": {
+    "category": "Non-Transferable License",
+    "category_definition": "Does the contract limit the ability of a party to transfer the license being granted to a third party? This is about transferring the LICENCE itself (the right to use the IP). It is DIFFERENT from Anti-Assignment, which is about assigning the whole contract. If the clause only restricts assigning the contract, answer NO here.",
+    "quote": "Company grants Distributor a limited, revocable, non-transferable, non-exclusive license under Company's copyrights to use the Company Products"
+   },
+   "hidden_from_judge": {
+    "contract_index": 311,
+    "title": "SmartRxSystemsInc_20180914_1-A_EX1A-6 MAT CTRCT_11351705_EX1A-6 MAT CTRCT_Distributor Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA094",
+   "judge_visible": {
+    "category": "Revenue/Profit Sharing",
+    "category_definition": "Is one party required to share revenue or profit with the counterparty for any technology, goods, or\u00a0services?",
+    "quote": "The Book of Business is that portion of each sale belonging to the Agent under the commission percentage agreed to at the time of sale and the continuing flow of income produced so long as the customers pay to use the Kallo Mobile care suite of products license."
+   },
+   "hidden_from_judge": {
+    "contract_index": 282,
+    "title": "KALLOINC_11_03_2011-EX-10.1-STRATEGIC ALLIANCE AGREEMENT",
+    "gt_label": "absent",
+    "tp_fp": "FP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA095",
+   "judge_visible": {
+    "category": "Covenant Not To Sue",
+    "category_definition": "Is a party restricted from contesting the validity of the counterparty\u2019s ownership of intellectual property or otherwise bringing a claim against the counterparty for matters unrelated to the contract?",
+    "quote": "Neither Party shall do or cause to be done any act or thing that may in any way adversely affect any rights of the other Party in and to such other Party's Marks or any registrations thereof or that, directly or indirectly, may reduce the value of such Marks or detract from any Mark's reputation, including challenging the ownership, validity or enforceability of such Marks."
+   },
+   "hidden_from_judge": {
+    "contract_index": 410,
+    "title": "XpresspaGroupInc_20190401_10-K_EX-10.28_11599457_EX-10.28_Marketing Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA096",
+   "judge_visible": {
+    "category": "Insurance",
+    "category_definition": "Is there a requirement for insurance that must be maintained by one party for the benefit of the counterparty?",
+    "quote": "At all times during the Term without cost to Owner, Operator shall maintain in force the following insurance"
+   },
+   "hidden_from_judge": {
+    "contract_index": 289,
+    "title": "BloomEnergyCorp_20180321_DRSA (on S-1)_EX-10_11240356_EX-10_Maintenance Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": false
+   }
+  },
+  {
+   "sample_id": "QA097",
+   "judge_visible": {
+    "category": "Ip Ownership Assignment",
+    "category_definition": "Does intellectual property created\u00a0 by one party become the property of the counterparty, either per the terms of the contract or upon the occurrence of certain events?",
+    "quote": "to disclose and assign to Client as its exclusive property all inventions and technical or business innovations specifically derived from the work assigned by Client to CRO"
+   },
+   "hidden_from_judge": {
+    "contract_index": 356,
+    "title": "PAXMEDICA,INC_07_02_2020-EX-10.12-Master Service Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA098",
+   "judge_visible": {
+    "category": "Liquidated Damages",
+    "category_definition": "Does the contract contain a clause that would award either party liquidated damages for breach or a fee upon the termination of a contract (termination fee)?",
+    "quote": "\"Early Termination Fee\" means that amount equal to the most recent month's Promotion Fee prior to termination, multiplied by the number of unexpired months remaining in the current year of the Agreement."
+   },
+   "hidden_from_judge": {
+    "contract_index": 135,
+    "title": "MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA099",
+   "judge_visible": {
+    "category": "Rofr/Rofo/Rofn",
+    "category_definition": "Is there a clause granting one party a right of first refusal, right of first offer or right of first negotiation to purchase, license, market, or distribute equity interest, technology, assets, products or services?",
+    "quote": "TKCI will have First Right of Refusal with regard to any sale or disposition of any part or the whole of companies or projects developed in relationship with this alliance."
+   },
+   "hidden_from_judge": {
+    "contract_index": 320,
+    "title": "TURNKEYCAPITAL,INC_07_20_2017-EX-1.1-Strategic Alliance Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  },
+  {
+   "sample_id": "QA100",
+   "judge_visible": {
+    "category": "Affiliate License-Licensee",
+    "category_definition": "Does the contract contain a license grant to a licensee (incl. sublicensor) and the affiliates of such licensee/sublicensor? Direction matters: the licence must go TO the licensee's affiliates (they receive rights). If the licence comes FROM the licensor's affiliates, answer NO here; that is Affiliate License-Licensor.",
+    "quote": "All rights granted to HSWI under this Agreement may be exercised by or through HSWI and/or its Affiliates."
+   },
+   "hidden_from_judge": {
+    "contract_index": 396,
+    "title": "RemarkHoldingsInc_20081114_10-Q_EX-10.24_2895649_EX-10.24_Content License Agreement",
+    "gt_label": "present",
+    "tp_fp": "TP",
+    "quote_verbatim_in_contract": true,
+    "quote_empty": false,
+    "hand_check_50": true
+   }
+  }
+ ]
+}

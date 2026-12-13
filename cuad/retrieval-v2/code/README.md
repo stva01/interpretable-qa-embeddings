@@ -107,6 +107,55 @@ python3 baselines.py --methods e5 --int8     # int8 variant (separate cache)
   (`{method: {qid: [contract_index, ...]}}`); methods can run in any order,
   one at a time, without clobbering each other.
 
+### 3a. Optional larger dense baseline — E5-large (off by default)
+
+Added 2026-12-13 (audit item 7); **not downloaded or run in the audit**.
+Config: `baselines.e5_large` in `config.json` (default
+`intfloat/e5-large-v2`, `enabled: false`). It reuses the exact E5 pipeline
+above — ≤512-token windows, 128-token overlap, `passage:`/`query:` prefixes,
+contract score = max chunk cosine — so model size is the only change vs
+e5-base. Chunk vectors checkpoint to `outputs/e5_large_chunks/` (int8:
+`e5_large_chunks_int8/`), rankings save as `e5_large_maxsim` in
+`baseline_rankings.json`, and `score.py` picks them up like any baseline.
+Pin the model choice before evaluating on test queries; do not swap after
+seeing test results. (`BAAI/bge-large-en-v1.5` is listed in config only as an
+alternative name: BGE uses different query/passage prefixing, so it is **not**
+a drop-in `model_name` swap — that would need a code change and its own pin.)
+
+One-time ONNX export (needs torch+transformers, throwaway venv is fine, as
+in §5):
+
+```bash
+pip install torch --index-url https://download.pytorch.org/whl/cpu
+pip install transformers
+python3 - <<'EOF'
+from transformers import AutoModel, AutoTokenizer
+import torch, os
+name = "intfloat/e5-large-v2"
+os.makedirs("../models", exist_ok=True)
+tok = AutoTokenizer.from_pretrained(name)
+model = AutoModel.from_pretrained(name).eval()
+enc = tok(["query: hello"], return_tensors="pt")
+torch.onnx.export(model, (enc["input_ids"], enc["attention_mask"]),
+    "../models/e5-large-v2.onnx",
+    input_names=["input_ids", "attention_mask"],
+    output_names=["last_hidden_state"],
+    dynamic_axes={"input_ids": {0: "b", 1: "s"},
+                  "attention_mask": {0: "b", 1: "s"},
+                  "last_hidden_state": {0: "b", 1: "s"}},
+    opset_version=14, dynamo=False)
+EOF
+python3 baselines.py --methods e5large --e5-large          # fp32
+python3 baselines.py --methods e5large --e5-large --int8   # if int8 exported
+```
+
+Estimates (labelled estimates, i7-1355U / 16 GB, no discrete GPU; e5-large
+is ~3x the parameters of e5-base, 1024-dim vs 768-dim, same ~13–14k chunks):
+download + fp32 ONNX ~1.3 GB on disk; RAM ~3–5 GB fp32 at batch 8
+(int8 ~1.5–3 GB); runtime ~1.5–3 h fp32, ~45–120 min int8. Resumable per
+contract, so an interrupted run continues where it stopped. If infeasible,
+record why and drop it rather than substituting another model post hoc.
+
 ## 4. Scoring — A/B/C + baselines
 
 ```bash

@@ -1,0 +1,4953 @@
+{
+ "meta": {
+  "date": "2026-12-13",
+  "zero_model_calls": true,
+  "nothing_tuned_on_test": true,
+  "queries": {
+   "Q1": {
+    "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+    "fires": [
+     "Termination For Convenience",
+     "Cap On Liability"
+    ]
+   },
+   "Q2": {
+    "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+    "fires": [
+     "Non-Compete",
+     "Exclusivity"
+    ]
+   },
+   "Q3": {
+    "text": "Find contracts where we get a licence that can't be taken away.",
+    "fires": [
+     "License Grant",
+     "Irrevocable Or Perpetual License"
+    ]
+   },
+   "Q4": {
+    "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+    "fires": [
+     "Change Of Control",
+     "Audit Rights"
+    ]
+   },
+   "Q5": {
+    "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+    "fires": [
+     "Post-Termination Services",
+     "Termination For Convenience"
+    ]
+   },
+   "Q6": {
+    "text": "Find contracts where we share revenue and own the IP created.",
+    "fires": [
+     "Revenue/Profit Sharing",
+     "Ip Ownership Assignment"
+    ]
+   },
+   "Q7": {
+    "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+    "fires": [
+     "Irrevocable Or Perpetual License",
+     "Affiliate License-Licensee"
+    ]
+   },
+   "Q8": {
+    "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+    "fires": [
+     "Non-Compete",
+     "Audit Rights"
+    ]
+   },
+   "Q9": {
+    "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+    "fires": [
+     "Change Of Control",
+     "Cap On Liability"
+    ]
+   },
+   "Q10": {
+    "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+    "fires": [
+     "Revenue/Profit Sharing",
+     "Joint Ip Ownership"
+    ]
+   }
+  },
+  "strict_relevance": "both fired categories present in CUAD GT",
+  "gt_rule": "present iff not is_impossible and >=1 non-empty answer",
+  "binary_dims": [
+   "Most Favored Nation",
+   "Non-Compete",
+   "Exclusivity",
+   "No-Solicit Of Customers",
+   "Competitive Restriction Exception",
+   "No-Solicit Of Employees",
+   "Non-Disparagement",
+   "Termination For Convenience",
+   "Rofr/Rofo/Rofn",
+   "Change Of Control",
+   "Anti-Assignment",
+   "Revenue/Profit Sharing",
+   "Price Restrictions",
+   "Minimum Commitment",
+   "Volume Restriction",
+   "Ip Ownership Assignment",
+   "Joint Ip Ownership",
+   "License Grant",
+   "Non-Transferable License",
+   "Affiliate License-Licensor",
+   "Affiliate License-Licensee",
+   "Unlimited/All-You-Can-Eat-License",
+   "Irrevocable Or Perpetual License",
+   "Source Code Escrow",
+   "Post-Termination Services",
+   "Audit Rights",
+   "Uncapped Liability",
+   "Cap On Liability",
+   "Liquidated Damages",
+   "Insurance",
+   "Covenant Not To Sue",
+   "Third Party Beneficiary"
+  ],
+  "value_cats_excluded": [
+   "Document Name",
+   "Parties",
+   "Agreement Date",
+   "Effective Date",
+   "Expiration Date",
+   "Governing Law",
+   "Notice Period To Terminate Renewal",
+   "Renewal Term",
+   "Warranty Duration"
+  ],
+  "split": "split_v5.json dev140/test270 (contracts 100-509; 0-99 excluded)",
+  "ranking_rules": {
+   "coverage": "(-coverage, -cosine, contract_index asc) [original]",
+   "cosine": "(-cosine, -coverage, contract_index asc)",
+   "jaccard": "(-jaccard, -coverage, -cosine, contract_index asc)"
+  },
+  "verification": {
+   "v5.1_270": {
+    "got": {
+     "P@3": 0.7666666666666667,
+     "MRR": 0.85,
+     "nDCG@10": 0.7282747024472208
+    },
+    "want": {
+     "P@3": 0.7666666666666666,
+     "MRR": 0.85,
+     "nDCG@10": 0.7282747024472208
+    },
+    "match": true
+   },
+   "v5.1_410": {
+    "got": {
+     "P@3": 0.7,
+     "MRR": 0.8166666666666667,
+     "nDCG@10": 0.6919379532642372
+    },
+    "want": {
+     "P@3": 0.7,
+     "MRR": 0.8166666666666667,
+     "nDCG@10": 0.6919379532642371
+    },
+    "match": true
+   },
+   "v5_270": {
+    "got": {
+     "P@3": 0.7333333333333333,
+     "MRR": 0.8166666666666667,
+     "nDCG@10": 0.7214212531436973
+    },
+    "want": {
+     "P@3": 0.7333333333333333,
+     "MRR": 0.8166666666666667,
+     "nDCG@10": 0.7214212531436973
+    },
+    "match": true
+   },
+   "v5_410": {
+    "got": {
+     "P@3": 0.6666666666666667,
+     "MRR": 0.7916666666666666,
+     "nDCG@10": 0.685049436924621
+    },
+    "want": {
+     "P@3": 0.6666666666666666,
+     "MRR": 0.7916666666666667,
+     "nDCG@10": 0.685049436924621
+    },
+    "match": true
+   },
+   "broadA_270": {
+    "got": {
+     "P@3": 0.7,
+     "MRR": 0.7333333333333333,
+     "nDCG@10": 0.6716120757207208
+    },
+    "want": {
+     "P@3": 0.7,
+     "MRR": 0.7333333333333333,
+     "nDCG@10": 0.6716120757207208
+    },
+    "match": true
+   },
+   "broadA_410": {
+    "got": {
+     "P@3": 0.6333333333333333,
+     "MRR": 0.7416666666666666,
+     "nDCG@10": 0.6427200989852351
+    },
+    "want": {
+     "P@3": 0.6333333333333333,
+     "MRR": 0.7416666666666667,
+     "nDCG@10": 0.642720098985235
+    },
+    "match": true
+   }
+  },
+  "verification_note": "Task brief cited 'v5.1 410 P@3 0.767/MRR 0.850'; in the files those numbers are v5.1 on the 270 test split (410: 0.700/0.817). Both reproduced exactly.",
+  "e5": "existing cuad-v5/e5_doc_vecs.npz (contracts 100-509, 768-dim, mean-pooled e5-base-v2) subset to corpus; e5_query_vecs.npy rows in lexicographic qid order ['Q1', 'Q10', 'Q2', 'Q3', 'Q4', 'Q5', 'Q6', 'Q7', 'Q8', 'Q9']; cosine, tie contract index asc",
+  "bm25": "rerun pure numpy k1=1.5 b=0.75, [a-z0-9]+ tokens, IDF computed within each corpus (as original)",
+  "rrf": "QA coverage ranking + BM25, RRF k=60, tie index asc",
+  "larger_dense_model": "NOT downloaded/run. Added off-by-default option: cuad-retrieval-v2/code/config.json baselines.e5_large (intfloat/e5-large-v2), baselines.py --methods e5large --e5-large, README section 3a with export steps and labelled estimates (~1.3GB fp32 ONNX, RAM ~3-5GB fp32, ~1.5-3h fp32 on i7-1355U/16GB; int8 ~1.5-3GB, ~45-120min). BGE-large noted as non-drop-in (different prefixing)."
+ },
+ "corpora": {
+  "test270": {
+   "E5_meanpooled": {
+    "per_query": {
+     "Q1": {
+      "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+      "fires": [
+       "Termination For Convenience",
+       "Cap On Liability"
+      ],
+      "n_strict": 74,
+      "top3": [
+       482,
+       266,
+       324
+      ],
+      "top10": [
+       482,
+       266,
+       324,
+       229,
+       200,
+       251,
+       506,
+       241,
+       335,
+       237
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.3321737110889728
+     },
+     "Q2": {
+      "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+      "fires": [
+       "Non-Compete",
+       "Exclusivity"
+      ],
+      "n_strict": 33,
+      "top3": [
+       266,
+       324,
+       332
+      ],
+      "top10": [
+       266,
+       324,
+       332,
+       251,
+       241,
+       387,
+       342,
+       229,
+       253,
+       308
+      ],
+      "P@3": 0.0,
+      "MRR": 0.125,
+      "nDCG@10": 0.06943122193677727
+     },
+     "Q3": {
+      "text": "Find contracts where we get a licence that can't be taken away.",
+      "fires": [
+       "License Grant",
+       "Irrevocable Or Perpetual License"
+      ],
+      "n_strict": 39,
+      "top3": [
+       241,
+       336,
+       332
+      ],
+      "top10": [
+       241,
+       336,
+       332,
+       413,
+       368,
+       280,
+       243,
+       253,
+       500,
+       266
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.3476293915547282
+     },
+     "Q4": {
+      "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+      "fires": [
+       "Change Of Control",
+       "Audit Rights"
+      ],
+      "n_strict": 47,
+      "top3": [
+       266,
+       200,
+       326
+      ],
+      "top10": [
+       266,
+       200,
+       326,
+       223,
+       482,
+       387,
+       190,
+       324,
+       423,
+       351
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.2528410271851774
+     },
+     "Q5": {
+      "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+      "fires": [
+       "Post-Termination Services",
+       "Termination For Convenience"
+      ],
+      "n_strict": 43,
+      "top3": [
+       266,
+       324,
+       251
+      ],
+      "top10": [
+       266,
+       324,
+       251,
+       482,
+       506,
+       148,
+       241,
+       351,
+       460,
+       314
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 1.0,
+      "nDCG@10": 0.28371255449703187
+     },
+     "Q6": {
+      "text": "Find contracts where we share revenue and own the IP created.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Ip Ownership Assignment"
+      ],
+      "n_strict": 20,
+      "top3": [
+       223,
+       332,
+       413
+      ],
+      "top10": [
+       223,
+       332,
+       413,
+       243,
+       308,
+       500,
+       336,
+       198,
+       241,
+       368
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 1.0,
+      "nDCG@10": 0.22009176629808017
+     },
+     "Q7": {
+      "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+      "fires": [
+       "Irrevocable Or Perpetual License",
+       "Affiliate License-Licensee"
+      ],
+      "n_strict": 19,
+      "top3": [
+       241,
+       368,
+       413
+      ],
+      "top10": [
+       241,
+       368,
+       413,
+       243,
+       332,
+       280,
+       253,
+       189,
+       351,
+       500
+      ],
+      "P@3": 0.0,
+      "MRR": 0.25,
+      "nDCG@10": 0.3227266260473091
+     },
+     "Q8": {
+      "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+      "fires": [
+       "Non-Compete",
+       "Audit Rights"
+      ],
+      "n_strict": 38,
+      "top3": [
+       253,
+       351,
+       324
+      ],
+      "top10": [
+       253,
+       351,
+       324,
+       266,
+       200,
+       506,
+       223,
+       241,
+       251,
+       409
+      ],
+      "P@3": 0.0,
+      "MRR": 0.14285714285714285,
+      "nDCG@10": 0.07336392209936005
+     },
+     "Q9": {
+      "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+      "fires": [
+       "Change Of Control",
+       "Cap On Liability"
+      ],
+      "n_strict": 53,
+      "top3": [
+       482,
+       266,
+       148
+      ],
+      "top10": [
+       482,
+       266,
+       148,
+       326,
+       204,
+       251,
+       351,
+       200,
+       229,
+       506
+      ],
+      "P@3": 0.0,
+      "MRR": 0.25,
+      "nDCG@10": 0.1610425878239398
+     },
+     "Q10": {
+      "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Joint Ip Ownership"
+      ],
+      "n_strict": 14,
+      "top3": [
+       415,
+       332,
+       223
+      ],
+      "top10": [
+       415,
+       332,
+       223,
+       243,
+       413,
+       159,
+       288,
+       150,
+       500,
+       266
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.11004588314904008
+     }
+    },
+    "means": {
+     "P@3": 0.19999999999999998,
+     "MRR": 0.4101190476190476,
+     "nDCG@10": 0.21730586916804168
+    }
+   },
+   "BM25": {
+    "per_query": {
+     "Q1": {
+      "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+      "fires": [
+       "Termination For Convenience",
+       "Cap On Liability"
+      ],
+      "n_strict": 74,
+      "top3": [
+       335,
+       109,
+       199
+      ],
+      "top10": [
+       335,
+       109,
+       199,
+       229,
+       405,
+       434,
+       389,
+       153,
+       282,
+       192
+      ],
+      "P@3": 0.0,
+      "MRR": 0.16666666666666666,
+      "nDCG@10": 0.2848142012137644
+     },
+     "Q2": {
+      "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+      "fires": [
+       "Non-Compete",
+       "Exclusivity"
+      ],
+      "n_strict": 33,
+      "top3": [
+       229,
+       254,
+       364
+      ],
+      "top10": [
+       229,
+       254,
+       364,
+       172,
+       282,
+       136,
+       109,
+       165,
+       354,
+       238
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8701249883466592
+     },
+     "Q3": {
+      "text": "Find contracts where we get a licence that can't be taken away.",
+      "fires": [
+       "License Grant",
+       "Irrevocable Or Perpetual License"
+      ],
+      "n_strict": 39,
+      "top3": [
+       109,
+       366,
+       341
+      ],
+      "top10": [
+       109,
+       366,
+       341,
+       282,
+       153,
+       336,
+       229,
+       199,
+       335,
+       389
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.39375843764607193
+     },
+     "Q4": {
+      "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+      "fires": [
+       "Change Of Control",
+       "Audit Rights"
+      ],
+      "n_strict": 47,
+      "top3": [
+       109,
+       229,
+       405
+      ],
+      "top10": [
+       109,
+       229,
+       405,
+       183,
+       153,
+       188,
+       335,
+       282,
+       252,
+       450
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.6437684113853991
+     },
+     "Q5": {
+      "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+      "fires": [
+       "Post-Termination Services",
+       "Termination For Convenience"
+      ],
+      "n_strict": 43,
+      "top3": [
+       109,
+       247,
+       282
+      ],
+      "top10": [
+       109,
+       247,
+       282,
+       238,
+       341,
+       107,
+       200,
+       208,
+       434,
+       364
+      ],
+      "P@3": 0.0,
+      "MRR": 0.125,
+      "nDCG@10": 0.13568544539116628
+     },
+     "Q6": {
+      "text": "Find contracts where we share revenue and own the IP created.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Ip Ownership Assignment"
+      ],
+      "n_strict": 20,
+      "top3": [
+       109,
+       413,
+       229
+      ],
+      "top10": [
+       109,
+       413,
+       229,
+       364,
+       230,
+       335,
+       389,
+       257,
+       342,
+       405
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.40853591842579556
+     },
+     "Q7": {
+      "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+      "fires": [
+       "Irrevocable Or Perpetual License",
+       "Affiliate License-Licensee"
+      ],
+      "n_strict": 19,
+      "top3": [
+       109,
+       199,
+       335
+      ],
+      "top10": [
+       109,
+       199,
+       335,
+       229,
+       366,
+       244,
+       341,
+       405,
+       153,
+       336
+      ],
+      "P@3": 0.0,
+      "MRR": 0.03571428571428571,
+      "nDCG@10": 0.0
+     },
+     "Q8": {
+      "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+      "fires": [
+       "Non-Compete",
+       "Audit Rights"
+      ],
+      "n_strict": 38,
+      "top3": [
+       364,
+       229,
+       109
+      ],
+      "top10": [
+       364,
+       229,
+       109,
+       450,
+       238,
+       282,
+       354,
+       226,
+       107,
+       422
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.5072380780124417
+     },
+     "Q9": {
+      "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+      "fires": [
+       "Change Of Control",
+       "Cap On Liability"
+      ],
+      "n_strict": 53,
+      "top3": [
+       405,
+       328,
+       335
+      ],
+      "top10": [
+       405,
+       328,
+       335,
+       109,
+       188,
+       107,
+       229,
+       199,
+       252,
+       389
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.3633412872595719
+     },
+     "Q10": {
+      "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Joint Ip Ownership"
+      ],
+      "n_strict": 14,
+      "top3": [
+       109,
+       389,
+       244
+      ],
+      "top10": [
+       109,
+       389,
+       244,
+       230,
+       257,
+       335,
+       229,
+       364,
+       434,
+       318
+      ],
+      "P@3": 0.0,
+      "MRR": 0.09090909090909091,
+      "nDCG@10": 0.0
+     }
+    },
+    "means": {
+     "P@3": 0.39999999999999997,
+     "MRR": 0.5251623376623377,
+     "nDCG@10": 0.360726676768087
+    }
+   },
+   "QA_broadA": {
+    "per_query": {
+     "Q1": {
+      "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+      "fires": [
+       "Termination For Convenience",
+       "Cap On Liability"
+      ],
+      "n_strict": 74,
+      "top3": [
+       160,
+       503,
+       336
+      ],
+      "top10": [
+       160,
+       503,
+       336,
+       457,
+       151,
+       186,
+       326,
+       328,
+       422,
+       120
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.7104770117651426
+     },
+     "Q2": {
+      "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+      "fires": [
+       "Non-Compete",
+       "Exclusivity"
+      ],
+      "n_strict": 33,
+      "top3": [
+       230,
+       150,
+       164
+      ],
+      "top10": [
+       230,
+       150,
+       164,
+       233,
+       442,
+       496,
+       262,
+       165,
+       105,
+       438
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.47938213678331176
+     },
+     "Q3": {
+      "text": "Find contracts where we get a licence that can't be taken away.",
+      "fires": [
+       "License Grant",
+       "Irrevocable Or Perpetual License"
+      ],
+      "n_strict": 39,
+      "top3": [
+       339,
+       456,
+       261
+      ],
+      "top10": [
+       339,
+       456,
+       261,
+       498,
+       332,
+       506,
+       174,
+       243,
+       250,
+       280
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8630152897016882
+     },
+     "Q4": {
+      "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+      "fires": [
+       "Change Of Control",
+       "Audit Rights"
+      ],
+      "n_strict": 47,
+      "top3": [
+       190,
+       425,
+       354
+      ],
+      "top10": [
+       190,
+       425,
+       354,
+       376,
+       449,
+       496,
+       135,
+       241,
+       323,
+       481
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.9363792118010481
+     },
+     "Q5": {
+      "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+      "fires": [
+       "Post-Termination Services",
+       "Termination For Convenience"
+      ],
+      "n_strict": 43,
+      "top3": [
+       220,
+       103,
+       111
+      ],
+      "top10": [
+       220,
+       103,
+       111,
+       122,
+       101,
+       252,
+       455,
+       457,
+       110,
+       148
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.5,
+      "nDCG@10": 0.22400556151517553
+     },
+     "Q6": {
+      "text": "Find contracts where we share revenue and own the IP created.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Ip Ownership Assignment"
+      ],
+      "n_strict": 20,
+      "top3": [
+       360,
+       398,
+       135
+      ],
+      "top10": [
+       360,
+       398,
+       135,
+       139,
+       283,
+       308,
+       161,
+       370,
+       329,
+       394
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.3347092591719316
+     },
+     "Q7": {
+      "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+      "fires": [
+       "Irrevocable Or Perpetual License",
+       "Affiliate License-Licensee"
+      ],
+      "n_strict": 19,
+      "top3": [
+       261,
+       332,
+       174
+      ],
+      "top10": [
+       261,
+       332,
+       174,
+       243,
+       250,
+       441,
+       189,
+       402,
+       154,
+       342
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.8115558478722845
+     },
+     "Q8": {
+      "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+      "fires": [
+       "Non-Compete",
+       "Audit Rights"
+      ],
+      "n_strict": 38,
+      "top3": [
+       225,
+       230,
+       484
+      ],
+      "top10": [
+       225,
+       230,
+       484,
+       260,
+       496,
+       238,
+       140,
+       438,
+       509,
+       198
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.6403089930936581
+     },
+     "Q9": {
+      "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+      "fires": [
+       "Change Of Control",
+       "Cap On Liability"
+      ],
+      "n_strict": 53,
+      "top3": [
+       186,
+       263,
+       164
+      ],
+      "top10": [
+       186,
+       263,
+       164,
+       314,
+       376,
+       449,
+       241,
+       249,
+       323,
+       134
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.9363792118010481
+     },
+     "Q10": {
+      "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Joint Ip Ownership"
+      ],
+      "n_strict": 14,
+      "top3": [
+       476,
+       217,
+       444
+      ],
+      "top10": [
+       476,
+       217,
+       444,
+       428,
+       172,
+       254,
+       341,
+       258,
+       371,
+       277
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.7799082337019198
+     }
+    },
+    "means": {
+     "P@3": 0.7,
+     "MRR": 0.7333333333333333,
+     "nDCG@10": 0.6716120757207208
+    }
+   },
+   "QA_broadA+BM25_RRF": {
+    "per_query": {
+     "Q1": {
+      "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+      "fires": [
+       "Termination For Convenience",
+       "Cap On Liability"
+      ],
+      "n_strict": 74,
+      "top3": [
+       336,
+       434,
+       153
+      ],
+      "top10": [
+       336,
+       434,
+       153,
+       186,
+       349,
+       328,
+       389,
+       250,
+       192,
+       422
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.9216017310213246
+     },
+     "Q2": {
+      "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+      "fires": [
+       "Non-Compete",
+       "Exclusivity"
+      ],
+      "n_strict": 33,
+      "top3": [
+       165,
+       229,
+       136
+      ],
+      "top10": [
+       165,
+       229,
+       136,
+       254,
+       172,
+       509,
+       230,
+       282,
+       257,
+       105
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.7819835854675755
+     },
+     "Q3": {
+      "text": "Find contracts where we get a licence that can't be taken away.",
+      "fires": [
+       "License Grant",
+       "Irrevocable Or Perpetual License"
+      ],
+      "n_strict": 39,
+      "top3": [
+       413,
+       341,
+       389
+      ],
+      "top10": [
+       413,
+       341,
+       389,
+       109,
+       361,
+       138,
+       366,
+       130,
+       250,
+       159
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8630152897016882
+     },
+     "Q4": {
+      "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+      "fires": [
+       "Change Of Control",
+       "Audit Rights"
+      ],
+      "n_strict": 47,
+      "top3": [
+       153,
+       241,
+       229
+      ],
+      "top10": [
+       153,
+       241,
+       229,
+       109,
+       282,
+       335,
+       318,
+       199,
+       376,
+       425
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.7799082337019198
+     },
+     "Q5": {
+      "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+      "fires": [
+       "Post-Termination Services",
+       "Termination For Convenience"
+      ],
+      "n_strict": 43,
+      "top3": [
+       455,
+       434,
+       220
+      ],
+      "top10": [
+       455,
+       434,
+       220,
+       103,
+       121,
+       111,
+       208,
+       444,
+       500,
+       153
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.5,
+      "nDCG@10": 0.5914640815742044
+     },
+     "Q6": {
+      "text": "Find contracts where we share revenue and own the IP created.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Ip Ownership Assignment"
+      ],
+      "n_strict": 20,
+      "top3": [
+       229,
+       109,
+       508
+      ],
+      "top10": [
+       229,
+       109,
+       508,
+       335,
+       199,
+       355,
+       320,
+       230,
+       364,
+       244
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.6172839611614818
+     },
+     "Q7": {
+      "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+      "fires": [
+       "Irrevocable Or Perpetual License",
+       "Affiliate License-Licensee"
+      ],
+      "n_strict": 19,
+      "top3": [
+       341,
+       250,
+       154
+      ],
+      "top10": [
+       341,
+       250,
+       154,
+       109,
+       138,
+       389,
+       441,
+       162,
+       192,
+       332
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.4671034547999446
+     },
+     "Q8": {
+      "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+      "fires": [
+       "Non-Compete",
+       "Audit Rights"
+      ],
+      "n_strict": 38,
+      "top3": [
+       238,
+       229,
+       282
+      ],
+      "top10": [
+       238,
+       229,
+       282,
+       257,
+       109,
+       198,
+       140,
+       258,
+       484,
+       225
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.905211635630449
+     },
+     "Q9": {
+      "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+      "fires": [
+       "Change Of Control",
+       "Cap On Liability"
+      ],
+      "n_strict": 53,
+      "top3": [
+       241,
+       153,
+       186
+      ],
+      "top10": [
+       241,
+       153,
+       186,
+       376,
+       164,
+       109,
+       335,
+       199,
+       134,
+       328
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.6618313225363274
+     },
+     "Q10": {
+      "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Joint Ip Ownership"
+      ],
+      "n_strict": 14,
+      "top3": [
+       341,
+       230,
+       364
+      ],
+      "top10": [
+       341,
+       230,
+       364,
+       476,
+       277,
+       428,
+       320,
+       247,
+       172,
+       389
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 1.0,
+      "nDCG@10": 0.44988737637276544
+     }
+    },
+    "means": {
+     "P@3": 0.7333333333333333,
+     "MRR": 0.85,
+     "nDCG@10": 0.703929067196768
+    }
+   },
+   "QA_v5": {
+    "per_query": {
+     "Q1": {
+      "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+      "fires": [
+       "Termination For Convenience",
+       "Cap On Liability"
+      ],
+      "n_strict": 74,
+      "top3": [
+       160,
+       328,
+       457
+      ],
+      "top10": [
+       160,
+       328,
+       457,
+       503,
+       151,
+       326,
+       143,
+       186,
+       331,
+       422
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.6410457898283652
+     },
+     "Q2": {
+      "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+      "fires": [
+       "Non-Compete",
+       "Exclusivity"
+      ],
+      "n_strict": 33,
+      "top3": [
+       150,
+       230,
+       233
+      ],
+      "top10": [
+       150,
+       230,
+       233,
+       164,
+       442,
+       262,
+       496,
+       105,
+       165,
+       438
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.5606114592078373
+     },
+     "Q3": {
+      "text": "Find contracts where we get a licence that can't be taken away.",
+      "fires": [
+       "License Grant",
+       "Irrevocable Or Perpetual License"
+      ],
+      "n_strict": 39,
+      "top3": [
+       339,
+       261,
+       456
+      ],
+      "top10": [
+       339,
+       261,
+       456,
+       498,
+       506,
+       250,
+       280,
+       332,
+       413,
+       130
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.9266360779006398
+     },
+     "Q4": {
+      "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+      "fires": [
+       "Change Of Control",
+       "Audit Rights"
+      ],
+      "n_strict": 47,
+      "top3": [
+       190,
+       354,
+       425
+      ],
+      "top10": [
+       190,
+       354,
+       425,
+       449,
+       376,
+       135,
+       241,
+       323,
+       496,
+       481
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.9363792118010481
+     },
+     "Q5": {
+      "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+      "fires": [
+       "Post-Termination Services",
+       "Termination For Convenience"
+      ],
+      "n_strict": 43,
+      "top3": [
+       103,
+       101,
+       151
+      ],
+      "top10": [
+       103,
+       101,
+       151,
+       455,
+       225,
+       121,
+       163,
+       244,
+       336,
+       232
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.5958595188912911
+     },
+     "Q6": {
+      "text": "Find contracts where we share revenue and own the IP created.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Ip Ownership Assignment"
+      ],
+      "n_strict": 20,
+      "top3": [
+       360,
+       398,
+       139
+      ],
+      "top10": [
+       360,
+       398,
+       139,
+       135,
+       308,
+       283,
+       161,
+       370,
+       394,
+       167
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.27108847097297983
+     },
+     "Q7": {
+      "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+      "fires": [
+       "Irrevocable Or Perpetual License",
+       "Affiliate License-Licensee"
+      ],
+      "n_strict": 19,
+      "top3": [
+       261,
+       250,
+       332
+      ],
+      "top10": [
+       261,
+       250,
+       332,
+       174,
+       243,
+       441,
+       189,
+       402,
+       342,
+       138
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8268133666517739
+     },
+     "Q8": {
+      "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+      "fires": [
+       "Non-Compete",
+       "Audit Rights"
+      ],
+      "n_strict": 38,
+      "top3": [
+       225,
+       484,
+       230
+      ],
+      "top10": [
+       225,
+       484,
+       230,
+       238,
+       260,
+       496,
+       140,
+       438,
+       509,
+       198
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.6758704024811182
+     },
+     "Q9": {
+      "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+      "fires": [
+       "Change Of Control",
+       "Cap On Liability"
+      ],
+      "n_strict": 53,
+      "top3": [
+       186,
+       263,
+       449
+      ],
+      "top10": [
+       186,
+       263,
+       449,
+       164,
+       314,
+       376,
+       241,
+       249,
+       323,
+       324
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 1.0
+     },
+     "Q10": {
+      "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Joint Ip Ownership"
+      ],
+      "n_strict": 14,
+      "top3": [
+       476,
+       217,
+       444
+      ],
+      "top10": [
+       476,
+       217,
+       444,
+       172,
+       254,
+       428,
+       341,
+       371,
+       258,
+       267
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.7799082337019198
+     }
+    },
+    "means": {
+     "P@3": 0.7333333333333333,
+     "MRR": 0.8166666666666667,
+     "nDCG@10": 0.7214212531436973
+    }
+   },
+   "QA_v5+BM25_RRF": {
+    "per_query": {
+     "Q1": {
+      "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+      "fires": [
+       "Termination For Convenience",
+       "Cap On Liability"
+      ],
+      "n_strict": 74,
+      "top3": [
+       434,
+       328,
+       153
+      ],
+      "top10": [
+       434,
+       328,
+       153,
+       349,
+       336,
+       186,
+       389,
+       250,
+       192,
+       422
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.8611375561264454
+     },
+     "Q2": {
+      "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+      "fires": [
+       "Non-Compete",
+       "Exclusivity"
+      ],
+      "n_strict": 33,
+      "top3": [
+       165,
+       229,
+       254
+      ],
+      "top10": [
+       165,
+       229,
+       254,
+       136,
+       172,
+       509,
+       282,
+       105,
+       109,
+       230
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8579809428223729
+     },
+     "Q3": {
+      "text": "Find contracts where we get a licence that can't be taken away.",
+      "fires": [
+       "License Grant",
+       "Irrevocable Or Perpetual License"
+      ],
+      "n_strict": 39,
+      "top3": [
+       413,
+       109,
+       389
+      ],
+      "top10": [
+       413,
+       109,
+       389,
+       341,
+       138,
+       361,
+       130,
+       250,
+       366,
+       159
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8701249883466592
+     },
+     "Q4": {
+      "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+      "fires": [
+       "Change Of Control",
+       "Audit Rights"
+      ],
+      "n_strict": 47,
+      "top3": [
+       153,
+       241,
+       229
+      ],
+      "top10": [
+       153,
+       241,
+       229,
+       109,
+       282,
+       318,
+       335,
+       199,
+       376,
+       135
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.7799082337019198
+     },
+     "Q5": {
+      "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+      "fires": [
+       "Post-Termination Services",
+       "Termination For Convenience"
+      ],
+      "n_strict": 43,
+      "top3": [
+       455,
+       121,
+       200
+      ],
+      "top10": [
+       455,
+       121,
+       200,
+       208,
+       341,
+       103,
+       153,
+       444,
+       500,
+       188
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.5,
+      "nDCG@10": 0.521098444712307
+     },
+     "Q6": {
+      "text": "Find contracts where we share revenue and own the IP created.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Ip Ownership Assignment"
+      ],
+      "n_strict": 20,
+      "top3": [
+       109,
+       229,
+       335
+      ],
+      "top10": [
+       109,
+       229,
+       335,
+       508,
+       364,
+       199,
+       320,
+       355,
+       230,
+       413
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.6168295842361274
+     },
+     "Q7": {
+      "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+      "fires": [
+       "Irrevocable Or Perpetual License",
+       "Affiliate License-Licensee"
+      ],
+      "n_strict": 19,
+      "top3": [
+       341,
+       250,
+       154
+      ],
+      "top10": [
+       341,
+       250,
+       154,
+       109,
+       138,
+       441,
+       389,
+       162,
+       192,
+       413
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.40348266660099286
+     },
+     "Q8": {
+      "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+      "fires": [
+       "Non-Compete",
+       "Audit Rights"
+      ],
+      "n_strict": 38,
+      "top3": [
+       238,
+       229,
+       109
+      ],
+      "top10": [
+       238,
+       229,
+       109,
+       282,
+       257,
+       198,
+       140,
+       484,
+       318,
+       225
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.914856882358379
+     },
+     "Q9": {
+      "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+      "fires": [
+       "Change Of Control",
+       "Cap On Liability"
+      ],
+      "n_strict": 53,
+      "top3": [
+       241,
+       153,
+       109
+      ],
+      "top10": [
+       241,
+       153,
+       109,
+       186,
+       376,
+       164,
+       335,
+       328,
+       199,
+       134
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.6618313225363274
+     },
+     "Q10": {
+      "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Joint Ip Ownership"
+      ],
+      "n_strict": 14,
+      "top3": [
+       341,
+       230,
+       364
+      ],
+      "top10": [
+       341,
+       230,
+       364,
+       476,
+       320,
+       247,
+       277,
+       428,
+       172,
+       434
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 1.0,
+      "nDCG@10": 0.42914113378860647
+     }
+    },
+    "means": {
+     "P@3": 0.7333333333333333,
+     "MRR": 0.85,
+     "nDCG@10": 0.6916391755230138
+    }
+   },
+   "QA_v5.1": {
+    "per_query": {
+     "Q1": {
+      "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+      "fires": [
+       "Termination For Convenience",
+       "Cap On Liability"
+      ],
+      "n_strict": 74,
+      "top3": [
+       160,
+       457,
+       503
+      ],
+      "top10": [
+       160,
+       457,
+       503,
+       326,
+       328,
+       143,
+       151,
+       186,
+       331,
+       336
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.6947651160602988
+     },
+     "Q2": {
+      "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+      "fires": [
+       "Non-Compete",
+       "Exclusivity"
+      ],
+      "n_strict": 33,
+      "top3": [
+       150,
+       230,
+       164
+      ],
+      "top10": [
+       150,
+       230,
+       164,
+       233,
+       442,
+       262,
+       496,
+       105,
+       165,
+       438
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.5606114592078373
+     },
+     "Q3": {
+      "text": "Find contracts where we get a licence that can't be taken away.",
+      "fires": [
+       "License Grant",
+       "Irrevocable Or Perpetual License"
+      ],
+      "n_strict": 39,
+      "top3": [
+       339,
+       261,
+       456
+      ],
+      "top10": [
+       339,
+       261,
+       456,
+       506,
+       250,
+       280,
+       332,
+       498,
+       130,
+       174
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8579809428223729
+     },
+     "Q4": {
+      "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+      "fires": [
+       "Change Of Control",
+       "Audit Rights"
+      ],
+      "n_strict": 47,
+      "top3": [
+       190,
+       354,
+       425
+      ],
+      "top10": [
+       190,
+       354,
+       425,
+       449,
+       376,
+       135,
+       241,
+       323,
+       496,
+       481
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.9363792118010481
+     },
+     "Q5": {
+      "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+      "fires": [
+       "Post-Termination Services",
+       "Termination For Convenience"
+      ],
+      "n_strict": 43,
+      "top3": [
+       103,
+       101,
+       455
+      ],
+      "top10": [
+       103,
+       101,
+       455,
+       151,
+       225,
+       336,
+       121,
+       163,
+       244,
+       260
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.6505132600483446
+     },
+     "Q6": {
+      "text": "Find contracts where we share revenue and own the IP created.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Ip Ownership Assignment"
+      ],
+      "n_strict": 20,
+      "top3": [
+       360,
+       139,
+       398
+      ],
+      "top10": [
+       360,
+       139,
+       398,
+       135,
+       308,
+       283,
+       161,
+       370,
+       394,
+       167
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.5,
+      "nDCG@10": 0.2999050316974944
+     },
+     "Q7": {
+      "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+      "fires": [
+       "Irrevocable Or Perpetual License",
+       "Affiliate License-Licensee"
+      ],
+      "n_strict": 19,
+      "top3": [
+       261,
+       250,
+       332
+      ],
+      "top10": [
+       261,
+       250,
+       332,
+       174,
+       243,
+       441,
+       189,
+       402,
+       154,
+       342
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8268133666517739
+     },
+     "Q8": {
+      "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+      "fires": [
+       "Non-Compete",
+       "Audit Rights"
+      ],
+      "n_strict": 38,
+      "top3": [
+       225,
+       484,
+       230
+      ],
+      "top10": [
+       225,
+       484,
+       230,
+       238,
+       260,
+       496,
+       140,
+       438,
+       509,
+       198
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.6758704024811182
+     },
+     "Q9": {
+      "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+      "fires": [
+       "Change Of Control",
+       "Cap On Liability"
+      ],
+      "n_strict": 53,
+      "top3": [
+       186,
+       263,
+       449
+      ],
+      "top10": [
+       186,
+       263,
+       449,
+       164,
+       314,
+       376,
+       241,
+       249,
+       323,
+       324
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 1.0
+     },
+     "Q10": {
+      "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Joint Ip Ownership"
+      ],
+      "n_strict": 14,
+      "top3": [
+       476,
+       217,
+       444
+      ],
+      "top10": [
+       476,
+       217,
+       444,
+       172,
+       254,
+       428,
+       371,
+       258,
+       267,
+       277
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.7799082337019198
+     }
+    },
+    "means": {
+     "P@3": 0.7666666666666667,
+     "MRR": 0.85,
+     "nDCG@10": 0.7282747024472208
+    }
+   },
+   "QA_v5.1+BM25_RRF": {
+    "per_query": {
+     "Q1": {
+      "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+      "fires": [
+       "Termination For Convenience",
+       "Cap On Liability"
+      ],
+      "n_strict": 74,
+      "top3": [
+       434,
+       336,
+       153
+      ],
+      "top10": [
+       434,
+       336,
+       153,
+       349,
+       328,
+       186,
+       250,
+       389,
+       192,
+       314
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.914856882358379
+     },
+     "Q2": {
+      "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+      "fires": [
+       "Non-Compete",
+       "Exclusivity"
+      ],
+      "n_strict": 33,
+      "top3": [
+       165,
+       229,
+       254
+      ],
+      "top10": [
+       165,
+       229,
+       254,
+       136,
+       172,
+       509,
+       282,
+       105,
+       230,
+       257
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.7917267193679838
+     },
+     "Q3": {
+      "text": "Find contracts where we get a licence that can't be taken away.",
+      "fires": [
+       "License Grant",
+       "Irrevocable Or Perpetual License"
+      ],
+      "n_strict": 39,
+      "top3": [
+       109,
+       389,
+       413
+      ],
+      "top10": [
+       109,
+       389,
+       413,
+       341,
+       138,
+       361,
+       130,
+       250,
+       366,
+       154
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.933745776545611
+     },
+     "Q4": {
+      "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+      "fires": [
+       "Change Of Control",
+       "Audit Rights"
+      ],
+      "n_strict": 47,
+      "top3": [
+       153,
+       241,
+       229
+      ],
+      "top10": [
+       153,
+       241,
+       229,
+       109,
+       282,
+       335,
+       318,
+       199,
+       376,
+       135
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.7799082337019198
+     },
+     "Q5": {
+      "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+      "fires": [
+       "Post-Termination Services",
+       "Termination For Convenience"
+      ],
+      "n_strict": 43,
+      "top3": [
+       455,
+       200,
+       121
+      ],
+      "top10": [
+       455,
+       200,
+       121,
+       208,
+       341,
+       103,
+       153,
+       444,
+       500,
+       188
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.4922818839877925
+     },
+     "Q6": {
+      "text": "Find contracts where we share revenue and own the IP created.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Ip Ownership Assignment"
+      ],
+      "n_strict": 20,
+      "top3": [
+       229,
+       109,
+       508
+      ],
+      "top10": [
+       229,
+       109,
+       508,
+       335,
+       364,
+       199,
+       320,
+       355,
+       230,
+       308
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.601572065456638
+     },
+     "Q7": {
+      "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+      "fires": [
+       "Irrevocable Or Perpetual License",
+       "Affiliate License-Licensee"
+      ],
+      "n_strict": 19,
+      "top3": [
+       341,
+       250,
+       154
+      ],
+      "top10": [
+       341,
+       250,
+       154,
+       109,
+       138,
+       441,
+       389,
+       162,
+       192,
+       332
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.4671034547999446
+     },
+     "Q8": {
+      "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+      "fires": [
+       "Non-Compete",
+       "Audit Rights"
+      ],
+      "n_strict": 38,
+      "top3": [
+       238,
+       229,
+       109
+      ],
+      "top10": [
+       238,
+       229,
+       109,
+       282,
+       257,
+       198,
+       140,
+       484,
+       258,
+       225
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.914856882358379
+     },
+     "Q9": {
+      "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+      "fires": [
+       "Change Of Control",
+       "Cap On Liability"
+      ],
+      "n_strict": 53,
+      "top3": [
+       241,
+       153,
+       109
+      ],
+      "top10": [
+       241,
+       153,
+       109,
+       186,
+       376,
+       164,
+       335,
+       199,
+       328,
+       134
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.6618313225363274
+     },
+     "Q10": {
+      "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Joint Ip Ownership"
+      ],
+      "n_strict": 14,
+      "top3": [
+       341,
+       230,
+       364
+      ],
+      "top10": [
+       341,
+       230,
+       364,
+       476,
+       277,
+       320,
+       247,
+       428,
+       172,
+       434
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 1.0,
+      "nDCG@10": 0.4409203293308675
+     }
+    },
+    "means": {
+     "P@3": 0.7333333333333333,
+     "MRR": 0.8333333333333333,
+     "nDCG@10": 0.6998803550443843
+    }
+   }
+  },
+  "context410": {
+   "E5_meanpooled": {
+    "per_query": {
+     "Q1": {
+      "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+      "fires": [
+       "Termination For Convenience",
+       "Cap On Liability"
+      ],
+      "n_strict": 101,
+      "top3": [
+       482,
+       266,
+       391
+      ],
+      "top10": [
+       482,
+       266,
+       391,
+       324,
+       229,
+       385,
+       200,
+       470,
+       251,
+       483
+      ],
+      "P@3": 0.0,
+      "MRR": 0.25,
+      "nDCG@10": 0.1681522864689108
+     },
+     "Q2": {
+      "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+      "fires": [
+       "Non-Compete",
+       "Exclusivity"
+      ],
+      "n_strict": 60,
+      "top3": [
+       266,
+       246,
+       470
+      ],
+      "top10": [
+       266,
+       246,
+       470,
+       324,
+       332,
+       251,
+       241,
+       387,
+       342,
+       504
+      ],
+      "P@3": 0.0,
+      "MRR": 0.09090909090909091,
+      "nDCG@10": 0.0
+     },
+     "Q3": {
+      "text": "Find contracts where we get a licence that can't be taken away.",
+      "fires": [
+       "License Grant",
+       "Irrevocable Or Perpetual License"
+      ],
+      "n_strict": 53,
+      "top3": [
+       241,
+       340,
+       336
+      ],
+      "top10": [
+       241,
+       340,
+       336,
+       474,
+       332,
+       413,
+       368,
+       280,
+       243,
+       470
+      ],
+      "P@3": 0.0,
+      "MRR": 0.25,
+      "nDCG@10": 0.3882047626431879
+     },
+     "Q4": {
+      "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+      "fires": [
+       "Change Of Control",
+       "Audit Rights"
+      ],
+      "n_strict": 70,
+      "top3": [
+       385,
+       266,
+       200
+      ],
+      "top10": [
+       385,
+       266,
+       200,
+       326,
+       223,
+       504,
+       482,
+       387,
+       190,
+       430
+      ],
+      "P@3": 0.0,
+      "MRR": 0.25,
+      "nDCG@10": 0.22466337602289155
+     },
+     "Q5": {
+      "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+      "fires": [
+       "Post-Termination Services",
+       "Termination For Convenience"
+      ],
+      "n_strict": 62,
+      "top3": [
+       266,
+       324,
+       251
+      ],
+      "top10": [
+       266,
+       324,
+       251,
+       482,
+       506,
+       148,
+       385,
+       241,
+       292,
+       351
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 1.0,
+      "nDCG@10": 0.22009176629808017
+     },
+     "Q6": {
+      "text": "Find contracts where we share revenue and own the IP created.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Ip Ownership Assignment"
+      ],
+      "n_strict": 45,
+      "top3": [
+       223,
+       332,
+       158
+      ],
+      "top10": [
+       223,
+       332,
+       158,
+       413,
+       474,
+       290,
+       243,
+       365,
+       308,
+       500
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 1.0,
+      "nDCG@10": 0.2984900352767555
+     },
+     "Q7": {
+      "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+      "fires": [
+       "Irrevocable Or Perpetual License",
+       "Affiliate License-Licensee"
+      ],
+      "n_strict": 26,
+      "top3": [
+       241,
+       340,
+       474
+      ],
+      "top10": [
+       241,
+       340,
+       474,
+       368,
+       413,
+       470,
+       243,
+       332,
+       280,
+       253
+      ],
+      "P@3": 0.0,
+      "MRR": 0.14285714285714285,
+      "nDCG@10": 0.20641593223508903
+     },
+     "Q8": {
+      "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+      "fires": [
+       "Non-Compete",
+       "Audit Rights"
+      ],
+      "n_strict": 66,
+      "top3": [
+       385,
+       253,
+       340
+      ],
+      "top10": [
+       385,
+       253,
+       340,
+       351,
+       324,
+       266,
+       200,
+       322,
+       506,
+       504
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.17947710508581735
+     },
+     "Q9": {
+      "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+      "fires": [
+       "Change Of Control",
+       "Cap On Liability"
+      ],
+      "n_strict": 76,
+      "top3": [
+       482,
+       266,
+       358
+      ],
+      "top10": [
+       482,
+       266,
+       358,
+       430,
+       148,
+       326,
+       504,
+       204,
+       251,
+       470
+      ],
+      "P@3": 0.0,
+      "MRR": 0.25,
+      "nDCG@10": 0.23680742154717782
+     },
+     "Q10": {
+      "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Joint Ip Ownership"
+      ],
+      "n_strict": 30,
+      "top3": [
+       415,
+       332,
+       223
+      ],
+      "top10": [
+       415,
+       332,
+       223,
+       243,
+       413,
+       158,
+       290,
+       157,
+       159,
+       474
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.18340980524840012
+     }
+    },
+    "means": {
+     "P@3": 0.13333333333333333,
+     "MRR": 0.3900432900432901,
+     "nDCG@10": 0.21057124908263103
+    }
+   },
+   "BM25": {
+    "per_query": {
+     "Q1": {
+      "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+      "fires": [
+       "Termination For Convenience",
+       "Cap On Liability"
+      ],
+      "n_strict": 101,
+      "top3": [
+       479,
+       470,
+       270
+      ],
+      "top10": [
+       479,
+       470,
+       270,
+       335,
+       109,
+       199,
+       229,
+       432,
+       434,
+       405
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 1.0,
+      "nDCG@10": 0.2863459897524692
+     },
+     "Q2": {
+      "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+      "fires": [
+       "Non-Compete",
+       "Exclusivity"
+      ],
+      "n_strict": 60,
+      "top3": [
+       229,
+       271,
+       254
+      ],
+      "top10": [
+       229,
+       271,
+       254,
+       364,
+       177,
+       172,
+       136,
+       282,
+       270,
+       109
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.8611375561264454
+     },
+     "Q3": {
+      "text": "Find contracts where we get a licence that can't be taken away.",
+      "fires": [
+       "License Grant",
+       "Irrevocable Or Perpetual License"
+      ],
+      "n_strict": 53,
+      "top3": [
+       109,
+       366,
+       341
+      ],
+      "top10": [
+       109,
+       366,
+       341,
+       365,
+       479,
+       270,
+       187,
+       470,
+       432,
+       336
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.49435723575344825
+     },
+     "Q4": {
+      "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+      "fires": [
+       "Change Of Control",
+       "Audit Rights"
+      ],
+      "n_strict": 70,
+      "top3": [
+       109,
+       322,
+       229
+      ],
+      "top10": [
+       109,
+       322,
+       229,
+       405,
+       183,
+       270,
+       470,
+       187,
+       479,
+       188
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.5333765831998211
+     },
+     "Q5": {
+      "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+      "fires": [
+       "Post-Termination Services",
+       "Termination For Convenience"
+      ],
+      "n_strict": 62,
+      "top3": [
+       109,
+       247,
+       282
+      ],
+      "top10": [
+       109,
+       247,
+       282,
+       279,
+       275,
+       200,
+       341,
+       238,
+       107,
+       322
+      ],
+      "P@3": 0.0,
+      "MRR": 0.25,
+      "nDCG@10": 0.09478836436955078
+     },
+     "Q6": {
+      "text": "Find contracts where we share revenue and own the IP created.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Ip Ownership Assignment"
+      ],
+      "n_strict": 45,
+      "top3": [
+       109,
+       322,
+       187
+      ],
+      "top10": [
+       109,
+       322,
+       187,
+       413,
+       270,
+       470,
+       230,
+       364,
+       149,
+       432
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.6772733739526908
+     },
+     "Q7": {
+      "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+      "fires": [
+       "Irrevocable Or Perpetual License",
+       "Affiliate License-Licensee"
+      ],
+      "n_strict": 26,
+      "top3": [
+       109,
+       199,
+       470
+      ],
+      "top10": [
+       109,
+       199,
+       470,
+       479,
+       365,
+       270,
+       335,
+       366,
+       341,
+       229
+      ],
+      "P@3": 0.0,
+      "MRR": 0.04,
+      "nDCG@10": 0.0
+     },
+     "Q8": {
+      "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+      "fires": [
+       "Non-Compete",
+       "Audit Rights"
+      ],
+      "n_strict": 66,
+      "top3": [
+       364,
+       229,
+       109
+      ],
+      "top10": [
+       364,
+       229,
+       109,
+       450,
+       270,
+       271,
+       470,
+       238,
+       100,
+       282
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.7136540102475307
+     },
+     "Q9": {
+      "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+      "fires": [
+       "Change Of Control",
+       "Cap On Liability"
+      ],
+      "n_strict": 76,
+      "top3": [
+       322,
+       405,
+       328
+      ],
+      "top10": [
+       322,
+       405,
+       328,
+       470,
+       335,
+       479,
+       188,
+       109,
+       501,
+       107
+      ],
+      "P@3": 0.0,
+      "MRR": 0.25,
+      "nDCG@10": 0.4011248950259844
+     },
+     "Q10": {
+      "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Joint Ip Ownership"
+      ],
+      "n_strict": 30,
+      "top3": [
+       109,
+       322,
+       187
+      ],
+      "top10": [
+       109,
+       322,
+       187,
+       470,
+       389,
+       230,
+       244,
+       149,
+       257,
+       432
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.17947710508581735
+     }
+    },
+    "means": {
+     "P@3": 0.4333333333333333,
+     "MRR": 0.6373333333333333,
+     "nDCG@10": 0.4241535113513758
+    }
+   },
+   "QA_broadA": {
+    "per_query": {
+     "Q1": {
+      "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+      "fires": [
+       "Termination For Convenience",
+       "Cap On Liability"
+      ],
+      "n_strict": 101,
+      "top3": [
+       160,
+       278,
+       503
+      ],
+      "top10": [
+       160,
+       278,
+       503,
+       336,
+       457,
+       151,
+       186,
+       326,
+       328,
+       422
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.5747915663739762
+     },
+     "Q2": {
+      "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+      "fires": [
+       "Non-Compete",
+       "Exclusivity"
+      ],
+      "n_strict": 60,
+      "top3": [
+       197,
+       431,
+       230
+      ],
+      "top10": [
+       197,
+       431,
+       230,
+       463,
+       150,
+       164,
+       233,
+       442,
+       496,
+       156
+      ],
+      "P@3": 0.0,
+      "MRR": 0.25,
+      "nDCG@10": 0.3316936730892071
+     },
+     "Q3": {
+      "text": "Find contracts where we get a licence that can't be taken away.",
+      "fires": [
+       "License Grant",
+       "Irrevocable Or Perpetual License"
+      ],
+      "n_strict": 53,
+      "top3": [
+       339,
+       377,
+       456
+      ],
+      "top10": [
+       339,
+       377,
+       456,
+       472,
+       474,
+       499,
+       261,
+       498,
+       332,
+       365
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.905211635630449
+     },
+     "Q4": {
+      "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+      "fires": [
+       "Change Of Control",
+       "Audit Rights"
+      ],
+      "n_strict": 70,
+      "top3": [
+       190,
+       425,
+       175
+      ],
+      "top10": [
+       190,
+       425,
+       175,
+       354,
+       376,
+       430,
+       449,
+       496,
+       135,
+       241
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 1.0
+     },
+     "Q5": {
+      "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+      "fires": [
+       "Post-Termination Services",
+       "Termination For Convenience"
+      ],
+      "n_strict": 62,
+      "top3": [
+       220,
+       103,
+       111
+      ],
+      "top10": [
+       220,
+       103,
+       111,
+       122,
+       406,
+       101,
+       252,
+       455,
+       457,
+       488
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.5,
+      "nDCG@10": 0.21726071285222986
+     },
+     "Q6": {
+      "text": "Find contracts where we share revenue and own the IP created.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Ip Ownership Assignment"
+      ],
+      "n_strict": 45,
+      "top3": [
+       360,
+       398,
+       135
+      ],
+      "top10": [
+       360,
+       398,
+       135,
+       139,
+       292,
+       283,
+       308,
+       473,
+       161,
+       340
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.28997736516021183
+     },
+     "Q7": {
+      "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+      "fires": [
+       "Irrevocable Or Perpetual License",
+       "Affiliate License-Licensee"
+      ],
+      "n_strict": 26,
+      "top3": [
+       499,
+       261,
+       332
+      ],
+      "top10": [
+       499,
+       261,
+       332,
+       174,
+       243,
+       250,
+       441,
+       189,
+       390,
+       402
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8318477135310891
+     },
+     "Q8": {
+      "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+      "fires": [
+       "Non-Compete",
+       "Audit Rights"
+      ],
+      "n_strict": 66,
+      "top3": [
+       225,
+       230,
+       463
+      ],
+      "top10": [
+       225,
+       230,
+       463,
+       484,
+       260,
+       496,
+       238,
+       383,
+       206,
+       140
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.6470538417566039
+     },
+     "Q9": {
+      "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+      "fires": [
+       "Change Of Control",
+       "Cap On Liability"
+      ],
+      "n_strict": 76,
+      "top3": [
+       186,
+       255,
+       263
+      ],
+      "top10": [
+       186,
+       255,
+       263,
+       164,
+       314,
+       376,
+       385,
+       430,
+       449,
+       241
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.7877736340270853
+     },
+     "Q10": {
+      "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Joint Ip Ownership"
+      ],
+      "n_strict": 30,
+      "top3": [
+       487,
+       187,
+       206
+      ],
+      "top10": [
+       487,
+       187,
+       206,
+       476,
+       436,
+       452,
+       338,
+       473,
+       217,
+       275
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8415908474314974
+     }
+    },
+    "means": {
+     "P@3": 0.6333333333333333,
+     "MRR": 0.7416666666666666,
+     "nDCG@10": 0.6427200989852351
+    }
+   },
+   "QA_broadA+BM25_RRF": {
+    "per_query": {
+     "Q1": {
+      "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+      "fires": [
+       "Termination For Convenience",
+       "Cap On Liability"
+      ],
+      "n_strict": 101,
+      "top3": [
+       336,
+       434,
+       153
+      ],
+      "top10": [
+       336,
+       434,
+       153,
+       186,
+       328,
+       349,
+       389,
+       250,
+       192,
+       422
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.914856882358379
+     },
+     "Q2": {
+      "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+      "fires": [
+       "Non-Compete",
+       "Exclusivity"
+      ],
+      "n_strict": 60,
+      "top3": [
+       165,
+       229,
+       136
+      ],
+      "top10": [
+       165,
+       229,
+       136,
+       254,
+       177,
+       172,
+       271,
+       230,
+       270,
+       310
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8572048559638626
+     },
+     "Q3": {
+      "text": "Find contracts where we get a licence that can't be taken away.",
+      "fires": [
+       "License Grant",
+       "Irrevocable Or Perpetual License"
+      ],
+      "n_strict": 53,
+      "top3": [
+       365,
+       474,
+       341
+      ],
+      "top10": [
+       365,
+       474,
+       341,
+       472,
+       109,
+       389,
+       413,
+       470,
+       366,
+       275
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8389574121760601
+     },
+     "Q4": {
+      "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+      "fires": [
+       "Change Of Control",
+       "Audit Rights"
+      ],
+      "n_strict": 70,
+      "top3": [
+       153,
+       241,
+       175
+      ],
+      "top10": [
+       153,
+       241,
+       175,
+       229,
+       109,
+       214,
+       479,
+       470,
+       282,
+       430
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.7799082337019198
+     },
+     "Q5": {
+      "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+      "fires": [
+       "Post-Termination Services",
+       "Termination For Convenience"
+      ],
+      "n_strict": 62,
+      "top3": [
+       455,
+       220,
+       384
+      ],
+      "top10": [
+       455,
+       220,
+       384,
+       434,
+       103,
+       121,
+       406,
+       111,
+       214,
+       123
+      ],
+      "P@3": 0.0,
+      "MRR": 0.25,
+      "nDCG@10": 0.2583297509898471
+     },
+     "Q6": {
+      "text": "Find contracts where we share revenue and own the IP created.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Ip Ownership Assignment"
+      ],
+      "n_strict": 45,
+      "top3": [
+       275,
+       109,
+       229
+      ],
+      "top10": [
+       275,
+       109,
+       229,
+       432,
+       470,
+       335,
+       508,
+       230,
+       185,
+       355
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.6371130896657825
+     },
+     "Q7": {
+      "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+      "fires": [
+       "Irrevocable Or Perpetual License",
+       "Affiliate License-Licensee"
+      ],
+      "n_strict": 26,
+      "top3": [
+       341,
+       275,
+       365
+      ],
+      "top10": [
+       341,
+       275,
+       365,
+       250,
+       154,
+       108,
+       109,
+       470,
+       138,
+       441
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.5,
+      "nDCG@10": 0.4634464183177906
+     },
+     "Q8": {
+      "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+      "fires": [
+       "Non-Compete",
+       "Audit Rights"
+      ],
+      "n_strict": 66,
+      "top3": [
+       238,
+       100,
+       229
+      ],
+      "top10": [
+       238,
+       100,
+       229,
+       270,
+       268,
+       109,
+       211,
+       271,
+       282,
+       322
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.8611375561264454
+     },
+     "Q9": {
+      "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+      "fires": [
+       "Change Of Control",
+       "Cap On Liability"
+      ],
+      "n_strict": 76,
+      "top3": [
+       241,
+       153,
+       376
+      ],
+      "top10": [
+       241,
+       153,
+       376,
+       186,
+       164,
+       479,
+       470,
+       335,
+       109,
+       134
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.7975167679274937
+     },
+     "Q10": {
+      "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Joint Ip Ownership"
+      ],
+      "n_strict": 30,
+      "top3": [
+       187,
+       322,
+       149
+      ],
+      "top10": [
+       187,
+       322,
+       149,
+       275,
+       452,
+       341,
+       230,
+       286,
+       364,
+       476
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.5631102580041938
+     }
+    },
+    "means": {
+     "P@3": 0.6666666666666667,
+     "MRR": 0.775,
+     "nDCG@10": 0.6971581225231775
+    }
+   },
+   "QA_v5": {
+    "per_query": {
+     "Q1": {
+      "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+      "fires": [
+       "Termination For Convenience",
+       "Cap On Liability"
+      ],
+      "n_strict": 101,
+      "top3": [
+       160,
+       278,
+       328
+      ],
+      "top10": [
+       160,
+       278,
+       328,
+       457,
+       503,
+       151,
+       326,
+       143,
+       186,
+       331
+      ],
+      "P@3": 0.0,
+      "MRR": 0.25,
+      "nDCG@10": 0.5309999066793252
+     },
+     "Q2": {
+      "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+      "fires": [
+       "Non-Compete",
+       "Exclusivity"
+      ],
+      "n_strict": 60,
+      "top3": [
+       197,
+       431,
+       150
+      ],
+      "top10": [
+       197,
+       431,
+       150,
+       156,
+       230,
+       233,
+       383,
+       463,
+       164,
+       442
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.3241295975188817
+     },
+     "Q3": {
+      "text": "Find contracts where we get a licence that can't be taken away.",
+      "fires": [
+       "License Grant",
+       "Irrevocable Or Perpetual License"
+      ],
+      "n_strict": 53,
+      "top3": [
+       339,
+       261,
+       456
+      ],
+      "top10": [
+       339,
+       261,
+       456,
+       472,
+       499,
+       474,
+       498,
+       506,
+       250,
+       280
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8415908474314974
+     },
+     "Q4": {
+      "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+      "fires": [
+       "Change Of Control",
+       "Audit Rights"
+      ],
+      "n_strict": 70,
+      "top3": [
+       190,
+       354,
+       425
+      ],
+      "top10": [
+       190,
+       354,
+       425,
+       449,
+       376,
+       430,
+       135,
+       175,
+       241,
+       323
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 1.0
+     },
+     "Q5": {
+      "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+      "fires": [
+       "Post-Termination Services",
+       "Termination For Convenience"
+      ],
+      "n_strict": 62,
+      "top3": [
+       103,
+       494,
+       101
+      ],
+      "top10": [
+       103,
+       494,
+       101,
+       123,
+       151,
+       455,
+       225,
+       121,
+       163,
+       244
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.5391870169376466
+     },
+     "Q6": {
+      "text": "Find contracts where we share revenue and own the IP created.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Ip Ownership Assignment"
+      ],
+      "n_strict": 45,
+      "top3": [
+       360,
+       398,
+       139
+      ],
+      "top10": [
+       360,
+       398,
+       139,
+       135,
+       292,
+       308,
+       283,
+       350,
+       473,
+       161
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.3594085870969891
+     },
+     "Q7": {
+      "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+      "fires": [
+       "Irrevocable Or Perpetual License",
+       "Affiliate License-Licensee"
+      ],
+      "n_strict": 26,
+      "top3": [
+       261,
+       499,
+       250
+      ],
+      "top10": [
+       261,
+       499,
+       250,
+       332,
+       174,
+       243,
+       441,
+       189,
+       390,
+       402
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8414929602590189
+     },
+     "Q8": {
+      "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+      "fires": [
+       "Non-Compete",
+       "Audit Rights"
+      ],
+      "n_strict": 66,
+      "top3": [
+       225,
+       484,
+       230
+      ],
+      "top10": [
+       225,
+       484,
+       230,
+       383,
+       463,
+       238,
+       260,
+       496,
+       140,
+       157
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.7257345305446318
+     },
+     "Q9": {
+      "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+      "fires": [
+       "Change Of Control",
+       "Cap On Liability"
+      ],
+      "n_strict": 76,
+      "top3": [
+       186,
+       255,
+       263
+      ],
+      "top10": [
+       186,
+       255,
+       263,
+       385,
+       449,
+       164,
+       314,
+       376,
+       430,
+       493
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.7663491917568945
+     },
+     "Q10": {
+      "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Joint Ip Ownership"
+      ],
+      "n_strict": 30,
+      "top3": [
+       487,
+       338,
+       187
+      ],
+      "top10": [
+       487,
+       338,
+       187,
+       206,
+       436,
+       476,
+       452,
+       473,
+       417,
+       185
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.9216017310213246
+     }
+    },
+    "means": {
+     "P@3": 0.6666666666666667,
+     "MRR": 0.7916666666666666,
+     "nDCG@10": 0.685049436924621
+    }
+   },
+   "QA_v5+BM25_RRF": {
+    "per_query": {
+     "Q1": {
+      "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+      "fires": [
+       "Termination For Convenience",
+       "Cap On Liability"
+      ],
+      "n_strict": 101,
+      "top3": [
+       434,
+       328,
+       153
+      ],
+      "top10": [
+       434,
+       328,
+       153,
+       186,
+       336,
+       349,
+       389,
+       192,
+       250,
+       422
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.8611375561264454
+     },
+     "Q2": {
+      "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+      "fires": [
+       "Non-Compete",
+       "Exclusivity"
+      ],
+      "n_strict": 60,
+      "top3": [
+       165,
+       229,
+       177
+      ],
+      "top10": [
+       165,
+       229,
+       177,
+       254,
+       136,
+       172,
+       271,
+       310,
+       270,
+       230
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8630152897016882
+     },
+     "Q3": {
+      "text": "Find contracts where we get a licence that can't be taken away.",
+      "fires": [
+       "License Grant",
+       "Irrevocable Or Perpetual License"
+      ],
+      "n_strict": 53,
+      "top3": [
+       365,
+       474,
+       109
+      ],
+      "top10": [
+       365,
+       474,
+       109,
+       472,
+       341,
+       413,
+       389,
+       470,
+       275,
+       366
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8415908474314974
+     },
+     "Q4": {
+      "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+      "fires": [
+       "Change Of Control",
+       "Audit Rights"
+      ],
+      "n_strict": 70,
+      "top3": [
+       153,
+       241,
+       229
+      ],
+      "top10": [
+       153,
+       241,
+       229,
+       109,
+       175,
+       214,
+       479,
+       470,
+       282,
+       318
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.7799082337019198
+     },
+     "Q5": {
+      "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+      "fires": [
+       "Post-Termination Services",
+       "Termination For Convenience"
+      ],
+      "n_strict": 62,
+      "top3": [
+       384,
+       455,
+       200
+      ],
+      "top10": [
+       384,
+       455,
+       200,
+       121,
+       214,
+       103,
+       208,
+       341,
+       123,
+       500
+      ],
+      "P@3": 0.0,
+      "MRR": 0.25,
+      "nDCG@10": 0.31017134364653787
+     },
+     "Q6": {
+      "text": "Find contracts where we share revenue and own the IP created.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Ip Ownership Assignment"
+      ],
+      "n_strict": 45,
+      "top3": [
+       109,
+       275,
+       229
+      ],
+      "top10": [
+       109,
+       275,
+       229,
+       470,
+       432,
+       335,
+       508,
+       185,
+       364,
+       230
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.6578986223737446
+     },
+     "Q7": {
+      "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+      "fires": [
+       "Irrevocable Or Perpetual License",
+       "Affiliate License-Licensee"
+      ],
+      "n_strict": 26,
+      "top3": [
+       341,
+       365,
+       275
+      ],
+      "top10": [
+       341,
+       365,
+       275,
+       250,
+       108,
+       109,
+       154,
+       470,
+       138,
+       441
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.42959551071396096
+     },
+     "Q8": {
+      "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+      "fires": [
+       "Non-Compete",
+       "Audit Rights"
+      ],
+      "n_strict": 66,
+      "top3": [
+       238,
+       100,
+       229
+      ],
+      "top10": [
+       238,
+       100,
+       229,
+       270,
+       109,
+       268,
+       211,
+       322,
+       271,
+       310
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.8611375561264454
+     },
+     "Q9": {
+      "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+      "fires": [
+       "Change Of Control",
+       "Cap On Liability"
+      ],
+      "n_strict": 76,
+      "top3": [
+       241,
+       153,
+       186
+      ],
+      "top10": [
+       241,
+       153,
+       186,
+       376,
+       164,
+       109,
+       479,
+       470,
+       335,
+       328
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.7975167679274937
+     },
+     "Q10": {
+      "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Joint Ip Ownership"
+      ],
+      "n_strict": 30,
+      "top3": [
+       187,
+       322,
+       149
+      ],
+      "top10": [
+       187,
+       322,
+       149,
+       275,
+       452,
+       341,
+       230,
+       364,
+       286,
+       185
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.6235540477207573
+     }
+    },
+    "means": {
+     "P@3": 0.6333333333333334,
+     "MRR": 0.8083333333333332,
+     "nDCG@10": 0.702552577547049
+    }
+   },
+   "QA_v5.1": {
+    "per_query": {
+     "Q1": {
+      "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+      "fires": [
+       "Termination For Convenience",
+       "Cap On Liability"
+      ],
+      "n_strict": 101,
+      "top3": [
+       160,
+       278,
+       457
+      ],
+      "top10": [
+       160,
+       278,
+       457,
+       503,
+       326,
+       328,
+       143,
+       151,
+       186,
+       331
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.5626475208496899
+     },
+     "Q2": {
+      "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+      "fires": [
+       "Non-Compete",
+       "Exclusivity"
+      ],
+      "n_strict": 60,
+      "top3": [
+       197,
+       431,
+       150
+      ],
+      "top10": [
+       197,
+       431,
+       150,
+       230,
+       463,
+       156,
+       164,
+       233,
+       383,
+       442
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.3379841448267984
+     },
+     "Q3": {
+      "text": "Find contracts where we get a licence that can't be taken away.",
+      "fires": [
+       "License Grant",
+       "Irrevocable Or Perpetual License"
+      ],
+      "n_strict": 53,
+      "top3": [
+       339,
+       261,
+       456
+      ],
+      "top10": [
+       339,
+       261,
+       456,
+       474,
+       499,
+       472,
+       506,
+       250,
+       280,
+       332
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8553475075669356
+     },
+     "Q4": {
+      "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+      "fires": [
+       "Change Of Control",
+       "Audit Rights"
+      ],
+      "n_strict": 70,
+      "top3": [
+       190,
+       354,
+       425
+      ],
+      "top10": [
+       190,
+       354,
+       425,
+       449,
+       376,
+       430,
+       135,
+       175,
+       241,
+       323
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 1.0
+     },
+     "Q5": {
+      "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+      "fires": [
+       "Post-Termination Services",
+       "Termination For Convenience"
+      ],
+      "n_strict": 62,
+      "top3": [
+       103,
+       101,
+       123
+      ],
+      "top10": [
+       103,
+       101,
+       123,
+       455,
+       494,
+       151,
+       225,
+       336,
+       121,
+       163
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.5621931439243354
+     },
+     "Q6": {
+      "text": "Find contracts where we share revenue and own the IP created.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Ip Ownership Assignment"
+      ],
+      "n_strict": 45,
+      "top3": [
+       360,
+       139,
+       398
+      ],
+      "top10": [
+       360,
+       139,
+       398,
+       135,
+       292,
+       308,
+       283,
+       350,
+       473,
+       161
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.5,
+      "nDCG@10": 0.3882251478215036
+     },
+     "Q7": {
+      "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+      "fires": [
+       "Irrevocable Or Perpetual License",
+       "Affiliate License-Licensee"
+      ],
+      "n_strict": 26,
+      "top3": [
+       261,
+       499,
+       250
+      ],
+      "top10": [
+       261,
+       499,
+       250,
+       332,
+       174,
+       243,
+       441,
+       189,
+       390,
+       402
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8414929602590189
+     },
+     "Q8": {
+      "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+      "fires": [
+       "Non-Compete",
+       "Audit Rights"
+      ],
+      "n_strict": 66,
+      "top3": [
+       225,
+       484,
+       230
+      ],
+      "top10": [
+       225,
+       484,
+       230,
+       463,
+       238,
+       260,
+       383,
+       496,
+       157,
+       206
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.6835381846158708
+     },
+     "Q9": {
+      "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+      "fires": [
+       "Change Of Control",
+       "Cap On Liability"
+      ],
+      "n_strict": 76,
+      "top3": [
+       186,
+       255,
+       263
+      ],
+      "top10": [
+       186,
+       255,
+       263,
+       385,
+       449,
+       164,
+       314,
+       376,
+       430,
+       493
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.7663491917568945
+     },
+     "Q10": {
+      "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Joint Ip Ownership"
+      ],
+      "n_strict": 30,
+      "top3": [
+       487,
+       187,
+       206
+      ],
+      "top10": [
+       487,
+       187,
+       206,
+       338,
+       436,
+       476,
+       452,
+       473,
+       185,
+       217
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.9216017310213246
+     }
+    },
+    "means": {
+     "P@3": 0.7,
+     "MRR": 0.8166666666666667,
+     "nDCG@10": 0.6919379532642372
+    }
+   },
+   "QA_v5.1+BM25_RRF": {
+    "per_query": {
+     "Q1": {
+      "text": "Find contracts we can walk away from easily, where our maximum payout is limited.",
+      "fires": [
+       "Termination For Convenience",
+       "Cap On Liability"
+      ],
+      "n_strict": 101,
+      "top3": [
+       434,
+       336,
+       153
+      ],
+      "top10": [
+       434,
+       336,
+       153,
+       328,
+       186,
+       349,
+       389,
+       192,
+       250,
+       422
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.905211635630449
+     },
+     "Q2": {
+      "text": "Find contracts that lock us out of competing and lock in exclusivity.",
+      "fires": [
+       "Non-Compete",
+       "Exclusivity"
+      ],
+      "n_strict": 60,
+      "top3": [
+       165,
+       229,
+       254
+      ],
+      "top10": [
+       165,
+       229,
+       254,
+       136,
+       177,
+       172,
+       271,
+       310,
+       270,
+       230
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8630152897016882
+     },
+     "Q3": {
+      "text": "Find contracts where we get a licence that can't be taken away.",
+      "fires": [
+       "License Grant",
+       "Irrevocable Or Perpetual License"
+      ],
+      "n_strict": 53,
+      "top3": [
+       365,
+       474,
+       109
+      ],
+      "top10": [
+       365,
+       474,
+       109,
+       472,
+       341,
+       389,
+       413,
+       470,
+       275,
+       366
+      ],
+      "P@3": 1.0,
+      "MRR": 1.0,
+      "nDCG@10": 0.8415908474314974
+     },
+     "Q4": {
+      "text": "Find contracts where a buyout triggers something and we can audit the other side.",
+      "fires": [
+       "Change Of Control",
+       "Audit Rights"
+      ],
+      "n_strict": 70,
+      "top3": [
+       153,
+       241,
+       229
+      ],
+      "top10": [
+       153,
+       241,
+       229,
+       109,
+       175,
+       479,
+       214,
+       470,
+       282,
+       430
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 0.5,
+      "nDCG@10": 0.7799082337019198
+     },
+     "Q5": {
+      "text": "Find contracts with obligations that survive after termination, and an easy way out.",
+      "fires": [
+       "Post-Termination Services",
+       "Termination For Convenience"
+      ],
+      "n_strict": 62,
+      "top3": [
+       200,
+       455,
+       384
+      ],
+      "top10": [
+       200,
+       455,
+       384,
+       121,
+       214,
+       103,
+       123,
+       208,
+       341,
+       430
+      ],
+      "P@3": 0.0,
+      "MRR": 0.25,
+      "nDCG@10": 0.3062386434839551
+     },
+     "Q6": {
+      "text": "Find contracts where we share revenue and own the IP created.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Ip Ownership Assignment"
+      ],
+      "n_strict": 45,
+      "top3": [
+       109,
+       275,
+       229
+      ],
+      "top10": [
+       109,
+       275,
+       229,
+       470,
+       432,
+       335,
+       508,
+       185,
+       364,
+       230
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.6578986223737446
+     },
+     "Q7": {
+      "text": "Find contracts where we get a licence that cannot be taken away and that our affiliates can use too.",
+      "fires": [
+       "Irrevocable Or Perpetual License",
+       "Affiliate License-Licensee"
+      ],
+      "n_strict": 26,
+      "top3": [
+       341,
+       365,
+       275
+      ],
+      "top10": [
+       341,
+       365,
+       275,
+       250,
+       108,
+       154,
+       109,
+       470,
+       138,
+       441
+      ],
+      "P@3": 0.3333333333333333,
+      "MRR": 0.3333333333333333,
+      "nDCG@10": 0.4346298575932762
+     },
+     "Q8": {
+      "text": "Find contracts that stop the other side competing with us and let us audit their books.",
+      "fires": [
+       "Non-Compete",
+       "Audit Rights"
+      ],
+      "n_strict": 66,
+      "top3": [
+       238,
+       100,
+       229
+      ],
+      "top10": [
+       238,
+       100,
+       229,
+       270,
+       109,
+       268,
+       211,
+       322,
+       271,
+       310
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.8611375561264454
+     },
+     "Q9": {
+      "text": "Find contracts where a buyout triggers something for us and our liability is capped.",
+      "fires": [
+       "Change Of Control",
+       "Cap On Liability"
+      ],
+      "n_strict": 76,
+      "top3": [
+       241,
+       153,
+       186
+      ],
+      "top10": [
+       241,
+       153,
+       186,
+       376,
+       164,
+       479,
+       470,
+       109,
+       335,
+       134
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.7975167679274937
+     },
+     "Q10": {
+      "text": "Find contracts where we share revenue and jointly own the IP we create together.",
+      "fires": [
+       "Revenue/Profit Sharing",
+       "Joint Ip Ownership"
+      ],
+      "n_strict": 30,
+      "top3": [
+       187,
+       322,
+       149
+      ],
+      "top10": [
+       187,
+       322,
+       149,
+       275,
+       452,
+       230,
+       341,
+       364,
+       286,
+       185
+      ],
+      "P@3": 0.6666666666666666,
+      "MRR": 1.0,
+      "nDCG@10": 0.618519700841442
+     }
+    },
+    "means": {
+     "P@3": 0.6666666666666667,
+     "MRR": 0.8083333333333332,
+     "nDCG@10": 0.7065667154811911
+    }
+   }
+  }
+ },
+ "verification_vs_e5_bm25_baseline": {
+  "test270_E5_meanpooled": {
+   "got": {
+    "P@3": 0.19999999999999998,
+    "MRR": 0.4101190476190476,
+    "nDCG@10": 0.21730586916804168
+   },
+   "want": {
+    "P@3": 0.2,
+    "MRR": 0.4101190476190476,
+    "nDCG@10": 0.21730586916804168
+   },
+   "match": true
+  },
+  "test270_BM25": {
+   "got": {
+    "P@3": 0.39999999999999997,
+    "MRR": 0.5251623376623377,
+    "nDCG@10": 0.360726676768087
+   },
+   "want": {
+    "P@3": 0.4,
+    "MRR": 0.5251623376623377,
+    "nDCG@10": 0.360726676768087
+   },
+   "match": true
+  },
+  "test270_QA_v5+BM25_RRF": {
+   "got": {
+    "P@3": 0.7333333333333333,
+    "MRR": 0.85,
+    "nDCG@10": 0.6916391755230138
+   },
+   "want": {
+    "P@3": 0.7333333333333333,
+    "MRR": 0.85,
+    "nDCG@10": 0.6916391755230137
+   },
+   "match": true
+  },
+  "test270_QA_v5": {
+   "got": {
+    "P@3": 0.7333333333333333,
+    "MRR": 0.8166666666666667,
+    "nDCG@10": 0.7214212531436973
+   },
+   "want": {
+    "P@3": 0.7333333333333333,
+    "MRR": 0.8166666666666667,
+    "nDCG@10": 0.7214212531436973
+   },
+   "match": true
+  },
+  "context410_E5_meanpooled": {
+   "got": {
+    "P@3": 0.13333333333333333,
+    "MRR": 0.3900432900432901,
+    "nDCG@10": 0.21057124908263103
+   },
+   "want": {
+    "P@3": 0.13333333333333333,
+    "MRR": 0.3900432900432901,
+    "nDCG@10": 0.21057124908263103
+   },
+   "match": true
+  },
+  "context410_BM25": {
+   "got": {
+    "P@3": 0.4333333333333333,
+    "MRR": 0.6373333333333333,
+    "nDCG@10": 0.4241535113513758
+   },
+   "want": {
+    "P@3": 0.4333333333333333,
+    "MRR": 0.6373333333333333,
+    "nDCG@10": 0.4241535113513758
+   },
+   "match": true
+  },
+  "context410_QA_v5+BM25_RRF": {
+   "got": {
+    "P@3": 0.6333333333333334,
+    "MRR": 0.8083333333333332,
+    "nDCG@10": 0.702552577547049
+   },
+   "want": {
+    "P@3": 0.6333333333333333,
+    "MRR": 0.8083333333333333,
+    "nDCG@10": 0.702552577547049
+   },
+   "match": true
+  },
+  "context410_QA_v5": {
+   "got": {
+    "P@3": 0.6666666666666667,
+    "MRR": 0.7916666666666666,
+    "nDCG@10": 0.685049436924621
+   },
+   "want": {
+    "P@3": 0.6666666666666666,
+    "MRR": 0.7916666666666667,
+    "nDCG@10": 0.685049436924621
+   },
+   "match": true
+  }
+ }
+}

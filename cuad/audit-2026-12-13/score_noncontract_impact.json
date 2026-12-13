@@ -1,0 +1,840 @@
+{
+ "noncontract_11": {
+  "7": {
+   "label_in_score_v3": "Amendment and Termination of JV Agreement (amendment)",
+   "cuad_title": "VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT"
+  },
+  "13": {
+   "label_in_score_v3": "SAMPLE Non-Disclosure and Non-Competition Agreement (sample/template form)",
+   "cuad_title": "PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3"
+  },
+  "58": {
+   "label_in_score_v3": "Second Amendment to Services Agreement (amendment)",
+   "cuad_title": "FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_SECONDAMENDMENT"
+  },
+  "59": {
+   "label_in_score_v3": "Amendment No. 1 to Global Maintenance Agreement (amendment)",
+   "cuad_title": "AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement2"
+  },
+  "60": {
+   "label_in_score_v3": "Pelican Delivers Development Agreement 1 (SOW excerpt)",
+   "cuad_title": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement1"
+  },
+  "64": {
+   "label_in_score_v3": "Endorsement Agreement Addendum I (addendum)",
+   "cuad_title": "GridironBionutrientsInc_20171206_8-K_EX-10.2_10972556_EX-10.2_Endorsement Agreement"
+  },
+  "66": {
+   "label_in_score_v3": "Joint Filing Statement / Schedule 13G (SEC filing, not a contract)",
+   "cuad_title": "VIRGINGALACTICHOLDINGS,INC_04_08_2020-EX-99.1-JOINT FILING STATEMENT"
+  },
+  "87": {
+   "label_in_score_v3": "Pelican Delivers Development Agreement 2 (SOW excerpt)",
+   "cuad_title": "PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement2"
+  },
+  "88": {
+   "label_in_score_v3": "Amendment to Distributor Agreement (tail fragment)",
+   "cuad_title": "NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR"
+  },
+  "89": {
+   "label_in_score_v3": "First Amendment to Distributor Agreement (amendment)",
+   "cuad_title": "NEONSYSTEMSINC_03_01_1999-EX-10.5-DISTRIBUTOR AGREEMENT_Amendment"
+  },
+  "90": {
+   "label_in_score_v3": "Amendment No. 2 to Manufacturing and Supply Agreement (amendment)",
+   "cuad_title": "Columbia Laboratories, (Bermuda) Ltd. - AMEND NO. 2 TO MANUFACTURING AND SUPPLY AGREEMENT"
+  }
+ },
+ "value9_excluded_from_binary32": [
+  "Document Name",
+  "Parties",
+  "Agreement Date",
+  "Effective Date",
+  "Expiration Date",
+  "Renewal Term",
+  "Notice Period To Terminate Renewal",
+  "Governing Law",
+  "Warranty Duration"
+ ],
+ "binary32_categories": [
+  "Most Favored Nation",
+  "Non-Compete",
+  "Exclusivity",
+  "No-Solicit Of Customers",
+  "Competitive Restriction Exception",
+  "No-Solicit Of Employees",
+  "Non-Disparagement",
+  "Termination For Convenience",
+  "Rofr/Rofo/Rofn",
+  "Change Of Control",
+  "Anti-Assignment",
+  "Revenue/Profit Sharing",
+  "Price Restrictions",
+  "Minimum Commitment",
+  "Volume Restriction",
+  "Ip Ownership Assignment",
+  "Joint Ip Ownership",
+  "License Grant",
+  "Non-Transferable License",
+  "Affiliate License-Licensor",
+  "Affiliate License-Licensee",
+  "Unlimited/All-You-Can-Eat-License",
+  "Irrevocable Or Perpetual License",
+  "Source Code Escrow",
+  "Post-Termination Services",
+  "Audit Rights",
+  "Uncapped Liability",
+  "Cap On Liability",
+  "Liquidated Damages",
+  "Insurance",
+  "Covenant Not To Sue",
+  "Third Party Beneficiary"
+ ],
+ "runs": {
+  "alpha_v2_first100": {
+   "all41": {
+    "including_11": {
+     "n_contracts": 100,
+     "tp": 1076,
+     "fp": 172,
+     "fn": 184,
+     "tn": 2668,
+     "precision": 0.8622,
+     "recall": 0.854,
+     "f1_micro": 0.8581,
+     "accuracy": 0.9132,
+     "macro_f1": 0.7428
+    },
+    "excluding_11": {
+     "n_contracts": 89,
+     "tp": 1009,
+     "fp": 160,
+     "fn": 176,
+     "tn": 2304,
+     "precision": 0.8631,
+     "recall": 0.8515,
+     "f1_micro": 0.8573,
+     "accuracy": 0.9079,
+     "macro_f1": 0.7331
+    },
+    "delta_f1_excl_minus_incl": -0.0008,
+    "delta_macro_f1": -0.0097
+   },
+   "binary32": {
+    "including_11": {
+     "n_contracts": 100,
+     "tp": 536,
+     "fp": 149,
+     "fn": 123,
+     "tn": 2392,
+     "precision": 0.7825,
+     "recall": 0.8134,
+     "f1_micro": 0.7976,
+     "accuracy": 0.915,
+     "macro_f1": 0.6983
+    },
+    "excluding_11": {
+     "n_contracts": 89,
+     "tp": 515,
+     "fp": 139,
+     "fn": 121,
+     "tn": 2073,
+     "precision": 0.7875,
+     "recall": 0.8097,
+     "f1_micro": 0.7984,
+     "accuracy": 0.9087,
+     "macro_f1": 0.6856
+    },
+    "delta_f1_excl_minus_incl": 0.0008,
+    "delta_macro_f1": -0.0127
+   }
+  },
+  "v3_first100": {
+   "all41": {
+    "including_11": {
+     "n_contracts": 100,
+     "tp": 1102,
+     "fp": 139,
+     "fn": 158,
+     "tn": 2701,
+     "precision": 0.888,
+     "recall": 0.8746,
+     "f1_micro": 0.8812,
+     "accuracy": 0.9276,
+     "macro_f1": 0.7762
+    },
+    "excluding_11": {
+     "n_contracts": 89,
+     "tp": 1033,
+     "fp": 127,
+     "fn": 152,
+     "tn": 2337,
+     "precision": 0.8905,
+     "recall": 0.8717,
+     "f1_micro": 0.881,
+     "accuracy": 0.9235,
+     "macro_f1": 0.7632
+    },
+    "delta_f1_excl_minus_incl": -0.0002,
+    "delta_macro_f1": -0.013
+   },
+   "binary32": {
+    "including_11": {
+     "n_contracts": 100,
+     "tp": 547,
+     "fp": 117,
+     "fn": 112,
+     "tn": 2424,
+     "precision": 0.8238,
+     "recall": 0.83,
+     "f1_micro": 0.8269,
+     "accuracy": 0.9284,
+     "macro_f1": 0.7415
+    },
+    "excluding_11": {
+     "n_contracts": 89,
+     "tp": 526,
+     "fp": 107,
+     "fn": 110,
+     "tn": 2105,
+     "precision": 0.831,
+     "recall": 0.827,
+     "f1_micro": 0.829,
+     "accuracy": 0.9238,
+     "macro_f1": 0.7248
+    },
+    "delta_f1_excl_minus_incl": 0.0021,
+    "delta_macro_f1": -0.0167
+   }
+  },
+  "stability_first100": {
+   "all41": {
+    "including_11": {
+     "n_contracts": 100,
+     "tp": 1109,
+     "fp": 161,
+     "fn": 151,
+     "tn": 2679,
+     "precision": 0.8732,
+     "recall": 0.8802,
+     "f1_micro": 0.8767,
+     "accuracy": 0.9239,
+     "macro_f1": 0.7729
+    },
+    "excluding_11": {
+     "n_contracts": 89,
+     "tp": 1039,
+     "fp": 147,
+     "fn": 146,
+     "tn": 2317,
+     "precision": 0.8761,
+     "recall": 0.8768,
+     "f1_micro": 0.8764,
+     "accuracy": 0.9197,
+     "macro_f1": 0.76
+    },
+    "delta_f1_excl_minus_incl": -0.0003,
+    "delta_macro_f1": -0.0129
+   },
+   "binary32": {
+    "including_11": {
+     "n_contracts": 100,
+     "tp": 542,
+     "fp": 135,
+     "fn": 117,
+     "tn": 2406,
+     "precision": 0.8006,
+     "recall": 0.8225,
+     "f1_micro": 0.8114,
+     "accuracy": 0.9213,
+     "macro_f1": 0.7309
+    },
+    "excluding_11": {
+     "n_contracts": 89,
+     "tp": 521,
+     "fp": 125,
+     "fn": 115,
+     "tn": 2087,
+     "precision": 0.8065,
+     "recall": 0.8192,
+     "f1_micro": 0.8128,
+     "accuracy": 0.9157,
+     "macro_f1": 0.7137
+    },
+    "delta_f1_excl_minus_incl": 0.0014,
+    "delta_macro_f1": -0.0172
+   }
+  },
+  "v4_first100": {
+   "all41": {
+    "including_11": {
+     "n_contracts": 100,
+     "tp": 1109,
+     "fp": 137,
+     "fn": 151,
+     "tn": 2703,
+     "precision": 0.89,
+     "recall": 0.8802,
+     "f1_micro": 0.8851,
+     "accuracy": 0.9298,
+     "macro_f1": 0.7832
+    },
+    "excluding_11": {
+     "n_contracts": 89,
+     "tp": 1038,
+     "fp": 125,
+     "fn": 147,
+     "tn": 2339,
+     "precision": 0.8925,
+     "recall": 0.8759,
+     "f1_micro": 0.8842,
+     "accuracy": 0.9255,
+     "macro_f1": 0.7701
+    },
+    "delta_f1_excl_minus_incl": -0.0009,
+    "delta_macro_f1": -0.0131
+   },
+   "binary32": {
+    "including_11": {
+     "n_contracts": 100,
+     "tp": 544,
+     "fp": 112,
+     "fn": 115,
+     "tn": 2429,
+     "precision": 0.8293,
+     "recall": 0.8255,
+     "f1_micro": 0.8274,
+     "accuracy": 0.9291,
+     "macro_f1": 0.746
+    },
+    "excluding_11": {
+     "n_contracts": 89,
+     "tp": 523,
+     "fp": 104,
+     "fn": 113,
+     "tn": 2108,
+     "precision": 0.8341,
+     "recall": 0.8223,
+     "f1_micro": 0.8282,
+     "accuracy": 0.9238,
+     "macro_f1": 0.7288
+    },
+    "delta_f1_excl_minus_incl": 0.0008,
+    "delta_macro_f1": -0.0172
+   }
+  },
+  "510_first100_subset": {
+   "all41": {
+    "including_11": {
+     "n_contracts": 100,
+     "tp": 1121,
+     "fp": 170,
+     "fn": 139,
+     "tn": 2670,
+     "precision": 0.8683,
+     "recall": 0.8897,
+     "f1_micro": 0.8789,
+     "accuracy": 0.9246,
+     "macro_f1": 0.7945
+    },
+    "excluding_11": {
+     "n_contracts": 89,
+     "tp": 1053,
+     "fp": 155,
+     "fn": 132,
+     "tn": 2309,
+     "precision": 0.8717,
+     "recall": 0.8886,
+     "f1_micro": 0.8801,
+     "accuracy": 0.9213,
+     "macro_f1": 0.7853
+    },
+    "delta_f1_excl_minus_incl": 0.0012,
+    "delta_macro_f1": -0.0092
+   },
+   "binary32": {
+    "including_11": {
+     "n_contracts": 100,
+     "tp": 558,
+     "fp": 147,
+     "fn": 101,
+     "tn": 2394,
+     "precision": 0.7915,
+     "recall": 0.8467,
+     "f1_micro": 0.8182,
+     "accuracy": 0.9225,
+     "macro_f1": 0.7568
+    },
+    "excluding_11": {
+     "n_contracts": 89,
+     "tp": 538,
+     "fp": 136,
+     "fn": 98,
+     "tn": 2076,
+     "precision": 0.7982,
+     "recall": 0.8459,
+     "f1_micro": 0.8214,
+     "accuracy": 0.9178,
+     "macro_f1": 0.7445
+    },
+    "delta_f1_excl_minus_incl": 0.0032,
+    "delta_macro_f1": -0.0123
+   }
+  },
+  "510_full": {
+   "all41": {
+    "including_11": {
+     "n_contracts": 510,
+     "tp": 5986,
+     "fp": 873,
+     "fn": 716,
+     "tn": 13335,
+     "precision": 0.8727,
+     "recall": 0.8932,
+     "f1_micro": 0.8828,
+     "accuracy": 0.924,
+     "macro_f1": 0.8061
+    },
+    "excluding_11": {
+     "n_contracts": 499,
+     "tp": 5918,
+     "fp": 858,
+     "fn": 709,
+     "tn": 12974,
+     "precision": 0.8734,
+     "recall": 0.893,
+     "f1_micro": 0.8831,
+     "accuracy": 0.9234,
+     "macro_f1": 0.8058
+    },
+    "delta_f1_excl_minus_incl": 0.0003,
+    "delta_macro_f1": -0.0003
+   },
+   "binary32": {
+    "including_11": {
+     "n_contracts": 510,
+     "tp": 3057,
+     "fp": 751,
+     "fn": 554,
+     "tn": 11958,
+     "precision": 0.8028,
+     "recall": 0.8466,
+     "f1_micro": 0.8241,
+     "accuracy": 0.92,
+     "macro_f1": 0.773
+    },
+    "excluding_11": {
+     "n_contracts": 499,
+     "tp": 3037,
+     "fp": 740,
+     "fn": 551,
+     "tn": 11640,
+     "precision": 0.8041,
+     "recall": 0.8464,
+     "f1_micro": 0.8247,
+     "accuracy": 0.9192,
+     "macro_f1": 0.7724
+    },
+    "delta_f1_excl_minus_incl": 0.0006,
+    "delta_macro_f1": -0.0006
+   }
+  }
+ },
+ "verbatim_audit": {
+  "alpha_v2_first100": {
+   "yes": 1248,
+   "verbatim": 1228,
+   "rate": 0.984,
+   "nonverbatim_examples": [
+    {
+     "contract": 3,
+     "category": "Renewal Term",
+     "evidence": "This Agreement shall automatically be renewed for one (1) or more one (1) month periods unless either the Customer or i-on gives notice to the other party of its intention not to renew the Agreement, which notice must be given not less than fifteen (15) days before the end of the respective initial "
+    },
+    {
+     "contract": 8,
+     "category": "License Grant",
+     "evidence": "Valeant hereby grants to Dova a fully paid-up, royalty free, non-transferable, non-exclusive license (with a limited right to sub-license to its Affiliates) to any Valeant Property that appears on, embodied on or contained in the Product materials or Product Labeling solely for use in connection wit"
+    },
+    {
+     "contract": 8,
+     "category": "Non-Transferable License",
+     "evidence": "Valeant hereby grants to Dova a fully paid-up, royalty free, non-transferable, non-exclusive license (with a limited right to sub-license to its Affiliates) to any Valeant Property that appears on, embodied on or contained in the Product materials or Product Labeling solely for use in connection wit"
+    },
+    {
+     "contract": 8,
+     "category": "Affiliate License-Licensee",
+     "evidence": "Valeant hereby grants to Dova a fully paid-up, royalty free, non-transferable, non-exclusive license (with a limited right to sub-license to its Affiliates) to any Valeant Property that appears on, embodied on or contained in the Product materials or Product Labeling solely for use in connection wit"
+    },
+    {
+     "contract": 8,
+     "category": "Insurance",
+     "evidence": "Each Party acknowledges and agrees that during the Term, it shall maintain, through purchase or self-insurance, adequate insurance, including products liability coverage and comprehensive general liability insurance, adequate to cover its obligations under this Agreement and which are consistent wit"
+    },
+    {
+     "contract": 32,
+     "category": "Termination For Convenience",
+     "evidence": "Party B shall have the right to terminate this Agreement in advance without the prior written consent from Party A, by sending a written notice to Party A but Party A may not terminate or rescind this Agreement;"
+    },
+    {
+     "contract": 50,
+     "category": "Competitive Restriction Exception",
+     "evidence": "with the exception that Conformis (including any entity involved in a Change of Control of Conformis, any such entity an \"Acquirer\"), may develop Patient-Specific Instrumentation for any Off-The-Shelf Implants of Conformis, an Acquirer or any of their Affiliates."
+    },
+    {
+     "contract": 50,
+     "category": "Ip Ownership Assignment",
+     "evidence": "Conformis agrees to assign and hereby assigns to Stryker all right, title and interest in and to all Improved Stryker Background IP in which ownership in same has vested in Conformis by operation of law or by assignment by its employees or consultants"
+    },
+    {
+     "contract": 54,
+     "category": "Post-Termination Services",
+     "evidence": "MediWound will reasonably cooperate with Vericel to enable Vericel to establish its own source for the Product (including, to the extent requested by Vericel and within MediWound's ability to do so, by transferring MediWound's applicable Third Party manufacturing relationships to Vericel)."
+    },
+    {
+     "contract": 57,
+     "category": "Cap On Liability",
+     "evidence": "THE SOLE OBLIGATION OF TOUCHSTAR, AND THE SOLE REMEDY OF RESELLER OR ANY OTHER RESELLER, UNDER THIS AGREEMENT SHALL BE (A) WITH REGARD TO THE TOUCHSTAR SOFTWARE OR ANY CALL CENTER SYSTEM, THE REPLACEMENT OR REPAIR OF THE TOUCHSTAR SOFTWARE OR THE CALL CENTER SYSTEM OR, AT THE OPTION OF TOUCHSTAR, TH"
+    },
+    {
+     "contract": 57,
+     "category": "Warranty Duration",
+     "evidence": "for a period of ninety (90) days after delivery, the TouchStar Software will perform in all material respects with the specifications contained in TouchStar's technical literature with regard to the TouchStar Software"
+    },
+    {
+     "contract": 59,
+     "category": "Document Name",
+     "evidence": "Amendment n\u00b0 01   to the Global Maintenance Agreement ref. DS/C-3957/14 Issue 7 dated March 9th , 2015"
+    },
+    {
+     "contract": 63,
+     "category": "Third Party Beneficiary",
+     "evidence": "Any policyholder holding a policy issued by the Company prior to the termination of this Agreement shall have the right to demand that the Company enforce the Company's rights under paragraphs 1, 4 and 5 of this Agreement, and, if the Company fails or refuses to take timely action to enforce such ri"
+    },
+    {
+     "contract": 69,
+     "category": "Anti-Assignment",
+     "evidence": "Neither party may assign or otherwise transfer this Agreement to any person or entity without the other's written consent, such consent not to be unreasonably withheld or delayed; provided that the withholding of consent of assignment to a competitor of the other party shall be deemed reasonable."
+    },
+    {
+     "contract": 71,
+     "category": "Price Restrictions",
+     "evidence": "Customer may not change the price of Buy-Sell materials during any Fiscal Year."
+    },
+    {
+     "contract": 77,
+     "category": "Exclusivity",
+     "evidence": "Licensor grants to Licensee an exclusive (save for rights reserved to Licensor hereunder), non-transferable (except as provided in Section 11.7) and non-sublicensable license, during the License Term, to reproduce, perform, display, transmit and distribute the Licensed Content on the Licensee Site a"
+    },
+    {
+     "contract": 77,
+     "category": "License Grant",
+     "evidence": "Licensor grants to Licensee an exclusive (save for rights reserved to Licensor hereunder), non-transferable (except as provided in Section 11.7) and non-sublicensable license, during the License Term, to reproduce, perform, display, transmit and distribute the Licensed Content on the Licensee Site a"
+    },
+    {
+     "contract": 77,
+     "category": "Non-Transferable License",
+     "evidence": "Licensor grants to Licensee an exclusive (save for rights reserved to Licensor hereunder), non-transferable (except as provided in Section 11.7) and non-sublicensable license, during the License Term, to reproduce, perform, display, transmit and distribute the Licensed Content on the Licensee Site a"
+    },
+    {
+     "contract": 80,
+     "category": "Post-Termination Services",
+     "evidence": "reclamation of a Terminal Party's capacity will not release the Terminal Party from providing, operating and maintaining its respective Terminal Station until a reasonable agreement is negotiated in order to ensure the continuous operation of the said Terminal Station after reclamation of its capaci"
+    },
+    {
+     "contract": 90,
+     "category": "Change Of Control",
+     "evidence": "Columbia shall have the right to terminate this Agreement upon [***] notice to Fleet in the event: (i) Fleet fails to maintain its authorizations under Applicable law to manufacture the product, including without limitation those from MHRA; (ii) a Change of Control Event with respect to Fleet occurs"
+    }
+   ],
+   "n_nonverbatim": 20
+  },
+  "v3_first100": {
+   "yes": 1241,
+   "verbatim": 1212,
+   "rate": 0.9766,
+   "nonverbatim_examples": [
+    {
+     "contract": 0,
+     "category": "No-Solicit Of Customers",
+     "evidence": "Distributor further agrees that it will not interfere with or otherwise disrupt the business relations between the Company or nay of its affiliates and any of their current or prospective customers, suppliers or distributors, during the Term of the Agreement and for a period of eighteen (18) months "
+    },
+    {
+     "contract": 0,
+     "category": "Post-Termination Services",
+     "evidence": "Following expiration or termination of this Agreement, the Distributor may continue to sell any Products in the Market which are in its inventory and which the Company has not repurchased."
+    },
+    {
+     "contract": 1,
+     "category": "Uncapped Liability",
+     "evidence": "Nothing in this Agreement shall exclude or limit either party's liability for: (a) death or personal injury resulting from the negligence of either party or their servants, agents or employees; (b) fraud or fraudulent misrepresentation; (c) breach of any implied condition as to title or quiet enjoym"
+    },
+    {
+     "contract": 3,
+     "category": "Renewal Term",
+     "evidence": "This Agreement shall automatically be renewed for one (1) or more one (1) month periods unless either the Customer or i-on gives notice to the other party of its intention not to renew the Agreement, which notice must be given not less than fifteen (15) days before the end of the respective initial "
+    },
+    {
+     "contract": 9,
+     "category": "Audit Rights",
+     "evidence": "EKR shall during business hours, on no less than 14 day's notice from PPI and not more than once in any Calendar Year, make available for inspection the records and books referred to in Section 7.2. Such inspection shall be undertaken by an independent auditor appointed by PPI and reasonably accepta"
+    },
+    {
+     "contract": 27,
+     "category": "Renewal Term",
+     "evidence": "Beginning twelve (12) months prior to the expiration of the Initial Term, the Parties shall use good faith efforts to negotiate an extension of the term of this Agreement (the Initial Term together with any applicable extension, the \"Term\")."
+    },
+    {
+     "contract": 28,
+     "category": "Insurance",
+     "evidence": "HERC shall, throughout the term of this Agreement, obtain and maintain at its own cost and expense, from a qualified AAA-rated insurance company, a standard liability insurance and business interruption policy along with advertising injury protection, all of which must be acceptable to THC and HSI, "
+    },
+    {
+     "contract": 70,
+     "category": "Uncapped Liability",
+     "evidence": "EXCEPT FOR BREACH OF CONFIDENTIALITY OBLIGATION HEREUNDER, AND TO THE EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR ANY INDIRECT, INCIDENTAL OR CONSEQUENTIAL DAMAGES, INCLUDING WITHOUT LIMITATION LOSS OF USE, DATA OR LOST PROFITS, EVEN IF IT HAS BEEN ADVISED OF THE"
+    },
+    {
+     "contract": 70,
+     "category": "Cap On Liability",
+     "evidence": "EXCEPT FOR BREACH OF CONFIDENTIALITY OBLIGATION HEREUNDER, AND TO THE EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR ANY INDIRECT, INCIDENTAL OR CONSEQUENTIAL DAMAGES, INCLUDING WITHOUT LIMITATION LOSS OF USE, DATA OR LOST PROFITS, EVEN IF IT HAS BEEN ADVISED OF THE"
+    },
+    {
+     "contract": 71,
+     "category": "Minimum Commitment",
+     "evidence": "Customer shall be required to order pursuant to a Purchase Order at least the amount of Product set forth in the Firm Order for such Product in the applicable calendar month."
+    },
+    {
+     "contract": 71,
+     "category": "Post-Termination Services",
+     "evidence": "Customer shall be entitled for a period of two (2) years (or such longer period in order to obtain approval for manufacture from all applicable Governmental Authorities) after receipt of such notice to receive Technical Support at Manufacturer's sole cost to enable Customer to orderly transfer produ"
+    },
+    {
+     "contract": 71,
+     "category": "Uncapped Liability",
+     "evidence": "Except in the event of (i) Third Party Claims subject to a Party's indemnification obligations pursuant to Section 10.1, (ii) Third Party Claims subject to a Party's indemnification obligations pursuant to Section 10.2, (iii) the gross negligence, fraud or willful misconduct of a Party or its Person"
+    },
+    {
+     "contract": 71,
+     "category": "Cap On Liability",
+     "evidence": "neither Party's aggregate liability to the other Party (or its Personnel that are indemnitees under Section 10.1 or Section 10.2, as applicable) under this Agreement for the initial twelve (12) month period immediately following the Effective Date, and for any twelve (12) month period thereafter dur"
+    },
+    {
+     "contract": 77,
+     "category": "Exclusivity",
+     "evidence": "Licensor grants to Licensee an exclusive (save for rights reserved to Licensor hereunder), non-transferable (except as provided in Section 11.7) and non-sublicensable license, during the License Term, to reproduce, perform, display, transmit and distribute the Licensed Content on the Licensee Site a"
+    },
+    {
+     "contract": 77,
+     "category": "Competitive Restriction Exception",
+     "evidence": "Licensor grants to Licensee an exclusive (save for rights reserved to Licensor hereunder), non-transferable (except as provided in Section 11.7) and non-sublicensable license, during the License Term, to reproduce, perform, display, transmit and distribute the Licensed Content on the Licensee Site a"
+    },
+    {
+     "contract": 77,
+     "category": "License Grant",
+     "evidence": "Licensor grants to Licensee an exclusive (save for rights reserved to Licensor hereunder), non-transferable (except as provided in Section 11.7) and non-sublicensable license, during the License Term, to reproduce, perform, display, transmit and distribute the Licensed Content on the Licensee Site a"
+    },
+    {
+     "contract": 77,
+     "category": "Non-Transferable License",
+     "evidence": "Licensor grants to Licensee an exclusive (save for rights reserved to Licensor hereunder), non-transferable (except as provided in Section 11.7) and non-sublicensable license, during the License Term, to reproduce, perform, display, transmit and distribute the Licensed Content on the Licensee Site a"
+    },
+    {
+     "contract": 77,
+     "category": "Liquidated Damages",
+     "evidence": "If termination is by Licensor pursuant to Section 6.2(a), all License Fees that would have been payable through the end of the then-current Term had the Agreement not been terminated early shall become immediately due and payable."
+    },
+    {
+     "contract": 78,
+     "category": "Parties",
+     "evidence": "THIS AGREEMENT is made on 26 September 2019 BETWEEN: (1) BICYCLETX LIMITED a company incorporated under the laws of England and Wales (Company Number 11036101) whose registered office is at Building 900 Babraham Research Campus, Babraham, Cambridgeshire, CB22 3AT, United Kingdom (the \"Company\"); and"
+    },
+    {
+     "contract": 82,
+     "category": "Minimum Commitment",
+     "evidence": "At all times during the Term of this  Agreement, Franchisee shall employ at least one (1) individual (the  \"Restaurant  Manager\") who is  responsible  for the direct,  personal  supervision  of the  Franchised Restaurant ."
+    },
+    {
+     "contract": 86,
+     "category": "Uncapped Liability",
+     "evidence": "15.2 NOTHING IN THIS AGREEMENT SHALL EXCLUDE OR RESTRICT ANY LIABILITY OF THE REPAIRER FOR DEATH OR PERSONAL INJURY ARISING OUT OF NEGLIGENCE OR MISCONDUCT,, OR FOR ANY OTHER LIABILITY WHICH CANNOT BE EXCLUDED OR LIMITED BY LAW."
+    },
+    {
+     "contract": 86,
+     "category": "Insurance",
+     "evidence": "the Company shall maintain in force, at all times during the Term and [*****], at its own costs and expenses, with insurers of internationally recognized reputation reasonably acceptable to the Repairer, insurances in accordance with industry standards with respect to the undertakings of the Company"
+    },
+    {
+     "contract": 90,
+     "category": "Change Of Control",
+     "evidence": "Columbia shall have the right to terminate this Agreement upon [***] notice to Fleet in the event: (i) Fleet fails to maintain its authorizations under Applicable law to manufacture the product, including without limitation those from MHRA; (ii) a Change of Control Event with respect to Fleet occurs"
+    },
+    {
+     "contract": 98,
+     "category": "Parties",
+     "evidence": "This Gas Transportation Agreement (this \"Agreement\") is hereby made and entered into on the 14th day of April, 2015 (the \"Effective Date\") by and between PennTex North Louisiana Operating, LLC, a Delaware limited liability company (\"Transporter\"), and MRD Operating LLC, a Delaware limited liability "
+    },
+    {
+     "contract": 98,
+     "category": "Agreement Date",
+     "evidence": "This Gas Transportation Agreement (this \"Agreement\") is hereby made and entered into on the 14th day of April, 2015 (the \"Effective Date\") by and between PennTex North Louisiana Operating, LLC"
+    }
+   ],
+   "n_nonverbatim": 29
+  },
+  "stability_first100": {
+   "yes": 1270,
+   "verbatim": 1221,
+   "rate": 0.9614,
+   "nonverbatim_examples": [
+    {
+     "contract": 21,
+     "category": "Parties",
+     "evidence": "by and between The Bon-Ton Stores, Inc. and its associated chapter 11 debtors in possession (collectively, \"Merchant\"), on the one hand, and (a) a contractual joint venture comprised of GA Retail, Inc. (\"GA\") and Tiger Capital Group, LLC (\"Tiger\" and collectively with GA, the \"Agent\")"
+    },
+    {
+     "contract": 24,
+     "category": "Parties",
+     "evidence": "by and between: PC Financial Services Private Limited, a India company with an address at Building RZ-2, Pole No.-3, G/F Kapashera, Near HDFC Bank, New Delhi (\"PC Financial\"), a registered Non-banking Financial Company (NBFC) in India; and Mobimagic Co., Ltd., a company Incorporated under the laws o"
+    },
+    {
+     "contract": 26,
+     "category": "Change Of Control",
+     "evidence": "without any such prior written consent but upon prior written notice to the other party, each party may assign this IP Agreement to: (iii) a Person that succeeds to all or substantially all of its business or assets to which this IP Agreement relates in connection with a merger or sale of all or sub"
+    },
+    {
+     "contract": 26,
+     "category": "License Grant",
+     "evidence": "the Seller hereby grants (and will cause each other Seller Party to grant, following each applicable Closing Date), to the Purchaser Licensees an irrevocable (except as expressly set forth herein), perpetual, non-sublicenseable (except as expressly set forth herein), fully paid-up, royalty-free, wor"
+    },
+    {
+     "contract": 26,
+     "category": "Non-Transferable License",
+     "evidence": "the Seller hereby grants (and will cause each other Seller Party to grant, following each applicable Closing Date), to the Purchaser Licensees an irrevocable (except as expressly set forth herein), perpetual, non-sublicenseable (except as expressly set forth herein), fully paid-up, royalty-free, wor"
+    },
+    {
+     "contract": 26,
+     "category": "Affiliate License-Licensor",
+     "evidence": "the Seller hereby grants (and will cause each other Seller Party to grant, following each applicable Closing Date), to the Purchaser Licensees an irrevocable (except as expressly set forth herein), perpetual, non-sublicenseable (except as expressly set forth herein), fully paid-up, royalty-free, wor"
+    },
+    {
+     "contract": 26,
+     "category": "Irrevocable Or Perpetual License",
+     "evidence": "the Seller hereby grants (and will cause each other Seller Party to grant, following each applicable Closing Date), to the Purchaser Licensees an irrevocable (except as expressly set forth herein), perpetual, non-sublicenseable (except as expressly set forth herein), fully paid-up, royalty-free, wor"
+    },
+    {
+     "contract": 27,
+     "category": "Parties",
+     "evidence": "by and between Beijing SINA Internet Information Service Co., Ltd. (hereinafter \"Licensor\") and Beijing Yisheng Leju Information Services Co., Ltd., a limited liability company organized under the laws of the People's Republic of China (\"Licensee\" and together with Licensor, the \"Parties\" and each a"
+    },
+    {
+     "contract": 27,
+     "category": "Renewal Term",
+     "evidence": "Beginning twelve (12) months prior to the expiration of the Initial Term, the Parties shall use good faith efforts to negotiate an extension of the term of this Agreement (the Initial Term together with any applicable extension, the \"Term\")."
+    },
+    {
+     "contract": 28,
+     "category": "Agreement Date",
+     "evidence": "This INTELLECTUAL PROPERTY AGREEMENT (this \"Agreement\" or \"IPA\"), effective as of this 30th day of June 2016 (the \"Effective Date\")"
+    },
+    {
+     "contract": 28,
+     "category": "Effective Date",
+     "evidence": "This INTELLECTUAL PROPERTY AGREEMENT (this \"Agreement\" or \"IPA\"), effective as of this 30th day of June 2016 (the \"Effective Date\")"
+    },
+    {
+     "contract": 28,
+     "category": "Affiliate License-Licensor",
+     "evidence": "THC will retain ownership and will, subject to compliance with the terms of this Agreement, grant a royalty-free, non-exclusive license to HERC to use the THC (HERTZ) ERB Domains (those domains owned by THC related to the ERB that incorporate the mark/name HERTZ) as set forth on Schedule G, for the "
+    },
+    {
+     "contract": 28,
+     "category": "Insurance",
+     "evidence": "HERC shall, throughout the term of this Agreement, obtain and maintain at its own cost and expense, from a qualified AAA-rated insurance company, a standard liability insurance and business interruption policy along with advertising injury protection, all of which must be acceptable to THC and HSI, "
+    },
+    {
+     "contract": 30,
+     "category": "Cap On Liability",
+     "evidence": "Any and all claims and actions arising out of or relating to this Agreement, the relationship between the parties, or your operation of the Restaurant, brought by any party hereto against the other, must be commenced within one (1) year from the occurrence of the facts giving rise to such claim or a"
+    },
+    {
+     "contract": 31,
+     "category": "Source Code Escrow",
+     "evidence": "The Escrow Agent shall require Commerce One to place in an escrow account in California a copy of the source code of the Software including all Updates and Upgrades thereto, documentation and similar materials (the SOURCE CODE)."
+    },
+    {
+     "contract": 32,
+     "category": "Termination For Convenience",
+     "evidence": "Party B shall have the right to terminate this Agreement in advance without the prior written consent from Party A, by sending a written notice to Party A but Party A may not terminate or rescind this Agreement;"
+    },
+    {
+     "contract": 38,
+     "category": "Source Code Escrow",
+     "evidence": "ENERGOUS will at its expense, at DIALOG's written request during the Term and any Wind Down Period, enter into a three-party escrow deposit arrangement, in accordance with this Section 16, with a recognized escrow agent (the \"Escrow Agent\") of mutual agreement. ENERGOUS will keep the Deposit Materia"
+    },
+    {
+     "contract": 41,
+     "category": "Notice Period To Terminate Renewal",
+     "evidence": "NICE shall be entitled, at its sole discretion, to terminate this Agreement, in whole or in part, at any time during the Initial Term or the Extended Term, with or without cause, upon a prior written notice of termination to Contractor of not less than forty-five (45) Days."
+    },
+    {
+     "contract": 41,
+     "category": "Termination For Convenience",
+     "evidence": "NICE shall be entitled, at its sole discretion, to terminate this Agreement, in whole or in part, at any time during the Initial Term or the Extended Term, with or without cause, upon a prior written notice of termination to Contractor of not less than forty-five (45) Days."
+    },
+    {
+     "contract": 50,
+     "category": "Competitive Restriction Exception",
+     "evidence": "with the exception that Conformis (including any entity involved in a Change of Control of Conformis, any such entity an \"Acquirer\"), may develop Patient-Specific Instrumentation for any Off-The-Shelf Implants of Conformis, an Acquirer or any of their Affiliates."
+    },
+    {
+     "contract": 50,
+     "category": "Ip Ownership Assignment",
+     "evidence": "All right, title and interest in and to the Improved Stryker Background IP will vest solely in Stryker. Conformis agrees to assign and hereby assigns to Stryker all right, title and interest in and to all Improved Stryker Background IP in which ownership in same has vested in Conformis by operation "
+    },
+    {
+     "contract": 50,
+     "category": "Post-Termination Services",
+     "evidence": "The provisions of Articles V, VI, VII and IX and Sections 8.3, 8.4, 10.1, 10.2, 10.5 - 10.13 and 10.15, together with any provisions required for the interpretation or enforcement of any of the foregoing, shall survive the termination or expiration of this Agreement. Each of the Parties shall record"
+    },
+    {
+     "contract": 52,
+     "category": "Minimum Commitment",
+     "evidence": "commencing with the seventh (7th) month of the Term and continuing each year of the Term thereafter, the minimum Royalties payable to T&B each month shall be the greater of the (i) applicable monthly Base Royalty and Marketing Royalty or (ii) $200,000."
+    },
+    {
+     "contract": 53,
+     "category": "Minimum Commitment",
+     "evidence": "the Sponsor will cause the nominee of the Originators to, and the nominee of the Originators will, retain the Residual Interest on the Closing Date. \"Residual Interest\" means an \"eligible horizontal residual interest\" (as defined in the U.S. Credit Risk Retention Rules) equal to at least 5% of the f"
+    },
+    {
+     "contract": 56,
+     "category": "Parties",
+     "evidence": "THIS AGREEMENT IS MADE ON THE 19 DAY OF MAY, 2010 PARTIES (1) SHBV (HONG KONG) LTD, a company incorporated in Hong Kong whose registered office is at Unit 3208, 32/F Office Tower (\"SHBV\"); and Convention Plaza, 1 Harbour Rd, Hong Kong (2) WASTE2ENERGY GROUP HOLDINGS PLC a company incorporated in Isl"
+    }
+   ],
+   "n_nonverbatim": 49
+  },
+  "v4_first100": {
+   "yes": 1246,
+   "verbatim": 1246,
+   "rate": 1.0,
+   "nonverbatim_examples": [],
+   "n_nonverbatim": 0
+  },
+  "510_full": {
+   "yes": 6859,
+   "verbatim": 6859,
+   "rate": 1.0,
+   "nonverbatim_examples": [],
+   "n_nonverbatim": 0
+  },
+  "v5.1_410": {
+   "yes": 5456,
+   "verbatim": 5456,
+   "rate": 1.0,
+   "nonverbatim_examples": [],
+   "n_nonverbatim": 0
+  }
+ }
+}

@@ -39,17 +39,31 @@
    "threads": 0,
    "use_int8": false
   },
+  "e5_large": {
+   "_comment": "OPTIONAL larger dense baseline, off by default (audit 2026-12-13 item 7). Not downloaded/run in the audit. Export ONNX first (see README section 3a), set onnx_fp32 to the exported file, then run: python3 baselines.py --methods e5large --e5-large. Same chunking/prefixes/max-sim as e5 so the only change is model size. BGE-large alternative would need different query/passage prefixes - do not just swap model_name.",
+   "alternative_model_name": "BAAI/bge-large-en-v1.5",
+   "batch_size": 8,
+   "cache_dir": "e5_large_chunks",
+   "enabled": false,
+   "max_len": 512,
+   "model_name": "intfloat/e5-large-v2",
+   "onnx_fp32": "models/e5-large-v2.onnx",
+   "onnx_int8": "models/e5-large-v2-int8.onnx",
+   "stride_tokens": 128,
+   "threads": 0,
+   "use_int8": false
+  },
   "llm_scorer": {
    "candidate_top_k": 20,
    "doc_chars": 4000,
    "enabled": false,
-   "seed": 20261213,
    "pool_sources": [
     "B",
     "C",
     "bm25",
     "e5_maxsim"
-   ]
+   ],
+   "seed": 20261213
   },
   "long_context": {
    "batch_size": 2,
@@ -65,8 +79,8 @@
    "model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
    "onnx_path": "models/ms-marco-MiniLM-L-6-v2.onnx",
    "tokenizer_dir": "models/ms-marco-MiniLM-L-6-v2",
-   "top_k": 50,
-   "top_chunks": 3
+   "top_chunks": 3,
+   "top_k": 50
   }
  },
  "corpus": {
